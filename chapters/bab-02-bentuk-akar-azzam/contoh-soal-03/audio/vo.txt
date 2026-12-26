@@ -1,0 +1,5 @@
+Waduh bro, pecahan akar rame banget nih! Kita cari nilai akar tiga puluh lima tambah akar dua puluh satu kurang akar sepuluh kurang akar enam, dibagi akar lima tambah akar tiga.
+Eits, jangan buru buru dirasionalin ya! Liat bawahnya ada akar lima tambah akar tiga, itu kode keras kalau atasnya bisa difaktorin biar kembar.
+Cek bagian depan: akar tiga puluh lima itu akar tujuh kali akar lima, dan akar dua puluh satu itu akar tujuh kali akar tiga. Langsung tarik akar tujuhnya keluar.
+Bagian belakang juga sama! Minus akar sepuluh kurang akar enam, kita tarik minus akar duanya keluar. Hati hati, karena minus ditarik keluar, di dalam kurung jadi tambah.
+Atas bawah udah kembar nih, langsung coret akar lima tambah akar tiganya! Sisanya akar tujuh kurang akar dua, pilihan E! Trik kilatnya: sebelum rasionalin, cek dulu bisa difaktorin apa nggak. Auto cepet!

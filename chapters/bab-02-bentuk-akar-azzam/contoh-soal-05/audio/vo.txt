@@ -1,0 +1,5 @@
+Waduh bro, dua kurung tiga suku dikuadratin semua! Kalau dijabarin manual bisa kelar pas bel pulang. Kita sederhanain satu tambah akar dua kurang akar tiga kuadrat, dikurang satu kurang akar dua tambah akar tiga kuadrat.
+Pakai jurus penyelamat! Misalin kurung depan aa, belakang be. Bentuk aa kuadrat kurang be kuadrat langsung berubah jadi aa tambah be, dikali aa kurang be.
+Langkah pertama, jumlahin aa tambah be. Liat tuh, plus akar dua ketemu minus akar dua, minus akar tiga ketemu plus akar tiga. Langsung habis! Sisanya satu tambah satu sama dengan dua.
+Langkah kedua, kurangin aa kurang be. Hati hati, tanda minus di depan kurung itu galak, semua tanda di dalam kebalik! Satu kurang satu habis, sisanya dua akar dua kurang dua akar tiga.
+Tinggal kaliin! Dua dikali dua akar dua kurang dua akar tiga, hasilnya empat akar dua kurang empat akar tiga, pilihan C! Trik kilatnya: kurung kuadrat kurang kurung kuadrat, langsung pakai selisih kuadrat!
