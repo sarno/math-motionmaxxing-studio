@@ -1,0 +1,5 @@
+Guys, liat soal akar panjang kayak gini jangan langsung pusing ya! Kita mau sederhanain empat akar dua ratus, kurang dua akar dua ratus empat puluh dua, kurang lima akar lima puluh, tambah sepuluh akar dua.
+Aslinya gampang banget kok! Liat ekor belakangnya ada akar dua, jadi semua angka di dalam akar tinggal kita pecah jadi bilangan kuadrat dikali dua.
+Nih liat ya. Dua ratus jadi seratus kali dua. Dua ratus empat puluh dua jadi seratus dua puluh satu kali dua. Terus lima puluh jadi dua puluh lima kali dua.
+Sekarang keluarin akarnya, terus kaliin ke depan! Akar seratus itu sepuluh, jadi empat puluh akar dua. Akar seratus dua puluh satu sebelas, jadi dua puluh dua akar dua. Nah, akar dua puluh lima itu lima, jadi dua puluh lima akar dua.
+Karena akarnya udah sama semua, tinggal hitung angka depannya aja! Empat puluh kurang dua puluh dua kurang dua puluh lima tambah sepuluh, hasilnya tiga. Jadi jawabannya tiga akar dua, pilihan B. Simpel banget kan!
