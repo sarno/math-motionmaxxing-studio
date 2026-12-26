@@ -20,6 +20,8 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di `
 - **Default format:** vertikal `1080×1920` (`9:16`), `30 fps` (format `16:9` / `1920×1080` opsional bila diminta pengguna).
 - **Tema:** dark-mode UI SaaS yang bersih, kontras tinggi, hierarki jelas, dengan glass cards berisi KaTeX offline dan badge warna per langkah.
 - **Subtitle bar:** word-synced bottom subtitle bar (`CaptionBar` style) yang sinkron dari `vo.words.json`, dengan highlight kata kunci matematika.
+- **Avatar presenter:** gunakan `assets/presenter.png` (foto transparan presenter) yang diselipkan rapi di tepi atas card dengan animasi ekspresif & indikator suara sinkron voiceover (menggantikan maskot terracotta lama).
+- **Coret-coret papan tulis:** sertakan animasi SVG *hand-drawn* (lingkaran, garis bawah, panah, sparkle via `strokeDashoffset` + `M.kf`) yang sinkron dengan voiceover untuk mengarahkan fokus siswa ke bagian rumus yang sedang dibahas.
 - **Larangan visual:** **Jangan** menampilkan AI chat prompt box / slash-command dock, atau label stack internal (`KaTeX`, `arboTTS`, `Motionmaxxing`) di dalam video edukasi.
 
 ## 4. Pedagogik & Gaya Bahasa

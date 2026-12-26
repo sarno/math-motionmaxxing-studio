@@ -136,11 +136,13 @@ html, body {
   display: flex;
   justify-content: center;
   align-items: center;
+  margin-top: 64px;
 }
 .math-card {
   position: relative;
+  z-index: 10;
   width: 100%;
-  background: linear-gradient(180deg, rgba(30,34,46,0.97) 0%, rgba(16,18,24,0.99) 100%);
+  background: linear-gradient(180deg, #1E222E 0%, #101218 100%);
   border: 3px solid rgba(255,255,255,0.16);
   border-radius: 36px;
   padding: 58px 34px 44px;
@@ -181,18 +183,33 @@ html, body {
 }
 .mascot {
   position: absolute;
-  right: 18px;
-  top: -72px;
-  width: 138px;
-  height: 120px;
-  z-index: 20;
-  transform: rotate(7deg);
+  right: 28px;
+  top: -124px;
+  width: 148px;
+  height: 220px;
+  z-index: 5;
 }
-.mascot svg {
+.presenter-glow {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  width: 180px;
+  height: 180px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.52) 0%, rgba(226, 100, 79, 0.28) 48%, transparent 72%);
+  z-index: 1;
+}
+.mascot img {
+  position: relative;
   width: 100%;
   height: 100%;
-  overflow: visible;
-  filter: drop-shadow(0 16px 22px rgba(0, 0, 0, 0.58));
+  object-fit: contain;
+  object-position: top center;
+  z-index: 2;
+  filter:
+    drop-shadow(0 14px 22px rgba(0, 0, 0, 0.62))
+    drop-shadow(0 0 18px rgba(59, 130, 246, 0.35));
 }
 .katex-display { margin: 0 !important; }
 </style>
@@ -215,12 +232,14 @@ html, body {
   </div>
 
   <div class="right">
-    <div class="math-card">
+    <div style="position: relative; width: 100%;">
       <div class="mascot" id="heroM"></div>
-      <div class="card-tag">Sederhanakan</div>
-      <div class="eq-line" id="m-line1"></div>
-      <div class="eq-line" id="m-line2"></div>
-      <div class="eq-ans" id="m-ans"></div>
+      <div class="math-card">
+        <div class="card-tag">Sederhanakan</div>
+        <div class="eq-line" id="m-line1"></div>
+        <div class="eq-line" id="m-line2"></div>
+        <div class="eq-ans" id="m-ans"></div>
+      </div>
     </div>
   </div>
 </div>
@@ -239,32 +258,8 @@ tex('m-line2', String.raw`- 5\sqrt{50} + 10\sqrt{2}`, true);
 tex('m-ans', String.raw`= \;\text{?}`);
 
 document.getElementById('heroM').innerHTML = `
-  <svg viewBox="0 0 148 128" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="mb" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#F08069"/>
-        <stop offset="50%" stop-color="#DC5E48"/>
-        <stop offset="100%" stop-color="#A63A2B"/>
-      </linearGradient>
-      <linearGradient id="mt" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#FFA592"/>
-        <stop offset="100%" stop-color="#E46B55"/>
-      </linearGradient>
-    </defs>
-    <rect x="28" y="92" width="16" height="32" rx="6" fill="#9E3526"/>
-    <rect x="53" y="92" width="16" height="32" rx="6" fill="#9E3526"/>
-    <rect x="79" y="92" width="16" height="32" rx="6" fill="#9E3526"/>
-    <rect x="104" y="92" width="16" height="32" rx="6" fill="#9E3526"/>
-    <rect x="2" y="48" width="22" height="18" rx="7" fill="#C44D3B"/>
-    <rect x="124" y="48" width="22" height="18" rx="7" fill="#C44D3B"/>
-    <path d="M22 14 L126 14 L132 28 L16 28 Z" fill="url(#mt)"/>
-    <rect x="16" y="22" width="116" height="76" rx="14" fill="url(#mb)"/>
-    <rect x="16" y="22" width="116" height="76" rx="14" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
-    <ellipse cx="36" cy="64" rx="8" ry="5" fill="#FF9C8B" opacity="0.55"/>
-    <ellipse cx="112" cy="64" rx="8" ry="5" fill="#FF9C8B" opacity="0.55"/>
-    <path d="M40 50 L50 39 L60 50" stroke="#1B0E0C" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <path d="M88 50 L98 39 L108 50" stroke="#1B0E0C" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-  </svg>`;
+  <div class="presenter-glow"></div>
+  <img src="../../../assets/presenter.png" alt="Presenter">`;
 
 window.__duration = 1;
 window.__seek = () => {};
