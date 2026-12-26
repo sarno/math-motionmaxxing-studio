@@ -1,0 +1,5 @@
+Waduh guys, liat pecahan akar rame banget kayak grup chat kelas lagi bahas tugas! Kita disuruh cari nilai akar tiga puluh lima tambah akar dua puluh satu kurang akar sepuluh kurang akar enam, dibagi akar lima tambah akar tiga.
+Eits, jangan buru buru dirasionalin ya, nanti kertasmu habis! Liat penyebutnya ada akar lima tambah akar tiga. Itu kode keras kalau pembilangnya bisa difaktorin biar kembar!
+Nih liat bagian depannya. Akar tiga puluh lima itu akar tujuh kali akar lima, dan akar dua puluh satu itu akar tujuh kali akar tiga. Jadi akar tujuhnya bisa kita tarik keluar.
+Bagian belakang juga sama! Minus akar sepuluh kurang akar enam, kita tarik keluar minus akar duanya. Hati hati ya, karena minus ditarik keluar, di dalam kurung jadi tambah akar lima tambah akar tiga.
+Nah, sekarang atas bawah udah kembar nih! Langsung kita coret aja akar lima tambah akar tiganya biar bubar jalan. Sisanya tinggal akar tujuh kurang akar dua, pilihan E. Auto cepet kan!

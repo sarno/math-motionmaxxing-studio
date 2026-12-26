@@ -1,7 +1,12 @@
 .DS_Store
+.venv/
+__pycache__/
+*.pyc
 out/
 **/stills/
+**/stills_*/
 **/*_norm.wav
+**/audio/chunks.json
 *.mp4
 *.tmp
 *.log
