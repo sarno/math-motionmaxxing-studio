@@ -9,7 +9,8 @@
 //   --fps 30            --width 1920 --height 1080   (default: data-width/height of main composition, else 1920x1080)
 //   --from S --to S     render only this time range (seconds)    --duration S  override total duration
 //   --audio FILE        mux audio (trimmed to the range, -shortest)
-//   --crf 18            x264 quality      --preset medium
+//   --crf 18            x264/encoder quality      --preset medium
+//   --encoder NAME      video encoder: libx264 (default) | h264_qsv | h264_nvenc | h264_mf
 //   --scale 0.5         render at 0.5x pixels (layout unchanged) for fast drafts
 //   --format jpeg|png   frame transport (default jpeg q92; png = lossless, slower)
 //   --still t,t,t       write PNG stills at those times instead of a video
@@ -49,7 +50,7 @@ import { launchChrome, parseArgs, die, helpFrom } from './_cdp.mjs';
 const HELP = helpFrom(import.meta.url);
 const { pos, opt } = parseArgs(process.argv.slice(2), {
   help: 'bool', fps: 's', width: 's', height: 's', from: 's', to: 's', duration: 's', audio: 's', crf: 's',
-  preset: 's', scale: 's', format: 's', still: 's', shutter: 's', subframes: 's', grain: 's', 'grain-seed': 's',
+  preset: 's', encoder: 's', scale: 's', format: 's', still: 's', shutter: 's', subframes: 's', grain: 's', 'grain-seed': 's',
 });
 if (opt.help || pos.length < 1) { console.log(HELP); process.exit(opt.help ? 0 : 1); }
 
@@ -58,6 +59,8 @@ const fps = num(opt.fps, 30, 'fps'), scale = num(opt.scale, 1, 'scale'), crf = n
 if (fps <= 0 || scale <= 0 || scale > 4) die('bad --fps/--scale');
 const format = opt.format || 'jpeg';
 if (!['jpeg', 'png'].includes(format)) die('--format must be jpeg or png');
+const encoder = opt.encoder || 'libx264';
+if (!['libx264', 'h264_qsv', 'h264_nvenc', 'h264_mf'].includes(encoder)) die('--encoder must be libx264, h264_qsv, h264_nvenc, or h264_mf');
 const shutterOn = opt.shutter !== undefined;
 const shutter = shutterOn ? num(opt.shutter, 180, 'shutter') : 0;
 if (shutterOn && !(shutter > 0 && shutter <= 360)) die('--shutter is an angle in degrees, 0 < angle <= 360 (180 is the film default)');
@@ -199,8 +202,13 @@ const cleanup = async () => { try { await browser?.close(); } catch {} };
   // shutter: N sub-frames per output frame -> 16-bit rgb -> tmix averages N consecutive frames -> keep every Nth (the one that has all N)
   const head = shutterOn ? `format=gbrp16le,tmix=frames=${subframes},select=eq(mod(n\\,${subframes})\\,${subframes - 1}),setpts=PTS-STARTPTS` : 'format=gbrp';
   const tail = grain > 0 ? `,noise=c0s=${Math.max(1, Math.round(grain * 100))}:c0f=t+u:c0_seed=${grainSeed}` : '';
+  const encoderArgs =
+    encoder === 'h264_qsv' ? ['-c:v', 'h264_qsv', '-preset', opt.preset || 'medium', '-global_quality', String(crf)]
+    : encoder === 'h264_nvenc' ? ['-c:v', 'h264_nvenc', '-preset', opt.preset || 'p4', '-cq', String(crf)]
+    : encoder === 'h264_mf' ? ['-c:v', 'h264_mf', '-rate_control', 'quality', '-quality', String(Math.max(1, Math.min(100, 100 - crf * 2)))]
+    : ['-c:v', 'libx264', '-preset', opt.preset || 'medium', '-crf', String(crf)];
   args.push('-vf', head + ',scale=trunc(iw/2)*2:trunc(ih/2)*2:out_color_matrix=bt709:out_range=tv:flags=bicubic+accurate_rnd+full_chroma_int,format=yuv420p' + tail,
-    '-c:v', 'libx264', '-preset', opt.preset || 'medium', '-crf', String(crf), '-r', String(fps),
+    ...encoderArgs, '-r', String(fps),
     '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-movflags', '+faststart');
   if (opt.audio) args.push('-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest');
   args.push(outFile);
