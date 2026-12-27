@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Thumbnail Vertical — Latihan Soal 2 No. 6</title>
+<meta name="viewport" content="width=1080, height=1920">
+<link rel="stylesheet" href="../../../runtime/fonts.css">
+<link rel="stylesheet" href="../../../katex/katex.min.css">
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+html,body { width:1080px; height:1920px; overflow:hidden; background:#000; font-family:"Inter",system-ui,-apple-system,sans-serif; -webkit-font-smoothing:antialiased; }
+#main { position:relative; width:1080px; height:1920px; overflow:hidden; background:#0D0A14; color:#FFF7ED; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:96px 64px; }
+.bg-world { position:absolute; inset:0; background:radial-gradient(960px 840px at 50% 24%,rgba(249, 115, 22, 0.22),transparent 64%),radial-gradient(840px 680px at 50% 78%,rgba(129, 140, 248, 0.20),transparent 70%),linear-gradient(180deg,#171026 0%,#09060E 100%); }
+.bg-grid { position:absolute; inset:0; background-image:linear-gradient(rgba(251, 146, 60, 0.045) 1px,transparent 1px),linear-gradient(90deg,rgba(251, 146, 60, 0.045) 1px,transparent 1px); background-size:72px 72px; mask-image:radial-gradient(ellipse 92% 78% at 50% 50%,#000 35%,transparent 92%); -webkit-mask-image:radial-gradient(ellipse 92% 78% at 50% 50%,#000 35%,transparent 92%); }
+.content { position:relative; z-index:10; width:100%; display:flex; flex-direction:column; align-items:center; gap:36px; }
+.top-badge { display:inline-flex; align-items:center; gap:14px; padding:16px 38px; border-radius:999px; background:rgba(249, 115, 22, 0.20); border:3px solid rgba(251, 146, 60, 0.62); color:#FED7AA; font-size:32px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; }
+.headline-wrap { display:flex; flex-direction:column; align-items:center; gap:22px; text-align:center; }
+.hl-top { font-size:82px; font-weight:900; letter-spacing:-0.04em; line-height:0.98; color:#FFFFFF; text-shadow:0 10px 30px rgba(0,0,0,0.65); }
+.hl-select { position:relative; display:inline-block; padding:14px 36px 18px; font-size:60px; font-weight:900; letter-spacing:-0.03em; line-height:1; color:#FFFFFF; border:none; border-radius:999px; background:linear-gradient(90deg,#F97316,#818CF8); transform:rotate(-1.8deg); box-shadow:0 24px 60px rgba(0,0,0,0.34); }
+.handle { position:absolute; width:22px; height:22px; background:#FFFFFF; border:5px solid #818CF8; border-radius:3px; }
+.handle.tl { left:-13px; top:-13px; } .handle.tr { right:-13px; top:-13px; } .handle.bl { left:-13px; bottom:-13px; } .handle.br { right:-13px; bottom:-13px; }
+.card-wrap { position:relative; width:100%; margin-top:112px; }
+.math-card { position:relative; z-index:10; width:100%; background:linear-gradient(180deg,#211933 0%,#120D1F 100%); border:3px solid rgba(251, 146, 60, 0.26); border-radius:44px; padding:70px 24px 56px; text-align:center; box-shadow:0 46px 110px rgba(0,0,0,0.72),inset 0 2px 0 rgba(255,255,255,0.16); }
+.card-tag { display:inline-block; padding:10px 28px; border-radius:999px; background:rgba(129, 140, 248, 0.20); border:2px solid rgba(165, 180, 252, 0.58); color:#C7D2FE; font-size:29px; font-weight:800; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:34px; }
+.eq-line { font-size:46px; color:#FFFFFF; line-height:1.4; }
+.eq-ans { margin-top:30px; display:inline-flex; align-items:center; padding:16px 44px; border-radius:26px; background:rgba(52,211,153,0.16); border:3px solid rgba(52,211,153,0.72); color:#6EE7B7; font-size:52px; font-weight:900; }
+.mascot { position:absolute; right: 34px; top:-148px; width:176px; height:262px; z-index:5; }
+.presenter-glow { position:absolute; left:50%; top:40%; width:220px; height:220px; transform:translate(-50%,-50%); border-radius:50%; background:radial-gradient(circle,rgba(249, 115, 22, 0.44) 0%,rgba(129, 140, 248, 0.26) 48%,transparent 72%); z-index:1; }
+.mascot img { position:relative; width:100%; height:100%; object-fit:contain; object-position:top center; z-index:2; filter:drop-shadow(0 18px 28px rgba(0,0,0,0.62)); }
+.bottom-pill { margin-top:12px; padding:22px 40px; border-radius:999px; background:linear-gradient(90deg,#F59E0B 0%,#FACC15 100%); color:#1A1203; font-size:32px; font-weight:900; box-shadow:0 22px 54px rgba(250,204,21,0.28); text-align:center; }
+.sub-hook { font-size:32px; font-weight:600; color:rgba(255,255,255,0.82); text-align:center; }
+.katex-display { margin:0 !important; }
+</style>
+</head>
+<body>
+<div id="main" data-composition-id="main" data-width="1080" data-height="1920" data-duration="1">
+  <div class="bg-world"></div><div class="bg-grid"></div>
+  <div class="content">
+    <div class="top-badge">BAB 2 · LATIHAN 2 · 6/30</div>
+    <div class="headline-wrap">
+      <div class="hl-top">CEK KUNCI BUKU</div>
+      <div class="hl-select">A ATAU B?!</div>
+    </div>
+    <div class="card-wrap">
+      <div class="mascot"><div class="presenter-glow"></div><img src="../../../assets/presenter.png" alt="Presenter"></div>
+      <div class="math-card">
+        <div class="card-tag">SOAL NO. 6</div>
+        <div class="eq-line" id="m-eq"></div>
+        <div class="eq-ans" id="m-ans"></div>
+      </div>
+    </div>
+    <div class="bottom-pill">⚡ AWAS (2√3)² = 12!</div>
+    <div class="sub-hook">Jangan langsung percaya kunci — buktiin pakai aljabar!</div>
+  </div>
+</div>
+<script src="../../../katex/katex.min.js"></script>
+<script>
+katex.render("(2\\sqrt{3} - \\sqrt{2})^2", document.getElementById('m-eq'), { displayMode:false, throwOnError:false, strict:false });
+katex.render(String.raw`= \;?`, document.getElementById('m-ans'), { displayMode:false, throwOnError:false, strict:false });
+window.__duration = 1; window.__seek = () => {}; window.__ready = document.fonts.ready;
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "duration": 85.81,
+  "end_f": 2574,
+  "pause_s": 482,
+  "pause_e": 603,
+  "b2": 603,
+  "b3": 1102,
+  "b4": 1669,
+  "b5": 2139,
+  "t_ans_f": 2227,
+  "lines": [
+    {
+      "text": "Lanjut nomor dua guys! Ada empat akar gendut banget: akar empat puluh delapan tambah akar tujuh puluh lima, kurang akar tiga ratus sembilan puluh dua, tambah akar seratus dua puluh delapan. Coba kamu tebak dulu ya, aku kasih waktu tiga detik \u2014 boleh pause videonya!",
+      "start": 0.0,
+      "end": 15.92
+    },
+    {
+      "text": "Oke, waktunya habis! Kita kelompokin jadi dua geng. Geng akar tiga dulu: empat puluh delapan itu enam belas kali tiga jadi empat akar tiga. Tujuh puluh lima itu dua puluh lima kali tiga jadi lima akar tiga. Kalau digabung langsung jadi sembilan akar tiga!",
+      "start": 20.189,
+      "end": 36.499
+    },
+    {
+      "text": "Sekarang geng akar dua! Nah jangan panik lihat tiga ratus sembilan puluh dua, itu aslinya seratus sembilan puluh enam kali dua, alias empat belas akar dua. Seratus dua puluh delapan itu enam puluh empat kali dua jadi delapan akar dua. Minus empat belas tambah delapan hasilnya minus enam akar dua.",
+      "start": 36.969,
+      "end": 55.382
+    },
+    {
+      "text": "Gabungin kedua gengnya: kita dapat sembilan akar tiga kurang enam akar dua. Eh lihat opsi jawabannya, angka tiganya dikeluarin! Karena sembilan dan enam sama-sama kelipatan tiga, tinggal faktorin jadi tiga dikali tiga akar tiga kurang dua akar dua.",
+      "start": 55.852,
+      "end": 71.062
+    },
+    {
+      "text": "Beres banget, jawabannya pilihan C! Trik kilatnya: selalu cari bilangan kuadrat terbesar biar sekali pecah langsung ramping, lalu cek apakah opsi minta difaktorin. Lanjut nomor tiga di video berikutnya ya!",
+      "start": 71.532,
+      "end": 84.815
+    }
+  ]
+}

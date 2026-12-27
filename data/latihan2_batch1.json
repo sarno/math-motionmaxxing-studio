@@ -1,0 +1,332 @@
+{
+  "batch": 1,
+  "theme": "sunset-coral",
+  "problems": [
+    {
+      "num": 2,
+      "h1": ["Dietin Empat", "Akar Besar!"],
+      "h2": ["Geng Akar", "Tiga!"],
+      "h3": ["Geng Akar", "Dua!"],
+      "h4": ["Gabung &", "Faktorin!"],
+      "h5": ["Rapi &", "Beres!"],
+      "prompt": "Tentukan hasil dari:",
+      "prompt_plain": "√48 + √75 - √392 + √128 = ...",
+      "soal_tex": "\\sqrt{48} + \\sqrt{75} - \\sqrt{392} + \\sqrt{128}",
+      "soal_fs": 38,
+      "opt_fs": 29,
+      "tv_fs": 34,
+      "ty_fs": 28,
+      "opts": {
+        "A": "\\sqrt{3} - \\sqrt{2}",
+        "B": "3\\sqrt{3} - 2\\sqrt{2}",
+        "C": "3(3\\sqrt{3} - 2\\sqrt{2})",
+        "D": "\\sqrt{3} + \\sqrt{2}",
+        "E": "3(2\\sqrt{3} + 3\\sqrt{2})"
+      },
+      "opts_plain": {"A": "√3 - √2", "B": "3√3 - 2√2", "C": "3(3√3 - 2√2)", "D": "√3 + √2", "E": "3(2√3 + 3√2)"},
+      "b2_title": "Sederhanain √3",
+      "b2_tex": "\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}",
+      "b2_legs": ["\\sqrt{48} = \\sqrt{16 \\cdot 3} = 4\\sqrt{3}", "\\sqrt{75} = \\sqrt{25 \\cdot 3} = 5\\sqrt{3}"],
+      "b2_tags": ["Akar 3", "Akar 3", "Kembar!"],
+      "b2_note": "4√3 + 5√3 langsung jadi 9√3!",
+      "b3_title": "Sederhanain √2",
+      "b3_steps": [
+        "\\sqrt{392} = \\sqrt{196 \\cdot 2} = 14\\sqrt{2}",
+        "\\sqrt{128} = \\sqrt{64 \\cdot 2} = 8\\sqrt{2}",
+        "-14\\sqrt{2} + 8\\sqrt{2} = -6\\sqrt{2}"
+      ],
+      "b3_tip": "⚠️ 196 itu 14 kuadrat! Jangan sampai salah pecah √392!",
+      "b4_title": "Gabung & Faktorin",
+      "b4_steps": [
+        "9\\sqrt{3} - 6\\sqrt{2}",
+        "\\text{Keluarkan angka } 3 \\text{ (FPB 9 dan 6)}",
+        "= 3(3\\sqrt{3} - 2\\sqrt{2})"
+      ],
+      "b4_tip": "💡 Cek opsi: bentuknya difaktorin angka 3 di luar kurung!",
+      "final_tex": "9\\sqrt{3} - 6\\sqrt{2} = 3(3\\sqrt{3} - 2\\sqrt{2})",
+      "ans_tex": "3(3\\sqrt{3} - 2\\sqrt{2})",
+      "ans_fs": 50,
+      "ans_letter": "C",
+      "trik_kilat": "⚡ TRIK KILAT: Cari kuadrat terbesar → kelompokkan akar kembar → faktorin!",
+      "th_top": "PECAH AKAR",
+      "th_hl": "JADI SIMPEL!",
+      "th_pill": "⚡ 9√3 − 6√2 AUTO BERES!",
+      "th_sub": "Jangan terkecoh akar 392 — tinggal 14² × 2!",
+      "yt_titles": [
+        "Akar 392 Bikin Panik? Ini Trik Kilatnya! | Latihan Soal 2 No. 2 #Shorts",
+        "√48 + √75 - √392 + √128 = ? Cara Cepat Bentuk Akar (2/30)",
+        "Kelompokin Akar Kembar! Pembahasan Latihan Soal 2 No. 2"
+      ],
+      "hl_words": ["akar", "tiga", "dua", "empat", "lima", "sembilan", "enam", "pilih", "pilihan", "c", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "vo": [
+        "Lanjut nomor dua guys! Ada empat akar gendut banget: akar empat puluh delapan tambah akar tujuh puluh lima, kurang akar tiga ratus sembilan puluh dua, tambah akar seratus dua puluh delapan. Coba kamu tebak dulu ya, aku kasih waktu tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Kita kelompokin jadi dua geng. Geng akar tiga dulu: empat puluh delapan itu enam belas kali tiga jadi empat akar tiga. Tujuh puluh lima itu dua puluh lima kali tiga jadi lima akar tiga. Kalau digabung langsung jadi sembilan akar tiga!",
+        "Sekarang geng akar dua! Nah jangan panik lihat tiga ratus sembilan puluh dua, itu aslinya seratus sembilan puluh enam kali dua, alias empat belas akar dua. Seratus dua puluh delapan itu enam puluh empat kali dua jadi delapan akar dua. Minus empat belas tambah delapan hasilnya minus enam akar dua.",
+        "Gabungin kedua gengnya: kita dapat sembilan akar tiga kurang enam akar dua. Eh lihat opsi jawabannya, angka tiganya dikeluarin! Karena sembilan dan enam sama-sama kelipatan tiga, tinggal faktorin jadi tiga dikali tiga akar tiga kurang dua akar dua.",
+        "Beres banget, jawabannya pilihan C! Trik kilatnya: selalu cari bilangan kuadrat terbesar biar sekali pecah langsung ramping, lalu cek apakah opsi minta difaktorin. Lanjut nomor tiga di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 3,
+      "h1": ["Jangan Takut", "Huruf Banyak!"],
+      "h2": ["Gabung Dulu", "Pembilang!"],
+      "h3": ["Tarik Keluar", "Yang Kembar!"],
+      "h4": ["Coret Atas", "dan Bawah!"],
+      "h5": ["Langsung", "Ramping!"],
+      "prompt": "Bentuk sederhana dari:",
+      "prompt_plain": "(bc√a · √abc) / (a√bc) = ...",
+      "soal_tex": "\\dfrac{bc\\sqrt{a} \\cdot \\sqrt{abc}}{a\\sqrt{bc}}",
+      "soal_fs": 46,
+      "opt_fs": 34,
+      "tv_fs": 44,
+      "ty_fs": 38,
+      "opts": {
+        "A": "\\dfrac{c}{a}",
+        "B": "\\dfrac{c}{b}",
+        "C": "ac",
+        "D": "ab",
+        "E": "bc"
+      },
+      "opts_plain": {"A": "c/a", "B": "c/b", "C": "ac", "D": "ab", "E": "bc"},
+      "b2_title": "Sifat Kali Akar",
+      "b2_tex": "\\sqrt{x} \\cdot \\sqrt{y} = \\sqrt{x \\cdot y}",
+      "b2_legs": ["\\sqrt{a} \\cdot \\sqrt{abc}", "= \\sqrt{a^2 \\cdot bc}"],
+      "b2_tags": ["Gabung", "Rapi", "Kembar aa"],
+      "b2_note": "a-nya udah kembar di dalam akar!",
+      "b3_title": "Tarik Keluar √a²",
+      "b3_steps": [
+        "\\sqrt{a^2 \\cdot bc} = \\sqrt{a^2} \\cdot \\sqrt{bc}",
+        "= a\\sqrt{bc}",
+        "\\text{Pembilang: } bc \\cdot a\\sqrt{bc}"
+      ],
+      "b3_tip": "⚠️ Jangan repot-repot merasionalkan penyebut sebelum digabung!",
+      "b4_title": "Coret Kembar!",
+      "b4_steps": [
+        "\\dfrac{bc \\cdot \\cancel{a\\sqrt{bc}}}{\\cancel{a\\sqrt{bc}}}",
+        "\\text{Atas dan bawah persis sama!}",
+        "= bc"
+      ],
+      "b4_tip": "😂 Rame kayak grup chat kelas, eh ternyata tinggal coret!",
+      "final_tex": "\\dfrac{bc \\cdot a\\sqrt{bc}}{a\\sqrt{bc}} = bc",
+      "ans_tex": "bc",
+      "ans_fs": 72,
+      "ans_letter": "E",
+      "trik_kilat": "⚡ TRIK KILAT: Gabung akar pembilang dulu — yang sama pasti langsung dicoret!",
+      "th_top": "RAME BANGET?",
+      "th_hl": "CORET AJA!",
+      "th_pill": "⚡ 3 DETIK AUTO BERES!",
+      "th_sub": "Jangan dirasionalkan dulu, gabung akar atasnya!",
+      "yt_titles": [
+        "Hurufnya Rame Banget, Padahal Tinggal Coret! | Latihan Soal 2 No. 3 #Shorts",
+        "Cara Cepat Sederhanain (bc√a·√abc)/(a√bc) | Bab 2 Bentuk Akar (3/30)",
+        "Stop Rasionalkan Kalau Bisa Langsung Coret! Latihan Soal 2 No. 3"
+      ],
+      "hl_words": ["akar", "coret", "gabung", "kembar", "pilihan", "e", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"aa": "a", "be": "b", "ce": "c"},
+      "vo": [
+        "Nah nomor tiga ini kelihatannya rame banget kayak grup chat kelas! Ada be ce akar aa dikali akar aa be ce, dibagi aa akar be ce. Eits jangan panik, coba tebak dulu dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Triknya jangan buru-buru dirasionalkan ya. Gabungin dulu dua akar di atas: akar aa dikali akar aa be ce langsung jadi akar aa kuadrat be ce.",
+        "Lihat tuh, aa-nya udah kembar kuadrat di dalam akar! Tarik keluar jadi aa akar be ce. Jadi bagian atas sekarang berubah jadi be ce dikali aa akar be ce.",
+        "Waduh, lucu banget kan! Atas ada aa akar be ce, bawah juga ada aa akar be ce. Langsung kita coret bareng-bareng tanpa ampun!",
+        "Sisanya cuma tinggal be ce doang, alias pilihan E! Trik kilatnya: kalau lihat akar dikali akar di pecahan, gabungin dulu sebelum mikirin rasionalisasi. Lanjut nomor empat di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 4,
+      "h1": ["Selisih Kuadrat", "Dua Kali!"],
+      "h2": ["Faktorin", "Yang Pertama!"],
+      "h3": ["Pecah Lagi", "Jadi Akar!"],
+      "h4": ["Coret &", "Cocokkan!"],
+      "h5": ["Gampang", "Parah!"],
+      "prompt": "Jika f(x) = x² − 1 dan g(x) = √x − 1, maka:",
+      "prompt_plain": "Jika f(x) = x² - 1 dan g(x) = √x - 1, maka f(x)/g(x) = ...",
+      "soal_tex": "\\dfrac{f(x)}{g(x)} = \\dfrac{x^2 - 1}{\\sqrt{x} - 1}",
+      "soal_fs": 44,
+      "opt_fs": 27,
+      "tv_fs": 42,
+      "ty_fs": 36,
+      "opts": {
+        "A": "(1-\\sqrt{x})(x-1)",
+        "B": "(1+\\sqrt{x})(x-1)",
+        "C": "(1+\\sqrt{x})(1+x)",
+        "D": "(1-\\sqrt{x})(1-x)",
+        "E": "(1-\\sqrt{x})(1+x)"
+      },
+      "opts_plain": {"A": "(1-√x)(x-1)", "B": "(1+√x)(x-1)", "C": "(1+√x)(1+x)", "D": "(1-√x)(1-x)", "E": "(1-√x)(1+x)"},
+      "b2_title": "Selisih Kuadrat #1",
+      "b2_tex": "x^2 - 1 = (x - 1)(x + 1)",
+      "b2_legs": ["\\dfrac{f(x)}{g(x)} = \\dfrac{(x-1)(x+1)}{\\sqrt{x}-1}", "\\text{Lihat } (x-1) \\text{ bisa dipecah lagi!}"],
+      "b2_tags": ["Faktor 1", "Kunci", "Double!"],
+      "b2_note": "Ingat: x itu sama dengan (√x)²!",
+      "b3_title": "Selisih Kuadrat #2",
+      "b3_steps": [
+        "x - 1 = (\\sqrt{x})^2 - 1^2",
+        "= (\\sqrt{x} - 1)(\\sqrt{x} + 1)",
+        "\\dfrac{(\\sqrt{x}-1)(\\sqrt{x}+1)(x+1)}{\\sqrt{x}-1}"
+      ],
+      "b3_tip": "⚠️ Jangan lupa: tanda kedua kurung tetap PLUS (+), bukan minus!",
+      "b4_title": "Coret Penyebut",
+      "b4_steps": [
+        "\\dfrac{\\cancel{(\\sqrt{x}-1)}(\\sqrt{x}+1)(x+1)}{\\cancel{\\sqrt{x}-1}}",
+        "= (\\sqrt{x} + 1)(x + 1)",
+        "= (1 + \\sqrt{x})(1 + x)"
+      ],
+      "b4_tip": "💡 Sifat komutatif: √x + 1 sama aja dengan 1 + √x!",
+      "final_tex": "(\\sqrt{x} + 1)(x + 1) = (1 + \\sqrt{x})(1 + x)",
+      "ans_tex": "(1 + \\sqrt{x})(1 + x)",
+      "ans_fs": 50,
+      "ans_letter": "C",
+      "trik_kilat": "⚡ TRIK KILAT: Ingat x − 1 = (√x − 1)(√x + 1) — langsung coret!",
+      "th_top": "SELISIH KUADRAT",
+      "th_hl": "DOUBLE COMBO!",
+      "th_pill": "⚡ x = (√x)² AUTO CORET!",
+      "th_sub": "Jangan kali sekawan, pecah dua kali jauh lebih cepat!",
+      "yt_titles": [
+        "Trik Double Selisih Kuadrat! Pembahasan Latihan Soal 2 No. 4 #Shorts",
+        "Jika f(x) = x² - 1 dan g(x) = √x - 1, f(x)/g(x) = ? | Bab 2 (4/30)",
+        "Jangan Kali Sekawan! Pecah (x-1) Jadi Bentuk Akar — No. 4"
+      ],
+      "hl_words": ["akar", "kuadrat", "selisih", "coret", "plus", "minus", "pilihan", "c", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x"},
+      "vo": [
+        "Oke nomor empat guys! Kalau ef eks sama dengan eks kuadrat kurang satu, dan ge eks sama dengan akar eks kurang satu, berapa hasil baginya? Coba tebak dulu dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Kita pakai jurus selisih kuadrat dua kali. Pertama, eks kuadrat kurang satu dipecah jadi eks kurang satu dikali eks tambah satu.",
+        "Nah jurus kedua nih yang keren: eks itu kan sama dengan akar eks kuadrat! Jadi eks kurang satu bisa dipecah lagi jadi akar eks kurang satu dikali akar eks tambah satu.",
+        "Sekarang atas dan bawah sama-sama punya akar eks kurang satu. Coret aja langsung! Sisanya tinggal akar eks tambah satu dikali eks tambah satu, atau dibalik posisinya jadi satu tambah akar eks dikali satu tambah eks.",
+        "Aslinya simpel banget kan, jawabannya pilihan C! Trik kilatnya: kapan pun lihat eks kurang satu ketemu akar eks kurang satu, langsung pecah jadi selisih kuadrat. Lanjut nomor lima di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 5,
+      "h1": ["Trik 1 Baris", "Anti Kuadrat!"],
+      "h2": ["Pindahin", "Angka 1!"],
+      "h3": ["Kuadratin", "Dua Ruas!"],
+      "h4": ["Berubah", "Jadi 2p!"],
+      "h5": ["Cuma 1", "Baris!"],
+      "prompt": "Jika p = 1 + √3, maka nilai p² − 2 adalah:",
+      "prompt_plain": "Jika p = 1 + √3, maka p² - 2 = ...",
+      "soal_tex": "p = 1 + \\sqrt{3} \\;\\Rightarrow\\; p^2 - 2 = \\text{?}",
+      "soal_fs": 44,
+      "opt_fs": 32,
+      "tv_fs": 40,
+      "ty_fs": 34,
+      "opts": {
+        "A": "p",
+        "B": "2p",
+        "C": "1 - p",
+        "D": "1 + p",
+        "E": "2(1 + p)"
+      },
+      "opts_plain": {"A": "p", "B": "2p", "C": "1 - p", "D": "1 + p", "E": "2(1 + p)"},
+      "b2_title": "Pisahkan Akarnya",
+      "b2_tex": "p = 1 + \\sqrt{3} \\;\\Rightarrow\\; p - 1 = \\sqrt{3}",
+      "b2_legs": ["\\text{Tujuan: hilangkan } \\sqrt{3}", "(p - 1)^2 = (\\sqrt{3})^2"],
+      "b2_tags": ["Geser 1", "Kuadratin", "Genius!"],
+      "b2_note": "Nggak perlu repot ngitung p² manual!",
+      "b3_title": "Bongkar Kuadrat",
+      "b3_steps": [
+        "p^2 - 2p + 1 = 3",
+        "p^2 - 2p = 3 - 1 = 2",
+        "p^2 - 2 = 2p"
+      ],
+      "b3_tip": "⚠️ Jangan bingung! Geser -2p ke kanan & angka 2 ke kiri!",
+      "b4_title": "Cek Pakai Cara Biasa",
+      "b4_steps": [
+        "p^2 = (1 + \\sqrt{3})^2 = 4 + 2\\sqrt{3}",
+        "p^2 - 2 = 2 + 2\\sqrt{3}",
+        "= 2(1 + \\sqrt{3}) = 2p \\;\\checkmark"
+      ],
+      "b4_tip": "✨ Dua cara, hasil tetap sama persis: 2p!",
+      "final_tex": "p^2 - 2p + 1 = 3 \\;\\Rightarrow\\; p^2 - 2 = 2p",
+      "ans_tex": "2p",
+      "ans_fs": 72,
+      "ans_letter": "B",
+      "trik_kilat": "⚡ TRIK KILAT: Isolasi akarnya dulu → kuadratin → langsung muncul p² − 2!",
+      "th_top": "ISOLASI AKAR",
+      "th_hl": "1 BARIS BERES!",
+      "th_pill": "⚡ (p − 1)² = 3 → AUTO 2p!",
+      "th_sub": "Jangan hitung manual dulu, ini trik tercepatnya!",
+      "yt_titles": [
+        "Trik 1 Baris! p = 1 + √3, Cari p² - 2 | Latihan Soal 2 No. 5 #Shorts",
+        "Isolasi Akarnya Biar Nggak Ribet! Bab 2 Bentuk Akar (5/30)",
+        "Cara Cerdas Kerjain p² - 2 Tanpa Substitusi Panjang — No. 5"
+      ],
+      "hl_words": ["akar", "kuadrat", "pindah", "dua", "pe", "pilihan", "b", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"pe": "p"},
+      "vo": [
+        "Nomor lima nih, favorit banget! Kalau pe sama dengan satu tambah akar tiga, berapa nilai pe kuadrat kurang dua dalam bentuk pe? Coba tebak dulu dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Cara paling keren: jangan substitusi ke pe kuadrat dulu. Pindahin angka satu ke kiri biar akarnya sendirian, jadi pe kurang satu sama dengan akar tiga.",
+        "Sekarang kuadratin kedua ruas! Yang kiri jadi pe kuadrat kurang dua pe tambah satu, yang kanan jadi tiga. Rapihin deh: pe kuadrat kurang dua pe sama dengan dua. Tuker posisi dua dan dua pe, langsung dapat pe kuadrat kurang dua sama dengan dua pe!",
+        "Kalau mau double check pakai cara biasa juga boleh: pe kuadrat itu empat tambah dua akar tiga, dikurang dua jadi dua tambah dua akar tiga, persis sama dengan dua pe!",
+        "Gampang parah kan, jawabannya pilihan B! Trik kilatnya: kalau disuruh cari bentuk pe kuadrat dari akar, isolasi dulu akarnya baru kuadratin. Lanjut nomor enam di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 6,
+      "h1": ["Awas Jebakan", "Kunci Buku!"],
+      "h2": ["Pakai Rumus", "Kuadrat!"],
+      "h3": ["Hitung Satu", "Per Satu!"],
+      "h4": ["Koreksi", "Kunci Buku!"],
+      "h5": ["Fix Jawaban", "Benar!"],
+      "prompt": "Bentuk lain dari ekspresi berikut adalah:",
+      "prompt_plain": "Bentuk lain dari (2√3 - √2)² adalah ...",
+      "soal_tex": "(2\\sqrt{3} - \\sqrt{2})^2",
+      "soal_fs": 50,
+      "opt_fs": 30,
+      "tv_fs": 46,
+      "ty_fs": 40,
+      "opts": {
+        "A": "16 - 4\\sqrt{6}",
+        "B": "14 - 4\\sqrt{6}",
+        "C": "12 - 2\\sqrt{6}",
+        "D": "10 - 4\\sqrt{6}",
+        "E": "10 - 2\\sqrt{6}"
+      },
+      "opts_plain": {"A": "16 - 4√6", "B": "14 - 4√6", "C": "12 - 2√6", "D": "10 - 4√6", "E": "10 - 2√6"},
+      "b2_title": "Rumus Kuadrat Selisih",
+      "b2_tex": "(a - b)^2 = a^2 - 2ab + b^2",
+      "b2_legs": ["a = 2\\sqrt{3}", "b = \\sqrt{2}"],
+      "b2_tags": ["Depan", "Belakang", "Cermat!"],
+      "b2_note": "Jangan lupa kuadratin angka 2 juga!",
+      "b3_title": "Jabarin Teliti",
+      "b3_steps": [
+        "a^2 = (2\\sqrt{3})^2 = 4 \\cdot 3 = 12",
+        "2ab = 2(2\\sqrt{3})(\\sqrt{2}) = 4\\sqrt{6}",
+        "b^2 = (\\sqrt{2})^2 = 2"
+      ],
+      "b3_tip": "⚠️ Jebakan: (2√3)² itu 12, bukan 6 dan bukan 14!",
+      "b4_title": "Gabung + Catatan!",
+      "b4_steps": [
+        "12 - 4\\sqrt{6} + 2",
+        "= (12 + 2) - 4\\sqrt{6}",
+        "= 14 - 4\\sqrt{6}"
+      ],
+      "b4_tip": "📝 Catatan: kunci buku tertulis A (16−4√6), yang benar B (14−4√6)!",
+      "final_tex": "12 - 4\\sqrt{6} + 2 = 14 - 4\\sqrt{6}",
+      "ans_tex": "14 - 4\\sqrt{6}",
+      "ans_fs": 58,
+      "ans_letter": "B",
+      "typo_note": "Kunci jawaban buku (hal. 725) tertulis A (16 - 4√6). Perhitungan aljabar yang benar adalah (2√3)² - 2(2√3)(√2) + (√2)² = 12 - 4√6 + 2 = 14 - 4√6 (Pilihan B).",
+      "trik_kilat": "⚡ TRIK KILAT: (a−b)² → kuadratin depan & belakang dulu, jumlahin, baru kurangi 2ab!",
+      "th_top": "CEK KUNCI BUKU",
+      "th_hl": "A ATAU B?!",
+      "th_pill": "⚡ AWAS (2√3)² = 12!",
+      "th_sub": "Jangan langsung percaya kunci — buktiin pakai aljabar!",
+      "yt_titles": [
+        "Waspada Salah Kunci Buku! (2√3 - √2)² = ? | Latihan Soal 2 No. 6 #Shorts",
+        "Awas Jebakan Kuadrat Bentuk Akar! Bab 2 Bentuk Akar (6/30)",
+        "Bukan 16 - 4√6! Ini Jawaban Benar Latihan Soal 2 No. 6"
+      ],
+      "hl_words": ["akar", "kuadrat", "dua", "belas", "empat", "enam", "kunci", "buku", "pilihan", "b", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"aa": "a", "be": "b"},
+      "vo": [
+        "Nah nomor enam ini menarik banget, jangan sampai ketipu! Kita disuruh cari bentuk lain dari dua akar tiga kurang akar dua dikuadratin. Coba hitung teliti dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Kita pakai rumus aa kurang be kuadrat sama dengan aa kuadrat kurang dua aa be tambah be kuadrat. Depannya dua akar tiga, belakangnya akar dua.",
+        "Hitung satu per satu biar akurat: dua akar tiga dikuadratin itu empat kali tiga sama dengan dua belas. Tengahnya dua kali dua akar tiga kali akar dua jadi empat akar enam. Belakangnya akar dua kuadrat sama dengan dua.",
+        "Sekarang gabungin angka biasanya: dua belas tambah dua sama dengan empat belas! Jadi hasil benarnya empat belas kurang empat akar enam. Catatan penting nih: di kunci buku tertulis A, tapi setelah dibuktikan aljabar yang benar itu B!",
+        "Mantap, jawabannya pilihan B: empat belas kurang empat akar enam! Trik kilatnya: selalu kuadratin depan dan belakang lalu cek ulang penjumlahannya. Lanjut nomor tujuh di video berikutnya ya!"
+      ]
+    }
+  ]
+}
+
