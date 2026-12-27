@@ -1,0 +1,5 @@
+Nomor lima belas nih, salah satu jebakan paling sering di ujian! Kalau eks di antara dua dan lima, berapa hasil akar eks kuadrat kurang empat eks tambah empat, ditambah akar eks kuadrat kurang sepuluh eks tambah dua puluh lima? Coba tebak tiga detik — boleh pause videonya!
+Oke, waktunya habis! Kedua isi akarnya ternyata kuadrat sempurna: eks kurang dua kuadrat, dan eks kurang lima kuadrat. Ingat aturan emas ya, akar aa kuadrat itu nilai mutlak aa, bukan asal coret!
+Sekarang cek syaratnya: karena eks di antara dua dan lima, eks kurang dua pasti positif, jadi tetap eks kurang dua. Tapi eks kurang lima itu negatif, jadi dibalik jadi lima kurang eks!
+Tinggal jumlahin: eks kurang dua tambah lima kurang eks. Eh eks-nya saling hapus! Sisanya minus dua tambah lima sama dengan tiga. Trik ninja buat pilihan ganda: coba masukin eks sama dengan tiga, langsung dapat satu tambah dua sama dengan tiga!
+Beress banget, jawabannya pilihan B: tiga! Trik kilatnya: selalu pasang tanda mutlak saat mencoret akar dan kuadrat. Lanjut nomor enam belas di video berikutnya ya!

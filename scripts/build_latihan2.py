@@ -750,10 +750,10 @@ function kRect(cardEl, id) {{
   const el = document.getElementById(id);
   const k = el.querySelector('.katex-html') || el.querySelector('.katex') || el;
   const r = relRect(cardEl, k);
-  const row = el.closest('.step-row');
-  if (row && el.querySelector('.mfrac')) {{
-    const rr = relRect(cardEl, row);
-    const bot = Math.max(r.y + r.h, rr.y + rr.h - 16);
+  const box = el.closest('.step-row, .math-box, .formula-card, .final-calc');
+  if (box && el.querySelector('.mfrac')) {{
+    const br = relRect(cardEl, box);
+    const bot = Math.max(r.y + r.h, br.y + br.h - 16);
     return {{ x: r.x, y: r.y, w: r.w, h: bot - r.y }};
   }}
   return r;
@@ -815,8 +815,10 @@ function initDoodles() {{
   const rF = kRect(c5, 'm-final-line1');
   drawAt(addPath(d5, handUnderline(rF.x - 4, rF.y + rF.h + 6, rF.w + 8), {js_str(theme["select"])}, 5.0), {B5 + 28}, 20);
   const rAns = kRect(c5, 'm-ans-big');
-  drawAt(addPath(d5, handCircle(rAns.x + rAns.w * 0.50, rAns.y + rAns.h * 0.50, rAns.w * 0.56 + 10, rAns.h * 0.78 + 4), '#34D399', 6.0), {t_ans + 12}, 22);
-  drawAt(addPath(d5, handSparkles(rAns.x + rAns.w * 0.50, rAns.y + rAns.h * 0.50, rAns.w * 0.62 + 12, rAns.h * 0.70 + 6), '#FACC15', 5.0), {t_ans + 28}, 14);
+  const ansHasFrac = !!document.getElementById('m-ans-big').querySelector('.mfrac');
+  const ansRy = ansHasFrac ? Math.max(rAns.h * 0.85, 74) : (rAns.h * 0.78 + 4);
+  drawAt(addPath(d5, handCircle(rAns.x + rAns.w * 0.50, rAns.y + rAns.h * 0.50, rAns.w * 0.56 + 12, ansRy), '#34D399', 6.0), {t_ans + 12}, 22);
+  drawAt(addPath(d5, handSparkles(rAns.x + rAns.w * 0.50, rAns.y + rAns.h * 0.50, rAns.w * 0.62 + 12, ansRy * 0.90), '#FACC15', 5.0), {t_ans + 28}, 14);
 }}
 initDoodles();
 

@@ -1,0 +1,38 @@
+{
+  "duration": 76.41,
+  "end_f": 2292,
+  "pause_s": 422,
+  "pause_e": 543,
+  "b2": 543,
+  "b3": 1078,
+  "b4": 1443,
+  "b5": 1859,
+  "t_ans_f": 1947,
+  "lines": [
+    {
+      "text": "Nomor dua belas nih, ada akar pangkat tiga di pecahan! Atasnya akar pangkat tiga dua puluh lima tambah akar pangkat tiga lima kurang dua, dibagi akar pangkat tiga lima kurang satu. Coba tebak dalam tiga detik \u2014 boleh pause videonya!",
+      "start": 0.0,
+      "end": 13.921
+    },
+    {
+      "text": "Oke, waktunya habis! Jangan dirasionalkan ya, pakai trik pemisalan aja: misalin aa sama dengan akar pangkat tiga dari lima. Berarti akar pangkat tiga dua puluh lima itu persis aa kuadrat! Soal langsung berubah jadi aa kuadrat tambah aa kurang dua dibagi aa kurang satu.",
+      "start": 18.191,
+      "end": 35.687
+    },
+    {
+      "text": "Sekarang faktorin bagian atas: cari dua angka yang dikali minus dua dan dijumlah satu, yaitu plus dua dan minus satu. Jadi atasnya berubah jadi aa tambah dua dikali aa kurang satu!",
+      "start": 36.157,
+      "end": 47.861
+    },
+    {
+      "text": "Lihat tuh, atas dan bawah sama-sama punya aa kurang satu. Coret aja langsung! Sisanya cuma tinggal aa tambah dua. Kembalikan aa ke akar pangkat tiga lima, hasilnya akar pangkat tiga lima tambah dua.",
+      "start": 48.331,
+      "end": 61.717
+    },
+    {
+      "text": "Aslinya simpel banget kan, jawabannya pilihan E! Trik kilatnya: kapan pun lihat pola kuadrat di bentuk akar, misalin variabel dulu biar langsung kelihatan faktornya. Lanjut nomor tiga belas di video berikutnya ya!",
+      "start": 62.187,
+      "end": 75.412
+    }
+  ]
+}

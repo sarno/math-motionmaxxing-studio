@@ -1,0 +1,331 @@
+{
+  "batch": 3,
+  "theme": "crimson-gold",
+  "problems": [
+    {
+      "num": 12,
+      "h1": ["Akar Pangkat 3", "Pecahan!"],
+      "h2": ["Misalin Jadi", "Variabel a!"],
+      "h3": ["Faktorin", "Kuadrat!"],
+      "h4": ["Coret Atas", "dan Bawah!"],
+      "h5": ["Auto Ramping", "Beres!"],
+      "prompt": "Bentuk sederhana dari pecahan ini adalah:",
+      "prompt_plain": "(∛25 + ∛5 - 2) / (∛5 - 1) = ...",
+      "soal_tex": "\\dfrac{\\sqrt[3]{25} + \\sqrt[3]{5} - 2}{\\sqrt[3]{5} - 1}",
+      "soal_fs": 46,
+      "opt_fs": 27,
+      "tv_fs": 42,
+      "ty_fs": 36,
+      "opts": {
+        "A": "\\sqrt[3]{25} + 2\\sqrt[3]{5} + 1",
+        "B": "\\sqrt[3]{25} + \\sqrt[3]{5} + 2",
+        "C": "\\sqrt[3]{25} - 2\\sqrt[3]{5}",
+        "D": "\\sqrt[3]{25} - \\sqrt[3]{5}",
+        "E": "\\sqrt[3]{5} + 2"
+      },
+      "opts_plain": {"A": "∛25 + 2∛5 + 1", "B": "∛25 + ∛5 + 2", "C": "∛25 - 2∛5", "D": "∛25 - ∛5", "E": "∛5 + 2"},
+      "b2_title": "Ubah ke Aljabar Biasa",
+      "b2_tex": "a = \\sqrt[3]{5} \\;\\Rightarrow\\; a^2 = \\sqrt[3]{25}",
+      "b2_legs": ["\\dfrac{a^2 + a - 2}{a - 1}", "\\text{Berubah jadi pecahan kuadrat!}"],
+      "b2_tags": ["Misal a", "Simpel", "Auto!"],
+      "b2_note": "Ingat: (∛5)² = ∛(5²) = ∛25!",
+      "b3_title": "Faktorin Pembilang",
+      "b3_steps": [
+        "a^2 + a - 2",
+        "= (a + 2)(a - 1)",
+        "\\dfrac{(a + 2)(a - 1)}{a - 1}"
+      ],
+      "b3_tip": "💡 Cari dua angka: dikali −2, dijumlah +1 → +2 dan −1!",
+      "b4_title": "Coret & Kembalikan",
+      "b4_steps": [
+        "\\dfrac{(a + 2)\\cancel{(a - 1)}}{\\cancel{a - 1}}",
+        "= a + 2",
+        "= \\sqrt[3]{5} + 2"
+      ],
+      "b4_tip": "⚠️ Jangan repot merasionalkan penyebut akar pangkat 3!",
+      "final_tex": "a + 2 = \\sqrt[3]{5} + 2",
+      "ans_tex": "\\sqrt[3]{5} + 2",
+      "ans_fs": 58,
+      "ans_letter": "E",
+      "trik_kilat": "⚡ TRIK KILAT: Lihat ∛5 & ∛25 → misalin a = ∛5 biar langsung difaktorin!",
+      "th_top": "PECAHAN ∛5?",
+      "th_hl": "MISALIN AJA!",
+      "th_pill": "⚡ (a+2)(a−1) AUTO CORET!",
+      "th_sub": "Jangan dirasionalkan, ubah jadi kuadrat biasa!",
+      "yt_titles": [
+        "Stop Rasionalkan ∛5! Trik Pemisalan | Latihan Soal 2 No. 12 #Shorts",
+        "Cara Cepat (∛25 + ∛5 - 2)/(∛5 - 1) | Bab 2 Bentuk Akar (12/30)",
+        "Ubah Jadi Kuadrat Biasa, Langsung Coret! — No. 12"
+      ],
+      "hl_words": ["akar", "pangkat", "tiga", "lima", "misalin", "faktorin", "coret", "dua", "pilihan", "e", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"aa": "a"},
+      "vo": [
+        "Nomor dua belas nih, ada akar pangkat tiga di pecahan! Atasnya akar pangkat tiga dua puluh lima tambah akar pangkat tiga lima kurang dua, dibagi akar pangkat tiga lima kurang satu. Coba tebak dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Jangan dirasionalkan ya, pakai trik pemisalan aja: misalin aa sama dengan akar pangkat tiga dari lima. Berarti akar pangkat tiga dua puluh lima itu persis aa kuadrat! Soal langsung berubah jadi aa kuadrat tambah aa kurang dua dibagi aa kurang satu.",
+        "Sekarang faktorin bagian atas: cari dua angka yang dikali minus dua dan dijumlah satu, yaitu plus dua dan minus satu. Jadi atasnya berubah jadi aa tambah dua dikali aa kurang satu!",
+        "Lihat tuh, atas dan bawah sama-sama punya aa kurang satu. Coret aja langsung! Sisanya cuma tinggal aa tambah dua. Kembalikan aa ke akar pangkat tiga lima, hasilnya akar pangkat tiga lima tambah dua.",
+        "Aslinya simpel banget kan, jawabannya pilihan E! Trik kilatnya: kapan pun lihat pola kuadrat di bentuk akar, misalin variabel dulu biar langsung kelihatan faktornya. Lanjut nomor tiga belas di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 13,
+      "h1": ["Pangkat Minus", "Setengah!"],
+      "h2": ["Bongkar √x", "dan √y!"],
+      "h3": ["Ubah ke Bentuk", "Pecahan!"],
+      "h4": ["Samain Penyebut", "Super Cepat!"],
+      "h5": ["Hasilnya", "10 / 13!"],
+      "prompt": "x = 37 − 20√3 dan y = 37 + 20√3. Cari nilainya:",
+      "prompt_plain": "Diketahui x = 37 - 20√3 dan y = 37 + 20√3. Nilai x^(-1/2) + y^(-1/2) = ...",
+      "soal_tex": "x^{-\\frac{1}{2}} + y^{-\\frac{1}{2}} = \\text{?}",
+      "soal_fs": 50,
+      "opt_fs": 30,
+      "tv_fs": 46,
+      "ty_fs": 40,
+      "opts": {
+        "A": "\\dfrac{4}{3}",
+        "B": "\\dfrac{7}{3}",
+        "C": "\\dfrac{4}{9}",
+        "D": "\\dfrac{10}{13}",
+        "E": "\\dfrac{7}{13}"
+      },
+      "opts_plain": {"A": "4/3", "B": "7/3", "C": "4/9", "D": "10/13", "E": "7/13"},
+      "b2_title": "Bongkar Akar Bersarang",
+      "b2_tex": "20\\sqrt{3} = 2\\sqrt{300}",
+      "b2_legs": ["\\sqrt{x} = \\sqrt{25} - \\sqrt{12} = 5 - 2\\sqrt{3}", "\\sqrt{y} = \\sqrt{25} + \\sqrt{12} = 5 + 2\\sqrt{3}"],
+      "b2_tags": ["25 + 12 = 37", "25 × 12 = 300", "Kembar!"],
+      "b2_note": "x dan y ternyata pasangan sekawan!",
+      "b3_title": "Ubah Pangkat Negatif",
+      "b3_steps": [
+        "x^{-\\frac{1}{2}} + y^{-\\frac{1}{2}} = \\dfrac{1}{\\sqrt{x}} + \\dfrac{1}{\\sqrt{y}}",
+        "= \\dfrac{\\sqrt{y} + \\sqrt{x}}{\\sqrt{x} \\cdot \\sqrt{y}}",
+        "\\text{Jumlah & kali dua sekawan!}"
+      ],
+      "b3_tip": "💡 Jangan rasionalkan satu-satu, langsung samain penyebut!",
+      "b4_title": "Hitung Atas & Bawah",
+      "b4_steps": [
+        "\\sqrt{y} + \\sqrt{x} = 5 + 5 = 10",
+        "\\sqrt{x}\\sqrt{y} = 5^2 - (2\\sqrt{3})^2 = 25 - 12 = 13",
+        "= \\dfrac{10}{13}"
+      ],
+      "b4_tip": "✨ 2√3 dan −2√3 langsung saling hapus di pembilang!",
+      "final_tex": "\\dfrac{10}{25 - 12} = \\dfrac{10}{13}",
+      "ans_tex": "\\dfrac{10}{13}",
+      "ans_fs": 64,
+      "ans_letter": "D",
+      "trik_kilat": "⚡ TRIK KILAT: Samain penyebut (√x + √y)/(√x·√y) — sekawan bikin hitung super ringan!",
+      "th_top": "PANGKAT −½",
+      "th_hl": "TRIK SEKAWAN!",
+      "th_pill": "⚡ 10 / (25 − 12) = 10/13!",
+      "th_sub": "Ubah 20√3 jadi 2√300, langsung ketemu 25 & 12!",
+      "yt_titles": [
+        "Trik Kilat x^(-1/2) + y^(-1/2)! | Latihan Soal 2 No. 13 #Shorts",
+        "x = 37 - 20√3, y = 37 + 20√3 | Bab 2 Bentuk Akar (13/30)",
+        "Jangan Rasionalkan Satu-Satu! Gabung Sekawan — No. 13"
+      ],
+      "hl_words": ["pangkat", "akar", "sekawan", "tiga", "tujuh", "dua", "lima", "sepuluh", "belas", "pilihan", "d", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x", "ye": "y"},
+      "vo": [
+        "Nomor tiga belas keren banget nih! Diketahui eks sama dengan tiga puluh tujuh kurang dua puluh akar tiga, dan ye sama dengan tiga puluh tujuh tambah dua puluh akar tiga. Dicari eks pangkat minus setengah tambah ye pangkat minus setengah! Coba tebak tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Pertama bongkar akar eks dan akar ye: ubah dua puluh akar tiga jadi dua akar tiga ratus. Cari dua angka yang ditambah tiga puluh tujuh dan dikali tiga ratus, ketemu dua puluh lima dan dua belas! Jadi akar eks sama dengan lima kurang dua akar tiga, akar ye sama dengan lima tambah dua akar tiga.",
+        "Sekarang ubah pangkat minus setengah jadi pecahan: satu per akar eks tambah satu per akar ye. Jangan dirasionalkan satu-satu ya, langsung samain penyebut jadi akar ye tambah akar eks dibagi akar eks kali akar ye!",
+        "Atasnya gampang parah: plus dua akar tiga dan minus dua akar tiga saling hapus, sisanya lima tambah lima sama dengan sepuluh. Bawahnya selisih kuadrat: dua puluh lima kurang dua belas sama dengan tiga belas!",
+        "Hasil akhirnya sepuluh per tiga belas, pilihan D! Trik kilatnya: untuk dua bilangan sekawan, selalu gabungkan pecahannya dulu sebelum dihitung. Lanjut nomor empat belas di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 14,
+      "h1": ["Jangan Salah", "Jawab x = 3!"],
+      "h2": ["Misalin Jadi", "u dan 1/u!"],
+      "h3": ["Selesaikan", "Persamaan u!"],
+      "h4": ["Cari x &", "Hitung 2x−1!"],
+      "h5": ["Fix Pilihan C", "Anti Jebakan!"],
+      "prompt": "Tentukan nilai (2x − 1) dari persamaan:",
+      "prompt_plain": "Nilai (2x - 1) dari persamaan √((x+5)/(x-1)) - √((x-1)/(x+5)) = 3/2 adalah ...",
+      "soal_tex": "\\sqrt{\\dfrac{x+5}{x-1}} - \\sqrt{\\dfrac{x-1}{x+5}} = \\dfrac{3}{2}",
+      "soal_fs": 38,
+      "opt_fs": 34,
+      "tv_fs": 34,
+      "ty_fs": 29,
+      "opts": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "6",
+        "E": "9"
+      },
+      "opts_plain": {"A": "1", "B": "3", "C": "5", "D": "6", "E": "9"},
+      "b2_title": "Trik Kebalikan",
+      "b2_tex": "u = \\sqrt{\\dfrac{x+5}{x-1}} \\;\\Rightarrow\\; u - \\dfrac{1}{u} = \\dfrac{3}{2}",
+      "b2_legs": ["\\text{Akar kedua persis kebalikannya!}", "u > 0 \\;(\\text{nilai akar selalu positif})"],
+      "b2_tags": ["Misal u", "Positif", "Rapi!"],
+      "b2_note": "Lihat polanya: 2 − 1/2 = 3/2!",
+      "b3_title": "Cari Nilai u",
+      "b3_steps": [
+        "2u^2 - 3u - 2 = 0",
+        "(2u + 1)(u - 2) = 0",
+        "u = 2 \\quad (u > 0)"
+      ],
+      "b3_tip": "💡 Jalan ninja: u − 1/u = 3/2 langsung ketebak u = 2!",
+      "b4_title": "Cari x → Hitung 2x−1",
+      "b4_steps": [
+        "\\dfrac{x+5}{x-1} = 2^2 = 4",
+        "x + 5 = 4x - 4 \\;\\Rightarrow\\; x = 3",
+        "2x - 1 = 2(3) - 1 = 5"
+      ],
+      "b4_tip": "⚠️ Jebakan! Jangan berhenti di x = 3 (opsi B), yang ditanya 2x − 1!",
+      "final_tex": "x = 3 \\;\\Rightarrow\\; 2x - 1 = 2(3) - 1 = 5",
+      "ans_tex": "5",
+      "ans_fs": 78,
+      "ans_letter": "C",
+      "trik_kilat": "⚡ TRIK KILAT: Pola u − 1/u = 3/2 → langsung u = 2! Cek ulang yang ditanya (2x−1)!",
+      "th_top": "AWAS JEBAKAN",
+      "th_hl": "BUKAN x = 3!",
+      "th_pill": "⚡ 2(3) − 1 = 5!",
+      "th_sub": "Jangan berhenti di x, cek lagi yang ditanya soal!",
+      "yt_titles": [
+        "Banyak yang Salah Pilih B (3)! | Latihan Soal 2 No. 14 #Shorts",
+        "Trik Cepat u - 1/u = 3/2! Bab 2 Bentuk Akar (14/30)",
+        "Cara Ninja Kerjain Persamaan Akar Kebalikan — No. 14"
+      ],
+      "hl_words": ["akar", "kebalikan", "kuadrat", "dua", "tiga", "lima", "jebakan", "pilihan", "c", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x"},
+      "vo": [
+        "Nomor empat belas ini punya jebakan klasik banget! Dua akar yang saling kebalikan dikurangi hasilnya tiga per dua. Yang ditanya dua eks kurang satu ya, bukan eks! Coba tebak dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Misalin akar pertama sama dengan uu. Karena akar kedua persis kebalikannya, persamaannya berubah jadi uu kurang satu per uu sama dengan tiga per dua. Syaratnya uu positif!",
+        "Kalikan dua uu jadi dua uu kuadrat kurang tiga uu kurang dua sama dengan nol. Difaktorin dapat uu sama dengan dua! Sebenarnya dari awal juga kelihatan ya, dua kurang setengah itu persis tiga per dua.",
+        "Kuadratin kedua ruas: eks tambah lima dibagi eks kurang satu sama dengan empat. Kali silang dapat eks tambah lima sama dengan empat eks kurang empat, jadi eks sama dengan tiga. Eits jangan pilih B! Masukkan ke yang ditanya: dua kali tiga kurang satu sama dengan lima!",
+        "Aman dari jebakan, jawabannya pilihan C: lima! Trik kilatnya: pola uu kurang satu per uu sering ketebak cepat, dan selalu baca ulang apa yang ditanya. Lanjut nomor lima belas di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 15,
+      "h1": ["Awas Tanda", "Harga Mutlak!"],
+      "h2": ["Ubah Jadi", "Kuadrat!"],
+      "h3": ["Ganti Jadi", "Nilai Mutlak!"],
+      "h4": ["Cek Syarat", "2 < x < 5!"],
+      "h5": ["x-nya Hilang", "Jadi 3!"],
+      "prompt": "Jika 2 < x < 5, tentukan nilai dari:",
+      "prompt_plain": "Jika 2 < x < 5, nilai √(x² - 4x + 4) + √(x² - 10x + 25) = ...",
+      "soal_tex": "\\sqrt{x^2 - 4x + 4} + \\sqrt{x^2 - 10x + 25}",
+      "soal_fs": 40,
+      "opt_fs": 34,
+      "tv_fs": 34,
+      "ty_fs": 29,
+      "opts": {
+        "A": "2x - 7",
+        "B": "3",
+        "C": "-3",
+        "D": "-2x + 7",
+        "E": "2x + 7"
+      },
+      "opts_plain": {"A": "2x-7", "B": "3", "C": "-3", "D": "-2x+7", "E": "2x+7"},
+      "b2_title": "Bentuk Kuadrat Sempurna",
+      "b2_tex": "\\sqrt{a^2} = |a|",
+      "b2_legs": ["x^2 - 4x + 4 = (x - 2)^2", "x^2 - 10x + 25 = (x - 5)^2"],
+      "b2_tags": ["Kuadrat 1", "Kuadrat 2", "Mutlak!"],
+      "b2_note": "Ingat: hasil akar selalu ≥ 0 (pakai mutlak)!",
+      "b3_title": "Terapkan Harga Mutlak",
+      "b3_steps": [
+        "|x - 2| + |x - 5|",
+        "\\text{Syarat: } 2 < x < 5 \\;(\\text{misal } x = 3)",
+        "|x-2| = +(x-2), \\quad |x-5| = -(x-5)"
+      ],
+      "b3_tip": "⚠️ Jebakan: √(x−5)² bukan x−5 kalau x < 5, tapi 5 − x!",
+      "b4_title": "Jumlahkan Hasilnya",
+      "b4_steps": [
+        "(x - 2) + (5 - x)",
+        "= (x - x) + (-2 + 5)",
+        "= 3"
+      ],
+      "b4_tip": "✨ Jalan ninja PG: masukin aja x = 3 → |1| + |−2| = 3!",
+      "final_tex": "(x - 2) + (5 - x) = 3",
+      "ans_tex": "3",
+      "ans_fs": 78,
+      "ans_letter": "B",
+      "trik_kilat": "⚡ TRIK KILAT: √(a²) = |a|! Buat PG, langsung uji satu angka (mis. x = 3)!",
+      "th_top": "√(x−5)² = ?",
+      "th_hl": "PAKAI MUTLAK!",
+      "th_pill": "⚡ x = 3 → 1 + 2 = 3!",
+      "th_sub": "Jangan langsung coret akar & kuadrat tanpa cek syarat!",
+      "yt_titles": [
+        "√a² Bukan a, Tapi |a|! | Latihan Soal 2 No. 15 #Shorts",
+        "Jika 2 < x < 5, √(x²-4x+4) + √(x²-10x+25) = ? | Bab 2 (15/30)",
+        "Trik Uji x = 3 Langsung Beres! Latihan Soal 2 No. 15"
+      ],
+      "hl_words": ["akar", "kuadrat", "mutlak", "syarat", "positif", "negatif", "tiga", "hilang", "pilihan", "b", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x"},
+      "vo": [
+        "Nomor lima belas nih, salah satu jebakan paling sering di ujian! Kalau eks di antara dua dan lima, berapa hasil akar eks kuadrat kurang empat eks tambah empat, ditambah akar eks kuadrat kurang sepuluh eks tambah dua puluh lima? Coba tebak tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Kedua isi akarnya ternyata kuadrat sempurna: eks kurang dua kuadrat, dan eks kurang lima kuadrat. Ingat aturan emas ya, akar aa kuadrat itu nilai mutlak aa, bukan asal coret!",
+        "Sekarang cek syaratnya: karena eks di antara dua dan lima, eks kurang dua pasti positif, jadi tetap eks kurang dua. Tapi eks kurang lima itu negatif, jadi dibalik jadi lima kurang eks!",
+        "Tinggal jumlahin: eks kurang dua tambah lima kurang eks. Eh eks-nya saling hapus! Sisanya minus dua tambah lima sama dengan tiga. Trik ninja buat pilihan ganda: coba masukin eks sama dengan tiga, langsung dapat satu tambah dua sama dengan tiga!",
+        "Beress banget, jawabannya pilihan B: tiga! Trik kilatnya: selalu pasang tanda mutlak saat mencoret akar dan kuadrat. Lanjut nomor enam belas di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 16,
+      "h1": ["Penutup Bagian 1", "Seru Banget!"],
+      "h2": ["Kuadratin", "Dua Ruas!"],
+      "h3": ["Sederhanain", "Jadi Mutlak!"],
+      "h4": ["Ambil x = 2", "& Hitung!"],
+      "h5": ["Bagian 1", "Tuntas!"],
+      "prompt": "Jika memenuhi persamaan berikut, nilai (x² − x) =",
+      "prompt_plain": "Jika x memenuhi √(x + √(4x-4)) + √(x - √(4x-4)) = 2, maka (x² - x) = ...",
+      "soal_tex": "\\sqrt{x+\\sqrt{4x-4}} + \\sqrt{x-\\sqrt{4x-4}} = 2",
+      "soal_fs": 34,
+      "opt_fs": 34,
+      "tv_fs": 30,
+      "ty_fs": 25,
+      "opts": {
+        "A": "2",
+        "B": "3",
+        "C": "7",
+        "D": "8",
+        "E": "10"
+      },
+      "opts_plain": {"A": "2", "B": "3", "C": "7", "D": "8", "E": "10"},
+      "b2_title": "Kuadratin Dua Ruas",
+      "b2_tex": "(\\sqrt{A} + \\sqrt{B})^2 = A + B + 2\\sqrt{AB}",
+      "b2_legs": ["A + B = 2x \\;(\\text{akar tengah hilang!})", "AB = x^2 - (4x - 4) = (x - 2)^2"],
+      "b2_tags": ["Rapi", "Kuadrat!", "Cerdas!"],
+      "b2_note": "Syarat akar terdefinisi: 4x − 4 ≥ 0 → x ≥ 1!",
+      "b3_title": "Masukin ke Persamaan",
+      "b3_steps": [
+        "2x + 2\\sqrt{(x - 2)^2} = 4",
+        "x + |x - 2| = 2",
+        "\\text{Solusi: } 1 \\le x \\le 2"
+      ],
+      "b3_tip": "💡 Cek cepat: di x = 2 → 2 + |0| = 2 (memenuhi!)",
+      "b4_title": "Hitung x² − x",
+      "b4_steps": [
+        "\\text{Untuk } x = 2:",
+        "x^2 - x = 2^2 - 2",
+        "= 4 - 2 = 2"
+      ],
+      "b4_tip": "🎯 Satu-satunya nilai positif di opsi A–E adalah 2 (Pilihan A)!",
+      "final_tex": "x = 2 \\;\\Rightarrow\\; x^2 - x = 4 - 2 = 2",
+      "ans_tex": "2",
+      "ans_fs": 78,
+      "ans_letter": "A",
+      "trik_kilat": "⚡ TRIK KILAT: Kuadratin dua ruas → 2x + 2|x−2| = 4 → cek x = 2 langsung ketemu!",
+      "th_top": "PENUTUP BAG. 1",
+      "th_hl": "TRIK KUADRAT!",
+      "th_pill": "⚡ x + |x−2| = 2 → AUTO 2!",
+      "th_sub": "Akar tengah langsung hilang saat dikuadratin!",
+      "yt_titles": [
+        "Akar di Dalam Akar? Kuadratin Aja! | Latihan Soal 2 No. 16 #Shorts",
+        "Penutup Soal Latihan 1! Bab 2 Bentuk Akar (16/30)",
+        "Trik Cepat Persamaan Akar Bersarang — Latihan Soal 2 No. 16"
+      ],
+      "hl_words": ["akar", "kuadrat", "mutlak", "dua", "eks", "hilang", "pilihan", "a", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x"},
+      "vo": [
+        "Nomor enam belas nih, penutup Soal Latihan satu! Ada persamaan akar bersarang panjang banget sama dengan dua, terus ditanya nilai eks kuadrat kurang eks. Coba tebak dulu tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Langsung kuadratin kedua ruas! Yang keren, saat dijumlahkan akar tengahnya langsung hilang jadi dua eks. Saat dikalikan, pakai selisih kuadrat langsung berubah jadi eks kurang dua kuadrat!",
+        "Bagi dua kedua ruas, kita dapat eks tambah nilai mutlak eks kurang dua sama dengan dua. Nah kalau eks sama dengan dua, persamaannya benar nih: dua tambah nol sama dengan dua! Sebenarnya semua eks antara satu sampai dua juga memenuhi.",
+        "Untuk batas eks sama dengan dua, kita masukkan ke yang ditanya: eks kuadrat kurang eks sama dengan empat kurang dua, hasilnya dua! Cocok persis sama opsi A.",
+        "Yeay, Soal Latihan satu resmi tuntas, jawabannya pilihan A: dua! Trik kilatnya: kuadratin dua ruas biar akar tengahnya langsung lenyap. Lanjut nomor tujuh belas di video berikutnya ya!"
+      ]
+    }
+  ]
+}
