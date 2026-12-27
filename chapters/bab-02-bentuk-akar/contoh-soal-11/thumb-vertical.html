@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Thumb Vertikal Soal #11</title>
+<meta name="viewport" content="width=1080, height=1920">
+<link rel="stylesheet" href="../../../runtime/fonts.css">
+<link rel="stylesheet" href="../../../katex/katex.min.css">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F3F8F7; font-family: "Inter", system-ui, sans-serif; color: #0F172A; }
+.stage {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background:
+    radial-gradient(960px 760px at 50% 22%, rgba(20, 184, 166, 0.22), transparent 65%),
+    radial-gradient(840px 640px at 50% 80%, rgba(245, 158, 11, 0.16), transparent 70%),
+    linear-gradient(175deg, #F6FBFA 0%, #E7F2F0 100%);
+  display: flex; flex-direction: column; align-items: center; padding: 112px 64px 96px;
+}
+.dots {
+  position: absolute; inset: 0;
+  background-image: radial-gradient(rgba(13, 148, 136, 0.22) 2.5px, transparent 2.5px);
+  background-size: 46px 46px; opacity: 0.65;
+}
+.top-pill {
+  position: relative; z-index: 10;
+  padding: 14px 32px; border-radius: 14px;
+  background: #CCFBF1; border: 3px solid rgba(13, 148, 136, 0.60);
+  color: #0F766E; font-size: 32px; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.headline {
+  position: relative; z-index: 10; margin-top: 38px; text-align: center;
+  font-size: 92px; font-weight: 900; line-height: 1.02; letter-spacing: -0.03em; color: #0F172A;
+}
+.headline span { color: #D97706; }
+.subline {
+  position: relative; z-index: 10; margin-top: 22px; text-align: center;
+  font-size: 42px; font-weight: 700; color: #0F766E;
+}
+.card-wrap {
+  position: relative; z-index: 10; width: 100%; margin-top: 158px;
+}
+.presenter {
+  position: absolute; right: 24px; top: -162px; width: 176px; height: 262px; z-index: 2;
+  filter: drop-shadow(0 14px 24px rgba(15, 23, 42, 0.25));
+}
+.card {
+  position: relative; z-index: 10; width: 100%; padding: 74px 48px; border-radius: 42px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F8FCFB 100%);
+  border: 3px solid rgba(13, 148, 136, 0.42);
+  box-shadow: 0 36px 84px rgba(15, 23, 42, 0.14);
+  text-align: center;
+}
+.card-tag {
+  display: inline-block; padding: 14px 30px; border-radius: 999px;
+  background: #FEF3C7; border: 2px solid rgba(217, 119, 6, 0.55);
+  color: #B45309; font-size: 32px; font-weight: 800; margin-bottom: 42px;
+}
+.math { font-size: 70px; color: #0F172A; padding: 28px 0; }
+.feat-row {
+  position: relative; z-index: 10; margin-top: 64px; display: flex; gap: 18px; flex-wrap: wrap; justify-content: center;
+}
+.feat-chip {
+  padding: 14px 26px; border-radius: 999px;
+  background: #FFFFFF; border: 2px solid rgba(13, 148, 136, 0.30);
+  color: #0F172A; font-size: 28px; font-weight: 700;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+.cta {
+  position: relative; z-index: 10; margin-top: auto;
+  padding: 24px 54px; border-radius: 999px;
+  background: linear-gradient(90deg, #0D9488, #16A34A);
+  color: #FFFFFF; font-size: 40px; font-weight: 900; letter-spacing: 0.02em;
+  box-shadow: 0 20px 44px rgba(13, 148, 136, 0.28);
+}
+</style>
+</head>
+<body>
+<div id="main" data-composition-id="main" data-width="1080" data-height="1920" data-duration="1" class="stage">
+  <div class="dots"></div>
+  <div class="top-pill">BAB 2 · MERASIONALKAN AKAR</div>
+  <div class="headline">SATU PER SATU!</div>
+  <div class="subline">Malah Auto Saling Coret!</div>
+  <div class="card-wrap">
+    <img class="presenter" src="../../../assets/presenter-azzam.png" alt="Presenter">
+    <div class="card">
+      <div class="card-tag">CONTOH SOAL #11</div>
+      <div class="math" id="m"></div>
+    </div>
+  </div>
+  <div class="feat-row">
+    <span class="feat-chip">✓ Trik Sekawan</span>
+    <span class="feat-chip">✓ Anti Jebakan</span>
+    <span class="feat-chip">✓ Trik Kilat</span>
+  </div>
+  <div class="cta">1 MENIT AUTO PAHAM →</div>
+</div>
+<script src="../../../katex/katex.min.js"></script>
+<script>
+const el = document.getElementById('m');
+katex.render("1 + \\dfrac{1}{\\sqrt{2}} + \\dfrac{1}{1 - \\sqrt{2}}", el, { displayMode: false, throwOnError: false });
+const k = el.querySelector('.katex') || el;
+const w = k.getBoundingClientRect().width;
+if (w > 810) { k.style.display = 'inline-block'; k.style.transform = `scale(${(810/w).toFixed(3)})`; }
+window.__READY = true;
+</script>
+</body>
+</html>

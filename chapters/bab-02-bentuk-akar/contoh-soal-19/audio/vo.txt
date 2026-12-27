@@ -1,0 +1,5 @@
+Akar dua kali akar dua kali akar dua sampai nggak ada habisnya kayak chat mantan yang nggak dibales! Kita disuruh cari nilai eks dari perkalian akar tak hingga ini.
+Cara resminya gampang banget, kita kuadratin aja kedua ruas! Ruas kiri akar luarnya copot jadi dua kali akar dua kali akar dua dan seterusnya, ruas kanan jadi eks kuadrat.
+Nah, sadar nggak guys? Bagian akar tak hingga di belakang angka dua itu bentuknya persis sama kayak eks lagi! Jadi persamaannya langsung menciut jadi dua eks sama dengan eks kuadrat.
+Kita pindah ruas jadi eks kuadrat kurang dua eks sama dengan nol, lalu faktorin jadi eks dikali eks kurang dua sama dengan nol. Ketemu dua calon: eks sama dengan nol atau eks sama dengan dua.
+Awas jebakan ya! Karena isi akarnya angka positif, nilainya nggak mungkin nol! Jadi yang memenuhi cuma eks sama dengan dua, pilihan D! Trik kilatnya: akar perkalian tak hingga angka kembar, hasilnya ya angka itu sendiri!

@@ -1,0 +1,5 @@
+Isinya huruf semua tanpa angka, tenang bukan soal horor kok! Kita sederhanakan aa akar aa kurang be akar be, dibagi akar aa kurang akar be.
+Cara standarnya tinggal kali sekawan akar aa tambah akar be di atas dan bawah. Bagian bawah langsung jadi aa kurang be.
+Bagian atas setelah dikali dan dikelompokin jadi aa kuadrat kurang be kuadrat, ditambah akar aa be dikali aa kurang be. Nah, aa kurang be nya bisa dikeluarin lalu dicoret!
+Hati hati jebakan tanda ya! Kalau soalnya pakai tanda minus di tengah, hasilnya justru positif semua yaitu aa tambah be tambah akar aa be.
+Jawabannya pilihan ce! Trik kilatnya: anggap aa akar aa itu akar aa pangkat tiga, langsung pakai rumus selisih kubik biar selesai dalam tiga detik!

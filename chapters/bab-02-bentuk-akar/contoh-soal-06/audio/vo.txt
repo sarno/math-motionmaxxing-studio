@@ -1,0 +1,5 @@
+Akar di dalam akar? Tenang guys, bukan teka teki horor kok! Kita disuruh cari nilai dari akar empat tambah akar tujuh, dikurang akar empat kurang akar tujuh.
+Biar nggak pusing, kita misalin dulu bentuk ini sama dengan eks. Nah, jurusnya tinggal kuadratin aja kedua ruas! Ingat rumus selisih kuadrat: aa kurang be kuadrat itu sama dengan aa kuadrat tambah be kuadrat, dikurang dua aa be.
+Langkah pertama, kita cari aa kuadrat tambah be kuadrat. Akar luarnya langsung hilang! Jadi empat tambah akar tujuh, ditambah empat kurang akar tujuh. Nah, akar tujuhnya langsung saling coret, sisanya tinggal delapan!
+Langkah kedua, kita hitung dua aa be. Di dalam akar jadi empat tambah akar tujuh dikali empat kurang akar tujuh, yaitu enam belas kurang tujuh sama dengan sembilan. Akar sembilan itu tiga, jadi dua kali tiga sama dengan enam.
+Tinggal kita gabungin nih! Eks kuadrat sama dengan delapan kurang enam, hasilnya dua. Hati hati jebakan ya guys, karena akar depan lebih besar dari akar belakang, nilainya wajib positif! Jadi eks sama dengan akar dua, pilihan B! Trik kilatnya: ada selisih akar kembar, langsung kuadratin aja!

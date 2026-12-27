@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Thumb YouTube Soal #9</title>
+<meta name="viewport" content="width=1280, height=720">
+<link rel="stylesheet" href="../../../runtime/fonts.css">
+<link rel="stylesheet" href="../../../katex/katex.min.css">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1280px; height: 720px; overflow: hidden; background: #F3F8F7; font-family: "Inter", system-ui, sans-serif; color: #0F172A; }
+.stage {
+  position: relative; width: 1280px; height: 720px; overflow: hidden;
+  background:
+    radial-gradient(680px 560px at 24% 35%, rgba(20, 184, 166, 0.22), transparent 68%),
+    radial-gradient(620px 520px at 84% 70%, rgba(245, 158, 11, 0.16), transparent 72%),
+    linear-gradient(135deg, #F6FBFA 0%, #E7F2F0 100%);
+  padding: 58px 66px; display: flex; flex-direction: column; justify-content: space-between;
+}
+.dots {
+  position: absolute; inset: 0;
+  background-image: radial-gradient(rgba(13, 148, 136, 0.20) 2px, transparent 2px);
+  background-size: 40px 40px; opacity: 0.65;
+}
+.left { position: relative; z-index: 10; max-width: 790px; }
+.pill {
+  display: inline-block; padding: 10px 24px; border-radius: 12px;
+  background: #CCFBF1; border: 2.5px solid rgba(13, 148, 136, 0.60);
+  color: #0F766E; font-size: 24px; font-weight: 900; letter-spacing: 0.08em;
+}
+.headline {
+  margin-top: 22px; font-size: 74px; font-weight: 900; line-height: 1.03; letter-spacing: -0.03em; color: #0F172A;
+}
+.subline { margin-top: 14px; font-size: 32px; font-weight: 700; color: #D97706; }
+.card {
+  position: relative; z-index: 10; margin-top: 28px; display: inline-flex; align-items: center; gap: 24px;
+  padding: 28px 38px; border-radius: 26px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F8FCFB 100%);
+  border: 3px solid rgba(13, 148, 136, 0.45);
+  box-shadow: 0 22px 54px rgba(15, 23, 42, 0.14);
+  max-width: 810px;
+}
+.card-num {
+  padding: 12px 20px; border-radius: 14px; background: #D97706; color: #FFFFFF;
+  font-size: 28px; font-weight: 900; flex-shrink: 0;
+}
+.math { font-size: 46px; color: #0F172A; }
+.presenter {
+  position: absolute; right: 36px; bottom: -20px; width: 390px; height: 580px; object-fit: contain; z-index: 8;
+  filter: drop-shadow(0 18px 36px rgba(15, 23, 42, 0.25));
+}
+</style>
+</head>
+<body>
+<div id="main" data-composition-id="main" data-width="1280" data-height="720" data-duration="1" class="stage">
+  <div class="dots"></div>
+  <div class="left">
+    <div class="pill">B. MERASIONALKAN AKAR · BAB 2</div>
+    <div class="headline">BALIK TANDANYA!</div>
+    <div class="subline">Rasionalkan Kurang Jadi Tambah</div>
+    <div class="card">
+      <div class="card-num">#9</div>
+      <div class="math" id="m"></div>
+    </div>
+  </div>
+  <img class="presenter" src="../../../assets/presenter-azzam.png" alt="Presenter">
+</div>
+<script src="../../../katex/katex.min.js"></script>
+<script>
+const el = document.getElementById('m');
+katex.render("\\dfrac{8}{\\sqrt{6} - \\sqrt{2}}", el, { displayMode: false, throwOnError: false });
+const k = el.querySelector('.katex') || el;
+const w = k.getBoundingClientRect().width;
+if (w > 600) { k.style.display = 'inline-block'; k.style.transform = `scale(${(600/w).toFixed(3)})`; }
+window.__READY = true;
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Waduh guys, sekarang naik level nih, ada akar pangkat tiga di dalam akar! Kita disuruh cari nilai dari akar pangkat tiga dua tambah akar lima, ditambah akar pangkat tiga dua kurang akar lima.",
+    "start": 0.0,
+    "end": 10.492
+  },
+  {
+    "text": "Santai, jangan panik dulu! Kita misalin aja suku depan itu aa, suku belakang itu be, terus jumlahnya kita sebut eks. Pakai jurus identitas pangkat tiga: eks pangkat tiga itu sama dengan aa pangkat tiga tambah be pangkat tiga, ditambah tiga aa be dikali eks.",
+    "start": 10.962,
+    "end": 26.566
+  },
+  {
+    "text": "Langkah pertama, kita jumlahin aa pangkat tiga tambah be pangkat tiga. Akar pangkat tiganya langsung copot! Dua tambah akar lima ditambah dua kurang akar lima, akar limanya saling coret, sisanya tinggal empat.",
+    "start": 27.036,
+    "end": 39.808
+  },
+  {
+    "text": "Langkah kedua, kita kaliin aa kali be. Nah, di dalam akar pangkat tiga jadi dua kuadrat kurang akar lima kuadrat, yaitu empat kurang lima sama dengan minus satu. Akar pangkat tiga dari minus satu itu ya tetap minus satu!",
+    "start": 40.278,
+    "end": 53.218
+  },
+  {
+    "text": "Tinggal masukin semua ke rumus nih: eks pangkat tiga sama dengan empat kurang tiga eks, atau eks pangkat tiga tambah tiga eks kurang empat sama dengan nol. Kita cek opsi A, eks sama dengan satu: satu tambah tiga kurang empat hasilnya pas nol! Pilihan A! Trik kilatnya: ketemu jumlah akar pangkat tiga sekawan, langsung pangkatin tiga aja!",
+    "start": 53.688,
+    "end": 73.396
+  }
+]

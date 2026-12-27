@@ -1,0 +1,5 @@
+Kita disuruh cari nilai aa kali be, dari pecahan akar lima kurang akar enam per akar lima tambah akar enam sama dengan aa tambah be akar tiga puluh.
+Langsung kali sekawan penyebutnya, yaitu akar lima kurang akar enam. Nah bagian atas jadi bentuk kuadrat sempurna, bagian bawah jadi lima kurang enam.
+Hitung atasnya: lima tambah enam jadi sebelas, dikurang dua akar tiga puluh. Bawahnya lima kurang enam sama dengan minus satu.
+Bagi minus satu bikin semua tandanya terbalik jadi minus sebelas tambah dua akar tiga puluh! Artinya aa sama dengan minus sebelas dan be sama dengan dua.
+Jangan sampai ketipu berhenti di minus sebelas ya, karena yang ditanya aa kali be! Minus sebelas kali dua sama dengan minus dua puluh dua, pilihan aa!

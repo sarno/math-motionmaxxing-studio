@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Bab 2 Bentuk Akar — Contoh Soal #19</title>
+<meta name="viewport" content="width=1080, height=1920">
+<link rel="stylesheet" href="../../../runtime/fonts.css">
+<link rel="stylesheet" href="../../../katex/katex.min.css">
+<style>
+:root {
+  --ground: #0B0714;
+  --card-top: #1E1433;
+  --card-bot: #110B20;
+  --border: rgba(192, 132, 252, 0.24);
+  --ink: #FAF5FF;
+  --ink-soft: #C4B5FD;
+  --accent: #F472B6;
+  --select: #A855F7;
+  --ok: #34D399;
+  --gold: #FBBF24;
+  --purple: #C084FC;
+  --cyan: #38BDF8;
+  --font: "Inter", system-ui, -apple-system, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; font-family: var(--font); -webkit-font-smoothing: antialiased; }
+#main { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--ground); color: var(--ink); }
+
+/* Tema Baru: Obsidian Violet Studio (Batch 3: Contoh Soal 16-20) */
+.bg-world {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(980px 760px at 82% 18%, rgba(168, 85, 247, 0.28), transparent 64%),
+    radial-gradient(880px 720px at 14% 76%, rgba(244, 114, 182, 0.19), transparent 68%),
+    radial-gradient(640px 520px at 50% 48%, rgba(251, 191, 36, 0.08), transparent 72%),
+    linear-gradient(160deg, #120A24 0%, #090510 55%, #07040D 100%);
+}
+.bg-grid {
+  position: absolute; inset: 0;
+  background-image:
+    repeating-linear-gradient(-45deg, rgba(192, 132, 252, 0.048) 0px, rgba(192, 132, 252, 0.048) 2px, transparent 2px, transparent 48px),
+    radial-gradient(rgba(251, 191, 36, 0.16) 1.5px, transparent 1.5px);
+  background-size: auto, 64px 64px;
+  mask-image: radial-gradient(ellipse 92% 78% at 50% 45%, #000 28%, transparent 94%);
+  -webkit-mask-image: radial-gradient(ellipse 92% 78% at 50% 45%, #000 28%, transparent 94%);
+}
+.scene, .cam { position: absolute; inset: 0; }
+
+/* Headline atas gaya Editorial Violet Highlighter */
+.caption-wrap {
+  position: absolute; left: 56px; right: 56px; top: 170px;
+  display: flex; justify-content: center; align-items: center; gap: 16px;
+  font-size: 54px; font-weight: 900; letter-spacing: -0.03em; line-height: 1.08; text-align: center;
+}
+.cap-muted { color: #F5D0FE; text-shadow: 0 6px 24px rgba(168, 85, 247, 0.35); }
+.cap-select {
+  position: relative; display: inline-block; color: #160A24;
+  padding: 10px 28px 12px; border: none; border-radius: 999px;
+  background: linear-gradient(90deg, #FBBF24 0%, #F472B6 100%);
+  box-shadow: 0 14px 40px rgba(244, 114, 182, 0.34);
+  transform: rotate(-1.4deg);
+}
+.cap-handle { display: none; }
+
+/* Kartu opaque ungu obsidian dengan aksen garis atas emas-violet */
+.card {
+  position: absolute; left: 68px; width: 944px; z-index: 10;
+  background: linear-gradient(180deg, var(--card-top) 0%, var(--card-bot) 100%);
+  border: 2.5px solid var(--border); border-radius: 42px; padding: 48px 42px 44px;
+  box-shadow: 0 42px 110px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(251, 191, 36, 0.12), inset 0 2px 0 rgba(255, 255, 255, 0.14);
+}
+.card::before {
+  content: ""; position: absolute; left: 48px; right: 48px; top: -2px; height: 5px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #A855F7 0%, #F472B6 52%, #FBBF24 100%);
+}
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+.badge {
+  display: inline-flex; align-items: center; gap: 10px; padding: 10px 24px; border-radius: 14px;
+  background: rgba(244, 114, 182, 0.18); border: 2px solid rgba(244, 114, 182, 0.58);
+  color: #FBCFE8; font-size: 24px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;
+}
+.badge.blue { background: rgba(168, 85, 247, 0.22); border-color: rgba(192, 132, 252, 0.62); color: #E9D5FF; }
+.badge.green { background: rgba(251, 191, 36, 0.18); border-color: rgba(251, 191, 36, 0.62); color: #FDE68A; }
+.card-title { font-size: 34px; font-weight: 800; color: #FDE68A; }
+.prompt-stem { font-size: 34px; color: #DDD6FE; margin-bottom: 20px; font-weight: 600; }
+
+.math-box {
+  padding: 40px 18px; border-radius: 28px;
+  background: rgba(9, 4, 20, 0.62); border: 2px solid rgba(192, 132, 252, 0.22);
+  text-align: center; color: #FFFFFF; overflow: visible;
+}
+.katex-display { margin: 0 !important; }
+.options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 26px; }
+.opt {
+  display: flex; align-items: center; gap: 18px; padding: 18px 22px; border-radius: 22px;
+  background: rgba(168, 85, 247, 0.10); border: 2px solid rgba(192, 132, 252, 0.20);
+  font-size: 34px; color: #F5F3FF;
+}
+.opt-full { grid-column: span 2; justify-content: center; }
+.opt-letter {
+  width: 48px; height: 48px; border-radius: 999px;
+  background: linear-gradient(135deg, #A855F7 0%, #EC4899 100%);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 25px; font-weight: 900; color: #FFFFFF; flex-shrink: 0;
+}
+
+.formula-card {
+  padding: 36px 20px; border-radius: 28px;
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.20) 0%, rgba(244, 114, 182, 0.12) 100%);
+  border: 2.5px solid rgba(244, 114, 182, 0.50);
+  text-align: center; margin-bottom: 28px; color: #FFFFFF;
+}
+.legend-list { display: flex; flex-direction: column; gap: 18px; }
+.legend-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 22px 26px; border-radius: 22px;
+  background: rgba(255, 255, 255, 0.045); border: 2px solid rgba(192, 132, 252, 0.18);
+  font-size: 29px; color: #F5F3FF;
+}
+.legend-tag { font-size: 24px; font-weight: 800; padding: 6px 18px; border-radius: 10px; flex-shrink: 0; }
+
+.step-stack { display: flex; flex-direction: column; gap: 20px; }
+.step-row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 24px 24px; border-radius: 24px;
+  background: rgba(255, 255, 255, 0.04); border: 2px solid rgba(192, 132, 252, 0.20);
+}
+.step-row.hl-blue { background: rgba(168, 85, 247, 0.16); border-color: rgba(192, 132, 252, 0.52); }
+.step-row.hl-purple { background: rgba(244, 114, 182, 0.14); border-color: rgba(244, 114, 182, 0.52); }
+.step-row.hl-green { background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.56); }
+.step-num {
+  width: 46px; height: 46px; border-radius: 999px;
+  background: linear-gradient(135deg, #A855F7 0%, #F472B6 100%);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 25px; font-weight: 900; color: #FFFFFF; flex-shrink: 0; margin-right: 14px;
+}
+.step-math { flex: 1; font-size: 32px; color: #FFFFFF; text-align: center; }
+
+.tip-pill {
+  margin-top: 26px; padding: 18px 24px; border-radius: 18px;
+  background: rgba(251, 191, 36, 0.14); border: 2px solid rgba(251, 191, 36, 0.55);
+  color: #FEF08A; font-size: 25px; font-weight: 700; text-align: center; line-height: 1.3;
+}
+.tip-pill.green { background: rgba(52, 211, 153, 0.13); border-color: rgba(52, 211, 153, 0.55); color: #A7F3D0; }
+
+.final-calc {
+  padding: 30px 18px; border-radius: 26px;
+  background: rgba(9, 4, 20, 0.62); border: 2px solid rgba(192, 132, 252, 0.22);
+  text-align: center; margin-bottom: 24px; color: #FFFFFF;
+}
+.answer-hero {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  padding: 36px 28px; border-radius: 32px;
+  background: radial-gradient(circle at 50% 0%, rgba(251, 191, 36, 0.24), rgba(168, 85, 247, 0.12));
+  border: 3px solid rgba(251, 191, 36, 0.78);
+  box-shadow: 0 24px 70px rgba(251, 191, 36, 0.20);
+}
+.answer-label { font-size: 28px; font-weight: 800; color: #FDE68A; letter-spacing: 0.08em; text-transform: uppercase; }
+.answer-big { font-size: 72px; color: #FFFFFF; line-height: 1.1; }
+.answer-choice {
+  padding: 10px 32px; border-radius: 999px;
+  background: linear-gradient(90deg, #FBBF24 0%, #F472B6 100%);
+  color: #160A24; font-size: 34px; font-weight: 900;
+}
+
+.presenter { position: absolute; width: 146px; height: 217px; transform-origin: center 82%; z-index: 5; }
+.presenter-glow {
+  position: absolute; left: 50%; top: 38%; width: 186px; height: 186px; transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(244, 114, 182, 0.50) 0%, rgba(168, 85, 247, 0.30) 48%, transparent 72%);
+  pointer-events: none; z-index: 1;
+}
+.presenter-img {
+  position: relative; width: 100%; height: 100%; object-fit: contain; object-position: top center; z-index: 2;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.62)) drop-shadow(0 0 18px rgba(244, 114, 182, 0.32));
+}
+.voice-pill {
+  position: absolute; top: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  padding: 8px 12px; border-radius: 999px;
+  background: rgba(17, 11, 32, 0.92); border: 2px solid rgba(244, 114, 182, 0.72);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.52); z-index: 14;
+}
+.presenter.right .voice-pill { right: -18px; }
+.presenter.left .voice-pill { left: -18px; }
+.vbar { width: 5px; height: 20px; border-radius: 999px; background: #C084FC; transform-origin: center center; }
+.vbar.b2 { background: #FBBF24; } .vbar.b3 { background: #F472B6; }
+
+.doodle-layer { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 25; }
+.doodle-path { fill: none; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.22)); }
+
+.caption-bar { position: absolute; left: 68px; right: 68px; bottom: 195px; display: flex; justify-content: center; align-items: center; pointer-events: none; z-index: 50; }
+.caption-chunk { position: absolute; width: 100%; font-family: var(--font); font-size: 56px; font-weight: 800; line-height: 1.22; text-align: center; letter-spacing: -0.02em; }
+.caption-chunk span { display: inline-block; margin-right: 14px; color: #FFFFFF; -webkit-text-stroke: 10px #120822; paint-order: stroke fill; text-shadow: 0 6px 0 #120822, -3px 3px 0 #120822, 3px 3px 0 #120822; }
+.caption-chunk span:last-child { margin-right: 0; }
+.caption-chunk span.hl { color: #FBBF24; }
+
+.progress-track { position: absolute; left: 88px; right: 88px; bottom: 122px; height: 12px; border-radius: 999px; background: rgba(192, 132, 252, 0.18); overflow: hidden; z-index: 40; }
+.progress-fill { height: 100%; width: 100%; border-radius: 999px; transform-origin: left center; background: linear-gradient(90deg, #A855F7 0%, #F472B6 52%, #FBBF24 100%); }
+</style>
+</head>
+<body>
+<div id="main" data-composition-id="main" data-width="1080" data-height="1920" data-duration="57.2">
+  <div class="bg-world"></div>
+  <div class="bg-grid"></div>
+
+  <section id="s1" class="scene">
+    <div id="cam1" class="cam">
+      <div class="caption-wrap" id="cap1">
+        <span class="cap-muted">Akar</span>
+        <span class="cap-select">Tak Hingga!<i class="cap-handle tl"></i><i class="cap-handle tr"></i><i class="cap-handle bl"></i><i class="cap-handle br"></i></span>
+      </div>
+      <div class="card" id="card1" style="top: 410px;">
+        <svg class="doodle-layer" id="doodle1"></svg>
+        <div class="card-header">
+          <span class="badge">CONTOH SOAL #19 · BENTUK AKAR</span>
+          <span class="card-title">Bab 2</span>
+        </div>
+        <div class="prompt-stem">Nilai x yang memenuhi:</div>
+        <div class="math-box" style="font-size: 42px;"><span id="m-soal"></span></div>
+        <div class="options-grid">
+          <div class="opt" id="optA"><span class="opt-letter">A</span><span id="m-optA"></span></div>
+          <div class="opt" id="optB"><span class="opt-letter">B</span><span id="m-optB"></span></div>
+          <div class="opt" id="optC"><span class="opt-letter">C</span><span id="m-optC"></span></div>
+          <div class="opt" id="optD"><span class="opt-letter">D</span><span id="m-optD"></span></div>
+          <div class="opt opt-full" id="optE"><span class="opt-letter">E</span><span id="m-optE"></span></div>
+        </div>
+      </div>
+      <div class="presenter right" id="heroM1" style="left: 838px; top: 282px;"></div>
+    </div>
+  </section>
+
+  <section id="s2" class="scene">
+    <div id="cam2" class="cam">
+      <div class="caption-wrap" id="cap2">
+        <span class="cap-muted">Kuadratin</span>
+        <span class="cap-select">Kedua Ruas!<i class="cap-handle tl"></i><i class="cap-handle tr"></i><i class="cap-handle bl"></i><i class="cap-handle br"></i></span>
+      </div>
+      <div class="card" id="card2" style="top: 420px;">
+        <svg class="doodle-layer" id="doodle2"></svg>
+        <div class="card-header">
+          <span class="badge blue">TRIK RESMI</span>
+          <span class="card-title">Kuadratkan</span>
+        </div>
+        <div class="formula-card" style="font-size: 36px;" id="m-konsep"></div>
+        <div class="legend-list">
+          <div class="legend-row" id="leg1">
+            <span id="m-leg-1" style="font-size: 30px; color:#FFFFFF;"></span>
+            <span class="legend-tag" style="background:rgba(168,85,247,0.28);color:#E9D5FF;">Akar Copot</span>
+          </div>
+          <div class="legend-row" id="leg2">
+            <span id="m-leg-2" style="font-size: 30px; color:#FFFFFF;"></span>
+            <span class="legend-tag" style="background:rgba(244,114,182,0.24);color:#FBCFE8;">Tetap x</span>
+          </div>
+          <div class="legend-row" id="leg3">
+            <span id="m-leg-3" style="font-size: 29px; color:#FFFFFF;"></span>
+            <span class="legend-tag" style="background:rgba(251,191,36,0.22);color:#FDE68A;">Kunci</span>
+          </div>
+        </div>
+      </div>
+      <div class="presenter left" id="heroM2" style="left: 96px; top: 290px;"></div>
+    </div>
+  </section>
+
+  <section id="s3" class="scene">
+    <div id="cam3" class="cam">
+      <div class="caption-wrap" id="cap3">
+        <span class="cap-muted">Substitusi</span>
+        <span class="cap-select">x Lagi!<i class="cap-handle tl"></i><i class="cap-handle tr"></i><i class="cap-handle bl"></i><i class="cap-handle br"></i></span>
+      </div>
+      <div class="card" id="card3" style="top: 415px;">
+        <svg class="doodle-layer" id="doodle3"></svg>
+        <div class="card-header">
+          <span class="badge blue">LANGKAH 1</span>
+          <span class="card-title">Menciut Jadi Simpel</span>
+        </div>
+        <div class="step-stack">
+          <div class="step-row hl-blue" id="s3r1"><div class="step-num">1</div><div class="step-math" style="font-size: 32px;" id="m-s3-1"></div></div>
+          <div class="step-row hl-purple" id="s3r2"><div class="step-num">2</div><div class="step-math" style="font-size: 42px;" id="m-s3-2"></div></div>
+          <div class="step-row hl-green" id="s3r3"><div class="step-num">3</div><div class="step-math" style="font-size: 42px;" id="m-s3-3"></div></div>
+        </div>
+        <div class="tip-pill" id="s3tip">🔁 Bagian belakang persis sama dengan x lagi!</div>
+      </div>
+      <div class="presenter right" id="heroM3" style="left: 838px; top: 286px;"></div>
+    </div>
+  </section>
+
+  <section id="s4" class="scene">
+    <div id="cam4" class="cam">
+      <div class="caption-wrap" id="cap4">
+        <span class="cap-muted">Faktorin</span>
+        <span class="cap-select">Persamaan!<i class="cap-handle tl"></i><i class="cap-handle tr"></i><i class="cap-handle bl"></i><i class="cap-handle br"></i></span>
+      </div>
+      <div class="card" id="card4" style="top: 415px;">
+        <svg class="doodle-layer" id="doodle4"></svg>
+        <div class="card-header">
+          <span class="badge">LANGKAH 2</span>
+          <span class="card-title">Cari Nilai x</span>
+        </div>
+        <div class="step-stack">
+          <div class="step-row hl-blue" id="s4r1"><div class="step-num">1</div><div class="step-math" style="font-size: 38px;" id="m-s4-1"></div></div>
+          <div class="step-row hl-purple" id="s4r2"><div class="step-num">2</div><div class="step-math" style="font-size: 38px;" id="m-s4-2"></div></div>
+          <div class="step-row hl-green" id="s4r3"><div class="step-num">3</div><div class="step-math" style="font-size: 36px;" id="m-s4-3"></div></div>
+        </div>
+        <div class="tip-pill" id="s4tip">⚠️ Isi akar positif → x tidak mungkin 0!</div>
+      </div>
+      <div class="presenter left" id="heroM4" style="left: 96px; top: 286px;"></div>
+    </div>
+  </section>
+
+  <section id="s5" class="scene">
+    <div id="cam5" class="cam">
+      <div class="caption-wrap" id="cap5">
+        <span class="cap-muted">1 Detik</span>
+        <span class="cap-select" style="background: linear-gradient(90deg, #34D399 0%, #FBBF24 100%); color:#05261C;">Beres!<i class="cap-handle tl" style="border-color: var(--ok);"></i><i class="cap-handle tr" style="border-color: var(--ok);"></i><i class="cap-handle bl" style="border-color: var(--ok);"></i><i class="cap-handle br" style="border-color: var(--ok);"></i></span>
+      </div>
+      <div class="card" id="card5" style="top: 415px;">
+        <svg class="doodle-layer" id="doodle5"></svg>
+        <div class="card-header">
+          <span class="badge green">HASIL AKHIR</span>
+          <span class="card-title">Bonus 1 Detik</span>
+        </div>
+        <div class="final-calc" style="font-size: 36px;" id="m-final-line1"></div>
+        <div class="tip-pill" id="s5warn" style="margin-top:0; margin-bottom:22px;">✨ Jadi x = 0 ditolak, yang memenuhi x = 2!</div>
+        <div class="answer-hero" id="ansHero">
+          <div class="answer-label">Nilai x</div>
+          <div class="answer-big" id="m-ans-big"></div>
+          <div class="answer-choice">PILIHAN D ✓</div>
+        </div>
+        <div class="tip-pill green" id="s5tip">⚡ TRIK KILAT: perkalian akar tak hingga = angka itu sendiri!</div>
+      </div>
+      <div class="presenter right" id="heroM5" style="left: 838px; top: 286px;"></div>
+    </div>
+  </section>
+
+  <div class="progress-track"><div class="progress-fill" id="progFill"></div></div>
+  <div class="caption-bar" id="captionBar"></div>
+</div>
+
+<script src="../../../katex/katex.min.js"></script>
+<script src="../../../runtime/vendor/gsap.min.js"></script>
+<script src="../../../runtime/motion.js"></script>
+<script>
+function tex(id, expr, display = false) {
+  katex.render(expr, document.getElementById(id), { displayMode: display, throwOnError: false, strict: false });
+}
+tex('m-soal', String.raw`\sqrt{2\sqrt{2\sqrt{2\sqrt{2\cdots}}}} = x`);
+tex('m-optA', String.raw`1`);
+tex('m-optB', String.raw`\sqrt{2}`);
+tex('m-optC', String.raw`\tfrac{1}{2}\sqrt{2}`);
+tex('m-optD', String.raw`2`);
+tex('m-optE', String.raw`4`);
+tex('m-konsep', String.raw`\left(\sqrt{2\sqrt{2\sqrt{2\cdots}}}\right)^2 = x^2`);
+tex('m-leg-1', String.raw`2 \cdot \sqrt{2\sqrt{2\cdots}} = x^2`);
+tex('m-leg-2', String.raw`\sqrt{2\sqrt{2\cdots}} = x`);
+tex('m-leg-3', String.raw`\text{Bentuknya berulang!}`);
+tex('m-s3-1', String.raw`2 \cdot \underbrace{\sqrt{2\sqrt{2\cdots}}}_{x} = x^2`);
+tex('m-s3-2', String.raw`2x = x^2`);
+tex('m-s3-3', String.raw`x^2 - 2x = \mathbf{0}`);
+tex('m-s4-1', String.raw`x^2 - 2x = 0`);
+tex('m-s4-2', String.raw`x(x - 2) = 0`);
+tex('m-s4-3', String.raw`x = 0 \;\;\text{atau}\;\; x = \mathbf{2}`);
+tex('m-final-line1', String.raw`\sqrt{a\sqrt{a\sqrt{a\cdots}}} = a \quad (a > 0)`);
+tex('m-ans-big', String.raw`2`);
+
+function presenterHTML(id) {
+  return `
+    <div class="presenter-glow" id="glow-${id}"></div>
+    <img class="presenter-img" src="../../../assets/presenter-azzam.png" alt="Presenter">
+    <div class="voice-pill" id="vpill-${id}">
+      <span class="vbar b1" id="vb-${id}-1"></span>
+      <span class="vbar b2" id="vb-${id}-2"></span>
+      <span class="vbar b3" id="vb-${id}-3"></span>
+    </div>`;
+}
+['1','2','3','4','5'].forEach(n => { document.getElementById(`heroM${n}`).innerHTML = presenterHTML(n); });
+
+const FPS = 30;
+const M = Motion.film({ fps: FPS, duration: 57.2, width: 1080, height: 1920, clock: 'smooth' });
+const B2 = 269;
+const B3 = 589;
+const B4 = 923;
+const B5 = 1250;
+const END = 1716;
+
+const SVG_NS = 'http://www.w3.org/2000/svg';
+function relRect(cardEl, targetEl) { const c = cardEl.getBoundingClientRect(); const r = targetEl.getBoundingClientRect(); return { x: r.left - c.left, y: r.top - c.top, w: r.width, h: r.height }; }
+function kRect(cardEl, id) { const el = document.getElementById(id); return relRect(cardEl, el.querySelector('.katex') || el); }
+function afterOpRect(cardEl, id, sel) {
+  const el = document.getElementById(id); const k = el.querySelector('.katex') || el; const full = relRect(cardEl, k);
+  const ops = k.querySelectorAll(sel); if (!ops.length) return full;
+  const op = relRect(cardEl, ops[ops.length - 1]); const x = op.x + op.w + 6;
+  return { x, y: full.y, w: Math.max(20, (full.x + full.w) - x), h: full.h };
+}
+function addPath(svg, d, color, width = 5.5) {
+  const p = document.createElementNS(SVG_NS, 'path'); p.setAttribute('d', d); p.setAttribute('class', 'doodle-path'); p.setAttribute('stroke', color); p.setAttribute('stroke-width', String(width)); svg.appendChild(p);
+  const len = Math.max(1, p.getTotalLength()); p.style.strokeDasharray = `${len}px`; p.style.strokeDashoffset = `${len}px`; p.style.opacity = '0';
+  return { path: p, len };
+}
+function drawAt(item, atFrame, durFrames = 18) {
+  const s = Math.max(1, Math.round(atFrame)), e = s + Math.round(durFrames);
+  M.kf(item.path, 'opacity', [[0, 0], [s - 1, 0], [s, 1]]);
+  M.kf(item.path, 'strokeDashoffset', [[0, item.len], [s, item.len], [e, 0, 'softLand']], { fmt: v => `${v}px` });
+}
+function handUnderline(x, y, w) { return `M ${x.toFixed(1)} ${(y+2).toFixed(1)} Q ${(x+w*0.32).toFixed(1)} ${(y+5.5).toFixed(1)} ${(x+w*0.65).toFixed(1)} ${(y-1.5).toFixed(1)} T ${(x+w).toFixed(1)} ${(y-1).toFixed(1)}`; }
+function handCircle(cx, cy, rx, ry) {
+  return [
+    `M ${(cx-rx*0.96).toFixed(1)} ${(cy-ry*0.12).toFixed(1)}`,
+    `C ${(cx-rx*1.05).toFixed(1)} ${(cy-ry*1.06).toFixed(1)}, ${(cx+rx*0.96).toFixed(1)} ${(cy-ry*1.12).toFixed(1)}, ${(cx+rx*1.02).toFixed(1)} ${(cy-ry*0.06).toFixed(1)}`,
+    `C ${(cx+rx*1.06).toFixed(1)} ${(cy+ry*0.98).toFixed(1)}, ${(cx-rx*0.88).toFixed(1)} ${(cy+ry*1.08).toFixed(1)}, ${(cx-rx*0.98).toFixed(1)} ${(cy+ry*0.10).toFixed(1)}`,
+    `C ${(cx-rx*1.01).toFixed(1)} ${(cy-ry*0.32).toFixed(1)}, ${(cx-rx*0.68).toFixed(1)} ${(cy-ry*0.72).toFixed(1)}, ${(cx-rx*0.36).toFixed(1)} ${(cy-ry*0.84).toFixed(1)}`
+  ].join(' ');
+}
+function handSparkles(cx, cy, rx, ry) {
+  return [[-1.08,-0.42,-1.34,-0.56],[1.08,-0.42,1.34,-0.56],[-1.08,0.46,-1.34,0.60],[1.08,0.46,1.34,0.60]]
+    .map(([x1,y1,x2,y2]) => `M ${(cx+rx*x1).toFixed(1)} ${(cy+ry*y1).toFixed(1)} L ${(cx+rx*x2).toFixed(1)} ${(cy+ry*y2).toFixed(1)}`).join(' ');
+}
+
+function initDoodles() {
+  const c1 = document.getElementById('card1'), d1 = document.getElementById('doodle1');
+  const rSoal = kRect(c1, 'm-soal');
+  drawAt(addPath(d1, handUnderline(rSoal.x - 4, rSoal.y + rSoal.h + 8, rSoal.w + 8), '#FACC15', 5.0), Math.round(B2 * 0.52), 22);
+
+  const c2 = document.getElementById('card2'), d2 = document.getElementById('doodle2');
+  const rKon = kRect(c2, 'm-konsep');
+  drawAt(addPath(d2, handUnderline(rKon.x - 4, rKon.y + rKon.h + 8, rKon.w + 8), '#FB7185', 5.5), B2 + Math.round((B3 - B2) * 0.45), 22);
+  const rKonR = afterOpRect(c2, 'm-konsep', '.mrel');
+  drawAt(addPath(d2, handCircle(rKonR.x + rKonR.w * 0.50 + 4, rKonR.y + rKonR.h * 0.50, rKonR.w * 0.56 + 4, rKonR.h * 0.85), '#34D399', 5.0), B2 + Math.round((B3 - B2) * 0.68), 22);
+
+  const c3 = document.getElementById('card3'), d3 = document.getElementById('doodle3');
+  const r32 = afterOpRect(c3, 'm-s3-2', '.mrel');
+  drawAt(addPath(d3, handUnderline(r32.x - 2, r32.y + r32.h + 6, r32.w + 4), '#FACC15', 4.8), B3 + Math.round((B4 - B3) * 0.58), 20);
+  const r33 = afterOpRect(c3, 'm-s3-3', '.mrel');
+  drawAt(addPath(d3, handCircle(r33.x + r33.w * 0.50 + 4, r33.y + r33.h * 0.50, r33.w * 0.64 + 8, r33.h * 0.80), '#34D399', 5.5), B3 + Math.round((B4 - B3) * 0.82), 20);
+
+  const c4 = document.getElementById('card4'), d4 = document.getElementById('doodle4');
+  const r42 = afterOpRect(c4, 'm-s4-2', '.mrel');
+  drawAt(addPath(d4, handUnderline(r42.x - 2, r42.y + r42.h + 6, r42.w + 4), '#FACC15', 4.8), B4 + Math.round((B5 - B4) * 0.58), 20);
+  const r43 = afterOpRect(c4, 'm-s4-3', '.mrel');
+  drawAt(addPath(d4, handCircle(r43.x + r43.w * 0.50 + 4, r43.y + r43.h * 0.50, r43.w * 0.64 + 8, r43.h * 0.80), '#34D399', 5.2), B4 + Math.round((B5 - B4) * 0.82), 20);
+
+  const c5 = document.getElementById('card5'), d5 = document.getElementById('doodle5');
+  const rF = kRect(c5, 'm-final-line1');
+  drawAt(addPath(d5, handUnderline(rF.x - 4, rF.y + rF.h + 6, rF.w + 8), '#60A5FA', 5.0), B5 + Math.round((END - B5) * 0.22), 20);
+  const rAns = kRect(c5, 'm-ans-big');
+  drawAt(addPath(d5, handCircle(rAns.x + rAns.w * 0.50, rAns.y + rAns.h * 0.50, rAns.w * 1.0, rAns.h * 0.78), '#34D399', 6.5), B5 + Math.round((END - B5) * 0.62), 22);
+  drawAt(addPath(d5, handSparkles(rAns.x + rAns.w * 0.50, rAns.y + rAns.h * 0.50, rAns.w * 1.08, rAns.h * 0.70), '#FACC15', 5.0), B5 + Math.round((END - B5) * 0.66), 14);
+}
+initDoodles();
+
+M.kf('#progFill', 'scaleX', [[0, 0], [END - 1, 1]]);
+M.show('#s1', 0, B2); M.show('#s2', B2, B3); M.show('#s3', B3, B4); M.show('#s4', B4, B5); M.show('#s5', B5);
+
+M.enter('#cap1', { at: 0, frames: 12, ease: 'softLand', from: { y: -24, opacity: 0 } });
+M.enter('#card1', { at: 0, frames: 14, ease: 'snapSettle', from: { y: 80, scale: 0.94, opacity: 0 } });
+M.enter('#m-soal', { at: 18, frames: 14, ease: 'softLand', from: { scale: 0.92, opacity: 0 } });
+M.cascade(['#optA','#optB','#optC','#optD','#optE'], { at: 50, gaps: [10,10,10,10], fn: (el,f) => M.enter(el, { at: f, frames: 12, ease: 'softLand', from: { y: 24, opacity: 0 } }) });
+M.enter('#heroM1', { at: 16, frames: 12, ease: 'popOver', from: { y: 52, scale: 0.84, opacity: 0 } });
+M.drift('#cam1', { prop: 'scale', from: 1.0, to: 1.025, start: 0, end: B2 });
+
+M.cut(B2, { hide: ['#s1'], show: ['#s2'] });
+M.enter('#cap2', { at: B2, frames: 11, ease: 'softLand', from: { y: -24, opacity: 0 } });
+M.enter('#card2', { at: B2, frames: 12, ease: 'snapSettle', from: { y: 70, scale: 0.94, opacity: 0 } });
+M.enter('#m-konsep', { at: B2 + 16, frames: 14, ease: 'crashIn', from: { scale: 0.85, opacity: 0 } });
+M.enter('#leg1', { at: B2 + Math.round((B3 - B2) * 0.25), frames: 12, ease: 'softLand', from: { x: -30, opacity: 0 } });
+M.enter('#leg2', { at: B2 + Math.round((B3 - B2) * 0.42), frames: 12, ease: 'softLand', from: { x: -30, opacity: 0 } });
+M.enter('#leg3', { at: B2 + Math.round((B3 - B2) * 0.62), frames: 12, ease: 'softLand', from: { x: -30, opacity: 0 } });
+M.enter('#heroM2', { at: B2 + 12, frames: 12, ease: 'popOver', from: { y: 52, scale: 0.84, opacity: 0 } });
+M.drift('#cam2', { prop: 'scale', from: 1.0, to: 1.025, start: B2, end: B3 });
+
+M.cut(B3, { hide: ['#s2'], show: ['#s3'] });
+M.enter('#cap3', { at: B3, frames: 11, ease: 'softLand', from: { y: -24, opacity: 0 } });
+M.enter('#card3', { at: B3, frames: 12, ease: 'snapSettle', from: { y: 70, scale: 0.94, opacity: 0 } });
+M.enter('#s3r1', { at: B3 + 35, frames: 12, ease: 'softLand', from: { x: -36, opacity: 0 } });
+M.enter('#s3r2', { at: B3 + Math.round((B4 - B3) * 0.35), frames: 12, ease: 'softLand', from: { x: -36, opacity: 0 } });
+M.enter('#s3r3', { at: B3 + Math.round((B4 - B3) * 0.68), frames: 12, ease: 'softLand', from: { x: -36, opacity: 0 } });
+M.enter('#s3tip', { at: B3 + Math.round((B4 - B3) * 0.78), frames: 12, ease: 'popOver', from: { y: 20, scale: 0.92, opacity: 0 } });
+M.enter('#heroM3', { at: B3 + 12, frames: 12, ease: 'popOver', from: { y: 52, scale: 0.84, opacity: 0 } });
+M.drift('#cam3', { prop: 'scale', from: 1.0, to: 1.025, start: B3, end: B4 });
+
+M.cut(B4, { hide: ['#s3'], show: ['#s4'] });
+M.enter('#cap4', { at: B4, frames: 11, ease: 'softLand', from: { y: -24, opacity: 0 } });
+M.enter('#card4', { at: B4, frames: 12, ease: 'snapSettle', from: { y: 70, scale: 0.94, opacity: 0 } });
+M.enter('#s4r1', { at: B4 + 35, frames: 12, ease: 'softLand', from: { x: -36, opacity: 0 } });
+M.enter('#s4r2', { at: B4 + Math.round((B5 - B4) * 0.35), frames: 12, ease: 'softLand', from: { x: -36, opacity: 0 } });
+M.enter('#s4r3', { at: B4 + Math.round((B5 - B4) * 0.68), frames: 12, ease: 'softLand', from: { x: -36, opacity: 0 } });
+M.enter('#s4tip', { at: B4 + Math.round((B5 - B4) * 0.78), frames: 12, ease: 'popOver', from: { y: 20, scale: 0.92, opacity: 0 } });
+M.enter('#heroM4', { at: B4 + 12, frames: 12, ease: 'popOver', from: { y: 52, scale: 0.84, opacity: 0 } });
+M.drift('#cam4', { prop: 'scale', from: 1.0, to: 1.025, start: B4, end: B5 });
+
+M.cut(B5, { hide: ['#s4'], show: ['#s5'] });
+M.enter('#cap5', { at: B5, frames: 11, ease: 'softLand', from: { y: -24, opacity: 0 } });
+M.enter('#card5', { at: B5, frames: 12, ease: 'snapSettle', from: { y: 70, scale: 0.94, opacity: 0 } });
+M.enter('#m-final-line1', { at: B5 + 14, frames: 12, ease: 'softLand', from: { y: 20, opacity: 0 } });
+M.enter('#s5warn', { at: B5 + Math.round((END - B5) * 0.28), frames: 12, ease: 'popOver', from: { y: 18, scale: 0.92, opacity: 0 } });
+M.enter('#ansHero', { at: B5 + Math.round((END - B5) * 0.56), frames: 14, ease: 'popOver', from: { scale: 0.78, y: 36, opacity: 0 } });
+M.enter('#s5tip', { at: B5 + Math.round((END - B5) * 0.72), frames: 12, ease: 'popOver', from: { y: 20, scale: 0.92, opacity: 0 } });
+M.enter('#heroM5', { at: B5 + 12, frames: 12, ease: 'popOver', from: { y: 52, scale: 0.84, opacity: 0 } });
+M.drift('#cam5', { prop: 'scale', from: 1.0, to: 1.02, start: B5, end: END - 24 });
+
+const CAPTION_CHUNKS = [{"start": 0.02, "end": 0.976, "words": ["Akar", "dua", "kali", "akar"], "wtimes": [[0.02, 0.275], [0.275, 0.466], [0.466, 0.721], [0.721, 0.976]]}, {"start": 0.976, "end": 1.869, "words": ["dua", "kali", "akar", "dua"], "wtimes": [[0.976, 1.168], [1.168, 1.423], [1.423, 1.678], [1.678, 1.869]]}, {"start": 1.869, "end": 3.271, "words": ["sampai", "nggak", "ada", "habisnya"], "wtimes": [[1.869, 2.251], [2.251, 2.57], [2.57, 2.761], [2.761, 3.271]]}, {"start": 3.271, "end": 4.483, "words": ["kayak", "chat", "mantan", "yang"], "wtimes": [[3.271, 3.59], [3.59, 3.845], [3.845, 4.228], [4.228, 4.483]]}, {"start": 4.483, "end": 5.324, "words": ["nggak", "dibales!"], "wtimes": [[4.483, 4.802], [4.802, 5.324]]}, {"start": 5.324, "end": 6.599, "words": ["Kita", "disuruh", "cari", "nilai"], "wtimes": [[5.324, 5.579], [5.579, 6.026], [6.026, 6.281], [6.281, 6.599]]}, {"start": 6.599, "end": 7.874, "words": ["x", "dari", "perkalian", "akar"], "wtimes": [[6.599, 6.791], [6.791, 7.046], [7.046, 7.619], [7.619, 7.874]]}, {"start": 7.874, "end": 8.716, "words": ["tak", "hingga", "ini."], "wtimes": [[7.874, 8.066], [8.066, 8.448], [8.448, 8.716]]}, {"start": 9.206, "end": 11.062, "words": ["Cara", "resminya", "gampang", "banget,"], "wtimes": [[9.206, 9.489], [9.489, 10.056], [10.056, 10.552], [10.552, 11.062]]}, {"start": 11.062, "end": 12.549, "words": ["kita", "kuadratin", "aja", "kedua"], "wtimes": [[11.062, 11.345], [11.345, 11.982], [11.982, 12.195], [12.195, 12.549]]}, {"start": 12.549, "end": 12.917, "words": ["ruas!"], "wtimes": [[12.549, 12.917]]}, {"start": 12.917, "end": 14.263, "words": ["Ruas", "kiri", "akar", "luarnya"], "wtimes": [[12.917, 13.2], [13.2, 13.484], [13.484, 13.767], [13.767, 14.263]]}, {"start": 14.263, "end": 15.396, "words": ["copot", "jadi", "dua", "kali"], "wtimes": [[14.263, 14.617], [14.617, 14.9], [14.9, 15.112], [15.112, 15.396]]}, {"start": 15.396, "end": 16.458, "words": ["akar", "dua", "kali", "akar"], "wtimes": [[15.396, 15.679], [15.679, 15.891], [15.891, 16.175], [16.175, 16.458]]}, {"start": 16.458, "end": 17.676, "words": ["dua", "dan", "seterusnya,"], "wtimes": [[16.458, 16.671], [16.671, 16.883], [16.883, 17.676]]}, {"start": 17.676, "end": 18.809, "words": ["ruas", "kanan", "jadi", "x"], "wtimes": [[17.676, 17.959], [17.959, 18.314], [18.314, 18.597], [18.597, 18.809]]}, {"start": 18.809, "end": 19.39, "words": ["kuadrat."], "wtimes": [[18.809, 19.39]]}, {"start": 19.88, "end": 20.171, "words": ["Nah,"], "wtimes": [[19.88, 20.171]]}, {"start": 20.171, "end": 21.225, "words": ["sadar", "nggak", "guys?"], "wtimes": [[20.171, 20.518], [20.518, 20.865], [20.865, 21.225]]}, {"start": 21.225, "end": 22.543, "words": ["Bagian", "akar", "tak", "hingga"], "wtimes": [[21.225, 21.641], [21.641, 21.919], [21.919, 22.127], [22.127, 22.543]]}, {"start": 22.543, "end": 23.791, "words": ["di", "belakang", "angka", "dua"], "wtimes": [[22.543, 22.681], [22.681, 23.236], [23.236, 23.583], [23.583, 23.791]]}, {"start": 23.791, "end": 25.316, "words": ["itu", "bentuknya", "persis", "sama"], "wtimes": [[23.791, 23.999], [23.999, 24.623], [24.623, 25.039], [25.039, 25.316]]}, {"start": 25.316, "end": 26.231, "words": ["kayak", "x", "lagi!"], "wtimes": [[25.316, 25.663], [25.663, 25.871], [25.871, 26.231]]}, {"start": 26.231, "end": 28.381, "words": ["Jadi", "persamaannya", "langsung", "menciut"], "wtimes": [[26.231, 26.509], [26.509, 27.341], [27.341, 27.895], [27.895, 28.381]]}, {"start": 28.381, "end": 29.351, "words": ["jadi", "dua", "x", "sama"], "wtimes": [[28.381, 28.658], [28.658, 28.866], [28.866, 29.074], [29.074, 29.351]]}, {"start": 29.351, "end": 30.544, "words": ["dengan", "x", "kuadrat."], "wtimes": [[29.351, 29.767], [29.767, 29.975], [29.975, 30.544]]}, {"start": 31.034, "end": 32.22, "words": ["Kita", "pindah", "ruas", "jadi"], "wtimes": [[31.034, 31.298], [31.298, 31.693], [31.693, 31.957], [31.957, 32.22]]}, {"start": 32.22, "end": 33.473, "words": ["x", "kuadrat", "kurang", "dua"], "wtimes": [[32.22, 32.418], [32.418, 32.879], [32.879, 33.275], [33.275, 33.473]]}, {"start": 33.473, "end": 34.606, "words": ["x", "sama", "dengan", "nol,"], "wtimes": [[33.473, 33.67], [33.67, 33.934], [33.934, 34.329], [34.329, 34.606]]}, {"start": 34.606, "end": 35.858, "words": ["lalu", "faktorin", "jadi", "x"], "wtimes": [[34.606, 34.87], [34.87, 35.397], [35.397, 35.661], [35.661, 35.858]]}, {"start": 35.858, "end": 37.045, "words": ["dikali", "x", "kurang", "dua"], "wtimes": [[35.858, 36.254], [36.254, 36.452], [36.452, 36.847], [36.847, 37.045]]}, {"start": 37.045, "end": 37.981, "words": ["sama", "dengan", "nol."], "wtimes": [[37.045, 37.308], [37.308, 37.704], [37.704, 37.981]]}, {"start": 37.981, "end": 38.982, "words": ["Ketemu", "dua", "calon:"], "wtimes": [[37.981, 38.376], [38.376, 38.574], [38.574, 38.982]]}, {"start": 38.982, "end": 40.037, "words": ["x", "sama", "dengan", "nol"], "wtimes": [[38.982, 39.18], [39.18, 39.444], [39.444, 39.839], [39.839, 40.037]]}, {"start": 40.037, "end": 41.157, "words": ["atau", "x", "sama", "dengan"], "wtimes": [[40.037, 40.3], [40.3, 40.498], [40.498, 40.762], [40.762, 41.157]]}, {"start": 41.157, "end": 41.434, "words": ["dua."], "wtimes": [[41.157, 41.434]]}, {"start": 41.924, "end": 42.991, "words": ["Awas", "jebakan", "ya!"], "wtimes": [[41.924, 42.225], [42.225, 42.75], [42.75, 42.991]]}, {"start": 42.991, "end": 44.568, "words": ["Karena", "isi", "akarnya", "angka"], "wtimes": [[42.991, 43.442], [43.442, 43.667], [43.667, 44.193], [44.193, 44.568]]}, {"start": 44.568, "end": 45.184, "words": ["positif,"], "wtimes": [[44.568, 45.184]]}, {"start": 45.184, "end": 47.002, "words": ["nilainya", "nggak", "mungkin", "nol!"], "wtimes": [[45.184, 45.785], [45.785, 46.161], [46.161, 46.687], [46.687, 47.002]]}, {"start": 47.002, "end": 48.505, "words": ["Jadi", "yang", "memenuhi", "cuma"], "wtimes": [[47.002, 47.303], [47.303, 47.603], [47.603, 48.204], [48.204, 48.505]]}, {"start": 48.505, "end": 49.797, "words": ["x", "sama", "dengan", "dua,"], "wtimes": [[48.505, 48.73], [48.73, 49.031], [49.031, 49.481], [49.481, 49.797]]}, {"start": 49.797, "end": 50.563, "words": ["pilihan", "D!"], "wtimes": [[49.797, 50.323], [50.323, 50.563]]}, {"start": 50.563, "end": 51.555, "words": ["Trik", "kilatnya:"], "wtimes": [[50.563, 50.864], [50.864, 51.555]]}, {"start": 51.555, "end": 53.207, "words": ["akar", "perkalian", "tak", "hingga"], "wtimes": [[51.555, 51.855], [51.855, 52.531], [52.531, 52.757], [52.757, 53.207]]}, {"start": 53.207, "end": 54.124, "words": ["angka", "kembar,"], "wtimes": [[53.207, 53.583], [53.583, 54.124]]}, {"start": 54.124, "end": 55.476, "words": ["hasilnya", "ya", "angka", "itu"], "wtimes": [[54.124, 54.725], [54.725, 54.875], [54.875, 55.251], [55.251, 55.476]]}, {"start": 55.476, "end": 56.092, "words": ["sendiri!"], "wtimes": [[55.476, 56.092]]}];
+const HL_WORDS = new Set(["akar", "dua", "mantan", "kuadratin", "x", "nol", "positif", "pilihan", "d", "kilatnya", "kembar"]);
+const normWord = (w) => w.toLowerCase().replace(/[^a-z0-9]/g, "");
+const capBar = document.getElementById("captionBar");
+CAPTION_CHUNKS.forEach((chunk, idx) => {
+  const el = document.createElement("div"); el.className = "caption-chunk"; el.id = `sub-${idx}`;
+  el.innerHTML = chunk.words.map((w) => `<span class="${HL_WORDS.has(normWord(w)) ? "hl" : ""}">${w}</span>`).join("");
+  capBar.appendChild(el);
+  const fStart = Math.max(0, Math.round(chunk.start * FPS)), fEnd = Math.min(END - 1, Math.round(chunk.end * FPS));
+  M.show(el, fStart, fEnd); M.enter(el, { at: fStart, frames: 7, ease: "popOver", from: { scale: 0.86, y: 14, opacity: 0 } });
+});
+
+function sortDedup(keys) { keys.sort((a, b) => a[0] - b[0]); const out = []; for (const k of keys) { if (out.length && out[out.length - 1][0] >= k[0]) out[out.length - 1] = k; else out.push(k); } return out; }
+function animatePresenter(id, startF, endF, side, emphasisFrames = []) {
+  const sel = `#heroM${id}`, glowSel = `#glow-${id}`, b1 = `#vb-${id}-1`, b2 = `#vb-${id}-2`, b3 = `#vb-${id}-3`;
+  const leanDir = side === 'right' ? -1 : 1;
+  const yKeys = [[startF, 0]], rKeys = [[startF, 0]], sKeys = [[startF, 1]], gKeys = [[startF, 0.35]];
+  const v1Keys = [[startF, 0.25]], v2Keys = [[startF, 0.25]], v3Keys = [[startF, 0.25]];
+  let stepIdx = 0;
+  CAPTION_CHUNKS.filter(ch => Math.round(ch.end*FPS) > startF && Math.round(ch.start*FPS) < endF - 4).forEach(ch => {
+    const cs = Math.max(startF + 2, Math.round(ch.start * FPS)), ce = Math.min(endF - 4, Math.round(ch.end * FPS));
+    if (ce - cs < 8) return;
+    gKeys.push([cs, 0.85, 'softLand'], [ce, 0.40, 'softLand']);
+    ch.wtimes.forEach(([ws, we], wi) => {
+      const fs = Math.max(startF + 2, Math.round(ws * FPS)), fe = Math.min(endF - 4, Math.round(we * FPS)), fm = Math.round((fs + fe) / 2);
+      if (fe - fs < 3 || fm <= startF + 1) return;
+      const ph = (stepIdx + wi) % 4;
+      yKeys.push([fm, [-7,-3,-9,-4][ph], 'softLand']);
+      rKeys.push([fm, ph % 2 === 0 ? leanDir * 2.8 : leanDir * -1.4, 'softLand']);
+      sKeys.push([fm, ph % 2 === 0 ? 1.032 : 1.008, 'softLand']);
+      v1Keys.push([fm, [0.85,0.42,0.98,0.56][ph], 'softLand']);
+      v2Keys.push([fm, [0.55,1.00,0.46,0.90][ph], 'softLand']);
+      v3Keys.push([fm, [0.92,0.50,0.72,1.00][ph], 'softLand']);
+    });
+    const sf = Math.min(endF - 2, ce + 3);
+    if (sf > cs) { yKeys.push([sf,0,'softLand']); rKeys.push([sf,leanDir*0.4,'softLand']); sKeys.push([sf,1,'softLand']); v1Keys.push([sf,0.25,'softLand']); v2Keys.push([sf,0.25,'softLand']); v3Keys.push([sf,0.25,'softLand']); }
+    stepIdx++;
+  });
+  emphasisFrames.forEach(ef => {
+    if (ef <= startF + 2 || ef >= endF - 14) return;
+    yKeys.push([ef-3,-2,'softLand'],[ef+5,-13,'popOver'],[ef+18,0,'softLand']);
+    rKeys.push([ef-3,leanDir*0.5,'softLand'],[ef+5,leanDir*6.0,'popOver'],[ef+18,0,'softLand']);
+    sKeys.push([ef-3,1.0,'softLand'],[ef+5,1.07,'popOver'],[ef+18,1.0,'softLand']);
+    gKeys.push([ef+5,1.0,'popOver'],[ef+20,0.45,'softLand']);
+  });
+  yKeys.push([endF-1,0]); rKeys.push([endF-1,0]); sKeys.push([endF-1,1]); gKeys.push([endF-1,0.35]);
+  v1Keys.push([endF-1,0.25]); v2Keys.push([endF-1,0.25]); v3Keys.push([endF-1,0.25]);
+  M.kf(sel,'y',sortDedup(yKeys)); M.kf(sel,'rotation',sortDedup(rKeys)); M.kf(sel,'scale',sortDedup(sKeys));
+  M.kf(glowSel,'opacity',sortDedup(gKeys)); M.kf(b1,'scaleY',sortDedup(v1Keys)); M.kf(b2,'scaleY',sortDedup(v2Keys)); M.kf(b3,'scaleY',sortDedup(v3Keys));
+}
+
+animatePresenter('1', 28, B2, 'right', [Math.round(B2 * 0.52)]);
+animatePresenter('2', B2 + 24, B3, 'left', [B2 + Math.round((B3 - B2) * 0.45)]);
+animatePresenter('3', B3 + 24, B4, 'right', [B3 + Math.round((B4 - B3) * 0.82)]);
+animatePresenter('4', B4 + 24, B5, 'left', [B4 + Math.round((B5 - B4) * 0.82)]);
+animatePresenter('5', B5 + 24, END - 24, 'right', [B5 + Math.round((END - B5) * 0.62)]);
+
+window.__ready = Motion.loaded().then(() => { if (/selftest/.test(location.search)) Motion.selfTest(M, { samples: 24 }); });
+</script>
+</body>
+</html>

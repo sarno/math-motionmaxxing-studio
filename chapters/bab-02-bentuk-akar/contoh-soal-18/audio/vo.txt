@@ -1,0 +1,5 @@
+Waduh guys, soal nomor delapan belas ini kayak bawang merah, berlapis lapis! Pangkat setengah itu artinya akar kuadrat, jadi kita punya tiga lapis akar. Tenang, kita kupas dari paling dalam!
+Lapisan terdalam: akar tiga belas tambah empat akar tiga. Angka empatnya kita dietin jadi dua akar dua belas. Cari dua angka ditambah tiga belas dikali dua belas, ketemu dua belas dan satu! Jadi berubah jadi dua akar tiga tambah satu.
+Masuk ke lapisan tengah: tiga ditambah dua akar tiga tambah satu, jadi akar empat tambah dua akar tiga. Ini lebih gampang lagi! Dua angka ditambah empat dikali tiga pasti tiga dan satu. Hasilnya akar tiga tambah satu!
+Sekarang lapisan terluar: akar dari satu tambah akar tiga tambah satu, jadinya akar dua tambah akar tiga. Supaya muncul angka dua di depan akar tiga, kita kalikan dua per dua jadi akar dua tambah dua akar tiga per empat!
+Cari dua angka ditambah dua dikali tiga per empat: yaitu tiga per dua dan setengah! Jadi akar tiga per dua tambah akar setengah, kita rasionalin jadi setengah akar dua tambah setengah akar enam, pilihan D! Trik kilatnya: akar berlapis, selalu kupas dari dalam ke luar!

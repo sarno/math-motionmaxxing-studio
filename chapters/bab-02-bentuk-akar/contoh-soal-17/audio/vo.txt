@@ -1,0 +1,5 @@
+Nah guys, di soal nomor tujuh belas ini ada jebakan kecil tapi mematikan! Jika akar tujuh belas tambah empat akar lima belas sama dengan aa akar tiga tambah be akar lima, yang ditanya be kurang aa ya, bukan aa kurang be!
+Lihat di depan akar lima belas, angkanya masih empat, padahal rumus sakti butuhnya angka dua! Kita dietin dulu empatnya: bagi jadi dua kali dua, lalu dua yang satu masukin ke akar jadi empat. Empat kali lima belas sama dengan enam puluh!
+Sekarang bentuknya sudah cantik: akar dari tujuh belas tambah dua akar enam puluh. Cari dua angka yang kalau ditambah tujuh belas, kalau dikali enam puluh. Langsung ketemu dua belas dan lima!
+Maka hasilnya akar dua belas tambah akar lima. Nah, akar dua belas kita sederhanain jadi dua akar tiga, jadinya dua akar tiga tambah satu akar lima. Cocok banget nih: aa sama dengan dua, be sama dengan satu!
+Awas jebakan terakhir ya guys! Jangan buru buru jawab satu, soalnya yang ditanya be kurang aa! Jadi satu kurang dua sama dengan minus satu, pilihan B! Trik kilatnya: cek dulu angka depan akar harus dua, lalu baca baik baik yang ditanya!

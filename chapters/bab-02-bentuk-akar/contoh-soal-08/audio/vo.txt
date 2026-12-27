@@ -1,0 +1,5 @@
+Lihat pecahan ini guys, ada akar enam nongkrong di bawah! Kita disuruh nyederhanain tiga per empat akar enam.
+Triknya simpel banget: penyebut nggak boleh pakai akar, jadi kita kali sekawan. Nah, cukup kali akar enam per akar enam aja, nggak usah bawa empatnya biar angkanya nggak gendut.
+Atas dikali atas jadi tiga akar enam. Bawahnya, akar enam kali akar enam jadi enam, terus dikali empat sama dengan dua puluh empat.
+Jangan sampai ketipu ya, jangan langsung berhenti di sini! Tiga dan dua puluh empat sama sama dibagi tiga, jadi tinggal satu per delapan akar enam.
+Nah langsung beres! Jawabannya pilihan de, seperdelapan akar enam. Trik kilatnya: ada angka di depan akar penyebut, cukup kali akarnya aja!
