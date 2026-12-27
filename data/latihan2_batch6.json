@@ -1,0 +1,265 @@
+{
+  "batch": 6,
+  "theme": "amber-mint",
+  "problems": [
+    {
+      "num": 27,
+      "h1": ["Akar Ganda", "Desimal!"],
+      "h2": ["Ubah 0,08 Jadi", "2√0,02!"],
+      "h3": ["Cari Nilai", "a dan b!"],
+      "h4": ["Hitung", "1/a + 1/b!"],
+      "h5": ["Fix Pilihan C", "Auto Beres!"],
+      "prompt": "Jika memenuhi persamaan berikut, tentukan nilai 1/a + 1/b:",
+      "prompt_plain": "Jika √(0,3 + √0,08) = √a + √b, maka 1/a + 1/b = ...",
+      "soal_tex": "\\sqrt{0{,}3 + \\sqrt{0{,}08}} = \\sqrt{a} + \\sqrt{b}",
+      "soal_fs": 40,
+      "opt_fs": 34,
+      "tv_fs": 36,
+      "ty_fs": 31,
+      "opts": {
+        "A": "25",
+        "B": "20",
+        "C": "15",
+        "D": "10",
+        "E": "5"
+      },
+      "opts_plain": {"A": "25", "B": "20", "C": "15", "D": "10", "E": "5"},
+      "b2_title": "Munculkan Angka 2",
+      "b2_tex": "\\sqrt{0{,}08} = \\sqrt{4 \\cdot 0{,}02} = 2\\sqrt{0{,}02}",
+      "b2_legs": ["\\sqrt{0{,}3 + 2\\sqrt{0{,}02}}", "a + b = 0{,}3, \\quad a \\cdot b = 0{,}02"],
+      "b2_tags": ["Wajib 2", "Pola!", "Siap!"],
+      "b2_note": "Desimal pun pakai rumus akar ganda yang sama!",
+      "b3_title": "Tebak a dan b",
+      "b3_steps": [
+        "0{,}2 + 0{,}1 = 0{,}3 \\;\\checkmark",
+        "0{,}2 \\times 0{,}1 = 0{,}02 \\;\\checkmark",
+        "a = 0{,}2 = \\dfrac{1}{5}, \\quad b = 0{,}1 = \\dfrac{1}{10}"
+      ],
+      "b3_tip": "💡 Jalan ninja: 1/a + 1/b = (a+b)/(ab) = 0,3 / 0,02 = 15!",
+      "b4_title": "Hitung 1/a + 1/b",
+      "b4_steps": [
+        "\\dfrac{1}{a} = \\dfrac{1}{0{,}2} = 5",
+        "\\dfrac{1}{b} = \\dfrac{1}{0{,}1} = 10",
+        "\\dfrac{1}{a} + \\dfrac{1}{b} = 5 + 10 = 15"
+      ],
+      "b4_tip": "✨ Nggak perlu bingung desimal — balik jadi pecahan biasa!",
+      "final_tex": "\\dfrac{1}{a} + \\dfrac{1}{b} = \\dfrac{0{,}3}{0{,}02} = 15",
+      "ans_tex": "15",
+      "ans_fs": 78,
+      "ans_letter": "C",
+      "trik_kilat": "⚡ TRIK KILAT: Nggak perlu cari a & b! Langsung 1/a + 1/b = (a+b)/(a·b) = 0,3/0,02 = 15!",
+      "th_top": "AKAR DESIMAL?",
+      "th_hl": "TRIK 1 DETIK!",
+      "th_pill": "⚡ 0,3 ÷ 0,02 = 15!",
+      "th_sub": "Jangan panik lihat koma — pakai (a+b)/(ab)!",
+      "yt_titles": [
+        "Trik 1 Detik Akar Desimal! | Latihan Soal 2 No. 27 #Shorts",
+        "√(0,3 + √0,08) = √a + √b, Cari 1/a + 1/b | Bab 2 (27/30)",
+        "Nggak Perlu Cari a & b Satu-Satu! — Latihan Soal 2 No. 27"
+      ],
+      "hl_words": ["akar", "desimal", "dua", "koma", "tiga", "lima", "sepuluh", "lima", "belas", "pilihan", "c", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"aa": "a", "be": "b"},
+      "vo": [
+        "Masuk batch terakhir guys! Nomor dua puluh tujuh nih akar ganda tapi pakai desimal: akar nol koma tiga tambah akar nol koma nol delapan sama dengan akar aa tambah akar be. Dicari satu per aa tambah satu per be! Coba tebak tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Tetap sama kuncinya: keluarkan angka dua dari akar dalam! Nol koma nol delapan itu empat kali nol koma nol dua, jadi berubah jadi dua akar nol koma nol dua. Berarti aa tambah be sama dengan nol koma tiga, dan aa kali be sama dengan nol koma nol dua.",
+        "Cari dua angkanya: nol koma dua dan nol koma satu! Karena nol koma dua tambah nol koma satu itu nol koma tiga, dan dikali hasilnya nol koma nol dua!",
+        "Tinggal balik aja: satu per nol koma dua itu lima, satu per nol koma satu itu sepuluh. Dijumlah jadi lima belas! Atau jurus ninja: langsung bagi jumlah sama kalinya, nol koma tiga dibagi nol koma nol dua sama dengan lima belas!",
+        "Keren banget kan, jawabannya pilihan C: lima belas! Trik kilatnya: satu per aa tambah satu per be itu langsung aa tambah be dibagi aa kali be. Lanjut nomor dua puluh delapan di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 28,
+      "h1": ["Akar Minus", "Tak Hingga!"],
+      "h2": ["Cari Dua Angka", "Berurutan!"],
+      "h3": ["Buktikan Pakai", "Kuadrat!"],
+      "h4": ["Tanda Minus:", "Pilih Kecil!"],
+      "h5": ["Fix Pilihan B", "Jadi 2,0!"],
+      "prompt": "Tentukan nilai dari bentuk akar tak hingga berikut:",
+      "prompt_plain": "√(6 - √(6 - √(6 - ...))) = ...",
+      "soal_tex": "\\sqrt{6 - \\sqrt{6 - \\sqrt{6 - \\cdots}}} = \\text{?}",
+      "soal_fs": 40,
+      "opt_fs": 34,
+      "tv_fs": 36,
+      "ty_fs": 31,
+      "opts": {
+        "A": "1{,}5",
+        "B": "2{,}0",
+        "C": "2{,}5",
+        "D": "3{,}0",
+        "E": "3{,}5"
+      },
+      "opts_plain": {"A": "1,5", "B": "2,0", "C": "2,5", "D": "3,0", "E": "3,5"},
+      "b2_title": "Trik Faktor Berurutan",
+      "b2_tex": "6 = 2 \\times 3 \\quad (\\text{selisih } 1)",
+      "b2_legs": ["\\text{Kalau tanda } (+) \\Rightarrow \\text{ambil yang BESAR } (3)", "\\text{Kalau tanda } (-) \\Rightarrow \\text{ambil yang KECIL } (2)"],
+      "b2_tags": ["Plus = Besar", "Minus = Kecil", "Hafal!"],
+      "b2_note": "Karena tandanya minus, langsung lirik angka 2!",
+      "b3_title": "Pembuktian Aljabar",
+      "b3_steps": [
+        "x = \\sqrt{6 - x}",
+        "x^2 + x - 6 = 0",
+        "(x + 3)(x - 2) = 0"
+      ],
+      "b3_tip": "💡 Faktor x = −3 ditolak karena hasil akar selalu positif!",
+      "b4_title": "Ambil Nilai Positif",
+      "b4_steps": [
+        "x - 2 = 0",
+        "x = 2",
+        "= 2{,}0"
+      ],
+      "b4_tip": "⚠️ Jangan tertukar dengan opsi D (3,0), itu kalau tandanya PLUS (+)!",
+      "final_tex": "6 = 2 \\times 3 \\;(\\text{tanda } -) \\;\\Rightarrow\\; x = 2{,}0",
+      "ans_tex": "2{,}0",
+      "ans_fs": 78,
+      "ans_letter": "B",
+      "trik_kilat": "⚡ TRIK KILAT: √(n(n+1) − ...) = angka kecil (n)! Untuk 6 = 2×3 → jawabannya 2!",
+      "th_top": "MINUS TAK HINGGA",
+      "th_hl": "AMBIL YANG KECIL!",
+      "th_pill": "⚡ 6 = 2 × 3 → AUTO 2,0!",
+      "th_sub": "Plus ambil besar, minus ambil kecil — 1 detik!",
+      "yt_titles": [
+        "Trik 1 Detik Akar Minus Tak Hingga! | Latihan Soal 2 No. 28 #Shorts",
+        "√(6 - √(6 - √(6 - ...))) = ? | Bab 2 Bentuk Akar (28/30)",
+        "Awas Salah Pilih 3,0! Pembahasan Latihan Soal 2 No. 28"
+      ],
+      "hl_words": ["akar", "minus", "plus", "kecil", "besar", "enam", "dua", "tiga", "pilihan", "b", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x"},
+      "vo": [
+        "Nomor dua puluh delapan nih soal hadiah banget! Akar enam kurang akar enam kurang akar enam terus sampai tak hingga! Coba tebak dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Cari dua angka berurutan yang kalau dikali hasilnya enam: dua kali tiga! Nah hafalin aturan emasnya: kalau tandanya plus ambil yang besar, kalau tandanya minus ambil yang kecil!",
+        "Kita buktiin sebentar biar mantap: misalin hasilnya eks, jadi eks sama dengan akar enam kurang eks. Kuadratkan dan pindah ke kiri jadi eks kuadrat tambah eks kurang enam sama dengan nol, difaktorin jadi eks tambah tiga kali eks kurang dua.",
+        "Karena hasil akar nggak mungkin negatif, kita ambil eks sama dengan dua, alias dua koma nol! Hati-hati banget ya, jangan sampai ketukar sama opsi D tiga koma nol, karena itu versi tanda plus!",
+        "Cepat parah, jawabannya pilihan B: dua koma nol! Trik kilatnya: pecah jadi perkalian berurutan, lalu minus berarti ambil yang kecil. Lanjut nomor dua puluh sembilan di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 29,
+      "h1": ["Balik Logika", "No. 28!"],
+      "h2": ["Ganti Ekor", "Jadi 5!"],
+      "h3": ["Kuadratin", "Dua Ruas!"],
+      "h4": ["Pindah −5", "Ke Kanan!"],
+      "h5": ["Cek 5 × 6", "= 30!"],
+      "prompt": "Tentukan nilai x yang memenuhi persamaan:",
+      "prompt_plain": "Nilai x yang memenuhi √(x - √(x - √(x - ...))) = 5 adalah ...",
+      "soal_tex": "\\sqrt{x - \\sqrt{x - \\sqrt{x - \\cdots}}} = 5",
+      "soal_fs": 40,
+      "opt_fs": 34,
+      "tv_fs": 36,
+      "ty_fs": 31,
+      "opts": {
+        "A": "25",
+        "B": "27",
+        "C": "30",
+        "D": "31",
+        "E": "35"
+      },
+      "opts_plain": {"A": "25", "B": "27", "C": "30", "D": "31", "E": "35"},
+      "b2_title": "Substitusi Ekor = 5",
+      "b2_tex": "\\sqrt{x - \\underbrace{\\sqrt{x - \\sqrt{x - \\cdots}}}_{=\\,5}} = 5",
+      "b2_legs": ["\\sqrt{x - 5} = 5", "\\text{Ekor tak hingga nilainya tetap 5!}"],
+      "b2_tags": ["Ganti 5", "Simpel!", "Auto!"],
+      "b2_note": "Sama persis konsepnya kayak soal No. 28!",
+      "b3_title": "Kuadratin Dua Ruas",
+      "b3_steps": [
+        "(\\sqrt{x - 5})^2 = 5^2",
+        "x - 5 = 25",
+        "x = 25 + 5 = 30"
+      ],
+      "b3_tip": "⚠️ Jangan buru-buru jawab 25 (opsi A), masih ada −5!",
+      "b4_title": "Cek Pakai Trik Kilat",
+      "b4_steps": [
+        "\\text{Tanda minus} \\Rightarrow 5 \\text{ angka kecil!}",
+        "x = 5 \\times (5 + 1)",
+        "= 5 \\times 6 = 30 \\;\\checkmark"
+      ],
+      "b4_tip": "✨ 5 × 6 = 30 → dua cara hasilnya sama persis!",
+      "final_tex": "x - 5 = 25 \\;\\Rightarrow\\; x = 30",
+      "ans_tex": "30",
+      "ans_fs": 78,
+      "ans_letter": "C",
+      "trik_kilat": "⚡ TRIK KILAT: Akar minus tak hingga = n → langsung x = n(n + 1) = 5 × 6 = 30!",
+      "th_top": "BALIK LOGIKA!",
+      "th_hl": "5 × 6 = 30!",
+      "th_pill": "⚡ x = n(n + 1) AUTO BERES!",
+      "th_sub": "Ekor tak hingganya langsung ganti angka 5!",
+      "yt_titles": [
+        "Cuma 5 × 6 = 30! Akar Minus Tak Hingga | Latihan Soal 2 No. 29 #Shorts",
+        "√(x - √(x - √(x - ...))) = 5, Cari x | Bab 2 (29/30)",
+        "Awas Salah Pilih 25! Pembahasan Latihan Soal 2 No. 29"
+      ],
+      "hl_words": ["akar", "minus", "lima", "enam", "tiga", "puluh", "kuadrat", "eks", "pilihan", "c", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x"},
+      "vo": [
+        "Nomor dua puluh sembilan nih kebalikan persis nomor dua puluh delapan! Akar eks kurang akar eks kurang akar eks terus sampai tak hingga sama dengan lima. Berapa nilai eks? Coba tebak tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Karena polanya tak hingga, ekor di dalam akar pertama itu nilainya tetap sama persis dengan lima! Jadi soalnya langsung berubah super imut jadi akar eks kurang lima sama dengan lima.",
+        "Kuadratkan kedua ruas: eks kurang lima sama dengan dua puluh lima. Hati-hati jangan langsung pilih dua puluh lima di opsi A ya! Pindahkan minus lima ke kanan jadi dua puluh lima tambah lima, sama dengan tiga puluh!",
+        "Cek pakai trik kilat: karena tandanya minus, lima itu adalah angka kecil dari dua angka berurutan! Jadi eks sama dengan lima kali enam, sama dengan tiga puluh!",
+        "Gampang parah, jawabannya pilihan C: tiga puluh! Trik kilatnya: akar minus tak hingga sama dengan en, langsung hitung en kali en tambah satu. Lanjut soal terakhir nomor tiga puluh ya!"
+      ]
+    },
+    {
+      "num": 30,
+      "h1": ["Grand Finale", "Soal No. 30!"],
+      "h2": ["Pecah Akar", "Pangkat 4!"],
+      "h3": ["Bongkar Akar", "Bagian Dalam!"],
+      "h4": ["Bongkar Akar", "Bagian Luar!"],
+      "h5": ["30 / 30", "RESMI TUNTAS!"],
+      "prompt": "Bentuk sederhana dari akar pangkat 4 ini adalah:",
+      "prompt_plain": "Bentuk ⁴√(49 - 20√6) dapat disederhanakan menjadi ...",
+      "soal_tex": "\\sqrt[4]{49 - 20\\sqrt{6}}",
+      "soal_fs": 50,
+      "opt_fs": 29,
+      "tv_fs": 46,
+      "ty_fs": 40,
+      "opts": {
+        "A": "5 - 2\\sqrt{6}",
+        "B": "\\sqrt{3} - \\sqrt{2}",
+        "C": "\\sqrt{7} - 2\\sqrt{30}",
+        "D": "7 - 2\\sqrt{6}",
+        "E": "\\sqrt{7} - 2\\sqrt{30}"
+      },
+      "opts_plain": {"A": "5 - 2√6", "B": "√3 - √2", "C": "√7 - 2√30", "D": "7 - 2√6", "E": "√7 - 2√30"},
+      "b2_title": "Akar Pangkat 4 = Akar Dua Kali",
+      "b2_tex": "\\sqrt[4]{X} = \\sqrt{\\sqrt{X}}",
+      "b2_legs": ["\\text{Langkah 1: bongkar } \\sqrt{49 - 20\\sqrt{6}}", "\\text{Langkah 2: tarik akar hasilnya sekali lagi!}"],
+      "b2_tags": ["Layer 1", "Layer 2", "Finale!"],
+      "b2_note": "Cukup pakai rumus akar ganda dua kali berturut-turut!",
+      "b3_title": "Layer 1: Akar Dalam",
+      "b3_steps": [
+        "\\sqrt{49 - 20\\sqrt{6}} = \\sqrt{49 - 2\\sqrt{600}}",
+        "25 + 24 = 49, \\quad 25 \\times 24 = 600",
+        "= \\sqrt{25} - \\sqrt{24} = 5 - 2\\sqrt{6}"
+      ],
+      "b3_tip": "⚠️ Jangan berhenti di 5 − 2√6 (opsi A) — masih ada akar luar!",
+      "b4_title": "Layer 2: Akar Luar",
+      "b4_steps": [
+        "\\sqrt{5 - 2\\sqrt{6}}",
+        "3 + 2 = 5, \\quad 3 \\times 2 = 6",
+        "= \\sqrt{3} - \\sqrt{2}"
+      ],
+      "b4_tip": "🎉 Selamat! Semua 30 soal Latihan Soal 2 resmi tuntas!",
+      "final_tex": "\\sqrt{\\sqrt{49 - 20\\sqrt{6}}} = \\sqrt{5 - 2\\sqrt{6}} = \\sqrt{3} - \\sqrt{2}",
+      "ans_tex": "\\sqrt{3} - \\sqrt{2}",
+      "ans_fs": 58,
+      "ans_letter": "B",
+      "trik_kilat": "⚡ TRIK KILAT: Akar pangkat 4 itu cukup tarik akar ganda 2 kali berturut-turut!",
+      "th_top": "GRAND FINALE",
+      "th_hl": "AKAR PANGKAT 4!",
+      "th_pill": "⚡ ⁴√ = √(√) → √3 − √2!",
+      "th_sub": "Jangan berhenti di opsi A — masih ada 1 akar lagi!",
+      "yt_titles": [
+        "Grand Finale! Trik Akar Pangkat 4 | Latihan Soal 2 No. 30 #Shorts",
+        "⁴√(49 - 20√6) = ? Akar Dua Lapis! | Bab 2 Bentuk Akar (30/30)",
+        "Penutup 30/30! Jangan Berhenti di 5 - 2√6 — No. 30"
+      ],
+      "hl_words": ["akar", "pangkat", "empat", "dua", "kali", "tiga", "lima", "enam", "finale", "pilihan", "b", "tebak", "pause", "detik", "kilatnya", "tuntas"],
+      "vo": [
+        "Yeay akhirnya sampai grand finale, nomor tiga puluh! Akar pangkat empat dari empat puluh sembilan kurang dua puluh akar enam. Keren banget buat penutup! Coba tebak dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Trik paling santai: akar pangkat empat itu persis akar pangkat dua yang dikerjain dua kali berturut-turut! Jadi kita bongkar lapisan dalamnya dulu, lalu akarkan lagi hasilnya!",
+        "Lapisan pertama: ubah dua puluh akar enam jadi dua akar enam ratus. Cari dua angka ditambah empat puluh sembilan dan dikali enam ratus, ketemu dua puluh lima dan dua puluh empat! Jadi akar pertamanya adalah lima kurang dua akar enam. Eits, jangan berhenti di opsi A ya!",
+        "Lapisan kedua: tarik akar dari lima kurang dua akar enam! Cari dua angka ditambah lima dan dikali enam: tiga dan dua! Hasil akhirnya akar tiga kurang akar dua!",
+        "Alhamdulillah, tiga puluh dari tiga puluh soal resmi tuntas, jawabannya pilihan B: akar tiga kurang akar dua! Trik kilatnya: akar pangkat empat tinggal kupas dua lapis akar ganda. Makasih udah belajar bareng sampai akhir ya guys!"
+      ]
+    }
+  ]
+}
