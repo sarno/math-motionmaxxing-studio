@@ -1,0 +1,5 @@
+Nomor sembilan soal cerita santai nih! Iwan jalan empat kilometer ke selatan, Heri jalan enam kilometer ke barat dari titik yang sama. Berapa jarak mereka berdua? Coba tebak dalam tiga detik — boleh pause videonya!
+Oke, waktunya habis! Arah selatan dan barat itu tegak lurus sembilan puluh derajat, jadi jarak mereka persis sisi miring segitiga siku-siku. Langsung pakai Pythagoras: de kuadrat sama dengan empat kuadrat tambah enam kuadrat!
+Hitung deh: enam belas tambah tiga puluh enam sama dengan lima puluh dua. Jadi jaraknya akar lima puluh dua kilometer. Eits, jangan berhenti di sini dulu ya!
+Kita dietin akar lima puluh dua: karena lima puluh dua itu empat kali tiga belas, akar empat keluar jadi dua. Hasil akhirnya dua akar tiga belas kilometer. Hati-hati banget, jangan sampai ketipu opsi C yang dua akar lima puluh dua!
+Mantap, jawabannya pilihan A: dua akar tiga belas kilometer! Trik kilatnya: selalu cek apakah akar hasil Pythagoras masih punya faktor kuadrat. Lanjut nomor sepuluh di video berikutnya ya!

@@ -1,0 +1,329 @@
+{
+  "batch": 2,
+  "theme": "emerald-mint",
+  "problems": [
+    {
+      "num": 7,
+      "h1": ["Akar Pangkat 3", "Tak Hingga!"],
+      "h2": ["Misalin Jadi", "Variabel x!"],
+      "h3": ["Pangkatkan 3", "Dua Ruas!"],
+      "h4": ["Selesai Tanpa", "Ribet!"],
+      "h5": ["Trik Kilat", "Akar 3!"],
+      "prompt": "Tentukan nilai dari bentuk akar berulang:",
+      "prompt_plain": "∛(16 · ∛(16 · ∛(16 · ...))) = ...",
+      "soal_tex": "\\sqrt[3]{16\\sqrt[3]{16\\sqrt[3]{16\\cdots}}} = \\text{?}",
+      "soal_fs": 40,
+      "opt_fs": 34,
+      "tv_fs": 38,
+      "ty_fs": 32,
+      "opts": {
+        "A": "2",
+        "B": "4",
+        "C": "8",
+        "D": "16",
+        "E": "64"
+      },
+      "opts_plain": {"A": "2", "B": "4", "C": "8", "D": "16", "E": "64"},
+      "b2_title": "Trik Pemisalan",
+      "b2_tex": "x = \\sqrt[3]{16\\sqrt[3]{16\\sqrt[3]{16\\cdots}}}",
+      "b2_legs": ["\\text{Ekor di dalam akar sama persis!}", "x = \\sqrt[3]{16 \\cdot x}"],
+      "b2_tags": ["Berulang", "Ganti x", "Cerdas!"],
+      "b2_note": "Karena tak hingga, dipotong satu tetap sama!",
+      "b3_title": "Pangkatkan 3",
+      "b3_steps": [
+        "x^3 = 16x",
+        "x^3 - 16x = 0",
+        "x(x^2 - 16) = 0"
+      ],
+      "b3_tip": "⚠️ Jangan lupa: karena 16 > 0, nilai x yang memenuhi positif!",
+      "b4_title": "Ambil Nilai Positif",
+      "b4_steps": [
+        "x^2 = 16",
+        "x = 4 \\quad (x > 0)",
+        "\\text{Bukan } 16! \\text{ Itu untuk akar pangkat 2.}"
+      ],
+      "b4_tip": "💡 Rumus cepat: ⁿ√(aⁿ√a...) = ⁿ⁻¹√a → √16 = 4!",
+      "final_tex": "x^2 = 16 \\;\\Rightarrow\\; x = \\sqrt{16} = 4",
+      "ans_tex": "4",
+      "ans_fs": 78,
+      "ans_letter": "B",
+      "trik_kilat": "⚡ TRIK KILAT: Akar pangkat 3 berulang dari a → langsung √a (√16 = 4)!",
+      "th_top": "AKAR PANGKAT 3",
+      "th_hl": "BUKAN 16 YA!",
+      "th_pill": "⚡ √16 = 4 AUTO BERES!",
+      "th_sub": "Jangan ketipu rumus akar biasa — ini pangkat 3!",
+      "yt_titles": [
+        "Awas Ketipu Jawab 16! Akar Pangkat 3 Tak Hingga | Latihan Soal 2 No. 7 #Shorts",
+        "Cara Cepat ∛(16∛(16∛(16...))) | Bab 2 Bentuk Akar (7/30)",
+        "Trik 2 Detik Akar Pangkat 3 Berulang — Latihan Soal 2 No. 7"
+      ],
+      "hl_words": ["akar", "pangkat", "tiga", "enam", "belas", "empat", "eks", "tak", "hingga", "pilihan", "b", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x"},
+      "vo": [
+        "Nah nomor tujuh nih jebakan legendaris! Akar pangkat tiga dari enam belas, di dalamnya akar pangkat tiga enam belas lagi, terus sampai tak hingga. Eits jangan asal jawab enam belas ya! Coba tebak dulu tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Kita misalin seluruh bentuknya sama dengan eks. Karena berulang tak hingga, ekor di dalam akar pertama juga sama persis dengan eks! Jadi eks sama dengan akar pangkat tiga dari enam belas eks.",
+        "Pangkatkan tiga kedua ruas biar akarnya hilang: eks pangkat tiga sama dengan enam belas eks. Pindah ke kiri dan faktorin jadi eks dikali eks kuadrat kurang enam belas sama dengan nol.",
+        "Karena nilainya positif, berarti eks kuadrat sama dengan enam belas, jadi eks sama dengan empat! Nah ini beda sama akar pangkat dua yang langsung keluar angkanya ya!",
+        "Beres, jawabannya pilihan B: empat! Trik kilatnya: kalau akar pangkat tiga berulang, tinggal tarik akar pangkat dua dari angkanya. Lanjut nomor delapan di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 8,
+      "h1": ["Jangan Kali", "Pelangi!"],
+      "h2": ["Kelompokin", "Cerdas!"],
+      "h3": ["Selisih Kuadrat", "Pertama!"],
+      "h4": ["Selisih Kuadrat", "Kedua!"],
+      "h5": ["Cuma Jadi", "Angka 4!"],
+      "prompt": "Tentukan nilai dari perkalian tiga kurung ini:",
+      "prompt_plain": "(√2+√3+2+√5)(-√2+√3+2-√5)(√10+2√3) = ...",
+      "soal_tex": "(\\sqrt{2}+\\sqrt{3}+2+\\sqrt{5})(-\\sqrt{2}+\\sqrt{3}+2-\\sqrt{5})(\\sqrt{10}+2\\sqrt{3})",
+      "soal_fs": 24,
+      "opt_fs": 34,
+      "tv_fs": 22,
+      "ty_fs": 19,
+      "opts": {
+        "A": "-4",
+        "B": "-2",
+        "C": "0",
+        "D": "2",
+        "E": "4"
+      },
+      "opts_plain": {"A": "-4", "B": "-2", "C": "0", "D": "2", "E": "4"},
+      "b2_title": "Kelompokin (a+b)(a−b)",
+      "b2_tex": "a = \\sqrt{3}+2, \\quad b = \\sqrt{2}+\\sqrt{5}",
+      "b2_legs": ["\\text{Kurung 1: } (a + b)", "\\text{Kurung 2: } (a - b)"],
+      "b2_tags": ["Positif", "Negatif", "Auto!"],
+      "b2_note": "Lihat: tanda √2 dan √5 sama-sama kebalik!",
+      "b3_title": "Hitung a² − b²",
+      "b3_steps": [
+        "a^2 = (\\sqrt{3}+2)^2 = 7 + 4\\sqrt{3}",
+        "b^2 = (\\sqrt{2}+\\sqrt{5})^2 = 7 + 2\\sqrt{10}",
+        "a^2 - b^2 = 4\\sqrt{3} - 2\\sqrt{10}"
+      ],
+      "b3_tip": "✨ Angka 7 − 7 langsung habis pamit pulang duluan!",
+      "b4_title": "Kali Kurung Ketiga",
+      "b4_steps": [
+        "2(2\\sqrt{3} - \\sqrt{10})(2\\sqrt{3} + \\sqrt{10})",
+        "= 2\\big[(2\\sqrt{3})^2 - (\\sqrt{10})^2\\big]",
+        "= 2(12 - 10) = 4"
+      ],
+      "b4_tip": "⚠️ Jangan kali pelangi 4×4 suku — bisa kelar pas lulus!",
+      "final_tex": "2(12 - 10) = 2(2) = 4",
+      "ans_tex": "4",
+      "ans_fs": 78,
+      "ans_letter": "E",
+      "trik_kilat": "⚡ TRIK KILAT: Cari suku yang tandanya tetap (a) & yang kebalik (b) → (a+b)(a−b)!",
+      "th_top": "4 × 4 SUKU?!",
+      "th_hl": "STOP MANUAL!",
+      "th_pill": "⚡ JADI ANGKA 4 DOANG!",
+      "th_sub": "Kelompokin selisih kuadrat dua kali — auto santai!",
+      "yt_titles": [
+        "Perkalian 3 Kurung Raksasa Jadi Angka 4! | Latihan Soal 2 No. 8 #Shorts",
+        "Jangan Kali Pelangi! Trik Selisih Kuadrat — Bab 2 (8/30)",
+        "Cara Tercepat Kerjain Soal Akar Panjang | Latihan Soal 2 No. 8"
+      ],
+      "hl_words": ["akar", "kurung", "pelangi", "kuadrat", "selisih", "tujuh", "habis", "empat", "pilihan", "e", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"aa": "a", "be": "b"},
+      "vo": [
+        "Waduh nomor delapan ini kurungnya panjang banget kayak antrean kantin! Kalau dikali pelangi satu-satu bisa kelar pas bel pulang sekolah. Coba tebak dulu dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Cari suku yang tandanya tetap sama dan yang kebalik. Akar tiga tambah dua tetap sama, kita misalin aa. Akar dua tambah akar lima tandanya kebalik semua, kita misalin be. Jadi dua kurung depan persis aa tambah be dikali aa kurang be!",
+        "Sekarang hitung aa kuadrat kurang be kuadrat: aa kuadrat itu tujuh tambah empat akar tiga, be kuadrat itu tujuh tambah dua akar sepuluh. Tujuhnya langsung habis saling coret! Sisanya tinggal empat akar tiga kurang dua akar sepuluh.",
+        "Keluarkan angka dua, jadi dua dikali dua akar tiga kurang akar sepuluh. Nah kalikan deh sama kurung ketiga yang isinya dua akar tiga tambah akar sepuluh. Selisih kuadrat lagi! Jadinya dua dikali dua belas kurang sepuluh, yaitu dua kali dua sama dengan empat!",
+        "Gila keren banget, jawabannya pilihan E: empat! Trik kilatnya: kelompokin suku bertanda tetap dan bertanda kebalik biar jadi selisih kuadrat. Lanjut nomor sembilan di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 9,
+      "h1": ["Soal Cerita", "Pythagoras!"],
+      "h2": ["Gambar Arah", "Mata Angin!"],
+      "h3": ["Pakai Rumus", "Miring!"],
+      "h4": ["Sederhanain", "Akar 52!"],
+      "h5": ["Jarak Aman", "Beres!"],
+      "prompt": "Iwan 4 km ke selatan, Heri 6 km ke barat. Jarak keduanya:",
+      "prompt_plain": "Dari tempat sama, Iwan berjalan 4 km ke selatan dan Heri 6 km ke barat. Jarak keduanya adalah ...",
+      "soal_tex": "\\text{Selatan } 4\\text{ km} \\;\\perp\\; \\text{Barat } 6\\text{ km} \\;\\Rightarrow\\; d = \\text{?}",
+      "soal_fs": 34,
+      "opt_fs": 30,
+      "tv_fs": 30,
+      "ty_fs": 26,
+      "opts": {
+        "A": "2\\sqrt{13}\\text{ km}",
+        "B": "3\\sqrt{13}\\text{ km}",
+        "C": "2\\sqrt{52}\\text{ km}",
+        "D": "13\\sqrt{2}\\text{ km}",
+        "E": "13\\sqrt{3}\\text{ km}"
+      },
+      "opts_plain": {"A": "2√13 km", "B": "3√13 km", "C": "2√52 km", "D": "13√2 km", "E": "13√3 km"},
+      "b2_title": "Bentuk Segitiga Siku",
+      "b2_tex": "d^2 = 4^2 + 6^2",
+      "b2_legs": ["\\text{Selatan} \\perp \\text{Barat} = 90^\\circ", "\\text{Jarak = sisi miring segitiga!}"],
+      "b2_tags": ["Siku-siku", "Miring", "Pythagoras"],
+      "b2_note": "Satu ke bawah, satu ke kiri — langsung siku-siku!",
+      "b3_title": "Hitung Kuadrat",
+      "b3_steps": [
+        "d^2 = 16 + 36",
+        "d^2 = 52",
+        "d = \\sqrt{52}"
+      ],
+      "b3_tip": "⚠️ Jangan berhenti di √52 — cek lagi apakah masih bisa dirampingin!",
+      "b4_title": "Sederhanain √52",
+      "b4_steps": [
+        "\\sqrt{52} = \\sqrt{4 \\cdot 13}",
+        "= \\sqrt{4} \\cdot \\sqrt{13}",
+        "= 2\\sqrt{13}\\text{ km}"
+      ],
+      "b4_tip": "😂 Jangan pilih C (2√52), itu jebakan buat yang terburu-buru!",
+      "final_tex": "\\sqrt{16 + 36} = \\sqrt{52} = 2\\sqrt{13}\\text{ km}",
+      "ans_tex": "2\\sqrt{13}\\text{ km}",
+      "ans_fs": 58,
+      "ans_letter": "A",
+      "trik_kilat": "⚡ TRIK KILAT: Selatan ⊥ Barat → Pythagoras! Pecah √52 = √(4×13) = 2√13!",
+      "th_top": "SOAL CERITA",
+      "th_hl": "AWAS PILIH C!",
+      "th_pill": "⚡ √52 = 2√13 KM!",
+      "th_sub": "Jangan ketipu 2√52 — sederhanain sampai habis!",
+      "yt_titles": [
+        "Iwan & Heri Bikin Segitiga Siku-Siku! | Latihan Soal 2 No. 9 #Shorts",
+        "Jangan Ketipu Pilih 2√52! Pembahasan Bentuk Akar No. 9 (9/30)",
+        "Trik Cepat Soal Cerita Pythagoras Bentuk Akar — Bab 2 No. 9"
+      ],
+      "hl_words": ["selatan", "barat", "siku", "jarak", "akar", "lima", "dua", "tiga", "belas", "pilihan", "a", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "vo": [
+        "Nomor sembilan soal cerita santai nih! Iwan jalan empat kilometer ke selatan, Heri jalan enam kilometer ke barat dari titik yang sama. Berapa jarak mereka berdua? Coba tebak dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Arah selatan dan barat itu tegak lurus sembilan puluh derajat, jadi jarak mereka persis sisi miring segitiga siku-siku. Langsung pakai Pythagoras: de kuadrat sama dengan empat kuadrat tambah enam kuadrat!",
+        "Hitung deh: enam belas tambah tiga puluh enam sama dengan lima puluh dua. Jadi jaraknya akar lima puluh dua kilometer. Eits, jangan berhenti di sini dulu ya!",
+        "Kita dietin akar lima puluh dua: karena lima puluh dua itu empat kali tiga belas, akar empat keluar jadi dua. Hasil akhirnya dua akar tiga belas kilometer. Hati-hati banget, jangan sampai ketipu opsi C yang dua akar lima puluh dua!",
+        "Mantap, jawabannya pilihan A: dua akar tiga belas kilometer! Trik kilatnya: selalu cek apakah akar hasil Pythagoras masih punya faktor kuadrat. Lanjut nomor sepuluh di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 10,
+      "h1": ["Perbandingan", "5 : 4!"],
+      "h2": ["Misalin Pakai", "Faktor k!"],
+      "h3": ["Cari Nilai k", "Dari Luas!"],
+      "h4": ["Trik Diagonal", "Super Cepat!"],
+      "h5": ["Auto Ketemu", "3√41 m!"],
+      "prompt": "Luas persegi panjang 180 m², p : l = 5 : 4. Diagonalnya:",
+      "prompt_plain": "Sebidang tanah persegi panjang luas 180 m², perbandingan p : l = 5 : 4. Panjang diagonalnya adalah ...",
+      "soal_tex": "L = 180\\text{ m}^2, \\; p : l = 5 : 4 \\;\\Rightarrow\\; d = \\text{?}",
+      "soal_fs": 36,
+      "opt_fs": 30,
+      "tv_fs": 32,
+      "ty_fs": 27,
+      "opts": {
+        "A": "9\\text{ m}",
+        "B": "3\\sqrt{41}\\text{ m}",
+        "C": "6\\sqrt{41}\\text{ m}",
+        "D": "9\\sqrt{41}\\text{ m}",
+        "E": "81\\text{ m}"
+      },
+      "opts_plain": {"A": "9 m", "B": "3√41 m", "C": "6√41 m", "D": "9√41 m", "E": "81 m"},
+      "b2_title": "Misalin Pakai k",
+      "b2_tex": "p = 5k, \\quad l = 4k",
+      "b2_legs": ["L = p \\cdot l = (5k)(4k)", "= 20k^2 = 180"],
+      "b2_tags": ["Rasio", "Luas", "Cari k"],
+      "b2_note": "Pakai rasio biar nggak ribet pecahan!",
+      "b3_title": "Temukan k",
+      "b3_steps": [
+        "20k^2 = 180",
+        "k^2 = 9 \\;\\Rightarrow\\; k = 3",
+        "p = 15\\text{ m}, \\quad l = 12\\text{ m}"
+      ],
+      "b3_tip": "⚠️ Jangan lupa tarik akar! k² = 9 artinya k = 3, bukan 9!",
+      "b4_title": "Diagonal Anti-Besar",
+      "b4_steps": [
+        "d = k\\sqrt{5^2 + 4^2}",
+        "= 3\\sqrt{25 + 16}",
+        "= 3\\sqrt{41}\\text{ m}"
+      ],
+      "b4_tip": "✨ Lebih ringan dari ngitung √(15² + 12²) = √369!",
+      "final_tex": "d = 3\\sqrt{5^2 + 4^2} = 3\\sqrt{41}\\text{ m}",
+      "ans_tex": "3\\sqrt{41}\\text{ m}",
+      "ans_fs": 58,
+      "ans_letter": "B",
+      "trik_kilat": "⚡ TRIK KILAT: Jangan kuadratin p & l gede — langsung pakai k√(5² + 4²)!",
+      "th_top": "ANTI ANGKA GEDE",
+      "th_hl": "PAKAI RASIO!",
+      "th_pill": "⚡ 3√41 m LANGSUNG!",
+      "th_sub": "Nggak perlu hitung √369 manual, cukup k√(5²+4²)!",
+      "yt_titles": [
+        "Jangan Hitung √369! Trik Rasio Diagonal | Latihan Soal 2 No. 10 #Shorts",
+        "Luas 180 m², p:l = 5:4, Cari Diagonal | Bab 2 Bentuk Akar (10/30)",
+        "Trik Cepat Diagonal Persegi Panjang — Latihan Soal 2 No. 10"
+      ],
+      "hl_words": ["luas", "diagonal", "lima", "empat", "tiga", "sembilan", "akar", "pilihan", "b", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "vo": [
+        "Lanjut nomor sepuluh! Ada tanah persegi panjang luasnya seratus delapan puluh meter persegi, perbandingan panjang dan lebarnya lima banding empat. Berapa panjang diagonalnya? Coba tebak tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Biar gampang, misalin panjangnya lima ka dan lebarnya empat ka. Luasnya lima ka kali empat ka sama dengan dua puluh ka kuadrat, sama dengan seratus delapan puluh.",
+        "Bagi dua puluh, kita dapat ka kuadrat sama dengan sembilan. Hati-hati ya, tarik akarnya jadi ka sama dengan tiga, bukan sembilan! Berarti panjangnya lima belas dan lebarnya dua belas.",
+        "Nah ini trik kerennya: nggak perlu repot ngitung lima belas kuadrat tambah dua belas kuadrat jadi tiga ratus enam puluh sembilan! Langsung keluarin ka-nya: tiga dikali akar lima kuadrat tambah empat kuadrat, hasilnya tiga akar empat puluh satu meter!",
+        "Simpel banget kan, jawabannya pilihan B: tiga akar empat puluh satu meter! Trik kilatnya: pakai faktor ka di luar akar biar angkanya tetap mungil. Lanjut nomor sebelas di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 11,
+      "h1": ["Akar Dalam", "Akar Geometri!"],
+      "h2": ["Cari Sisi a", "Dari Luas!"],
+      "h3": ["Bongkar Akar", "Bersarang!"],
+      "h4": ["Hitung Keliling", "Segitiga!"],
+      "h5": ["Fix Pilihan E", "Mulus!"],
+      "prompt": "ΔABC siku-siku di B, AB = BC, luas = ½(7 − 4√3) cm². Kelilingnya:",
+      "prompt_plain": "Segitiga ABC siku-siku di B, AB = BC, luas = 1/2(7 - 4√3) cm². Keliling segitiga tersebut adalah ...",
+      "soal_tex": "L = \\tfrac{1}{2}(7 - 4\\sqrt{3}) \\;\\Rightarrow\\; K = \\text{?}",
+      "soal_fs": 40,
+      "opt_fs": 23,
+      "opts_full": true,
+      "tv_fs": 34,
+      "ty_fs": 28,
+      "opts": {
+        "A": "(\\sqrt{6}+4)\\text{ cm}",
+        "B": "(2\\sqrt{3}-\\sqrt{2})\\text{ cm}",
+        "C": "(6-\\sqrt{3})\\text{ cm}",
+        "D": "(4-2\\sqrt{2}+2\\sqrt{3}-\\sqrt{6})\\text{ cm}",
+        "E": "(4+2\\sqrt{2}-2\\sqrt{3}-\\sqrt{6})\\text{ cm}"
+      },
+      "opts_plain": {"A": "(√6+4) cm", "B": "(2√3-√2) cm", "C": "(6-√3) cm", "D": "(4-2√2+2√3-√6) cm", "E": "(4+2√2-2√3-√6) cm"},
+      "b2_title": "Luas Siku Sama Kaki",
+      "b2_tex": "\\tfrac{1}{2}a^2 = \\tfrac{1}{2}(7 - 4\\sqrt{3})",
+      "b2_legs": ["\\text{Coret } \\tfrac{1}{2} \\text{ kiri & kanan!}", "a^2 = 7 - 4\\sqrt{3} = 7 - 2\\sqrt{12}"],
+      "b2_tags": ["Coret ½", "Ubah 2√12", "Siap!"],
+      "b2_note": "Cari dua angka: jumlah 7, kali 12 → 4 & 3!",
+      "b3_title": "Tarik Akar Bersarang",
+      "b3_steps": [
+        "a = \\sqrt{(4+3) - 2\\sqrt{4 \\cdot 3}}",
+        "= \\sqrt{4} - \\sqrt{3}",
+        "a = 2 - \\sqrt{3}\\text{ cm}"
+      ],
+      "b3_tip": "⚠️ Urutan penting: selalu angka besar di depan (2 > √3) biar positif!",
+      "b4_title": "Hitung Keliling 2a + a√2",
+      "b4_steps": [
+        "2a = 2(2 - \\sqrt{3}) = 4 - 2\\sqrt{3}",
+        "AC = a\\sqrt{2} = 2\\sqrt{2} - \\sqrt{6}",
+        "K = 4 + 2\\sqrt{2} - 2\\sqrt{3} - \\sqrt{6}"
+      ],
+      "b4_tip": "💡 Cek tanda tiap suku: +4, +2√2, −2√3, −√6 (Pilihan E)!",
+      "final_tex": "K = 2a + a\\sqrt{2} = 4 + 2\\sqrt{2} - 2\\sqrt{3} - \\sqrt{6}",
+      "ans_tex": "(4 + 2\\sqrt{2} - 2\\sqrt{3} - \\sqrt{6})\\text{ cm}",
+      "ans_fs": 34,
+      "ans_letter": "E",
+      "trik_kilat": "⚡ TRIK KILAT: √(7 − 2√12) = 2 − √3, lalu keliling siku sama kaki = 2a + a√2!",
+      "th_top": "GEOMETRI +",
+      "th_hl": "AKAR GANDA!",
+      "th_pill": "⚡ 7 − 2√12 → 2 − √3!",
+      "th_sub": "Ubah 4√3 jadi 2√12, keliling langsung beres!",
+      "yt_titles": [
+        "Trik Akar Bersarang di Soal Segitiga! | Latihan Soal 2 No. 11 #Shorts",
+        "Luas ½(7 - 4√3) cm², Cari Kelilingnya | Bab 2 Bentuk Akar (11/30)",
+        "Awas Kebalik Tanda D dan E! Pembahasan Latihan Soal 2 No. 11"
+      ],
+      "hl_words": ["segitiga", "luas", "keliling", "akar", "dua", "tiga", "empat", "enam", "besar", "positif", "pilihan", "e", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "vo": [
+        "Nomor sebelas nih kombinasi geometri sama akar bersarang! Segitiga siku-siku sama kaki luasnya setengah dikali tujuh kurang empat akar tiga. Berapa kelilingnya? Coba tebak dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Karena luas segitiga sama kaki itu setengah aa kuadrat, setengahnya langsung kita coret! Dapat aa kuadrat sama dengan tujuh kurang empat akar tiga. Ubah empat akar tiga jadi dua akar dua belas.",
+        "Sekarang tarik akarnya: cari dua angka yang kalau ditambah tujuh dan dikali dua belas, yaitu empat dan tiga! Jadi aa sama dengan akar empat kurang akar tiga, alias dua kurang akar tiga sentimeter. Pastikan angka besar di depan ya biar positif!",
+        "Sisi miringnya tinggal dikali akar dua: dua akar dua kurang akar enam. Jumlahkan kelilingnya: dua aa tambah sisi miring, jadi empat tambah dua akar dua kurang dua akar tiga kurang akar enam. Hati-hati tanda minusnya biar nggak tertukar sama opsi D!",
+        "Mantap, jawabannya pilihan E! Trik kilatnya: selalu ubah bentuk akar bersarang ke pola dua akar p q biar langsung ketemu sisinya. Lanjut nomor dua belas di video berikutnya ya!"
+      ]
+    }
+  ]
+}
