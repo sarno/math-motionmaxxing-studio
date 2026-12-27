@@ -1,0 +1,331 @@
+{
+  "batch": 5,
+  "theme": "cobalt-lime",
+  "problems": [
+    {
+      "num": 22,
+      "h1": ["Kali Silang", "Auto Rapi!"],
+      "h2": ["Bongkar", "Rasio x & y!"],
+      "h3": ["Substitusi ke", "x − y = 2!"],
+      "h4": ["Cari Nilai x", "Yang Ditanya!"],
+      "h5": ["Fix Jawaban", "8 / 3!"],
+      "prompt": "Jika x − y = 2, tentukan nilai x dari:",
+      "prompt_plain": "Diketahui (√x + √y)/(√x - √y) = 3. Jika x - y = 2, maka nilai x = ...",
+      "soal_tex": "\\dfrac{\\sqrt{x} + \\sqrt{y}}{\\sqrt{x} - \\sqrt{y}} = 3, \\; x - y = 2",
+      "soal_fs": 38,
+      "opt_fs": 30,
+      "tv_fs": 34,
+      "ty_fs": 29,
+      "opts": {
+        "A": "\\dfrac{2}{3}",
+        "B": "\\dfrac{5}{3}",
+        "C": "\\dfrac{8}{3}",
+        "D": "\\dfrac{4}{3}",
+        "E": "\\dfrac{8}{3}"
+      },
+      "opts_plain": {"A": "2/3", "B": "5/3", "C": "8/3", "D": "4/3", "E": "8/3"},
+      "b2_title": "Kali Silang Duluan",
+      "b2_tex": "\\sqrt{x} + \\sqrt{y} = 3\\sqrt{x} - 3\\sqrt{y}",
+      "b2_legs": ["4\\sqrt{y} = 2\\sqrt{x}", "\\sqrt{x} = 2\\sqrt{y} \\;\\Rightarrow\\; x = 4y"],
+      "b2_tags": ["Kumpulin", "Kuadrat!", "Rasio 4:1"],
+      "b2_note": "Satu kalimat langsung ketemu x = 4y!",
+      "b3_title": "Substitusi x = 4y",
+      "b3_steps": [
+        "x - y = 2",
+        "4y - y = 2 \\;\\Rightarrow\\; 3y = 2",
+        "y = \\dfrac{2}{3}"
+      ],
+      "b3_tip": "⚠️ Jangan berhenti di y = 2/3 (opsi A), yang ditanya x!",
+      "b4_title": "Hitung x = 4y",
+      "b4_steps": [
+        "x = 4y = 4 \\cdot \\dfrac{2}{3}",
+        "x = \\dfrac{8}{3}",
+        "\\text{Catatan: opsi C \\& E sama (8/3)}"
+      ],
+      "b4_tip": "📝 Kunci buku memilih C (8/3) — C dan E sama-sama benar!",
+      "final_tex": "x = 4 \\cdot \\dfrac{2}{3} = \\dfrac{8}{3}",
+      "ans_tex": "\\dfrac{8}{3}",
+      "ans_fs": 64,
+      "ans_letter": "C",
+      "typo_note": "Pada buku cetak (hal. 41), opsi C dan E sama-sama tertulis 8/3. Kunci jawaban buku (hal. 725) menetapkan C.",
+      "trik_kilat": "⚡ TRIK KILAT: Kali silang → √x = 2√y → x = 4y → masukin ke x − y = 2!",
+      "th_top": "KALI SILANG",
+      "th_hl": "AUTO x = 4y!",
+      "th_pill": "⚡ JANGAN BERHENTI DI y = 2/3!",
+      "th_sub": "Jangan dirasionalkan dulu, kali silang jauh lebih cepat!",
+      "yt_titles": [
+        "Jangan Dirasmikan! Kali Silang Auto x = 4y | Latihan Soal 2 No. 22 #Shorts",
+        "(√x+√y)/(√x-√y) = 3, x-y = 2, Cari x | Bab 2 (22/30)",
+        "Awas Jebakan Opsi A (2/3)! Pembahasan Latihan Soal 2 No. 22"
+      ],
+      "hl_words": ["akar", "kali", "silang", "empat", "tiga", "delapan", "dua", "pilihan", "c", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x", "ye": "y"},
+      "vo": [
+        "Nomor dua puluh dua nih! Pecahan akar eks tambah akar ye dibagi akar eks kurang akar ye sama dengan tiga, dan eks kurang ye sama dengan dua. Dicari nilai eks! Coba tebak tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Jangan dirasionalkan dulu ya, langsung kali silang! Jadi akar eks tambah akar ye sama dengan tiga akar eks kurang tiga akar ye. Kumpulkan sejenis: empat akar ye sama dengan dua akar eks, alias akar eks sama dengan dua akar ye.",
+        "Kuadratkan kedua ruas biar dapat eks sama dengan empat ye. Masukkan ke eks kurang ye sama dengan dua: empat ye kurang ye sama dengan dua, berarti tiga ye sama dengan dua, jadi ye sama dengan dua per tiga.",
+        "Eits, jangan berhenti di opsi A ya! Yang ditanya eks, bukan ye. Jadi eks sama dengan empat kali dua per tiga, hasilnya delapan per tiga! Catatan kecil: di buku opsi C dan E sama-sama delapan per tiga, kunci buku memilih C.",
+        "Beres banget, jawabannya pilihan C: delapan per tiga! Trik kilatnya: untuk pecahan akar sama dengan konstanta, selalu kali silang dulu. Lanjut nomor dua puluh tiga di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 23,
+      "h1": ["Cara Alternatif", "Anti Ribet!"],
+      "h2": ["Kuadratin Yang", "Ditanya (P²)!"],
+      "h3": ["Hitung x+y", "dan x·y!"],
+      "h4": ["Tarik Akar", "Dari 100/169!"],
+      "h5": ["Hasil Tetap", "10 / 13!"],
+      "prompt": "x = 37 − 20√3 dan y = 37 + 20√3. (Versi cara cepat #2)",
+      "prompt_plain": "Diketahui x = 37 - 20√3 dan y = 37 + 20√3. Nilai x^(-1/2) + y^(-1/2) = ... (Duplikat No. 13 — cara alternatif)",
+      "soal_tex": "x^{-\\frac{1}{2}} + y^{-\\frac{1}{2}} = \\text{?}",
+      "soal_fs": 50,
+      "opt_fs": 30,
+      "tv_fs": 46,
+      "ty_fs": 40,
+      "opts": {
+        "A": "\\dfrac{4}{3}",
+        "B": "\\dfrac{7}{3}",
+        "C": "\\dfrac{4}{9}",
+        "D": "\\dfrac{10}{13}",
+        "E": "\\dfrac{7}{13}"
+      },
+      "opts_plain": {"A": "4/3", "B": "7/3", "C": "4/9", "D": "10/13", "E": "7/13"},
+      "b2_title": "Trik Simetris (P²)",
+      "b2_tex": "P = \\dfrac{1}{\\sqrt{x}} + \\dfrac{1}{\\sqrt{y}} \\;\\Rightarrow\\; P^2 = \\dfrac{x + y}{xy} + \\dfrac{2}{\\sqrt{xy}}",
+      "b2_legs": ["\\text{Nol bongkar akar bersarang!}", "\\text{Cukup cari } x + y \\text{ dan } xy"],
+      "b2_tags": ["Simetris", "Genius!", "Cara #2"],
+      "b2_note": "Soal ini kembar dengan No. 13 — ini trik keduanya!",
+      "b3_title": "Hitung x + y dan xy",
+      "b3_steps": [
+        "x + y = 37 + 37 = 74",
+        "xy = 37^2 - (20\\sqrt{3})^2 = 1369 - 1200 = 169",
+        "\\sqrt{xy} = \\sqrt{169} = 13"
+      ],
+      "b3_tip": "✨ 20√3 dan −20√3 langsung habis saat dijumlah!",
+      "b4_title": "Gabung & Tarik Akar",
+      "b4_steps": [
+        "P^2 = \\dfrac{74}{169} + \\dfrac{2}{13} = \\dfrac{74 + 26}{169}",
+        "P^2 = \\dfrac{100}{169}",
+        "P = \\sqrt{\\dfrac{100}{169}} = \\dfrac{10}{13}"
+      ],
+      "b4_tip": "💡 Angka 100 dan 169 dua-duanya kuadrat sempurna!",
+      "final_tex": "P^2 = \\dfrac{100}{169} \\;\\Rightarrow\\; P = \\dfrac{10}{13}",
+      "ans_tex": "\\dfrac{10}{13}",
+      "ans_fs": 64,
+      "ans_letter": "D",
+      "typo_note": "Soal No. 23 di buku (hal. 41) identik dengan No. 13 (hal. 39). Video ini menampilkan cara alternatif simetris (mengkuadratkan yang ditanya).",
+      "trik_kilat": "⚡ TRIK KILAT: Kalau x & y sekawan, langsung kuadratin P² — nggak perlu bongkar akar ganda!",
+      "th_top": "CARA CEPAT #2",
+      "th_hl": "KUADRATIN P²!",
+      "th_pill": "⚡ √(100/169) = 10/13!",
+      "th_sub": "Soal kembar No. 13 — versi anti akar bersarang!",
+      "yt_titles": [
+        "Cara #2 Tanpa Bongkar Akar Bersarang! | Latihan Soal 2 No. 23 #Shorts",
+        "Trik Simetris P² untuk x^(-1/2)+y^(-1/2) | Bab 2 (23/30)",
+        "Soal Kembar No. 13! Ini Jurus Alternatifnya — No. 23"
+      ],
+      "hl_words": ["kuadrat", "sekawan", "akar", "sepuluh", "tiga", "belas", "seratus", "pilihan", "d", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x", "ye": "y", "pe": "P"},
+      "vo": [
+        "Nah nomor dua puluh tiga ini di buku kembar sama nomor tiga belas! Biar nggak bosen, kali ini kita pakai cara alternatif super keren tanpa bongkar akar bersarang! Coba ingat lagi jawabannya dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Misalin yang ditanya sama dengan pe, lalu langsung kuadratkan! Jadi pe kuadrat sama dengan eks tambah ye dibagi eks ye, ditambah dua per akar eks ye. Kita cukup cari jumlah dan kalinya!",
+        "Lihat betapa cepatnya: eks tambah ye itu tujuh puluh empat karena dua puluh akar tiganya langsung hilang. Eks kali ye pakai selisih kuadrat jadi seribu tiga ratus enam puluh sembilan kurang seribu dua ratus, sama dengan seratus enam puluh sembilan! Akarnya pas banget tiga belas!",
+        "Masukkan ke pe kuadrat: tujuh puluh empat per seratus enam puluh sembilan ditambah dua per tiga belas, alias tambah dua puluh enam per seratus enam puluh sembilan. Totalnya seratus per seratus enam puluh sembilan! Tarik akarnya jadi sepuluh per tiga belas!",
+        "Keren parah kan, jawabannya tetap pilihan D: sepuluh per tiga belas! Trik kilatnya: untuk bentuk simetris sekawan, kuadratkan yang ditanya biar bebas akar ganda. Lanjut nomor dua puluh empat di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 24,
+      "h1": ["Deret Akar", "Teleskopik!"],
+      "h2": ["Rasionalkan", "Satu Suku!"],
+      "h3": ["Bongkar Polanya", "Berurutan!"],
+      "h4": ["Suku Tengah", "Habis Semua!"],
+      "h5": ["Tinggal Ujung", "Jadi 6!"],
+      "prompt": "Tentukan nilai dari penjumlahan berpola ini:",
+      "prompt_plain": "1/(1+√2) + 1/(√2+√3) + ... + 1/(√48+√49) = ...",
+      "soal_tex": "\\dfrac{1}{1+\\sqrt{2}} + \\dfrac{1}{\\sqrt{2}+\\sqrt{3}} + \\cdots + \\dfrac{1}{\\sqrt{48}+\\sqrt{49}}",
+      "soal_fs": 30,
+      "opt_fs": 34,
+      "tv_fs": 27,
+      "ty_fs": 23,
+      "opts": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7",
+        "E": "8"
+      },
+      "opts_plain": {"A": "4", "B": "5", "C": "6", "D": "7", "E": "8"},
+      "b2_title": "Rasionalkan Pola Umum",
+      "b2_tex": "\\dfrac{1}{\\sqrt{n} + \\sqrt{n+1}} = \\sqrt{n+1} - \\sqrt{n}",
+      "b2_legs": ["\\dfrac{1}{\\sqrt{1} + \\sqrt{2}} = \\sqrt{2} - \\sqrt{1}", "\\dfrac{1}{\\sqrt{48} + \\sqrt{49}} = \\sqrt{49} - \\sqrt{48}"],
+      "b2_tags": ["Selisih 1", "Ujung Akhir", "Teleskop!"],
+      "b2_note": "Penyebutnya (n+1) − n selalu sama dengan 1!",
+      "b3_title": "Tulis Berurutan",
+      "b3_steps": [
+        "(\\sqrt{2} - 1) + (\\sqrt{3} - \\sqrt{2}) + \\cdots",
+        "+ (\\sqrt{48} - \\sqrt{47}) + (\\sqrt{49} - \\sqrt{48})",
+        "\\text{Semua yang kembar langsung coret!}"
+      ],
+      "b3_tip": "✨ Efek domino: √2−√2, √3−√3, ..., √48−√48 habis semua!",
+      "b4_title": "Sisa Ujung Besar − Kecil",
+      "b4_steps": [
+        "= \\sqrt{49} - \\sqrt{1}",
+        "= 7 - 1",
+        "= 6"
+      ],
+      "b4_tip": "⚠️ Jangan terkecoh jawab 7 (√49) — lupa dikurang √1 = 1!",
+      "final_tex": "\\sqrt{49} - \\sqrt{1} = 7 - 1 = 6",
+      "ans_tex": "6",
+      "ans_fs": 78,
+      "ans_letter": "C",
+      "trik_kilat": "⚡ TRIK KILAT: Deret teleskopik akar → langsung √(terbesar) − √(terkecil)!",
+      "th_top": "48 PECAHAN?",
+      "th_hl": "EFEK DOMINO!",
+      "th_pill": "⚡ √49 − √1 = 6!",
+      "th_sub": "Semua suku tengah saling coret, sisa ujungnya aja!",
+      "yt_titles": [
+        "48 Pecahan Akar Beres dalam 3 Detik! | Latihan Soal 2 No. 24 #Shorts",
+        "Deret Teleskopik 1/(1+√2) + ... + 1/(√48+√49) | Bab 2 (24/30)",
+        "Trik Ujung Besar Kurang Ujung Kecil — Latihan Soal 2 No. 24"
+      ],
+      "hl_words": ["akar", "domino", "coret", "tujuh", "satu", "enam", "ujung", "teleskopik", "pilihan", "c", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "vo": [
+        "Nomor dua puluh empat ini kelihatannya ada empat puluh delapan pecahan! Nggak mungkin dihitung satu-satu ya guys! Coba tebak polanya dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Cek satu suku aja dulu dengan merasionalkan: satu per akar en tambah akar en tambah satu itu berubah jadi akar en tambah satu kurang akar en, karena penyebutnya selalu satu!",
+        "Sekarang tulis berurutan: akar dua kurang satu, tambah akar tiga kurang akar dua, sampai terakhir akar empat puluh sembilan kurang akar empat puluh delapan. Nah lihat efek dominonya: semua akar di tengah saling hapus!",
+        "Yang tersisa cuma dua ujung aja: yang paling besar dikurang yang paling kecil! Jadi akar empat puluh sembilan kurang akar satu, yaitu tujuh kurang satu sama dengan enam!",
+        "Asyik banget kan, jawabannya pilihan C: enam! Trik kilatnya: ketemu deret teleskopik akar, langsung ambil akar terbesar dikurang akar terkecil. Lanjut nomor dua puluh lima di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 25,
+      "h1": ["Akar Bersarang", "Super Cepat!"],
+      "h2": ["Ubah Jadi", "Pola 2√(ab)!"],
+      "h3": ["Cari Dua Angka", "Yang Pas!"],
+      "h4": ["Cek Bentuk", "Opsi E!"],
+      "h5": ["Fix Pilihan E", "Auto Beres!"],
+      "prompt": "Bentuk sederhana dari akar bersarang ini adalah:",
+      "prompt_plain": "Bentuk sederhana dari √(7 + √48) adalah ...",
+      "soal_tex": "\\sqrt{7 + \\sqrt{48}}",
+      "soal_fs": 52,
+      "opt_fs": 30,
+      "tv_fs": 48,
+      "ty_fs": 42,
+      "opts": {
+        "A": "\\sqrt{8} + \\sqrt{7}",
+        "B": "\\sqrt{7} + \\sqrt{6}",
+        "C": "\\sqrt{6} + 1",
+        "D": "\\sqrt{5} + \\sqrt{2}",
+        "E": "\\sqrt{4} + \\sqrt{3}"
+      },
+      "opts_plain": {"A": "√8 + √7", "B": "√7 + √6", "C": "√6 + 1", "D": "√5 + √2", "E": "√4 + √3"},
+      "b2_title": "Rumus Akar Bersarang",
+      "b2_tex": "\\sqrt{(a + b) + 2\\sqrt{ab}} = \\sqrt{a} + \\sqrt{b}",
+      "b2_legs": ["\\sqrt{48} = \\sqrt{4 \\cdot 12}", "= 2\\sqrt{12}"],
+      "b2_tags": ["Wajib 2", "Siap!", "Polanya!"],
+      "b2_note": "Harus ada angka 2 di depan akar dalam!",
+      "b3_title": "Tebak Dua Angka",
+      "b3_steps": [
+        "\\sqrt{7 + 2\\sqrt{12}}",
+        "a + b = 7, \\quad a \\cdot b = 12",
+        "a = 4, \\quad b = 3"
+      ],
+      "b3_tip": "💡 Cek cepat: 4 + 3 = 7 ✓ dan 4 × 3 = 12 ✓!",
+      "b4_title": "Tulis Hasilnya",
+      "b4_steps": [
+        "= \\sqrt{4} + \\sqrt{3}",
+        "(\\text{Setara dengan } 2 + \\sqrt{3})",
+        "\\text{Di opsi tertulis } \\sqrt{4} + \\sqrt{3}"
+      ],
+      "b4_tip": "✨ Langsung cocok dengan Pilihan E!",
+      "final_tex": "\\sqrt{7 + 2\\sqrt{12}} = \\sqrt{4} + \\sqrt{3}",
+      "ans_tex": "\\sqrt{4} + \\sqrt{3}",
+      "ans_fs": 58,
+      "ans_letter": "E",
+      "trik_kilat": "⚡ TRIK KILAT: Keluarkan angka 2 dari akar dalam → cari dua angka (jumlah & kali)!",
+      "th_top": "AKAR GANDA",
+      "th_hl": "MUNCULIN 2!",
+      "th_pill": "⚡ 4+3=7, 4×3=12 → √4+√3!",
+      "th_sub": "Ubah √48 jadi 2√12, langsung ketemu!",
+      "yt_titles": [
+        "Trik Munculin Angka 2 di √(7 + √48)! | Latihan Soal 2 No. 25 #Shorts",
+        "Bentuk Sederhana √(7 + √48) = ? | Bab 2 Bentuk Akar (25/30)",
+        "Cara Kilat Akar Bersarang — Latihan Soal 2 No. 25"
+      ],
+      "hl_words": ["akar", "dua", "empat", "tiga", "tujuh", "belas", "jumlah", "kali", "pilihan", "e", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "vo": [
+        "Nomor dua puluh lima nih soal klasik wajib bisa! Bentuk sederhana dari akar tujuh tambah akar empat puluh delapan adalah berapa? Coba tebak tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Kunci rumus akar bersarang itu wajib ada angka dua di depan akar dalam! Jadi ubah akar empat puluh delapan menjadi akar empat kali dua belas, alias dua akar dua belas.",
+        "Sekarang tinggal main tebak dua angka! Cari yang kalau dijumlah hasilnya tujuh dan kalau dikali hasilnya dua belas. Langsung ketemu ya: empat dan tiga!",
+        "Tinggal masukin ke dalam akar masing-masing: hasilnya akar empat tambah akar tiga! Memang bisa ditulis dua tambah akar tiga, tapi di pilihan ganda langsung tertulis akar empat tambah akar tiga.",
+        "Gampang banget kan, jawabannya pilihan E! Trik kilatnya: selalu keluarkan angka dua dari akar bagian dalam biar polanya langsung kelihatan. Lanjut nomor dua puluh enam di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 26,
+      "h1": ["Jurus Ninja", "Kuadratin!"],
+      "h2": ["Misalin Nilai", "Sama Dengan x!"],
+      "h3": ["Kuadratin", "Atas & Bawah!"],
+      "h4": ["Faktorin 4", "& Coret!"],
+      "h5": ["Hasil Akhir", "Cuma 2!"],
+      "prompt": "Tentukan nilai dari pecahan akar ini:",
+      "prompt_plain": "(√6 + √2) / √(2 + √3) = ...",
+      "soal_tex": "\\dfrac{\\sqrt{6} + \\sqrt{2}}{\\sqrt{2 + \\sqrt{3}}}",
+      "soal_fs": 46,
+      "opt_fs": 34,
+      "tv_fs": 42,
+      "ty_fs": 36,
+      "opts": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "\\sqrt{2}",
+        "E": "2\\sqrt{6}"
+      },
+      "opts_plain": {"A": "2", "B": "3", "C": "4", "D": "√2", "E": "2√6"},
+      "b2_title": "Misalin = x, Lalu Kuadratin!",
+      "b2_tex": "x = \\dfrac{\\sqrt{6} + \\sqrt{2}}{\\sqrt{2 + \\sqrt{3}}} \\;\\Rightarrow\\; x^2 = \\dfrac{(\\sqrt{6}+\\sqrt{2})^2}{2+\\sqrt{3}}",
+      "b2_legs": ["\\text{Akar besar di bawah langsung hilang!}", "\\text{Atas: } 6 + 2\\sqrt{12} + 2"],
+      "b2_tags": ["No Akar!", "Cerdas!", "Kilat!"],
+      "b2_note": "Nggak perlu repot bongkar √(2 + √3)!",
+      "b3_title": "Hitung Pembilang x²",
+      "b3_steps": [
+        "(\\sqrt{6} + \\sqrt{2})^2 = 6 + 2\\sqrt{12} + 2",
+        "= 8 + 4\\sqrt{3}",
+        "= 4(2 + \\sqrt{3})"
+      ],
+      "b3_tip": "✨ Lihat tuh: (2 + √3) muncul persis kayak penyebut!",
+      "b4_title": "Coret & Tarik Akar",
+      "b4_steps": [
+        "x^2 = \\dfrac{4\\cancel{(2 + \\sqrt{3})}}{\\cancel{2 + \\sqrt{3}}} = 4",
+        "x = \\sqrt{4} = 2",
+        "(\\text{Karena nilai awal positif!})"
+      ],
+      "b4_tip": "⚠️ Jangan lupa tarik akar! x² = 4 → x = 2, bukan 4!",
+      "final_tex": "x^2 = 4 \\;\\Rightarrow\\; x = \\sqrt{4} = 2",
+      "ans_tex": "2",
+      "ans_fs": 78,
+      "ans_letter": "A",
+      "trik_kilat": "⚡ TRIK KILAT: Kuadratin pecahan → faktorin pembilang → coret → jangan lupa tarik akar!",
+      "th_top": "PENYEBUT RIBET?",
+      "th_hl": "KUADRATIN AJA!",
+      "th_pill": "⚡ x² = 4 → x = 2!",
+      "th_sub": "Jangan bongkar √(2+√3), langsung kuadratin!",
+      "yt_titles": [
+        "Jurus Ninja Kuadratin! (√6+√2)/√(2+√3) | Latihan Soal 2 No. 26 #Shorts",
+        "Jangan Bongkar √(2+√3)! Trik x² = 4 | Bab 2 Bentuk Akar (26/30)",
+        "Awas Salah Pilih 4! Pembahasan Latihan Soal 2 No. 26"
+      ],
+      "hl_words": ["akar", "kuadrat", "empat", "dua", "coret", "tarik", "eks", "pilihan", "a", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x"},
+      "vo": [
+        "Nomor dua puluh enam nih ada jurus ninja favoritku! Akar enam tambah akar dua dibagi akar dari dua tambah akar tiga. Nggak usah bingung bongkar akar di bawahnya! Coba tebak tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Misalin pecahannya sama dengan eks, lalu langsung kuadratin! Akar besar di penyebut langsung lenyap jadi dua tambah akar tiga. Atasnya tinggal akar enam tambah akar dua dikuadratin.",
+        "Bongkar atasnya: enam tambah dua akar dua belas tambah dua, hasilnya delapan tambah empat akar tiga. Keluarkan angka empat: berubah jadi empat dikali dua tambah akar tiga! Wah kembar banget sama bawahnya!",
+        "Coret dua tambah akar tiga atas dan bawah, dapat eks kuadrat sama dengan empat. Hati-hati banget di langkah terakhir ya guys: jangan pilih opsi C yang empat! Tarik akarnya dulu: eks sama dengan dua!",
+        "Mulus banget, jawabannya pilihan A: dua! Trik kilatnya: kalau penyebutnya akar bersarang, langsung kuadratin dulu biar langsung kecoret. Lanjut nomor dua puluh tujuh di video berikutnya ya!"
+      ]
+    }
+  ]
+}
