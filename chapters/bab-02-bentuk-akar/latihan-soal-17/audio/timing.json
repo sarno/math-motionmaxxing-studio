@@ -1,0 +1,38 @@
+{
+  "duration": 65.13,
+  "end_f": 1954,
+  "pause_s": 329,
+  "pause_e": 450,
+  "b2": 450,
+  "b3": 813,
+  "b4": 1277,
+  "b5": 1541,
+  "t_ans_f": 1629,
+  "lines": [
+    {
+      "text": "Selamat datang di Soal Latihan dua guys! Nomor tujuh belas bentuknya pecahan akar bertumpuk. Kelihatannya bikin pusing ya? Coba tebak dulu tiga detik \u2014 boleh pause videonya!",
+      "start": 0.0,
+      "end": 10.807
+    },
+    {
+      "text": "Oke, waktunya habis! Trik paling sakti: kalikan pembilang dan penyebut pakai akar enam! Karena akar enam itu akar dua kali akar tiga, semua penyebut di dalamnya langsung lenyap!",
+      "start": 15.077,
+      "end": 26.851
+    },
+    {
+      "text": "Lihat tuh perubahannya: akar dua per akar tiga dikali akar enam jadi dua, akar tiga per akar dua dikali akar enam jadi tiga! Jadi bagian atas berubah jadi dua tambah tiga sama dengan lima, dan bagian bawah jadi tiga kurang dua sama dengan satu.",
+      "start": 27.321,
+      "end": 42.336
+    },
+    {
+      "text": "Hati-hati jangan sampai kebalik ya di bagian bawah, tetap tiga kurang dua! Nah sekarang tinggal hitung lima dibagi satu, hasilnya lima!",
+      "start": 42.806,
+      "end": 51.121
+    },
+    {
+      "text": "Cepat banget kan, jawabannya pilihan E: lima! Trik kilatnya: kalau ketemu pecahan akar bertumpuk, langsung kalikan KPK penyebutnya. Lanjut nomor delapan belas di video berikutnya ya!",
+      "start": 51.591,
+      "end": 64.132
+    }
+  ]
+}

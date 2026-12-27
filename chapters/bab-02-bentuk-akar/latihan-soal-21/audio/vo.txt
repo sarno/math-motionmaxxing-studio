@@ -1,0 +1,5 @@
+Nomor dua puluh satu nih simpel tapi sering bikin kebalik tanda! Kalau eks tambah eks akar tiga sama dengan akar dua, berapa nilai eks? Coba tebak dulu tiga detik — boleh pause videonya!
+Oke, waktunya habis! Keluarkan eks di sebelah kiri, jadi eks dikali satu tambah akar tiga sama dengan akar dua. Nah trik anti salah tandanya: tukar urutannya jadi akar tiga tambah satu supaya angka besarnya di depan!
+Sekarang pindahkan ke kanan jadi eks sama dengan akar dua dibagi akar tiga tambah satu. Kalikan sekawan akar tiga kurang satu di atas dan di bawah!
+Bawahnya langsung cantik positif: tiga kurang satu sama dengan dua! Atasnya tetap akar dua dikali akar tiga kurang satu. Hati-hati banget jangan ketukar sama opsi C yang satu kurang akar tiga, karena nilai eks pasti positif!
+Mantap, jawabannya pilihan B! Trik kilatnya: selalu taruh angka yang lebih besar di depan sebelum merasionalkan biar bebas minus. Lanjut nomor dua puluh dua di video berikutnya ya!

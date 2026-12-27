@@ -1,0 +1,329 @@
+{
+  "batch": 4,
+  "theme": "royal-violet",
+  "problems": [
+    {
+      "num": 17,
+      "h1": ["Pecahan Akar", "Bertumpuk!"],
+      "h2": ["Kali Atas Bawah", "Dengan √6!"],
+      "h3": ["Akarnya Langsung", "Hilang Semua!"],
+      "h4": ["Hitung 5", "Dibagi 1!"],
+      "h5": ["Cuma 1", "Baris Beres!"],
+      "prompt": "Penyederhanaan dari pecahan bertumpuk ini adalah:",
+      "prompt_plain": "((√2/√3) + (√3/√2)) / ((√3/√2) - (√2/√3)) = ...",
+      "soal_tex": "\\dfrac{\\frac{\\sqrt{2}}{\\sqrt{3}} + \\frac{\\sqrt{3}}{\\sqrt{2}}}{\\frac{\\sqrt{3}}{\\sqrt{2}} - \\frac{\\sqrt{2}}{\\sqrt{3}}}",
+      "soal_fs": 46,
+      "opt_fs": 34,
+      "tv_fs": 40,
+      "ty_fs": 34,
+      "opts": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "opts_plain": {"A": "1", "B": "2", "C": "3", "D": "4", "E": "5"},
+      "b2_title": "Trik Kali √6",
+      "b2_tex": "\\text{Kali } \\dfrac{\\sqrt{6}}{\\sqrt{6}} = \\dfrac{\\sqrt{2} \\cdot \\sqrt{3}}{\\sqrt{2} \\cdot \\sqrt{3}}",
+      "b2_legs": ["\\dfrac{\\sqrt{2}}{\\sqrt{3}} \\cdot \\sqrt{6} = 2", "\\dfrac{\\sqrt{3}}{\\sqrt{2}} \\cdot \\sqrt{6} = 3"],
+      "b2_tags": ["Akar Hilang", "Akar Hilang", "Genius!"],
+      "b2_note": "Semua penyebut pecahan langsung lenyap!",
+      "b3_title": "Substitusi Atas & Bawah",
+      "b3_steps": [
+        "\\text{Atas: } 2 + 3 = 5",
+        "\\text{Bawah: } 3 - 2 = 1",
+        "\\dfrac{2 + 3}{3 - 2} = \\dfrac{5}{1}"
+      ],
+      "b3_tip": "⚠️ Jangan salah urutan bawah: √3/√2 di depan → 3 − 2, bukan 2 − 3!",
+      "b4_title": "Hasil Akhir",
+      "b4_steps": [
+        "\\dfrac{5}{1} = 5",
+        "\\text{Nggak pakai rasionalkan ribet!}",
+        "\\text{Pilihan E } \\checkmark"
+      ],
+      "b4_tip": "✨ Pembuka Soal Latihan 2 yang super manis!",
+      "final_tex": "\\dfrac{2 + 3}{3 - 2} = \\dfrac{5}{1} = 5",
+      "ans_tex": "5",
+      "ans_fs": 78,
+      "ans_letter": "E",
+      "trik_kilat": "⚡ TRIK KILAT: Pecahan akar bertumpuk → kali atas-bawah pakai KPK penyebut (√6)!",
+      "th_top": "PECAHAN TUMPUK",
+      "th_hl": "KALI √6 AJA!",
+      "th_pill": "⚡ (2+3)/(3−2) = 5!",
+      "th_sub": "Semua akar langsung lenyap dalam satu langkah!",
+      "yt_titles": [
+        "Pecahan Akar Bertumpuk? Kali √6 Aja! | Latihan Soal 2 No. 17 #Shorts",
+        "Pembuka Soal Latihan 2! Bab 2 Bentuk Akar (17/30)",
+        "Trik 3 Detik Pecahan Akar Bertingkat — Latihan Soal 2 No. 17"
+      ],
+      "hl_words": ["pecahan", "akar", "enam", "dua", "tiga", "lima", "hilang", "pilihan", "e", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "vo": [
+        "Selamat datang di Soal Latihan dua guys! Nomor tujuh belas bentuknya pecahan akar bertumpuk. Kelihatannya bikin pusing ya? Coba tebak dulu tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Trik paling sakti: kalikan pembilang dan penyebut pakai akar enam! Karena akar enam itu akar dua kali akar tiga, semua penyebut di dalamnya langsung lenyap!",
+        "Lihat tuh perubahannya: akar dua per akar tiga dikali akar enam jadi dua, akar tiga per akar dua dikali akar enam jadi tiga! Jadi bagian atas berubah jadi dua tambah tiga sama dengan lima, dan bagian bawah jadi tiga kurang dua sama dengan satu.",
+        "Hati-hati jangan sampai kebalik ya di bagian bawah, tetap tiga kurang dua! Nah sekarang tinggal hitung lima dibagi satu, hasilnya lima!",
+        "Cepat banget kan, jawabannya pilihan E: lima! Trik kilatnya: kalau ketemu pecahan akar bertumpuk, langsung kalikan KPK penyebutnya. Lanjut nomor delapan belas di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 18,
+      "h1": ["Merasionalkan", "Penyebut!"],
+      "h2": ["Kalikan Bentuk", "Sekawannya!"],
+      "h3": ["Hitung Selisih", "Kuadrat!"],
+      "h4": ["Sederhanain &", "Distribusikan!"],
+      "h5": ["Fix Pilihan B", "Anti Salah!"],
+      "prompt": "Rasionalkan penyebut bentuk pecahan berikut:",
+      "prompt_plain": "Dengan merasionalkan penyebut, bentuk sederhana dari 8/(3 + √5) adalah ...",
+      "soal_tex": "\\dfrac{8}{3 + \\sqrt{5}}",
+      "soal_fs": 52,
+      "opt_fs": 29,
+      "tv_fs": 48,
+      "ty_fs": 42,
+      "opts": {
+        "A": "-12 + 4\\sqrt{5}",
+        "B": "6 - 2\\sqrt{5}",
+        "C": "12 - 4\\sqrt{5}",
+        "D": "6 - \\sqrt{5}",
+        "E": "6 + 2\\sqrt{5}"
+      },
+      "opts_plain": {"A": "-12 + 4√5", "B": "6 - 2√5", "C": "12 - 4√5", "D": "6 - √5", "E": "6 + 2√5"},
+      "b2_title": "Bentuk Sekawan",
+      "b2_tex": "\\dfrac{8}{3 + \\sqrt{5}} \\cdot \\dfrac{3 - \\sqrt{5}}{3 - \\sqrt{5}}",
+      "b2_legs": ["\\text{Penyebut: } 3 + \\sqrt{5}", "\\text{Sekawan: } 3 - \\sqrt{5}"],
+      "b2_tags": ["Plus", "Minus", "Adil!"],
+      "b2_note": "Atas & bawah dikali sekawan yang sama!",
+      "b3_title": "Hitung Penyebut",
+      "b3_steps": [
+        "(3 + \\sqrt{5})(3 - \\sqrt{5})",
+        "= 3^2 - (\\sqrt{5})^2",
+        "= 9 - 5 = 4"
+      ],
+      "b3_tip": "⚠️ Jangan lupa: 3 dikuadratin jadi 9, bukan 6!",
+      "b4_title": "Coret 8 dengan 4",
+      "b4_steps": [
+        "\\dfrac{8(3 - \\sqrt{5})}{4}",
+        "= 2(3 - \\sqrt{5})",
+        "= 6 - 2\\sqrt{5}"
+      ],
+      "b4_tip": "💡 Jangan bongkar 8 ke dalam kurung dulu — coret 8÷4=2 lebih cepat!",
+      "final_tex": "2(3 - \\sqrt{5}) = 6 - 2\\sqrt{5}",
+      "ans_tex": "6 - 2\\sqrt{5}",
+      "ans_fs": 58,
+      "ans_letter": "B",
+      "trik_kilat": "⚡ TRIK KILAT: Tahan dulu angka atasnya — biasanya langsung kecoret sama penyebut!",
+      "th_top": "RASIONALKAN",
+      "th_hl": "TAHAN ANGKA 8!",
+      "th_pill": "⚡ 8 ÷ 4 = 2 → 6 − 2√5!",
+      "th_sub": "Jangan langsung kali masuk, coret dulu sama bawah!",
+      "yt_titles": [
+        "Rasionalkan Penyebut dalam 5 Detik! | Latihan Soal 2 No. 18 #Shorts",
+        "Bentuk Sederhana 8/(3 + √5) = ? | Bab 2 Bentuk Akar (18/30)",
+        "Stop Kali Masuk Sebelum Coret! Latihan Soal 2 No. 18"
+      ],
+      "hl_words": ["akar", "sekawan", "tiga", "lima", "sembilan", "empat", "coret", "enam", "pilihan", "b", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "vo": [
+        "Nomor delapan belas nih, pemanasan merasionalkan penyebut! Bentuk sederhana dari delapan dibagi tiga tambah akar lima adalah berapa? Coba tebak dalam tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Langsung kalikan bentuk sekawan dari tiga tambah akar lima, yaitu tiga kurang akar lima di atas dan di bawah biar nilainya nggak berubah!",
+        "Hitung penyebutnya pakai selisih kuadrat: tiga kuadrat kurang akar lima kuadrat, yaitu sembilan kurang lima sama dengan empat. Ingat ya, tiga kuadrat itu sembilan, bukan enam!",
+        "Nah tips penting nih: jangan buru-buru kali delapan ke dalam kurung! Biarin aja di luar biar langsung kecoret sama empat: delapan bagi empat itu dua. Tinggal kali masuk dua ke tiga kurang akar lima, hasilnya enam kurang dua akar lima!",
+        "Super bersih, jawabannya pilihan B: enam kurang dua akar lima! Trik kilatnya: tahan angka di atas, biasanya langsung kecoret sama penyebut. Lanjut nomor sembilan belas di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 19,
+      "h1": ["Jangan Rasionalkan", "Satu-Satu!"],
+      "h2": ["Gabung Jadi", "Satu Pecahan!"],
+      "h3": ["Bongkar Dua", "Kuadrat!"],
+      "h4": ["Bagi Atas", "Dengan −2!"],
+      "h5": ["Hasilnya", "Cuma −4!"],
+      "prompt": "Diketahui a dan b saling berkebalikan. Tentukan a + b:",
+      "prompt_plain": "Jika a = (1-√3)/(1+√3) dan b = (1+√3)/(1-√3), maka a + b = ...",
+      "soal_tex": "a = \\dfrac{1-\\sqrt{3}}{1+\\sqrt{3}}, \\; b = \\dfrac{1+\\sqrt{3}}{1-\\sqrt{3}}",
+      "soal_fs": 36,
+      "opt_fs": 34,
+      "tv_fs": 32,
+      "ty_fs": 27,
+      "opts": {
+        "A": "4\\sqrt{3}",
+        "B": "4",
+        "C": "1",
+        "D": "-4",
+        "E": "-4\\sqrt{3}"
+      },
+      "opts_plain": {"A": "4√3", "B": "4", "C": "1", "D": "-4", "E": "-4√3"},
+      "b2_title": "Samain Penyebut",
+      "b2_tex": "a + b = \\dfrac{(1-\\sqrt{3})^2 + (1+\\sqrt{3})^2}{(1+\\sqrt{3})(1-\\sqrt{3})}",
+      "b2_legs": ["\\text{Pembilang: dua kuadrat dijumlah!}", "\\text{Penyebut: selisih kuadrat!}"],
+      "b2_tags": ["Gabung", "Rapi", "Cepat!"],
+      "b2_note": "Bagian akarnya pasti saling hapus di atas!",
+      "b3_title": "Hitung Atas & Bawah",
+      "b3_steps": [
+        "(1-\\sqrt{3})^2 = 4 - 2\\sqrt{3}",
+        "(1+\\sqrt{3})^2 = 4 + 2\\sqrt{3}",
+        "(1+\\sqrt{3})(1-\\sqrt{3}) = 1 - 3 = -2"
+      ],
+      "b3_tip": "⚠️ Awas tanda minus di penyebut: 1 − 3 = −2, bukan +2!",
+      "b4_title": "Sederhanain Akhir",
+      "b4_steps": [
+        "\\text{Atas: } (4 - 2\\sqrt{3}) + (4 + 2\\sqrt{3}) = 8",
+        "a + b = \\dfrac{8}{-2}",
+        "= -4"
+      ],
+      "b4_tip": "💡 Jangan terjebak opsi B (+4), tanda minus di bawah jangan hilang!",
+      "final_tex": "\\dfrac{8}{1 - 3} = \\dfrac{8}{-2} = -4",
+      "ans_tex": "-4",
+      "ans_fs": 78,
+      "ans_letter": "D",
+      "trik_kilat": "⚡ TRIK KILAT: (x−y)² + (x+y)² = 2(x² + y²) → 2(1+3)/(1−3) = −4!",
+      "th_top": "AWAS TANDA",
+      "th_hl": "BUKAN +4 YA!",
+      "th_pill": "⚡ 8 ÷ (−2) = −4!",
+      "th_sub": "Samain penyebut dulu — akar langsung hilang!",
+      "yt_titles": [
+        "Awas Salah Pilih +4! Trik a + b Sekawan | Latihan Soal 2 No. 19 #Shorts",
+        "a = (1-√3)/(1+√3), b = (1+√3)/(1-√3), Cari a+b | Bab 2 (19/30)",
+        "Cara Kilat Tanpa Rasionalkan Satu-Satu — No. 19"
+      ],
+      "hl_words": ["akar", "minus", "delapan", "dua", "empat", "hapus", "sekawan", "pilihan", "d", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"aa": "a", "be": "b"},
+      "vo": [
+        "Nomor sembilan belas cakep banget nih! Diketahui aa dan be dua pecahan sekawan yang saling kebalikan, ditanya aa tambah be. Coba tebak dulu tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Jangan dirasionalkan satu-satu ya, langsung gabungin dengan menyamakan penyebut! Atasnya jadi satu kurang akar tiga kuadrat ditambah satu tambah akar tiga kuadrat, bawahnya selisih kuadrat satu tambah akar tiga dikali satu kurang akar tiga.",
+        "Bongkar atasnya: empat kurang dua akar tiga ditambah empat tambah dua akar tiga. Nah dua akar tiganya langsung saling hapus, sisanya delapan! Bawahnya satu kurang tiga sama dengan minus dua.",
+        "Hati-hati banget di sini ya guys! Tanda minus di penyebut itu sering banget kelupaan. Delapan dibagi minus dua hasilnya minus empat, bukan plus empat!",
+        "Fix aman, jawabannya pilihan D: minus empat! Trik kilatnya: untuk pasangan sekawan yang dijumlah, langsung gabungkan biar akarnya langsung lenyap. Lanjut nomor dua puluh di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 20,
+      "h1": ["Coret √5", "Duluan!"],
+      "h2": ["Bagi Dengan", "√5 Atas Bawah!"],
+      "h3": ["Rasionalkan", "Yang Mungil!"],
+      "h4": ["Cari Nilai", "a dan b!"],
+      "h5": ["Fix Pilihan B", "Super Cepat!"],
+      "prompt": "Bilangan bulat a dan b memenuhi persamaan berikut. Cari a + b:",
+      "prompt_plain": "Jika bilangan bulat a dan b memenuhi (√10 - √5)/(√10 + √5) = a + b√2, maka (a + b) = ...",
+      "soal_tex": "\\dfrac{\\sqrt{10} - \\sqrt{5}}{\\sqrt{10} + \\sqrt{5}} = a + b\\sqrt{2}",
+      "soal_fs": 40,
+      "opt_fs": 34,
+      "tv_fs": 34,
+      "ty_fs": 29,
+      "opts": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "5"
+      },
+      "opts_plain": {"A": "0", "B": "1", "C": "2", "D": "3", "E": "5"},
+      "b2_title": "Sederhanain Sebelum Kali",
+      "b2_tex": "\\dfrac{\\sqrt{10} - \\sqrt{5}}{\\sqrt{10} + \\sqrt{5}} \\div \\dfrac{\\sqrt{5}}{\\sqrt{5}} = \\dfrac{\\sqrt{2} - 1}{\\sqrt{2} + 1}",
+      "b2_legs": ["\\sqrt{10} \\div \\sqrt{5} = \\sqrt{2}", "\\sqrt{5} \\div \\sqrt{5} = 1"],
+      "b2_tags": ["Mungil!", "Rapi!", "Anti Gede"],
+      "b2_note": "Nggak perlu ketemu √50 atau angka besar!",
+      "b3_title": "Rasionalkan (√2 − 1)/(√2 + 1)",
+      "b3_steps": [
+        "\\dfrac{\\sqrt{2} - 1}{\\sqrt{2} + 1} \\cdot \\dfrac{\\sqrt{2} - 1}{\\sqrt{2} - 1}",
+        "= \\dfrac{(\\sqrt{2} - 1)^2}{2 - 1}",
+        "= 2 - 2\\sqrt{2} + 1 = 3 - 2\\sqrt{2}"
+      ],
+      "b3_tip": "✨ Penyebutnya cuma 2 − 1 = 1!",
+      "b4_title": "Cocokkan a + b√2",
+      "b4_steps": [
+        "3 - 2\\sqrt{2} = a + b\\sqrt{2}",
+        "a = 3, \\quad b = -2",
+        "a + b = 3 + (-2) = 1"
+      ],
+      "b4_tip": "⚠️ Awas tanda! b itu −2, bukan +2 (jangan sampai jawab 5)!",
+      "final_tex": "a = 3, \\; b = -2 \\;\\Rightarrow\\; a + b = 1",
+      "ans_tex": "1",
+      "ans_fs": 78,
+      "ans_letter": "B",
+      "trik_kilat": "⚡ TRIK KILAT: Bagi dulu dengan √5 supaya pecahannya mungil sebelum dirasionalkan!",
+      "th_top": "CORET √5 DULU",
+      "th_hl": "AUTO MUNGIL!",
+      "th_pill": "⚡ 3 + (−2) = 1!",
+      "th_sub": "Jangan langsung kali sekawan angka gede!",
+      "yt_titles": [
+        "Jangan Langsung Rasionalkan! Coret √5 Dulu | Latihan Soal 2 No. 20 #Shorts",
+        "(√10 - √5)/(√10 + √5) = a + b√2, Cari a+b | Bab 2 (20/30)",
+        "Trik Cerdas Sederhanain Sebelum Rasionalkan — No. 20"
+      ],
+      "hl_words": ["akar", "lima", "dua", "sekawan", "tiga", "minus", "satu", "pilihan", "b", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"aa": "a", "be": "b"},
+      "vo": [
+        "Nomor dua puluh nih ada trik diet angka! Akar sepuluh kurang akar lima dibagi akar sepuluh tambah akar lima sama dengan aa tambah be akar dua. Berapa nilai aa tambah be? Coba tebak tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Sebelum dirasionalkan, lihat tuh semua sukunya bisa dibagi akar lima! Jadi pecahannya langsung menyusut mungil banget: akar dua kurang satu dibagi akar dua tambah satu. Jauh lebih manusiawi kan?",
+        "Sekarang baru kalikan sekawan akar dua kurang satu di atas dan di bawah. Bawahnya cuma dua kurang satu sama dengan satu! Atasnya akar dua kurang satu kuadrat jadi dua kurang dua akar dua tambah satu, alias tiga kurang dua akar dua.",
+        "Cocokkan dengan aa tambah be akar dua: berarti aa sama dengan tiga dan be sama dengan minus dua! Jangan lupa minusnya ya, jangan sampai ketipu jawab lima. Tiga tambah minus dua sama dengan satu!",
+        "Mulus banget, jawabannya pilihan B: satu! Trik kilatnya: selalu cek apakah semua suku akar bisa dibagi faktor yang sama sebelum dirasionalkan. Lanjut nomor dua puluh satu di video berikutnya ya!"
+      ]
+    },
+    {
+      "num": 21,
+      "h1": ["Faktorin x", "Baru Bagi!"],
+      "h2": ["Keluarkan x", "Di Kiri!"],
+      "h3": ["Rasionalkan", "Penyebut!"],
+      "h4": ["Cek Tanda", "√3 − 1!"],
+      "h5": ["Fix Pilihan B", "Beres!"],
+      "prompt": "Tentukan nilai x yang memenuhi persamaan:",
+      "prompt_plain": "Nilai x yang memenuhi persamaan x + x√3 = √2 adalah ...",
+      "soal_tex": "x + x\\sqrt{3} = \\sqrt{2}",
+      "soal_fs": 50,
+      "opt_fs": 27,
+      "tv_fs": 44,
+      "ty_fs": 38,
+      "opts": {
+        "A": "\\dfrac{\\sqrt{2}}{2}(\\sqrt{3}+1)",
+        "B": "\\dfrac{\\sqrt{2}}{2}(\\sqrt{3}-1)",
+        "C": "\\dfrac{\\sqrt{2}}{2}(1-\\sqrt{3})",
+        "D": "\\sqrt{2}(\\sqrt{3}+1)",
+        "E": "\\sqrt{2}(\\sqrt{3}-1)"
+      },
+      "opts_plain": {"A": "(√2/2)(√3+1)", "B": "(√2/2)(√3-1)", "C": "(√2/2)(1-√3)", "D": "√2(√3+1)", "E": "√2(√3-1)"},
+      "b2_title": "Keluarkan Variabel x",
+      "b2_tex": "x(1 + \\sqrt{3}) = \\sqrt{2} \\;\\Rightarrow\\; x = \\dfrac{\\sqrt{2}}{\\sqrt{3} + 1}",
+      "b2_legs": ["\\text{Taruh } \\sqrt{3} \\text{ di depan: } \\sqrt{3} + 1", "\\text{Biar penyebut nanti positif!}"],
+      "b2_tags": ["Faktor x", "Positif", "Rapi!"],
+      "b2_note": "Menukar urutan 1 + √3 → √3 + 1 bikin anti salah tanda!",
+      "b3_title": "Kali Sekawan √3 − 1",
+      "b3_steps": [
+        "x = \\dfrac{\\sqrt{2}}{\\sqrt{3} + 1} \\cdot \\dfrac{\\sqrt{3} - 1}{\\sqrt{3} - 1}",
+        "= \\dfrac{\\sqrt{2}(\\sqrt{3} - 1)}{(\\sqrt{3})^2 - 1^2}",
+        "= \\dfrac{\\sqrt{2}(\\sqrt{3} - 1)}{3 - 1}"
+      ],
+      "b3_tip": "💡 Penyebut langsung positif: 3 − 1 = 2!",
+      "b4_title": "Rapihin Sesuai Opsi",
+      "b4_steps": [
+        "x = \\dfrac{\\sqrt{2}(\\sqrt{3} - 1)}{2}",
+        "= \\dfrac{\\sqrt{2}}{2}(\\sqrt{3} - 1)",
+        "\\text{Awas ketukar opsi C!}"
+      ],
+      "b4_tip": "⚠️ Karena x > 0 dan √3 > 1, hasilnya wajib (√3 − 1), bukan (1 − √3)!",
+      "final_tex": "x = \\dfrac{\\sqrt{2}}{2}(\\sqrt{3} - 1)",
+      "ans_tex": "\\dfrac{\\sqrt{2}}{2}(\\sqrt{3} - 1)",
+      "ans_fs": 48,
+      "ans_letter": "B",
+      "trik_kilat": "⚡ TRIK KILAT: Taruh akar lebih besar di depan (√3 + 1) biar penyebut otomatis positif!",
+      "th_top": "ANTI SALAH TANDA",
+      "th_hl": "TUKAR POSISI!",
+      "th_pill": "⚡ √3 + 1 → PENYEBUT +2!",
+      "th_sub": "Jangan ketukar antara (√3 − 1) dan (1 − √3)!",
+      "yt_titles": [
+        "Trik Tukar Posisi Anti Salah Tanda! | Latihan Soal 2 No. 21 #Shorts",
+        "x + x√3 = √2, Tentukan Nilai x | Bab 2 Bentuk Akar (21/30)",
+        "Beda B dan C Cuma Tanda! Pembahasan Latihan Soal 2 No. 21"
+      ],
+      "hl_words": ["akar", "eks", "tiga", "dua", "sekawan", "positif", "pilihan", "b", "tebak", "pause", "detik", "lanjut", "kilatnya"],
+      "caption_replace": {"eks": "x"},
+      "vo": [
+        "Nomor dua puluh satu nih simpel tapi sering bikin kebalik tanda! Kalau eks tambah eks akar tiga sama dengan akar dua, berapa nilai eks? Coba tebak dulu tiga detik — boleh pause videonya!",
+        "Oke, waktunya habis! Keluarkan eks di sebelah kiri, jadi eks dikali satu tambah akar tiga sama dengan akar dua. Nah trik anti salah tandanya: tukar urutannya jadi akar tiga tambah satu supaya angka besarnya di depan!",
+        "Sekarang pindahkan ke kanan jadi eks sama dengan akar dua dibagi akar tiga tambah satu. Kalikan sekawan akar tiga kurang satu di atas dan di bawah!",
+        "Bawahnya langsung cantik positif: tiga kurang satu sama dengan dua! Atasnya tetap akar dua dikali akar tiga kurang satu. Hati-hati banget jangan ketukar sama opsi C yang satu kurang akar tiga, karena nilai eks pasti positif!",
+        "Mantap, jawabannya pilihan B! Trik kilatnya: selalu taruh angka yang lebih besar di depan sebelum merasionalkan biar bebas minus. Lanjut nomor dua puluh dua di video berikutnya ya!"
+      ]
+    }
+  ]
+}
