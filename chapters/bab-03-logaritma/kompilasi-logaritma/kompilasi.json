@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Pengertian dan sifat logaritma",
+    "heading": "Logaritma",
+    "prompt": "Konsep dasar dan 9 contoh soal",
+    "summary": "Logaritma menjawab pertanyaan: pangkatnya berapa?",
+    "durationFrames": 90,
+    "tone": "#79e6d8",
+    "clips": ["01-pengertian-dan-sifat"]
+  },
+  {
+    "title": "Pangkat, akar, dan log kebalikan",
+    "heading": "Pangkat, akar, dan log kebalikan",
+    "prompt": "Soal 1, 4, dan 7",
+    "summary": "Baca pangkatnya, lalu cek urutan basis dan argumen.",
+    "durationFrames": 75,
+    "tone": "#ffce83",
+    "clips": ["contoh-soal-01", "contoh-soal-04", "contoh-soal-07"]
+  },
+  {
+    "title": "Selisih dan jumlah kuadrat",
+    "heading": "Selisih dan jumlah kuadrat",
+    "prompt": "Soal 2, 3, dan 8",
+    "summary": "Pilih identitas kuadrat yang menyederhanakan log.",
+    "durationFrames": 75,
+    "tone": "#b7afff",
+    "clips": ["contoh-soal-02", "contoh-soal-03", "contoh-soal-08"]
+  },
+  {
+    "title": "Perubahan basis dan rantai log",
+    "heading": "Perubahan basis dan rantai log",
+    "prompt": "Soal 5, 6, dan 9",
+    "summary": "Pilih satu basis yang memudahkan hitungan.",
+    "durationFrames": 75,
+    "tone": "#9bd2ff",
+    "clips": ["contoh-soal-05", "contoh-soal-06", "contoh-soal-09"]
+  }
+]
