@@ -1,5 +1,5 @@
 Dua pangkat berapa supaya hasilnya delapan? Coba tebak dulu.
-Tiga! Dua pangkat tiga sama dengan delapan. Kalau delapan dilogaritmakan dengan basis dua, jawabannya tiga. Jadi logaritma itu nyari pangkat yang hilang.
+Tiga. Dua pangkat tiga hasilnya delapan. Baca dari arah sebaliknya. Basisnya dua, angkanya delapan. Logaritmanya tiga. Itu pangkat yang kita cari.
 Di buku, basisnya ditulis kecil di kiri atas. Di sini kita tulis kecil di kanan bawah. Artinya sama.
 Di bilangan real, basis harus positif dan beda dari satu. Angka yang masuk ke log juga harus positif. Satu dicoret dari pilihan basis karena satu dipangkatkan berapa pun, hasilnya tetap satu.
 Sekarang lihat penjumlahan. Kalau basisnya sama, tambah di luar log jadi kali di dalam. Log basis dua dari empat ditambah log basis dua dari delapan, jadi log basis dua dari tiga puluh dua.

@@ -1,0 +1,69 @@
+{
+  "number": 8,
+  "page": "47",
+  "title": "Pecah selisih kuadrat",
+  "accent": "#86dccc",
+  "prompt": "Diketahui 0 < y < x. Cari nilai log di bawah.",
+  "question": [
+    "\\log_{x+y}2=a,\\quad \\log_{x-y}8=b",
+    "\\log_4(x^2-y^2)=?"
+  ],
+  "options": [
+    "\\frac{a+3b}{ab}",
+    "\\frac{a+b}{2ab}",
+    "\\frac{a+b}{4ab}",
+    "\\frac{3a+b}{2ab}",
+    "\\frac{3a+b}{4ab}"
+  ],
+  "answer": "D",
+  "hook": "Pecah selisih kuadrat",
+  "beats": [
+    {
+      "title": "Pecah selisih kuadrat",
+      "tag": "Cari faktor yang pas",
+      "rows": [],
+      "note": "",
+      "voice": "Di soal sudah ada eks tambah ye dan eks kurang ye. Yang ditanya malah eks kuadrat kurang ye kuadrat. Coba tebak, operasi apa yang menghubungkan ketiganya?"
+    },
+    {
+      "title": "Faktor sudah diberikan",
+      "tag": "Selisih kuadrat",
+      "rows": [
+        "x^2-y^2=(x+y)(x-y)",
+        "\\log_4(x^2-y^2)=\\frac12\\log_2\\big((x+y)(x-y)\\big)"
+      ],
+      "note": "Basis 4 sama dengan 2².",
+      "voice": "Faktorkan selisih kuadrat. Keluar eks tambah ye dikali eks kurang ye. Karena empat itu dua kuadrat, pindah ke basis dua memberi faktor setengah di depan."
+    },
+    {
+      "title": "Balik log pertama",
+      "tag": "Kebalikan",
+      "rows": [
+        "\\log_{x+y}2=a",
+        "\\log_2(x+y)=\\frac1a"
+      ],
+      "note": "Tukar basis dan argumen.",
+      "voice": "Untuk faktor pertama, balik basis dan argumennya. Nilai log basis dua dari eks tambah ye adalah satu per a."
+    },
+    {
+      "title": "Delapan menyumbang faktor 3",
+      "tag": "Jebakan",
+      "rows": [
+        "b=\\log_{x-y}(2^3)=3\\log_{x-y}2",
+        "\\log_2(x-y)=\\frac3b"
+      ],
+      "note": "Balik b/3, sehingga hasilnya 3/b.",
+      "voice": "Di faktor kedua ada delapan. Tulis sebagai dua pangkat tiga. Log basis eks kurang ye dari dua adalah b per tiga. Setelah dibalik, hasilnya tiga per b."
+    },
+    {
+      "title": "Jumlahkan dalam basis dua",
+      "tag": "Trik kilat",
+      "rows": [
+        "\\frac12\\left(\\frac1a+\\frac3b\\right)=\\frac{3a+b}{2ab}"
+      ],
+      "note": "Ingat faktor ½ dari basis empat.",
+      "voice": "Masukkan dua nilai itu dan samakan penyebut. Jangan lupa faktor setengah. Hasilnya tiga a tambah b, dibagi dua a b. Jadi pilih D."
+    }
+  ],
+  "sourceNote": ""
+}

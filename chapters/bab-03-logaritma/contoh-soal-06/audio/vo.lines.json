@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Ada log dari b kali c, dengan basis a kali b. Jangan langsung asal jumlah. Kita punya dua petunjuk yang bisa dirantai. Perhatikan huruf b di tengah.",
+    "start": 0.0,
+    "end": 10.761
+  },
+  {
+    "text": "Log basis a dari b bisa dikali log basis b dari c. Rantainya menyambung dari a ke c. Karena dua nilainya m dan n, hasil kalinya m kali n.",
+    "start": 12.921,
+    "end": 21.732
+  },
+  {
+    "text": "Sekarang tulis yang ditanya sebagai pecahan dengan basis a. Buka produk di pembilang dan penyebut. Di bawah ada log a dengan basis a, nilainya satu.",
+    "start": 22.112,
+    "end": 30.478
+  },
+  {
+    "text": "Pembilangnya m tambah m kali n. Penyebutnya satu tambah m. Perhatikan, log a cuma muncul di penyebut. Makanya angka satu ada di bawah.",
+    "start": 30.858,
+    "end": 38.987
+  },
+  {
+    "text": "Faktorkan m di pembilang. Hasilnya pilihan C. Polanya gampang diingat. Rantai log dulu, lalu pakai satu basis untuk dua bagian pecahan.",
+    "start": 39.367,
+    "end": 48.683
+  }
+]

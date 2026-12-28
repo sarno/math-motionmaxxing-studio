@@ -1,6 +1,6 @@
 # Math Motionmaxxing Studio
 
-Project **self-contained & portable** untuk produksi video pembelajaran matematika berbahasa Indonesia berbasis **Motionmaxxing** (`HTML/CSS/GSAP` + Chrome headless + FFmpeg), **offline KaTeX**, dan **`arboTTS`** lokal (`nina`).
+Project portable untuk produksi video pembelajaran matematika berbahasa Indonesia berbasis **Motionmaxxing** (`HTML/CSS/GSAP` + Chrome headless + FFmpeg), **KaTeX offline**, dan **Edge TTS** dengan suara laki-laki **Ardi**.
 
 Semua skrip render, TTS, runtime, KaTeX, aset presenter, aturan workspace, dan skill produksi sudah terbundel di dalam repo ini — siap dilanjutkan di laptop mana pun.
 
@@ -10,13 +10,14 @@ Semua skrip render, TTS, runtime, KaTeX, aset presenter, aturan workspace, dan s
 math-motionmaxxing-studio/
 ├── AGENTS.md                                       # Aturan produksi workspace
 ├── README.md
-├── requirements.txt                                # Dependensi Python ringan arboTTS (ONNX, tanpa PyTorch)
+├── requirements.txt                                # Dependensi Python untuk voiceover
 ├── .agents/skills/
 │   ├── math-motionmaxxing-studio/SKILL.md          # SOP produksi portable
 │   └── math-pedagogy-id/SKILL.md                   # Standar pedagogik & gaya teman sebaya + humor ringan
 ├── scripts/
 │   ├── render.mjs                                  # Renderer HTML -> MP4 / PNG stills
 │   ├── _cdp.mjs                                    # Helper Chrome DevTools (macOS / Linux / Windows)
+│   ├── edge_vo.py                                  # Generator voiceover Edge TTS
 │   └── arbotts_vo.py                               # Generator voiceover arboTTS lokal
 ├── runtime/                                        # Runtime animasi (motion.js, fonts.css, gsap)
 ├── katex/                                          # Aset KaTeX offline (css, js, fonts/)
@@ -48,13 +49,13 @@ math-motionmaxxing-studio/
 git clone https://github.com/sarno/math-motionmaxxing-studio.git
 cd math-motionmaxxing-studio
 
-# Buat virtual environment lokal untuk arboTTS
+# Buat virtual environment untuk skrip voiceover
 python3.12 -m venv .venv
 source .venv/bin/activate          # Windows (PowerShell): .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
-> **Catatan:** Model suara `nina` akan otomatis terunduh saat pertama kali menjalankan `scripts/arbotts_vo.py`, setelah itu berjalan offline. Folder `out/` diabaikan Git supaya ukuran repo tetap ringan; simpan hasil MP4/thumbnail final di Google Drive atau cloud storage bila perlu diakses antar perangkat.
+> Sintesis Edge TTS membutuhkan internet. Folder `out/` diabaikan Git. Simpan hasil MP4 dan thumbnail final di penyimpanan bersama bila perlu diakses antar perangkat.
 
 Setelah setup selesai, **buka folder `math-motionmaxxing-studio` langsung di Antigravity** (lakukan `git pull` sebelum mulai dan `git push` setiap selesai menambah soal).
 
@@ -62,13 +63,13 @@ Setelah setup selesai, **buka folder `math-motionmaxxing-studio` langsung di Ant
 
 ## Alur Produksi (Contoh: `chapters/bab-02-bentuk-akar/contoh-soal-06`)
 
-### 1. Generate Voiceover (`arboTTS`, default `nina`)
+### 1. Generate Voiceover dengan Ardi
 
 ```bash
-.venv/bin/python scripts/arbotts_vo.py \
+.venv/bin/python scripts/edge_vo.py \
   --script chapters/bab-02-bentuk-akar/contoh-soal-06/audio/vo.txt \
   --out chapters/bab-02-bentuk-akar/contoh-soal-06/audio/vo.mp3 \
-  --voice nina --speed 1.04 --pause 0.45
+  --voice id-ID-ArdiNeural --rate=+4% --pitch=+0Hz --pause 0.45
 ```
 
 ### 2. Normalisasi Audio (`-14 LUFS`, `48 kHz` Stereo WAV)
@@ -78,7 +79,7 @@ Ganti `<DURATION>` dengan total durasi video dalam detik (dari `vo.lines.json` +
 ```bash
 ffmpeg -y -hide_banner -loglevel error \
   -i chapters/bab-02-bentuk-akar/contoh-soal-06/audio/vo.mp3 \
-  -af "apad=whole_dur=<DURATION>,loudnorm=I=-14:TP=-1.0:LRA=7,aformat=channel_layouts=stereo:sample_rates=48000" \
+  -af "pan=stereo|c0=c0|c1=c0,loudnorm=I=-14:TP=-1.0:LRA=7,aformat=sample_rates=48000,apad" \
   -t <DURATION> chapters/bab-02-bentuk-akar/contoh-soal-06/audio/vo_norm.wav
 ```
 

@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Pecahan ini kelihatan panjang gara-gara ada log di mana-mana. Coba fokus ke pembilangnya. Dua bentuk kuadrat dikurang, kamu ingat pola yang mana?",
+    "start": 0.0,
+    "end": 8.835
+  },
+  {
+    "text": "Anggap log a sebagai satu paket, dan log b satu paket lagi. Selisih kuadrat jadi jumlah kedua paket dikali selisihnya.",
+    "start": 10.995,
+    "end": 18.185
+  },
+  {
+    "text": "Jumlah tadi juga ada di penyebut. Karena penyebut harus bukan nol, faktor kembar itu boleh dicoret. Tinggal log a dikurang log b.",
+    "start": 18.565,
+    "end": 26.848
+  },
+  {
+    "text": "Ini bagian yang sering ketuker. Kurang di luar log berubah jadi bagi di dalam. Jadi kita menulis log dari a dibagi b.",
+    "start": 27.228,
+    "end": 35.186
+  },
+  {
+    "text": "Opsi C. Ingat urutannya. Faktorkan selisih kuadrat dulu, baru pakai sifat log. Dengan begitu, langkahnya kelihatan tanpa coret-coret asal.",
+    "start": 35.566,
+    "end": 45.23
+  }
+]

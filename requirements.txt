@@ -1,3 +1,6 @@
+# Default voiceover
+edge-tts>=7.4.2,<8
+
 # Lightweight ONNX runtime dependencies for local Indonesian arboTTS (nina/omar)
 # PyTorch is NOT required for standard ONNX voice synthesis.
 arbotts>=3.1.0

@@ -1,0 +1,5 @@
+Soal terakhir punya akar dan basis berpangkat. Kelihatan ramai, ya. Mulai dari delapan puluh satu dan dua puluh tujuh. Dua-duanya bisa ditulis sebagai pangkat tiga.
+Delapan puluh satu itu tiga pangkat empat, dan dua puluh tujuh itu tiga pangkat tiga. Pangkat di kanan lengkapnya tiga a. Setelah kedua pangkat turun, kita dapat empat b dan tiga a.
+Bagi supaya dua log yang argumennya tiga ada di satu sisi. Rasio log basis a dan log basis b dari angka tiga sama dengan log basis a dari b. Nilainya tiga a per empat b.
+Di dalam akar, gunakan pangkat argumen dibagi pangkat basis. Hasilnya tiga a per b, dikali tiga a per empat b. Setelah dirapikan, ini kuadrat dari tiga a per dua b.
+Akar kuadrat memberi nilai mutlak. Karena a dan b positif, hasilnya tiga a per dua b. Pilih D. Selalu cek tanda sebelum membuka akar kuadrat.

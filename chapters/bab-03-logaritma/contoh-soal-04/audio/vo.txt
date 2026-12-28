@@ -1,0 +1,5 @@
+Dikasih log akar tiga dengan basis dua, tapi yang ditanya log dua puluh tujuh dengan basis empat. Kelihatannya beda jauh. Coba cek hubungan dua dan empat.
+Dua dikuadratkan jadi empat. Akar tiga dikuadratkan jadi tiga. Karena basis dan argumennya sama-sama dikuadratkan, nilai lognya tetap.
+Berarti log tiga dengan basis empat itu a. Nah, dua puluh tujuh bisa ditulis tiga pangkat tiga. Kita sudah punya potongan yang diperlukan.
+Pangkat tiga di dalam log turun jadi pengali. Basisnya tetap empat. Karena log tiga tadi nilainya a, hasilnya tiga kali a.
+Pilih A, tiga a. Kalau basis dan argumennya sama-sama berpangkat, cek dulu apakah pangkatnya sama. Itu bisa memotong beberapa langkah.

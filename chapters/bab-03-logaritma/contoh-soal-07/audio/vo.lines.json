@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Di soal ada log dengan basis b, tapi jawabannya minta log dengan basis a. Perhatikan dua hal. Pangkat dua ada di argumen, lalu basis dan argumennya ditukar.",
+    "start": 0.0,
+    "end": 9.485
+  },
+  {
+    "text": "Pangkat dua dari a turun ke depan log sebagai pengali. Sekarang ada satu log basis b dari a, ditambah dua kali log yang sama.",
+    "start": 11.645,
+    "end": 18.893
+  },
+  {
+    "text": "Satu ditambah dua jadi tiga kali log. Bagi kedua ruas dengan tiga. Kita dapat empat per tiga, tapi cek dulu basis yang tertulis.",
+    "start": 19.273,
+    "end": 27.927
+  },
+  {
+    "text": "Empat per tiga itu masih untuk basis b. Yang ditanya basis a. Kalau basis dan argumen ditukar, ambil kebalikannya. Jadi tiga per empat.",
+    "start": 28.307,
+    "end": 37.371
+  },
+  {
+    "text": "Jawabannya A. Opsi C kelihatan meyakinkan karena muncul di tengah hitungan. Biasakan cek lagi basis sebelum memilih jawaban.",
+    "start": 37.751,
+    "end": 45.131
+  }
+]

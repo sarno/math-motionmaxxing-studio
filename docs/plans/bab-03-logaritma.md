@@ -29,7 +29,7 @@ Gunakan 1080 × 1920 pada 30 fps, presenter dan CaptionBar yang sudah ada, serta
 
 1. **Uji bentuk adegan di episode pertama.** Pertahankan kartu untuk demonstrasi aljabar. Gunakan perpindahan angka untuk definisi, kurva untuk fungsi, dan garis bilangan untuk domain dan irisan. Pakai HTML dengan timeline `M.*` agar setiap bagian bisa diperiksa lewat seek.
 2. **Ambil ulang komponen produksi dari builder latihan.** [Builder Latihan 2](../../scripts/build_latihan2.py) sudah membangun dari JSON, menyisipkan jeda, dan menyimpan timing. Saat beberapa episode sudah teruji, ekstrak caption, timing, dan penyiapan thumbnail ke bagian bersama. Biarkan data episode menentukan jenis adegan, posisi reveal, dan jeda tebak. Pakai kembali audio ketika yang berubah hanya visual.
-3. **Cek frame yang penting sebelum render penuh.** Preview awal pertanyaan, ujung jeda sebelum jawaban, sesaat setelah jawaban muncul, dan tiap beat lain. Periksa thumbnail vertikal dan YouTube, keterbacaan di layar HP, serta kecocokan highlight dengan audio. Timing kata dari arboTTS adalah estimasi, jadi cek langsung pelafalan basis, pecahan, dan pangkat negatif.
+3. **Cek frame yang penting sebelum render penuh.** Preview awal pertanyaan, ujung jeda sebelum jawaban, sesaat setelah jawaban muncul, dan tiap beat lain. Periksa thumbnail vertikal dan YouTube, keterbacaan di layar HP, serta kecocokan highlight dengan timestamp kata Edge TTS. Cek langsung pelafalan basis, pecahan, dan pangkat negatif.
 4. **Evaluasi setelah tayang.** Lihat retensi tiga detik pertama dan perubahan retensi di sekitar jeda tebak dan reveal. Gunakan titik penurunan untuk memilih hook, durasi jeda, atau kecepatan penjelasan yang perlu diuji pada episode berikutnya.
 
 ## Koreksi sumber sebelum produksi

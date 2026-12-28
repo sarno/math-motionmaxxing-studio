@@ -1,0 +1,5 @@
+Di soal sudah ada eks tambah ye dan eks kurang ye. Yang ditanya malah eks kuadrat kurang ye kuadrat. Coba tebak, operasi apa yang menghubungkan ketiganya?
+Faktorkan selisih kuadrat. Keluar eks tambah ye dikali eks kurang ye. Karena empat itu dua kuadrat, pindah ke basis dua memberi faktor setengah di depan.
+Untuk faktor pertama, balik basis dan argumennya. Nilai log basis dua dari eks tambah ye adalah satu per a.
+Di faktor kedua ada delapan. Tulis sebagai dua pangkat tiga. Log basis eks kurang ye dari dua adalah b per tiga. Setelah dibalik, hasilnya tiga per b.
+Masukkan dua nilai itu dan samakan penyebut. Jangan lupa faktor setengah. Hasilnya tiga a tambah b, dibagi dua a b. Jadi pilih D.

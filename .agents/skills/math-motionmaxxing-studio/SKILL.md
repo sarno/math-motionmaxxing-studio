@@ -4,7 +4,7 @@ description: >-
   Workflow produksi default (self-contained & portable) untuk membuat video
   pembahasan soal matematika vertikal (9:16, 1080x1920, 30 fps) berbahasa
   Indonesia menggunakan Motionmaxxing (HTML/CSS/GSAP + Chrome headless + FFmpeg),
-  arboTTS lokal (default voice: nina), dan offline KaTeX.
+  Edge TTS (suara default Ardi), dan offline KaTeX.
 ---
 
 # Math Motionmaxxing Studio — Portable Production SOP
@@ -13,13 +13,13 @@ Gunakan workflow ini dari root repo `math-motionmaxxing-studio` agar tetap **100
 
 ## Aset & Skrip Lokal Repo
 - **Renderer:** `scripts/render.mjs` (+ helper `scripts/_cdp.mjs`, auto-detect Chrome/Chromium di macOS/Linux/Windows atau via `CHROME_PATH`).
-- **TTS lokal:** `scripts/arbotts_vo.py` (`arboTTS`, default `--voice nina`, opsional `--voice omar`).
-- **Python runtime:** `.venv/bin/python` (macOS/Linux) atau `.venv\Scripts\python.exe` (Windows), dibuat dari `requirements.txt`. Jika belum ada lokal di mesin lama, boleh memakai fallback `ARBOTTS_PYTHON` atau `../math-video-studio/.venv/bin/python`.
+- **TTS:** `scripts/edge_vo.py` dengan suara laki-laki `id-ID-ArdiNeural`, laju `+4%`, dan pitch `+0Hz`. Sintesis membutuhkan internet.
+- **Python runtime:** `.venv/bin/python` (macOS/Linux) atau `.venv\Scripts\python.exe` (Windows), dengan dependensi dari `requirements.txt`.
 - **Runtime animasi:** `runtime/` (`fonts.css`, `motion.js`, `vendor/gsap.min.js`).
 - **Offline KaTeX:** `katex/` (`katex.min.css`, `katex.min.js`, `fonts/`).
 - **Avatar presenter:** `assets/presenter.png` (foto transparan presenter, dianimasikan sinkron voiceover).
 - **Pedagogik & gaya bahasa:** `.agents/skills/math-pedagogy-id/SKILL.md`.
-- **Template acuan terbaru:** `chapters/bab-02-bentuk-akar/contoh-soal-04/` dan `contoh-soal-05/`.
+- **Acuan produksi dengan Ardi:** `chapters/bab-03-logaritma/01-pengertian-dan-sifat/`.
 
 ## Step 1: Verifikasi Matematika Terlebih Dahulu
 1. Transkripsi soal, informasi yang diketahui, ekspresi, dan opsi A–E secara akurat.
@@ -31,21 +31,21 @@ Gunakan workflow ini dari root repo `math-motionmaxxing-studio` agar tetap **100
 - Output: `out/<bab>/` (`<nn-topik>.mp4`, `thumbnail-<nn-topik>-vertical.png`, `thumbnail-<nn-topik>-youtube.png`, `<nn-topik>.txt`)
 - Gunakan path relatif dari `chapters/<bab>/<nn-topik>/`: `../../../runtime/...`, `../../../katex/...`, `../../../assets/presenter.png`.
 
-## Step 3: Generate Voiceover Indonesia (`arboTTS` Default)
-1. Tulis `audio/vo.txt` berisi **5 baris** (1 baris per beat) dengan gaya **teman sebaya + humor ringan**, kata utuh ramah TTS (bukan singkatan chat), dan ejaan fonetik variabel bila perlu (`"aa"` untuk `a`, `"be"` untuk `b`, `"eks"` untuk `x`).
+## Step 3: Generate Voiceover Indonesia dengan Ardi
+1. Tulis `audio/vo.txt` dengan satu baris per beat. Gunakan kalimat pendek bergaya teman sebaya, humor ringan, kata utuh, dan ejaan fonetik variabel bila perlu (`"aa"` untuk `a`, `"be"` untuk `b`, `"eks"` untuk `x`).
 2. Jalankan TTS:
    ```bash
-   .venv/bin/python scripts/arbotts_vo.py \
+   .venv/bin/python scripts/edge_vo.py \
      --script chapters/<bab>/<nn-topik>/audio/vo.txt \
      --out chapters/<bab>/<nn-topik>/audio/vo.mp3 \
-     --voice nina --speed 1.04 --pause 0.45
+     --voice id-ID-ArdiNeural --rate=+4% --pitch=+0Hz --pause 0.45
    ```
-3. Hitung cut beat (`midpoint` antar baris dari `vo.lines.json`), durasi total (`last_end + 1.0s`), dan `CAPTION_CHUNKS` line-bounded dari `vo.words.json` (ganti token tampil `"aa"` → `"a"`, `"be"` → `"b"`).
+3. Cek pelafalan sampel dan pastikan `vo.words.json` berisi timestamp `WordBoundary` (`est: false`). Hitung cut beat dari `vo.lines.json`, durasi total dengan hold penutup sekitar satu detik, dan `CAPTION_CHUNKS` per baris dari timestamp kata. Jika menambah jeda tebak, geser timestamp baris dan kata setelah jeda dengan durasi yang sama.
 4. Normalisasi audio ke `-14 LUFS`, `48 kHz` stereo WAV:
    ```bash
    ffmpeg -y -hide_banner -loglevel error \
      -i chapters/<bab>/<nn-topik>/audio/vo.mp3 \
-     -af "apad=whole_dur=<DURATION>,loudnorm=I=-14:TP=-1.0:LRA=7,aformat=channel_layouts=stereo:sample_rates=48000" \
+     -af "pan=stereo|c0=c0|c1=c0,loudnorm=I=-14:TP=-1.0:LRA=7,aformat=sample_rates=48000,apad" \
      -t <DURATION> chapters/<bab>/<nn-topik>/audio/vo_norm.wav
    ```
 
@@ -53,7 +53,7 @@ Gunakan workflow ini dari root repo `math-motionmaxxing-studio` agar tetap **100
 - Stage `1080×1920`, `30 fps`, dark-mode UI SaaS, **kartu opaque** (`#1C1F28`/`#12141A`, `z-index: 10`), avatar `assets/presenter.png` (`z-index: 5`) terselip rapi di balik tepi atas card dengan animasi ekspresif & voice pill sinkron suara.
 - **Coret-coret papan tulis SVG** (`strokeDashoffset` + `M.kf`), diukur via `getBoundingClientRect()` **setelah** `katex.render(...)` dan **sebelum** `M.show(...)` / `M.enter(...)`. Gunakan `displayMode: false` untuk baris rumus yang dilingkari agar oval pas membungkus teks.
 - **CaptionBar** bawah sinkron kata dengan highlight kuning (`#FACC15`) + progress bar tipis.
-- Sertakan `anti-trap tip pill` (Beat 4) dan `TRIK KILAT` (Beat 5). **Jangan** menampilkan AI chat prompt box atau label stack internal (`KaTeX`, `arboTTS`, `Motionmaxxing`).
+- Sertakan `anti-trap tip pill` (Beat 4) dan `TRIK KILAT` (Beat 5). **Jangan** menampilkan AI chat prompt box atau label stack internal (`KaTeX`, `Edge TTS`, `Motionmaxxing`).
 - Buat `thumb-vertical.html` (`1080×1920`) dan `thumb-youtube.html` (`1280×720`) dengan `margin-top: 112px` pada `.card-wrap` thumbnail vertikal agar kepala presenter tidak menabrak headline.
 
 ## Step 5: Visual QA (Stills & Thumbnails Sebelum Full MP4)
@@ -62,7 +62,7 @@ node scripts/render.mjs chapters/<bab>/<nn-topik>/index.html --still <t1,t2,t3,t
 node scripts/render.mjs chapters/<bab>/<nn-topik>/thumb-vertical.html --still 0 chapters/<bab>/<nn-topik>/stills_tv
 node scripts/render.mjs chapters/<bab>/<nn-topik>/thumb-youtube.html --still 0 chapters/<bab>/<nn-topik>/stills_ty
 ```
-Periksa **semua** PNG: tidak ada KaTeX overflow/clipping, coret-coret tidak memotong angka/operator, tidak ada overlap presenter/caption, ukuran thumbnail `< 2 MB`. Jika perlu revisi visual, **jangan** generate ulang audio `arboTTS`.
+Periksa **semua** PNG: tidak ada KaTeX overflow/clipping, coret-coret tidak memotong angka/operator, tidak ada overlap presenter/caption, ukuran thumbnail `< 2 MB`. Pakai kembali audio untuk revisi visual.
 
 ## Step 6: Render Full MP4, Verifikasi & Metadata
 ```bash
@@ -79,3 +79,7 @@ ffprobe -v error \
   && echo "MP4_OK"
 ```
 Tulis `out/<bab>/<nn-topik>.txt` berisi: 3 opsi judul YouTube/Shorts (`≤ 100` karakter, tanpa `<`/`>`), deskripsi lengkap YouTube, tag/keyword, caption TikTok/Reels, dan daftar file aset.
+
+- Pilih satu topik utama dan satu frasa persiapan ujian yang cocok untuk tiap opsi judul. Gunakan keduanya secara natural pada baris awal deskripsi. Bedakan pembuka tiap video lewat keterampilan yang dilatih. [Panduan deskripsi YouTube](https://support.google.com/youtube/answer/12948449?hl=id)
+- Gunakan nama mata uji TKA sesuai cakupan resmi. Untuk latihan konsep pendukung UTBK-SNBT, sebutkan keterampilan yang dituju seperti manipulasi aljabar, Pengetahuan Kuantitatif atau Penalaran Matematika. [Kerangka TKA](https://pusmendik.kemdikbud.go.id/tka/) · [Informasi UTBK-SNBT](https://snpmb.id/utbk-snbt/informasi-umum)
+- Cantumkan sumber soal setelah ringkasan materi. Pakai label `latihan` atau `bekal` untuk soal buku. Gunakan sebutan soal resmi, kisi-kisi, atau tahun ujian hanya jika sumber dan isi mendukung klaim tersebut.

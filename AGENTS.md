@@ -5,9 +5,9 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
 ## 1. Arsitektur & Stack (Portable / Repo-Relative)
 - **Video Engine:** **Motionmaxxing** (`HTML/CSS/GSAP` + `runtime/motion.js` + Chrome headless `scripts/render.mjs` + `scripts/_cdp.mjs` + FFmpeg).
 - **Math Rendering:** **Offline KaTeX** lokal (nol CDN) dari folder `katex/` bersama (`../../katex/` atau `../../../katex/` relatif terhadap subfolder materi `chapters/<bab>/<nn-topik>/index.html`).
-- **Narasi & Audio:** **`arboTTS`** lokal/offline (`nina` default, Apache-2.0 commercial-clean; opsional `--voice omar`), dipanggil menggunakan:
-  - Python runtime: `./.venv/bin/python` (macOS/Linux) atau `.\.venv\Scripts\python.exe` (Windows) — install dari `requirements.txt`. *(Fallback bila lokal `.venv` belum dibuat: env var `ARBOTTS_PYTHON` atau `../math-video-studio/.venv/bin/python`.)*
-  - Skrip TTS: `scripts/arbotts_vo.py`
+- **Narasi & Audio:** Gunakan **Edge TTS** dengan suara laki-laki **Ardi** (`id-ID-ArdiNeural`), `--rate=+4%` dan `--pitch=+0Hz`. Sintesis membutuhkan internet.
+  - Python runtime: `./.venv/bin/python` (macOS/Linux) atau `.\.venv\Scripts\python.exe` (Windows), dengan dependensi dari `requirements.txt`.
+  - Skrip TTS: `scripts/edge_vo.py`. Gunakan timestamp `WordBoundary` di `vo.words.json` untuk caption dan cek pelafalan bagian yang padat rumus.
 - **Skill lokal repo:** `.agents/skills/math-motionmaxxing-studio/SKILL.md` dan `.agents/skills/math-pedagogy-id/SKILL.md`.
 - **Seek Contract:** Semua animasi wajib menggunakan API `M.*` dari `runtime/motion.js`; dilarang memakai `setTimeout`, `Math.random`, atau CSS animations.
 
@@ -24,18 +24,18 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
 - **Subtitle bar:** word-synced bottom subtitle bar (`CaptionBar` style) yang sinkron dari `vo.words.json`, dengan highlight kata kunci matematika.
 - **Avatar presenter:** gunakan `assets/presenter.png` (foto transparan presenter, `z-index: 5`) yang diselipkan rapi di tepi atas card dengan animasi ekspresif & indikator suara sinkron voiceover (menggantikan maskot terracotta lama).
 - **Coret-coret papan tulis:** sertakan animasi SVG *hand-drawn* (lingkaran, garis bawah, coret silang, panah, sparkle via `strokeDashoffset` + `M.kf`) yang sinkron dengan voiceover untuk mengarahkan fokus siswa ke bagian rumus yang sedang dibahas.
-- **Larangan visual:** **Jangan** menampilkan AI chat prompt box / slash-command dock, atau label stack internal (`KaTeX`, `arboTTS`, `Motionmaxxing`) di dalam video edukasi.
+- **Larangan visual:** **Jangan** menampilkan AI chat prompt box / slash-command dock, atau label stack internal (`KaTeX`, `Edge TTS`, `Motionmaxxing`) di dalam video edukasi.
 
 ## 4. Pedagogik & Gaya Bahasa
 - Ikuti standar pedagogik di [.agents/skills/math-pedagogy-id/SKILL.md](.agents/skills/math-pedagogy-id/SKILL.md):
   - **Gaya bahasa teman sebaya (peer-to-peer):** santai, kekinian, dan terasa seperti teman yang lagi ngasih tahu temannya — **bukan** guru ke murid. Hindari sapaan formal/menggurui (*"adik-adik"*, *"anak-anak"*) dan frasa kaku buku paket (*"marilah kita perhatikan"*, *"diperoleh"*, *"berdasarkan sifat tersebut maka"*).
   - **Sisipkan humor ringan:** tambahkan celetukan lucu yang natural dan relate dengan anak sekolah (mis. analogi santai, bukan lebay/cringe) agar pembahasan terasa cair dan nggak ngebosenin.
-  - **Ramah `arboTTS`:** tetap tulis kata secara utuh (bukan singkatan chat seperti `bgt`/`gk`/`kyk`) agar pelafalan `nina` tetap mulus dan natural.
+  - **Ramah TTS:** tulis kata secara utuh dan gunakan kalimat pendek agar pelafalan Ardi jelas.
   - Verifikasi aljabar & kunci jawaban sebelum menyusun narasi dan visual; gaya boleh santai, tapi konsep dan langkah matematika wajib 100% benar.
   - Jika ada salah cetak pada sumber/buku, ajarkan langkah yang benar secara matematis dan beri catatan singkat.
 
 ## 5. Audio & Normalisasi
-- Tulis narasi di `chapters/<bab>/<nn-topik>/audio/vo.txt` dengan ejaan fonetik bahasa Indonesia yang natural agar pelafalan `arboTTS` jelas.
+- Tulis narasi di `chapters/<bab>/<nn-topik>/audio/vo.txt` dengan ejaan bahasa Indonesia yang natural. Eja variabel dan simbol sesuai cara bacanya bila perlu.
 - Normalisasi audio ke `-14 LUFS`, `48 kHz` stereo WAV (`*_norm.wav`) sesuai durasi video sebelum render MP4 akhir.
 - **Dilarang** men-generate ulang audio hanya untuk perbaikan visual, layout, font size, atau timing animasi; perbaiki HTML lalu render ulang saja.
 
@@ -49,3 +49,8 @@ Sebelum menyatakan video selesai:
 
 ## 7. Komunikasi
 - Jawab ringkas dalam bahasa Indonesia (pertahankan istilah teknis bahasa Inggris yang umum) dan sertakan tautan file `file://` yang dapat diklik.
+
+## 8. SEO YouTube untuk Persiapan Ujian
+- Untuk setiap video baru, siapkan metadata dengan topik spesifik dan kaitan ke TKA SMA atau UTBK-SNBT yang sesuai dengan materi. Cek cakupan dan nama mata uji di sumber resmi saat menulis klaim spesifik.
+- Pakai frasa topik dan istilah ujian yang relevan pada judul dan pembuka deskripsi. Jelaskan keterampilan yang dilatih, simpan jawaban untuk pembahasan di video, dan gunakan tag serta hashtag secukupnya.
+- Gunakan label latihan atau penguatan dasar sesuai isi. Cantumkan tahun hanya bila konten memang terikat pada edisi ujian tersebut.

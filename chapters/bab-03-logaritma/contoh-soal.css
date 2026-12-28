@@ -1,0 +1,46 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #f2f5fc; background: #10131e; }
+#main { --accent: #79e6d8; width: 1080px; height: 1920px; position: relative; overflow: hidden; isolation: isolate; background: #10131e; }
+.backdrop { position: absolute; inset: 0; background: radial-gradient(ellipse at 94% 26%, color-mix(in srgb, var(--accent) 21%, #10131e), transparent 58%), radial-gradient(ellipse at 12% 62%, #292640, transparent 65%); }
+.backdrop::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(#ffffff30 1px, transparent 1px); background-size: 35px 35px; mask-image: linear-gradient(#000, transparent 78%); }
+.series { z-index: 2; position: absolute; top: 126px; left: 76px; display: flex; align-items: center; gap: 20px; font-size: 34px; font-weight: 740; }
+.series span { border: 2px solid #535e76; border-radius: 10px; padding: 8px 14px; font-size: 28px; color: var(--accent); }
+.scene { position: absolute; inset: 0; }
+.headline { position: absolute; left: 76px; top: 226px; width: 922px; margin: 0; line-height: 1.03; font-size: 81px; letter-spacing: -.048em; font-weight: 820; }
+.presenter { position: absolute; z-index: 5; left: 717px; top: 454px; width: 285px; height: 367px; transform-origin: 60% 100%; filter: drop-shadow(0 12px 24px #0008); }
+.presenter img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center top; }
+.voice { position: absolute; left: 196px; top: 129px; display: flex; gap: 5px; align-items: center; padding: 9px 10px; height: 41px; background: #101420; border: 2px solid var(--accent); border-radius: 15px; }
+.voice i { width: 5px; height: 23px; background: var(--accent); border-radius: 6px; }
+.card { position: absolute; z-index: 10; left: 69px; top: 661px; width: 942px; min-height: 563px; padding: 42px; border: 2px solid #485268; border-top: 5px solid var(--accent); border-radius: 37px; background: #1c1f28; box-shadow: 0 26px 58px #080a11a8; display: flex; flex-direction: column; justify-content: center; gap: 24px; }
+.tag { align-self: flex-start; background: #11151d; color: var(--accent); border-radius: 9px; border: 1px solid #49526a; font-size: 29px; font-weight: 750; padding: 8px 16px; }
+.prompt, .note { margin: 0; font-size: 33px; line-height: 1.3; color: #e4e8f4; }
+.math { display: grid; place-items: center; text-align: center; position: relative; min-height: 116px; padding: 23px 17px; font-size: 63px; background: #12141a; border: 1px solid #3d475a; border-radius: 18px; }
+.math .katex, .choice .katex { font-size: 1em; white-space: nowrap; }
+.math.lead { color: var(--accent); }
+.questions { display: flex; flex-direction: column; gap: 13px; }
+.questions .math { font-size: 57px; min-height: 96px; padding: 12px 16px; }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.choice { display: flex; align-items: center; gap: 15px; padding: 10px 14px; min-height: 69px; font-size: 37px; background: #131720; border: 1px solid #424a5a; border-radius: 12px; }
+.choice b { color: #b6c3da; min-width: 33px; }
+.finish .math { min-height: 180px; color: var(--accent); font-size: 83px; }
+.finish .tag { background: var(--accent); color: #172233; }
+.doodle { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.doodle path { fill: none; stroke: var(--accent); stroke-width: 4.5; stroke-linecap: round; }
+.captions { position: absolute; z-index: 20; top: 1560px; left: 73px; right: 73px; height: 140px; font-size: 48px; font-weight: 770; text-align: center; }
+.caption { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.progress { position: absolute; z-index: 20; top: 1724px; left: 77px; right: 77px; height: 7px; border-radius: 6px; overflow: hidden; background: #3b465a; }
+.progress div { height: 100%; transform-origin: left; background: linear-gradient(90deg, var(--accent), #d5c9ff); }
+#main.thumbnail { display: block; }
+.thumbnail .series { top: 155px; }
+.thumbnail .headline { top: 295px; }
+.thumbnail .presenter { width: 375px; height: 520px; top: 580px; left: 620px; }
+.thumbnail .card { top: 835px; min-height: 515px; }
+.thumbnail .questions .math { font-size: 67px; min-height: 123px; }
+#main.wide { width: 1280px; height: 720px; }
+.wide .series { top: 78px; left: 68px; font-size: 24px; }
+.wide .series span { font-size: 21px; }
+.wide .headline { top: 160px; left: 68px; width: 745px; font-size: 65px; }
+.wide .presenter { top: 104px; left: 858px; width: 360px; height: 531px; }
+.wide .card { left: 67px; top: 386px; width: 766px; min-height: 250px; padding: 26px; border-radius: 24px; }
+.wide .questions { gap: 10px; }
+.wide .questions .math { font-size: 45px; min-height: 77px; }

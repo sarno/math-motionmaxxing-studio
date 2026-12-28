@@ -1,0 +1,5 @@
+Pecahan ini kelihatan panjang gara-gara ada log di mana-mana. Coba fokus ke pembilangnya. Dua bentuk kuadrat dikurang, kamu ingat pola yang mana?
+Anggap log a sebagai satu paket, dan log b satu paket lagi. Selisih kuadrat jadi jumlah kedua paket dikali selisihnya.
+Jumlah tadi juga ada di penyebut. Karena penyebut harus bukan nol, faktor kembar itu boleh dicoret. Tinggal log a dikurang log b.
+Ini bagian yang sering ketuker. Kurang di luar log berubah jadi bagi di dalam. Jadi kita menulis log dari a dibagi b.
+Opsi C. Ingat urutannya. Faktorkan selisih kuadrat dulu, baru pakai sifat log. Dengan begitu, langkahnya kelihatan tanpa coret-coret asal.

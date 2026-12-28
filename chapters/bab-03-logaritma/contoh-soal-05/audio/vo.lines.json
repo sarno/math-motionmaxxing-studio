@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Basis yang diketahui tujuh dan dua, tapi soal minta basis enam. Angka sembilan puluh delapan juga kelihatan random. Coba cari faktor yang nyambung ke kedua petunjuknya.",
+    "start": 0.0,
+    "end": 10.051
+  },
+  {
+    "text": "Sembilan puluh delapan itu dua kali tujuh kuadrat, dan enam itu dua kali tiga. Ganti basis ke dua, supaya log dua dan log tiga enak dipakai.",
+    "start": 12.211,
+    "end": 20.578
+  },
+  {
+    "text": "Buka perkaliannya jadi penjumlahan log. Di pembilang ada log tujuh basis dua. Itu kebalikan dari log dua basis tujuh, jadi satu per a.",
+    "start": 20.958,
+    "end": 30.057
+  },
+  {
+    "text": "Masukkan b untuk log tiga, dan satu untuk log dua. Untuk merapikan pembilang, kalikan atas dan bawah dengan a. Faktor a di penyebut jangan sampai kelupaan.",
+    "start": 30.437,
+    "end": 40.955
+  },
+  {
+    "text": "Ketemu opsi C. Kuncinya memilih basis dua sebelum menghitung. Setelah itu, dua petunjuk dari soal bisa langsung kita pakai.",
+    "start": 41.335,
+    "end": 48.812
+  }
+]

@@ -36,7 +36,7 @@ Pilih metode dengan beban hitung paling ringan bagi siswa SMA:
   - Gunakan transisi & frasa santai seperti *"nih liat"*, *"aslinya simpel banget"*, *"tinggal gabungin aja"*, *"jangan sampai ketipu ya"*, *"nah, langsung beres!"*, *"auto paham"*, *"gampang parah"*.
   - Gunakan kalimat pendek, aktif, dan ritme ngobrol yang enak didengar.
   - Selipkan **humor ringan & relate** kalau pas (mis. *"ini bukan ujian kesabaran kok"*, *"masih gendut, kita dietin dulu"*, *"rame kayak grup chat kelas"*) supaya suasana belajar tetap cair, asyik, dan nggak cringe.
-- **Ramah `arboTTS`:** Tulis kata secara utuh dan fonetik (mis. *"banget"* bukan *"bgt"*, *"nggak"* bukan *"gk"*, *"kayak"* bukan *"kyk"*) supaya pelafalan `arboTTS` (`nina`) tetap mulus dan natural. Eja variabel matematika secara fonetik bila perlu agar tidak terdengar kaku (mis. `eks` untuk `x`, `ye` untuk `y`, `en` untuk `n`, `aa` untuk `A`, `be` untuk `B`), dan pisahkan angka dari nama variabel (mis. `"dua en"`, bukan `"2en"`).
+- **Ramah TTS:** Tulis kata secara utuh dan gunakan kalimat pendek agar suara Ardi terdengar seperti teman yang sedang menjelaskan. Eja variabel dan angka sesuai cara bacanya bila perlu (mis. `eks` untuk `x`, `en` untuk `n`, dan `dua en` untuk `2n`).
 - **Tetap akurat secara konsep:** Gaya bahasa boleh santai dan cair, tapi definisi, syarat, tanda, dan langkah aljabar wajib 100% benar.
 
 ## 4. Anti-Jebakan & `TRIK KILAT`

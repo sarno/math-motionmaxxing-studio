@@ -1,0 +1,69 @@
+{
+  "number": 5,
+  "page": "45–46",
+  "title": "Mencari log 98 basis 6",
+  "accent": "#91c6ff",
+  "prompt": "Gunakan dua nilai log yang diketahui.",
+  "question": [
+    "\\log_7 2=a,\\qquad\\log_2 3=b",
+    "\\log_6 98=?"
+  ],
+  "options": [
+    "\\frac a{a+b}",
+    "\\frac{a+2}{b+1}",
+    "\\frac{a+2}{a(b+1)}",
+    "\\frac{a+1}{b+2}",
+    "\\frac{a+2}{b(a+1)}"
+  ],
+  "answer": "C",
+  "hook": "Mencari log 98 basis 6",
+  "beats": [
+    {
+      "title": "Mencari log 98 basis 6",
+      "tag": "Pilih basis yang nyambung",
+      "rows": [],
+      "note": "",
+      "voice": "Basis yang diketahui tujuh dan dua, tapi soal minta basis enam. Angka sembilan puluh delapan juga kelihatan random. Coba cari faktor yang nyambung ke kedua petunjuknya."
+    },
+    {
+      "title": "Pecah 98 dan 6",
+      "tag": "Ganti ke basis 2",
+      "rows": [
+        "98=2\\cdot7^2,\\quad6=2\\cdot3",
+        "\\log_6 98=\\frac{\\log_2(2\\cdot7^2)}{\\log_2(2\\cdot3)}"
+      ],
+      "note": "Basis yang sama di pembilang dan penyebut.",
+      "voice": "Sembilan puluh delapan itu dua kali tujuh kuadrat, dan enam itu dua kali tiga. Ganti basis ke dua, supaya log dua dan log tiga enak dipakai."
+    },
+    {
+      "title": "Balik log basis tujuh",
+      "tag": "Kebalikan",
+      "rows": [
+        "\\log_2 7=\\frac1{\\log_7 2}=\\frac1a",
+        "\\frac{\\log_2 2+2\\log_2 7}{\\log_2 2+\\log_2 3}"
+      ],
+      "note": "Log basis 2 dari 2 bernilai 1.",
+      "voice": "Buka perkaliannya jadi penjumlahan log. Di pembilang ada log tujuh basis dua. Itu kebalikan dari log dua basis tujuh, jadi satu per a."
+    },
+    {
+      "title": "Rapiin pecahan bertingkat",
+      "tag": "Jebakan",
+      "rows": [
+        "\\frac{1+\\frac2a}{1+b}",
+        "=\\frac{a+2}{a(1+b)}"
+      ],
+      "note": "Faktor a ikut masuk ke penyebut.",
+      "voice": "Masukkan b untuk log tiga, dan satu untuk log dua. Untuk merapikan pembilang, kalikan atas dan bawah dengan a. Faktor a di penyebut jangan sampai kelupaan."
+    },
+    {
+      "title": "Basis dua menyatukan petunjuk",
+      "tag": "Trik kilat",
+      "rows": [
+        "\\log_6 98=\\frac{a+2}{a(b+1)}"
+      ],
+      "note": "Pilih basis yang cocok dengan faktor soalnya.",
+      "voice": "Ketemu opsi C. Kuncinya memilih basis dua sebelum menghitung. Setelah itu, dua petunjuk dari soal bisa langsung kita pakai."
+    }
+  ],
+  "sourceNote": ""
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Di soal sudah ada eks tambah ye dan eks kurang ye. Yang ditanya malah eks kuadrat kurang ye kuadrat. Coba tebak, operasi apa yang menghubungkan ketiganya?",
+    "start": 0.0,
+    "end": 9.039
+  },
+  {
+    "text": "Faktorkan selisih kuadrat. Keluar eks tambah ye dikali eks kurang ye. Karena empat itu dua kuadrat, pindah ke basis dua memberi faktor setengah di depan.",
+    "start": 11.199,
+    "end": 20.526
+  },
+  {
+    "text": "Untuk faktor pertama, balik basis dan argumennya. Nilai log basis dua dari eks tambah ye adalah satu per a.",
+    "start": 20.906,
+    "end": 27.688
+  },
+  {
+    "text": "Di faktor kedua ada delapan. Tulis sebagai dua pangkat tiga. Log basis eks kurang ye dari dua adalah b per tiga. Setelah dibalik, hasilnya tiga per b.",
+    "start": 28.068,
+    "end": 39.175
+  },
+  {
+    "text": "Masukkan dua nilai itu dan samakan penyebut. Jangan lupa faktor setengah. Hasilnya tiga a tambah b, dibagi dua a b. Jadi pilih D.",
+    "start": 39.555,
+    "end": 49.821
+  }
+]

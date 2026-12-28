@@ -1,0 +1,69 @@
+{
+  "number": 9,
+  "page": "47–48",
+  "title": "81 dan 27 jadi pangkat 3",
+  "accent": "#a5aeff",
+  "prompt": "Untuk a dan b positif dengan basis log yang sah, cari nilai ini.",
+  "question": [
+    "\\log_a(81^b)=\\log_b(27^a)",
+    "\\sqrt{\\log_{a^{1/(3a)}}\\!\\left(b^{1/b}\\right)}=?"
+  ],
+  "options": [
+    "\\frac{2a}{3b}",
+    "\\frac{3a}{4b}",
+    "\\frac ab",
+    "\\frac{3a}{2b}",
+    "\\frac{4a}{3b}"
+  ],
+  "answer": "D",
+  "hook": "81 dan 27 jadi pangkat 3",
+  "beats": [
+    {
+      "title": "81 dan 27 jadi pangkat 3",
+      "tag": "Cari pangkat yang sama",
+      "rows": [],
+      "note": "",
+      "voice": "Soal terakhir punya akar dan basis berpangkat. Kelihatan ramai, ya. Mulai dari delapan puluh satu dan dua puluh tujuh. Dua-duanya bisa ditulis sebagai pangkat tiga."
+    },
+    {
+      "title": "Ubah kedua argumen",
+      "tag": "Basis pangkat 3",
+      "rows": [
+        "81^b=3^{4b},\\qquad27^a=3^{3a}",
+        "4b\\log_a 3=3a\\log_b 3"
+      ],
+      "note": "Di pembahasan buku, pangkat kanan 3a kurang tercetak.",
+      "voice": "Delapan puluh satu itu tiga pangkat empat, dan dua puluh tujuh itu tiga pangkat tiga. Pangkat di kanan lengkapnya tiga a. Setelah kedua pangkat turun, kita dapat empat b dan tiga a."
+    },
+    {
+      "title": "Sambungkan kedua log",
+      "tag": "Perubahan basis",
+      "rows": [
+        "\\frac{\\log_a 3}{\\log_b 3}=\\log_a b",
+        "\\log_a b=\\frac{3a}{4b}"
+      ],
+      "note": "Basis a dan b berbeda dari 1.",
+      "voice": "Bagi supaya dua log yang argumennya tiga ada di satu sisi. Rasio log basis a dan log basis b dari angka tiga sama dengan log basis a dari b. Nilainya tiga a per empat b."
+    },
+    {
+      "title": "Hitung bagian dalam akar",
+      "tag": "Rasio pangkat",
+      "rows": [
+        "\\log_{a^{1/(3a)}}(b^{1/b})=\\frac{1/b}{1/(3a)}\\log_a b",
+        "=\\frac{3a}{b}\\cdot\\frac{3a}{4b}=\\left(\\frac{3a}{2b}\\right)^2"
+      ],
+      "note": "Pangkat argumen dibagi pangkat basis.",
+      "voice": "Di dalam akar, gunakan pangkat argumen dibagi pangkat basis. Hasilnya tiga a per b, dikali tiga a per empat b. Setelah dirapikan, ini kuadrat dari tiga a per dua b."
+    },
+    {
+      "title": "Ambil akar positif",
+      "tag": "Jebakan dan trik kilat",
+      "rows": [
+        "\\sqrt{\\left(\\frac{3a}{2b}\\right)^2}=\\frac{3a}{2b}"
+      ],
+      "note": "a dan b positif, jadi 3a/(2b) positif.",
+      "voice": "Akar kuadrat memberi nilai mutlak. Karena a dan b positif, hasilnya tiga a per dua b. Pilih D. Selalu cek tanda sebelum membuka akar kuadrat."
+    }
+  ],
+  "sourceNote": "Pada baris antara di hlm. 48, pangkat ruas kanan pada 3 kurang tercetak. Bentuk yang benar ialah 3 pangkat 3a karena 27 pangkat a sama dengan (3 pangkat 3) pangkat a. Jawaban D tetap benar."
+}

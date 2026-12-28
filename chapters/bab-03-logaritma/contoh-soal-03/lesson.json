@@ -1,0 +1,68 @@
+{
+  "number": 3,
+  "page": "45",
+  "title": "Jumlah kuadrat dua log",
+  "accent": "#f7cc7c",
+  "prompt": "Jika kondisi ini berlaku, cari jumlah kuadratnya.",
+  "question": [
+    "\\log_a b+\\log_b a=3",
+    "(\\log_a b)^2+(\\log_b a)^2=?"
+  ],
+  "options": [
+    "2",
+    "5",
+    "7",
+    "9",
+    "11"
+  ],
+  "answer": "C",
+  "hook": "Jumlah kuadrat dua log",
+  "beats": [
+    {
+      "title": "Jumlah kuadrat dua log",
+      "tag": "Pilih hasilnya",
+      "rows": [],
+      "note": "",
+      "voice": "Jumlahnya tiga. Kalau yang diminta jumlah kuadratnya, apakah jawabannya sembilan? Tahan dulu. Ada satu suku yang gampang kebawa."
+    },
+    {
+      "title": "Lihat pasangan kebalikan",
+      "tag": "Kali silang basis",
+      "rows": [
+        "u=\\log_a b,\\quad v=\\log_b a",
+        "uv=\\log_a a=1"
+      ],
+      "note": "Kedua basis harus valid.",
+      "voice": "Log basis a dari b dan log basis b dari a saling berkebalikan. Kalau dikalikan, hasilnya satu. Bagian ini yang bikin hitungannya singkat."
+    },
+    {
+      "title": "Kuadratkan jumlahnya",
+      "tag": "Identitas aljabar",
+      "rows": [
+        "(u+v)^2=u^2+2uv+v^2",
+        "3^2=u^2+2(1)+v^2"
+      ],
+      "note": "Suku silang ikut muncul.",
+      "voice": "Kuadrat dari jumlah adalah kuadrat pertama, ditambah dua kali hasil kali, lalu kuadrat kedua. Tiga kuadrat sama dengan sembilan. Suku silangnya dua kali satu."
+    },
+    {
+      "title": "Keluarkan suku silang",
+      "tag": "Jebakan",
+      "rows": [
+        "u^2+v^2=9-2(1)=7"
+      ],
+      "note": "Yang ditanya hanya dua suku kuadrat.",
+      "voice": "Soalnya cuma minta dua kuadrat. Keluarkan suku silang dari sembilan. Sembilan kurang dua sama dengan tujuh."
+    },
+    {
+      "title": "Cukup jumlah dan hasil kali",
+      "tag": "Trik kilat",
+      "rows": [
+        "(\\log_a b)^2+(\\log_b a)^2=7"
+      ],
+      "note": "Gunakan (u + v)² − 2uv.",
+      "voice": "Jawabannya C. Kita bisa sampai ke tujuh cukup dari jumlah dan hasil kalinya. Nilai masing-masing log boleh tetap jadi misteri."
+    }
+  ],
+  "sourceNote": ""
+}

@@ -1,0 +1,69 @@
+{
+  "number": 4,
+  "page": "45",
+  "title": "Dari akar tiga ke 27",
+  "accent": "#83e8ae",
+  "prompt": "Cari nilai log berikut dalam a.",
+  "question": [
+    "\\log_2\\sqrt3=a",
+    "\\log_4 27=?"
+  ],
+  "options": [
+    "3a",
+    "\\frac32a",
+    "\\frac23a",
+    "\\frac34a",
+    "\\frac12a"
+  ],
+  "answer": "A",
+  "hook": "Dari akar tiga ke 27",
+  "beats": [
+    {
+      "title": "Dari akar tiga ke 27",
+      "tag": "Pakai yang diketahui",
+      "rows": [],
+      "note": "",
+      "voice": "Dikasih log akar tiga dengan basis dua, tapi yang ditanya log dua puluh tujuh dengan basis empat. Kelihatannya beda jauh. Coba cek hubungan dua dan empat."
+    },
+    {
+      "title": "Kuadratkan basis dan argumen",
+      "tag": "Pangkat seimbang",
+      "rows": [
+        "2^2=4,\\qquad(\\sqrt3)^2=3",
+        "\\log_2\\sqrt3=\\log_4 3"
+      ],
+      "note": "Pangkat yang sama saling habis.",
+      "voice": "Dua dikuadratkan jadi empat. Akar tiga dikuadratkan jadi tiga. Karena basis dan argumennya sama-sama dikuadratkan, nilai lognya tetap."
+    },
+    {
+      "title": "Simpan bentuk yang kita butuhkan",
+      "tag": "Substitusi",
+      "rows": [
+        "\\log_4 3=a",
+        "27=3^3"
+      ],
+      "note": "Sekarang basisnya sudah empat.",
+      "voice": "Berarti log tiga dengan basis empat itu a. Nah, dua puluh tujuh bisa ditulis tiga pangkat tiga. Kita sudah punya potongan yang diperlukan."
+    },
+    {
+      "title": "Turunkan pangkat tiga",
+      "tag": "Jebakan",
+      "rows": [
+        "\\log_4(3^3)=3\\log_4 3",
+        "=3a"
+      ],
+      "note": "Pangkat 3 jadi pengali.",
+      "voice": "Pangkat tiga di dalam log turun jadi pengali. Basisnya tetap empat. Karena log tiga tadi nilainya a, hasilnya tiga kali a."
+    },
+    {
+      "title": "Pangkat yang sama, log tetap",
+      "tag": "Trik kilat",
+      "rows": [
+        "\\log_4 27=3a"
+      ],
+      "note": "Ubah bentuk yang diketahui agar basisnya cocok.",
+      "voice": "Pilih A, tiga a. Kalau basis dan argumennya sama-sama berpangkat, cek dulu apakah pangkatnya sama. Itu bisa memotong beberapa langkah."
+    }
+  ],
+  "sourceNote": ""
+}

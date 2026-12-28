@@ -1,0 +1,69 @@
+{
+  "number": 7,
+  "page": "46–47",
+  "title": "Awas, basisnya tertukar",
+  "accent": "#ffd18e",
+  "prompt": "Cari nilai log dengan basis terbalik.",
+  "question": [
+    "\\log_b a+\\log_b(a^2)=4",
+    "\\log_a b=?"
+  ],
+  "options": [
+    "\\frac34",
+    "\\frac12",
+    "\\frac43",
+    "2",
+    "\\frac32"
+  ],
+  "answer": "A",
+  "hook": "Awas, basisnya tertukar",
+  "beats": [
+    {
+      "title": "Awas, basisnya tertukar",
+      "tag": "Pilih pecahan yang tepat",
+      "rows": [],
+      "note": "",
+      "voice": "Di soal ada log dengan basis b, tapi jawabannya minta log dengan basis a. Perhatikan dua hal. Pangkat dua ada di argumen, lalu basis dan argumennya ditukar."
+    },
+    {
+      "title": "Pindahkan pangkat 2",
+      "tag": "Sifat pangkat",
+      "rows": [
+        "\\log_b(a^2)=2\\log_b a",
+        "\\log_b a+2\\log_b a=4"
+      ],
+      "note": "Pangkat argumen menjadi pengali.",
+      "voice": "Pangkat dua dari a turun ke depan log sebagai pengali. Sekarang ada satu log basis b dari a, ditambah dua kali log yang sama."
+    },
+    {
+      "title": "Gabungkan log sejenis",
+      "tag": "Sederhanakan",
+      "rows": [
+        "3\\log_b a=4",
+        "\\log_b a=\\frac43"
+      ],
+      "note": "Bagi kedua ruas dengan 3.",
+      "voice": "Satu ditambah dua jadi tiga kali log. Bagi kedua ruas dengan tiga. Kita dapat empat per tiga, tapi cek dulu basis yang tertulis."
+    },
+    {
+      "title": "Balik nilainya",
+      "tag": "Jebakan",
+      "rows": [
+        "\\log_a b=\\frac1{\\log_b a}",
+        "=\\frac1{4/3}=\\frac34"
+      ],
+      "note": "Tukar basis dan argumen berarti ambil kebalikan.",
+      "voice": "Empat per tiga itu masih untuk basis b. Yang ditanya basis a. Kalau basis dan argumen ditukar, ambil kebalikannya. Jadi tiga per empat."
+    },
+    {
+      "title": "Baca lagi yang diminta",
+      "tag": "Trik kilat",
+      "rows": [
+        "\\log_a b=\\frac34"
+      ],
+      "note": "Empat per tiga adalah nilai log dengan basis b.",
+      "voice": "Jawabannya A. Opsi C kelihatan meyakinkan karena muncul di tengah hitungan. Biasakan cek lagi basis sebelum memilih jawaban."
+    }
+  ],
+  "sourceNote": ""
+}

@@ -22,8 +22,8 @@ import numpy as np
 import soundfile as sf
 
 DEFAULT_VOICE = "id-ID-ArdiNeural"
-DEFAULT_RATE = "+8%"
-DEFAULT_PITCH = "+8Hz"
+DEFAULT_RATE = "+4%"
+DEFAULT_PITCH = "+0Hz"
 DEFAULT_PAUSE = 0.45
 TARGET_SR = 44100
 
@@ -78,7 +78,7 @@ async def synth_line(
     pitch: str,
     tmp_mp3: Path,
 ) -> list[dict[str, Any]]:
-    comm = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch)
+    comm = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
     word_events: list[dict[str, Any]] = []
     with open(tmp_mp3, "wb") as fp:
         async for chunk in comm.stream():
@@ -139,6 +139,13 @@ async def run_all(args: argparse.Namespace) -> None:
 
         # Use exact Edge TTS WordBoundary tokens if available, otherwise estimate
         if events:
+            tokens = line_text.split()
+            if len(tokens) == len(events) and all(
+                normalize_word(token) == normalize_word(event["word"])
+                for token, event in zip(tokens, events)
+            ):
+                for token, event in zip(tokens, events):
+                    event["word"] = token
             for ev in events:
                 all_words.append(
                     {

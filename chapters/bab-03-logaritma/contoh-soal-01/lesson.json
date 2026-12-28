@@ -1,0 +1,69 @@
+{
+  "number": 1,
+  "page": "44",
+  "title": "Tiga suku, satu trik",
+  "accent": "#79e6d8",
+  "prompt": "Hitung nilai ekspresi ini.",
+  "question": [
+    "\\log_{\\frac15}625+\\log_{64}\\frac1{16}",
+    "+\\,4^{\\,3\\log_{25}5}"
+  ],
+  "options": [
+    "-4\\frac{19}{24}",
+    "3\\frac13",
+    "4\\frac23",
+    "5\\frac13",
+    "59\\frac13"
+  ],
+  "answer": "B",
+  "hook": "Tiga suku, satu trik",
+  "beats": [
+    {
+      "title": "Tiga suku, satu trik",
+      "tag": "Cari hasilnya",
+      "rows": [],
+      "note": "",
+      "voice": "Yang ini ada tiga suku. Dua logaritma dan satu pangkat. Sebelum hitung, coba lihat. Angka besar mana yang bisa ditulis sebagai pangkat kecil?"
+    },
+    {
+      "title": "Baca pangkatnya",
+      "tag": "Suku pertama",
+      "rows": [
+        "\\tfrac15=5^{-1},\\quad625=5^4",
+        "\\log_{5^{-1}}5^4=\\frac4{-1}=-4"
+      ],
+      "note": "Pangkat argumen dibagi pangkat basis.",
+      "voice": "Suku pertama berbasis seperlima. Seperlimanya lima pangkat minus satu, dan enam ratus dua puluh lima itu lima pangkat empat. Empat dibagi minus satu, hasilnya minus empat."
+    },
+    {
+      "title": "Basisnya sama-sama empat",
+      "tag": "Suku kedua",
+      "rows": [
+        "64=4^3,\\qquad\\tfrac1{16}=4^{-2}",
+        "\\log_{4^3}4^{-2}=-\\tfrac23"
+      ],
+      "note": "Argumen di bawah satu, basis di atas satu.",
+      "voice": "Di suku kedua, enam puluh empat itu empat pangkat tiga. Seperenam belas itu empat pangkat minus dua. Jadi logaritmanya minus dua per tiga."
+    },
+    {
+      "title": "Hitung log di pangkat",
+      "tag": "Jebakan",
+      "rows": [
+        "\\log_{25}5=\\tfrac12",
+        "4^{\\,3\\log_{25}5}=4^{3/2}=2^3=8"
+      ],
+      "note": "Faktor 3 ikut mengalikan eksponen.",
+      "voice": "Nah, log lima dengan basis dua puluh lima itu setengah. Jangan sampai faktor tiga ketinggalan. Empat pangkat tiga per dua sama dengan akar empat dipangkatkan tiga, yaitu delapan."
+    },
+    {
+      "title": "Jumlahkan ketiganya",
+      "tag": "Trik kilat",
+      "rows": [
+        "-4-\\frac23+8=3\\frac13"
+      ],
+      "note": "Samakan bilangan pokok sebelum berhitung.",
+      "voice": "Minus empat ditambah delapan jadi empat. Kurangi dua per tiga, hasilnya tiga sepertiga. Pilih B. Kalau angka kelihatan besar, cari bentuk pangkat kecilnya dulu."
+    }
+  ],
+  "sourceNote": ""
+}

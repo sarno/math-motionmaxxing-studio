@@ -1,0 +1,69 @@
+{
+  "number": 6,
+  "page": "46",
+  "title": "Rantai basis a, b, c",
+  "accent": "#e2a8ef",
+  "prompt": "Nyatakan logaritma yang ditanya dalam m dan n.",
+  "question": [
+    "\\log_a b=m,\\qquad\\log_b c=n",
+    "\\log_{ab}(bc)=?"
+  ],
+  "options": [
+    "m+n",
+    "mn",
+    "\\frac{m(1+n)}{1+m}",
+    "\\frac{n(1+m)}{1+n}",
+    "\\frac{1+mn}{1+m}"
+  ],
+  "answer": "C",
+  "hook": "Rantai basis a, b, c",
+  "beats": [
+    {
+      "title": "Rantai basis a, b, c",
+      "tag": "Hubungkan basisnya",
+      "rows": [],
+      "note": "",
+      "voice": "Ada log dari b kali c, dengan basis a kali b. Jangan langsung asal jumlah. Kita punya dua petunjuk yang bisa dirantai. Perhatikan huruf b di tengah."
+    },
+    {
+      "title": "Jembatani a ke c",
+      "tag": "Rantai log",
+      "rows": [
+        "\\log_a c=\\log_a b\\cdot\\log_b c",
+        "\\log_a c=mn"
+      ],
+      "note": "Huruf b jadi penghubung.",
+      "voice": "Log basis a dari b bisa dikali log basis b dari c. Rantainya menyambung dari a ke c. Karena dua nilainya m dan n, hasil kalinya m kali n."
+    },
+    {
+      "title": "Pakai satu basis",
+      "tag": "Ganti basis",
+      "rows": [
+        "\\log_{ab}(bc)=\\frac{\\log_a(bc)}{\\log_a(ab)}",
+        "=\\frac{\\log_a b+\\log_a c}{\\log_a a+\\log_a b}"
+      ],
+      "note": "Produk argumen menjadi jumlah log.",
+      "voice": "Sekarang tulis yang ditanya sebagai pecahan dengan basis a. Buka produk di pembilang dan penyebut. Di bawah ada log a dengan basis a, nilainya satu."
+    },
+    {
+      "title": "Bedakan pembilang dan penyebut",
+      "tag": "Jebakan",
+      "rows": [
+        "\\frac{\\log_a b+\\log_a c}{\\log_a a+\\log_a b}=\\frac{m+mn}{1+m}",
+        "1+m=\\log_a(ab)\\ne0"
+      ],
+      "note": "Basis ab harus berbeda dari 1.",
+      "voice": "Pembilangnya m tambah m kali n. Penyebutnya satu tambah m. Perhatikan, log a cuma muncul di penyebut. Makanya angka satu ada di bawah."
+    },
+    {
+      "title": "Faktorkan m",
+      "tag": "Trik kilat",
+      "rows": [
+        "\\log_{ab}(bc)=\\frac{m(1+n)}{1+m}"
+      ],
+      "note": "Rantai log sebelum substitusi.",
+      "voice": "Faktorkan m di pembilang. Hasilnya pilihan C. Polanya gampang diingat. Rantai log dulu, lalu pakai satu basis untuk dua bagian pecahan."
+    }
+  ],
+  "sourceNote": ""
+}

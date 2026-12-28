@@ -1,0 +1,68 @@
+{
+  "number": 2,
+  "page": "44",
+  "title": "Kenali selisih kuadrat",
+  "accent": "#aeb7ff",
+  "prompt": "Sederhanakan pecahan berikut.",
+  "question": [
+    "\\frac{(\\log a)^2-(\\log b)^2}{\\log a+\\log b}"
+  ],
+  "options": [
+    "-1",
+    "1",
+    "\\log\\frac ab",
+    "\\log a-b",
+    "\\log(a-b)"
+  ],
+  "answer": "C",
+  "hook": "Kenali selisih kuadrat",
+  "beats": [
+    {
+      "title": "Kenali selisih kuadrat",
+      "tag": "Pilih bentuknya",
+      "rows": [],
+      "note": "",
+      "voice": "Pecahan ini kelihatan panjang gara-gara ada log di mana-mana. Coba fokus ke pembilangnya. Dua bentuk kuadrat dikurang, kamu ingat pola yang mana?"
+    },
+    {
+      "title": "Faktorkan pembilang",
+      "tag": "Selisih kuadrat",
+      "rows": [
+        "u^2-v^2=(u+v)(u-v)",
+        "u=\\log a,\\quad v=\\log b"
+      ],
+      "note": "Kuadrat berlaku pada nilai logaritma.",
+      "voice": "Anggap log a sebagai satu paket, dan log b satu paket lagi. Selisih kuadrat jadi jumlah kedua paket dikali selisihnya."
+    },
+    {
+      "title": "Coret faktor yang sama",
+      "tag": "Sederhanakan",
+      "rows": [
+        "\\frac{\\cancel{(\\log a+\\log b)}(\\log a-\\log b)}{\\cancel{\\log a+\\log b}}",
+        "=\\log a-\\log b"
+      ],
+      "note": "a,b > 0 dan ab ≠ 1.",
+      "voice": "Jumlah tadi juga ada di penyebut. Karena penyebut harus bukan nol, faktor kembar itu boleh dicoret. Tinggal log a dikurang log b."
+    },
+    {
+      "title": "Kurang berubah jadi bagi",
+      "tag": "Jebakan",
+      "rows": [
+        "\\log a-\\log b=\\log\\!\\left(\\frac ab\\right)",
+        "\\log 8-\\log 2=\\log 4"
+      ],
+      "note": "Kedua log punya basis yang sama.",
+      "voice": "Ini bagian yang sering ketuker. Kurang di luar log berubah jadi bagi di dalam. Jadi kita menulis log dari a dibagi b."
+    },
+    {
+      "title": "Sisakan satu log",
+      "tag": "Trik kilat",
+      "rows": [
+        "\\log\\!\\left(\\frac ab\\right)"
+      ],
+      "note": "Faktorkan, coret faktor, lalu gabungkan log.",
+      "voice": "Opsi C. Ingat urutannya. Faktorkan selisih kuadrat dulu, baru pakai sifat log. Dengan begitu, langkahnya kelihatan tanpa coret-coret asal."
+    }
+  ],
+  "sourceNote": ""
+}
