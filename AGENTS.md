@@ -34,6 +34,16 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
   - Verifikasi aljabar & kunci jawaban sebelum menyusun narasi dan visual; gaya boleh santai, tapi konsep dan langkah matematika wajib 100% benar.
   - Jika ada salah cetak pada sumber/buku, ajarkan langkah yang benar secara matematis dan beri catatan singkat.
 
+### Format video kuis pembahasan
+
+- **Buka langsung dengan soal.** Tampilkan soal dan semua opsi sejak frame pertama. Ajukan satu pertanyaan singkat dengan gaya teman sebaya dan mulai hitung mundur segera setelah ajakan. Contoh narasi untuk nomor 1: “Dua persamaan, satu jawaban. Bisa cari nilai eks kali ye dalam dua belas detik?”
+- **Beri waktu berpikir sesuai tingkat soal.** Pakai 12 detik sebagai titik awal dan tambah jeda untuk soal yang perlu beberapa langkah. Pertahankan soal dan opsi di layar selama hitung mundur. Untuk soal yang lebih panjang, tampilkan “Butuh waktu lagi? Pause dulu.” Mulai narasi pembahasan setelah hitung mundur selesai.
+- **Tunjukkan perubahan rumus saat dijelaskan.** Munculkan satu perubahan per langkah dan sinkronkan anotasi SVG dengan narasi. Pada nomor 1, sorot 4 saat ditulis sebagai \(2^2\), lalu sorot eksponen yang dikurangkan saat \(2x-2\) muncul.
+- **Akhiri dengan satu trik yang bisa dipakai lagi.** Berikan jawaban setelah langkah penyelesaiannya, lalu rangkum konsep dalam satu kalimat. Sebutkan satu jebakan khas soal bila relevan.
+- **Buat tema berbeda dengan tata letak yang konsisten.** Variasikan warna aksen, bentuk kartu, dan gaya coretan. Pertahankan posisi soal, opsi, timer, dan subtitle agar siswa mudah mengikuti video berikutnya.
+
+Untuk seri **Latihan Soal 3 Logaritma**, buat satu video per soal. Gunakan presenter `assets/presenter.png` dan Edge TTS perempuan **Gadis** (`id-ID-GadisNeural`). Gunakan lima tema untuk kelompok nomor 1–8, 9–16, 17–24, 25–32, dan 33–40. Tema gelap dengan aksen mint di `chapters/bab-03-logaritma/latihan-03-soal-01/` menjadi acuan visual kelompok pertama.
+
 ## 5. Audio & Normalisasi
 - Tulis narasi di `chapters/<bab>/<nn-topik>/audio/vo.txt` dengan ejaan bahasa Indonesia yang natural. Eja variabel dan simbol sesuai cara bacanya bila perlu.
 - Normalisasi audio ke `-14 LUFS`, `48 kHz` stereo WAV (`*_norm.wav`) sesuai durasi video sebelum render MP4 akhir.
@@ -42,6 +52,7 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
 ## 6. Quality Gate Visual & Teknis (Wajib)
 Sebelum menyatakan video selesai:
 1. Render PNG stills untuk tiap beat & kedua thumbnail terlebih dahulu dan periksa semua gambar secara visual (cek overflow/clipping KaTeX, posisi coret-coret SVG, overlap presenter/subtitle, keterbacaan font, kebenaran rumus, ukuran thumbnail `< 2 MB`).
+   - Untuk video kuis, periksa keterbacaan soal dan opsi pada ukuran layar HP, tampilnya hitung mundur sampai akhir, dan sinkronisasi sorotan rumus dengan narasi. Pastikan jawaban dan pembahasan muncul setelah waktu berpikir habis.
 2. Render MP4 final dengan audio yang sudah dinormalisasi.
 3. Verifikasi stream MP4 akhir dengan:
    - `ffprobe` (`h264`, `yuv420p`, `30/1`, `aac`, `48000` Hz, stereo)
@@ -54,3 +65,4 @@ Sebelum menyatakan video selesai:
 - Untuk setiap video baru, siapkan metadata dengan topik spesifik dan kaitan ke TKA SMA atau UTBK-SNBT yang sesuai dengan materi. Cek cakupan dan nama mata uji di sumber resmi saat menulis klaim spesifik.
 - Pakai frasa topik dan istilah ujian yang relevan pada judul dan pembuka deskripsi. Jelaskan keterampilan yang dilatih, simpan jawaban untuk pembahasan di video, dan gunakan tag serta hashtag secukupnya.
 - Gunakan label latihan atau penguatan dasar sesuai isi. Cantumkan tahun hanya bila konten memang terikat pada edisi ujian tersebut.
+- Untuk seri Latihan Soal 3 Logaritma, arahkan metadata kepada siswa SMA yang mempersiapkan ujian sekolah, TKA, dan UTBK-SNBT. Jelaskan hubungan yang sesuai dengan isi tiap soal, misalnya penguatan dasar aljabar untuk penalaran matematika. Buat judul dan pembuka deskripsi yang spesifik untuk setiap soal, tanpa mengungkap jawaban sebelum pembahasan.

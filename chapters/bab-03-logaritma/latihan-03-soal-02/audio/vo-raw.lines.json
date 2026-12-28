@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Dua informasi logaritma ini bisa membantumu mencari logaritma lima belas. Coba pilih jawabanmu dalam dua belas detik!",
+    "start": 0.0,
+    "end": 8.68
+  },
+  {
+    "text": "Sudah pilih? Kita cari hubungan ketiga bilangan ini. Logaritma basis tiga dari dua adalah eks, dan logaritma basis dua dari lima adalah ye.",
+    "start": 9.954,
+    "end": 21.975
+  },
+  {
+    "text": "Kalikan keduanya. Dengan sifat rantai logaritma, hasilnya logaritma basis tiga dari lima, yaitu eks kali ye.",
+    "start": 23.244,
+    "end": 32.669
+  },
+  {
+    "text": "Sekarang ubah logaritma basis lima dari lima belas menjadi penjumlahan. Karena lima belas sama dengan tiga kali lima, hasilnya logaritma basis lima dari tiga ditambah satu.",
+    "start": 33.942,
+    "end": 46.768
+  },
+  {
+    "text": "Logaritma basis lima dari tiga adalah kebalikan dari logaritma basis tiga dari lima. Jadi nilainya satu dibagi eks kali ye.",
+    "start": 48.024,
+    "end": 57.605
+  },
+  {
+    "text": "Gabungkan satu dengan pecahan itu. Hasil akhirnya eks ye tambah satu, dibagi eks ye. Jawabannya B!",
+    "start": 58.866,
+    "end": 68.748
+  },
+  {
+    "text": "Trik kilat. Kalau basis dan bilangannya bertukar, nilai kedua logaritma saling berkebalikan.",
+    "start": 70.02,
+    "end": 77.089
+  }
+]
