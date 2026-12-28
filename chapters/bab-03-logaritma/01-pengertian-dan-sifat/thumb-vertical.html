@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<title>Thumbnail Logaritma</title>
+<link rel="stylesheet" href="../../../runtime/fonts.css">
+<link rel="stylesheet" href="../../../katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<div id="main" class="thumbnail" data-width="1080" data-height="1920">
+  <div class="backdrop"></div>
+  <div class="thumb-copy"><p>Pengertian dan Sifat Logaritma</p><h1>2 pangkat<br>berapa?</h1></div>
+  <div class="presenter"><img src="../../../assets/presenter-azzam.png" alt="Azzam"></div>
+  <div class="card thumb-card">
+    <div class="math" id="question"></div>
+    <p class="note">Temukan pangkatnya</p>
+  </div>
+</div>
+<script src="../../../katex/katex.min.js"></script>
+<script src="../../../runtime/vendor/gsap.min.js"></script>
+<script src="../../../runtime/motion.js"></script>
+<script>
+katex.render('2^{?}=8', document.getElementById('question'));
+Motion.film({ fps: 30, duration: 1, width: 1080, height: 1920 });
+window.__ready = Motion.loaded();
+</script>
+</html>

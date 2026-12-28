@@ -1,0 +1,92 @@
+[
+  {
+    "text": "Dua pangkat berapa supaya hasilnya delapan? Coba tebak dulu.",
+    "start": 0.0,
+    "end": 3.815
+  },
+  {
+    "text": "Tiga! Dua pangkat tiga sama dengan delapan. Kalau delapan dilogaritmakan dengan basis dua, jawabannya tiga. Jadi logaritma itu nyari pangkat yang hilang.",
+    "start": 5.955,
+    "end": 16.275
+  },
+  {
+    "text": "Di buku, basisnya ditulis kecil di kiri atas. Di sini kita tulis kecil di kanan bawah. Artinya sama.",
+    "start": 17.145,
+    "end": 24.331
+  },
+  {
+    "text": "Di bilangan real, basis harus positif dan beda dari satu. Angka yang masuk ke log juga harus positif. Satu dicoret dari pilihan basis karena satu dipangkatkan berapa pun, hasilnya tetap satu.",
+    "start": 25.201,
+    "end": 37.683
+  },
+  {
+    "text": "Sekarang lihat penjumlahan. Kalau basisnya sama, tambah di luar log jadi kali di dalam. Log basis dua dari empat ditambah log basis dua dari delapan, jadi log basis dua dari tiga puluh dua.",
+    "start": 38.553,
+    "end": 50.93
+  },
+  {
+    "text": "Cek pakai pangkat. Dua tambah tiga hasilnya lima. Dan dua pangkat lima memang tiga puluh dua. Kalau malah masukin empat tambah delapan, hasilnya dua belas. Jauh banget, kan?",
+    "start": 51.8,
+    "end": 64.417
+  },
+  {
+    "text": "Kalau tandanya kurang, di dalam berubah jadi bagi. Log basis dua dari delapan dikurang log basis dua dari empat, jadinya log basis dua dari dua. Hasilnya satu.",
+    "start": 65.287,
+    "end": 76.631
+  },
+  {
+    "text": "Itu juga alasan log dari basisnya sendiri selalu satu. Dua pangkat satu, ya dua.",
+    "start": 77.501,
+    "end": 82.82
+  },
+  {
+    "text": "Kalau angka di dalam log punya pangkat, pangkatnya bisa keluar jadi pengali. Ambil delapan kuadrat. Karena log basis dua dari delapan itu tiga, tinggal dua kali tiga. Dapat enam.",
+    "start": 83.69,
+    "end": 95.392
+  },
+  {
+    "text": "Kalau basis dan angkanya sama-sama berpangkat, ambil pangkat argumen dibagi pangkat basis. Di contoh ini, dua per tiga kali tiga, hasilnya dua. Cek, delapan pangkat dua itu enam puluh empat.",
+    "start": 96.262,
+    "end": 109.112
+  },
+  {
+    "text": "Perhatikan versi ini. Kalau pangkat basis dan argumennya sama, keduanya saling habis. Pangkat basisnya harus bukan nol, supaya basis baru tetap sah.",
+    "start": 109.982,
+    "end": 119.561
+  },
+  {
+    "text": "Ganti basis juga boleh. Log basis empat dari delapan sama dengan log basis dua dari delapan dibagi log basis dua dari empat. Tiga per dua.",
+    "start": 120.431,
+    "end": 129.753
+  },
+  {
+    "text": "Kalau basis dan angka di dalam log ditukar, nilainya jadi kebalikan. Tiga per dua berubah jadi dua per tiga. Kedua angkanya harus bisa jadi basis.",
+    "start": 130.623,
+    "end": 139.714
+  },
+  {
+    "text": "Nah, aturan yang sama bikin rantai ini pendek. Setelah diubah ke basis yang sama, log empat dan log enam belas saling coret. Yang tersisa log basis dua dari dua ratus lima puluh enam, yaitu delapan.",
+    "start": 140.584,
+    "end": 153.264
+  },
+  {
+    "text": "Kalau pangkat dan log punya basis yang sama, keduanya saling membatalkan. Dua dipangkatkan log basis dua dari delapan, balik lagi jadi delapan.",
+    "start": 154.134,
+    "end": 163.064
+  },
+  {
+    "text": "Ada juga bentuk silang. Empat dipangkatkan log basis dua dari delapan, sama dengan delapan dipangkatkan log basis dua dari empat. Kiri empat pangkat tiga, kanan delapan pangkat dua. Sama-sama enam puluh empat.",
+    "start": 163.934,
+    "end": 177.459
+  },
+  {
+    "text": "Terakhir, log basis dua dari seperempat hasilnya berapa? Tebak dulu.",
+    "start": 178.329,
+    "end": 182.592
+  },
+  {
+    "text": "Minus dua. Dua pangkat minus dua sama dengan seperempat. Jadi kalau ketemu log, tanya, basisnya harus dipangkatkan berapa?",
+    "start": 185.262,
+    "end": 193.39
+  }
+]
