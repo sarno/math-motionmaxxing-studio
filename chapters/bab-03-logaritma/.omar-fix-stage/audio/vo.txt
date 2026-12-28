@@ -1,0 +1,18 @@
+Dua pangkat berapa supaya hasilnya delapan? Coba tebak dulu.
+Tiga. Dua pangkat tiga hasilnya delapan. Baca dari arah sebaliknya. Basisnya dua, angkanya delapan. Logaritmanya tiga. Itu pangkat yang kita cari.
+Di buku, basisnya ditulis kecil di kiri atas. Di sini kita tulis kecil di kanan bawah. Artinya sama.
+Di bilangan real, basis harus positif dan beda dari satu. Angka yang masuk ke log juga harus positif. Satu dicoret dari pilihan basis karena satu dipangkatkan berapa pun, hasilnya tetap satu.
+Sekarang lihat penjumlahan. Kalau basisnya sama, tambah di luar log jadi kali di dalam. Log basis dua dari empat ditambah log basis dua dari delapan, jadi log basis dua dari tiga puluh dua.
+Cek pakai pangkat. Dua tambah tiga hasilnya lima. Dan dua pangkat lima memang tiga puluh dua. Kalau malah masukin empat tambah delapan, hasilnya dua belas. Jauh banget, kan?
+Kalau tandanya kurang, di dalam berubah jadi bagi. Log basis dua dari delapan dikurang log basis dua dari empat, jadinya log basis dua dari dua. Hasilnya satu.
+Itu juga alasan log dari basisnya sendiri selalu satu. Dua pangkat satu, ya dua.
+Kalau angka di dalam log punya pangkat, pangkatnya bisa keluar jadi pengali. Ambil delapan kuadrat. Karena log basis dua dari delapan itu tiga, tinggal dua kali tiga. Dapat enam.
+Kalau basis dan angkanya sama-sama berpangkat, ambil pangkat argumen dibagi pangkat basis. Di contoh ini, dua per tiga kali tiga, hasilnya dua. Cek, delapan pangkat dua itu enam puluh empat.
+Perhatikan versi ini. Kalau pangkat basis dan argumennya sama, keduanya saling habis. Pangkat basisnya harus bukan nol, supaya basis baru tetap sah.
+Ganti basis juga boleh. Log basis empat dari delapan sama dengan log basis dua dari delapan dibagi log basis dua dari empat. Tiga per dua.
+Kalau basis dan angka di dalam log ditukar, nilainya jadi kebalikan. Tiga per dua berubah jadi dua per tiga. Kedua angkanya harus bisa jadi basis.
+Nah, aturan yang sama bikin rantai ini pendek. Setelah diubah ke basis yang sama, log empat dan log enam belas saling coret. Yang tersisa log basis dua dari dua ratus lima puluh enam, yaitu delapan.
+Kalau pangkat dan log punya basis yang sama, keduanya saling membatalkan. Dua dipangkatkan log basis dua dari delapan, balik lagi jadi delapan.
+Ada juga bentuk silang. Empat dipangkatkan log basis dua dari delapan, sama dengan delapan dipangkatkan log basis dua dari empat. Kiri empat pangkat tiga, kanan delapan pangkat dua. Sama-sama enam puluh empat.
+Terakhir, log basis dua dari seperempat hasilnya berapa? Tebak dulu.
+Minus dua. Dua pangkat minus dua sama dengan seperempat. Jadi kalau ketemu log, tanya, basisnya harus dipangkatkan berapa?
