@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Latihan Soal 3 · Logaritma · Nomor 18</title>
+<link rel="stylesheet" href="../../../runtime/fonts.css">
+<link rel="stylesheet" href="../../../katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../../../katex/katex.min.js"></script>
+<script defer src="../../../runtime/vendor/gsap.min.js"></script>
+<script defer src="../../../runtime/motion.js"></script>
+<script defer src="audio/timing.js"></script>
+<script defer src="lesson.js"></script>
+</head>
+<body>
+<main id="main" class="stage" data-width="1080" data-height="1920">
+  <header class="masthead"><span>LATIHAN SOAL 3</span><span>NO. 18 / 40</span></header>
+  <div class="title"><h1>Kuis<br>logaritma<span>.</span></h1></div>
+  <div class="portrait" aria-hidden="true"><div class="halo"></div><img src="../../../assets/presenter.png" alt=""></div>
+  <div class="voice" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+
+
+
+
+
+  <section class="card quiz">
+    <p class="label">PILIH JAWABAN</p><h2>Berapa nilai <span data-tex="\log_{16}x"></span>?</h2>
+    <div class="prompt"><span data-tex="\log_4(\log_4 x)"></span></div><div class="prompt q3extra"><span data-tex="-\log_4\!\big(\log_4(\log_4 16)\big)=2"></span></div>
+    <div class="options"><div><b>A</b>4</div><div><b>B</b>2</div><div><b>C</b>1</div><div><b>D</b>−2</div><div><b>E</b>−4</div></div>
+  </section>
+  <section class="card proof" id="log">
+    <p class="label">LANGKAH 1</p><h2>Mulai dari dalam</h2>
+    <div class="rows"><div data-tex="\log_4 16"></div><div class="reveal result" data-cue="adalah" data-tex="\log_4 16=2"></div></div>
+  </section>
+  <section class="card proof" id="basis">
+    <p class="label">LANGKAH 2</p><h2>Lanjutkan bertahap</h2>
+    <div class="rows"><div data-tex="\log_4 2=\frac12"></div><div class="reveal result" data-cue="lalu" data-tex="\log_4\frac12=-\frac12"></div></div>
+  </section>
+  <section class="card proof" id="substitute">
+    <p class="label">LANGKAH 3</p><h2>Masukkan ke persamaan</h2>
+    <div class="rows"><div data-tex="\log_4(\log_4 x)-\left(-\frac12\right)=2"></div><div data-tex="\log_4(\log_4 x)+\frac12=2"></div></div>
+  </section>
+  <section class="card proof" id="answer">
+    <p class="label">LANGKAH 4</p><h2>Ubah ke bentuk pangkat</h2>
+    <div class="rows"><div data-tex="\log_4(\log_4 x)=\frac32"></div><div class="reveal result" data-cue="yaitu"><span data-tex="\log_4 x=4^{\frac32}=8"></span><svg viewBox="0 0 420 116" preserveAspectRatio="none" aria-hidden="true"><path d="M 343 17 C 244 -2 41 0 17 43 C -20 103 198 122 359 95 C 439 82 437 31 361 17 C 339 12 316 11 298 12"/></svg></div></div>
+  </section>
+  <section class="card proof" id="issue">
+    <p class="label">LANGKAH 5</p><h2>Ubah basis ke 16</h2>
+    <div class="rows"><div data-tex="16=4^2"></div><div class="reveal result" data-cue="nilainya" data-tex="\log_{16}x=\frac12\log_4 x"></div></div>
+  </section>
+  <section class="card proof" id="tip">
+    <p class="label">JAWABAN</p><h2>Hitung hasilnya</h2>
+    <div class="rows"><div data-tex="\frac12\cdot8=4"></div><div class="reveal answer" data-cue="jawabannya"><b>A</b>4</div></div>
+    <p class="note">Trik kilat: mulai dari logaritma paling dalam.</p>
+  </section>
+  <div class="timer">
+    <div><span>WAKTU MENGERJAKAN</span><strong id="seconds">12</strong></div>
+    <div class="track"><i></i></div>
+    <p>Butuh waktu lagi? Pause dulu.</p>
+  </div>
+  <div class="caption" aria-hidden="true"></div>
+  <footer><span>BAB 03</span><span>MATEMATIKA SMA</span></footer>
+</main>
+</body>
+</html>

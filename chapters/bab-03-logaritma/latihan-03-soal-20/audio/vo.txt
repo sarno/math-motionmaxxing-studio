@@ -1,0 +1,7 @@
+Cari nilai eks dalam dua puluh detik!
+Karena ada logaritma basis dua dari eks, syarat awalnya eks harus positif.
+Ubah satu menjadi logaritma basis dua dari dua. Ruas kanan menjadi logaritma basis dua dari dua eks.
+Basis logaritma terluar sama. Maka logaritma basis dua dari dua dipangkatkan dengan hasil eks tambah satu, kemudian ditambah tiga, sama dengan dua eks.
+Ubah ke bentuk pangkat. Dua dipangkatkan dengan hasil eks tambah satu, kemudian ditambah tiga, sama dengan dua pangkat dua eks.
+Misalkan te sama dengan dua pangkat eks. Kita dapat te kuadrat kurang dua te kurang tiga sama dengan nol, sehingga te tiga atau minus satu.
+Te adalah pangkat dari dua, jadi harus positif. Ambil te tiga. Maka eks sama dengan logaritma basis dua dari tiga. Jawabannya B!

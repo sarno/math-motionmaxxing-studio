@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Latihan Soal 3 · Logaritma · Nomor 6</title>
+<link rel="stylesheet" href="../../../runtime/fonts.css">
+<link rel="stylesheet" href="../../../katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../../../katex/katex.min.js"></script>
+<script defer src="../../../runtime/vendor/gsap.min.js"></script>
+<script defer src="../../../runtime/motion.js"></script>
+<script defer src="audio/timing.js"></script>
+<script defer src="lesson.js"></script>
+</head>
+<body>
+<main id="main" class="stage" data-width="1080" data-height="1920">
+  <header class="masthead"><span>LATIHAN SOAL 3</span><span>NO. 06 / 40</span></header>
+  <div class="title"><h1>Kuis<br>logaritma<span>.</span></h1></div>
+  <div class="portrait" aria-hidden="true"><div class="halo"></div><img src="../../../assets/presenter.png" alt=""></div>
+  <div class="voice" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+
+
+
+
+  <section class="card quiz">
+    <p class="label">PILIH JAWABAN</p><h2>Berapa hasilnya?</h2>
+    <div class="prompt long-formula"><span data-tex="\dfrac{(\log_4 3)(\log_4 6)}{(\log_4 9)(\log_8 2)+(\log_4 9)(\log_8 3)}"></span></div>
+    <div class="options">
+      <div><b>A</b><span data-tex="\dfrac13"></span></div><div><b>B</b><span data-tex="\dfrac34"></span></div><div><b>C</b><span data-tex="\dfrac43"></span></div><div><b>D</b>2</div><div><b>E</b>3</div>
+    </div>
+  </section>
+  <section class="card proof" id="log">
+    <p class="label">LANGKAH 1</p><h2>Misalkan satu logaritma</h2>
+    <div class="rows"><div data-tex="t=\log_4 3"></div></div>
+  </section>
+  <section class="card proof" id="basis">
+    <p class="label">LANGKAH 2</p><h2>Tulis dalam bentuk t</h2>
+    <div class="rows"><div data-tex="\log_4 6=\frac12+t"></div><div class="reveal" data-cue="sembilan" data-tex="\log_4 9=2t"></div></div>
+  </section>
+  <section class="card proof" id="substitute">
+    <p class="label">LANGKAH 3</p><h2>Ubah basis delapan</h2>
+    <div class="rows"><div data-tex="\log_8 2=\frac13"></div><div class="reveal" data-cue="tiga" data-tex="\log_8 3=\frac23t"></div></div>
+  </section>
+  <section class="card proof" id="answer">
+    <p class="label">LANGKAH 4</p><h2>Masukkan ke pecahan</h2>
+    <div class="rows"><div data-tex="\dfrac{t\left(t+\frac12\right)}{2t\left(\frac13+\frac23t\right)}"></div></div>
+  </section>
+  <section class="card proof" id="issue">
+    <p class="label">LANGKAH 5</p><h2>Faktorkan penyebut</h2>
+    <div class="rows"><div data-tex="2t\left(\frac13+\frac23t\right)"></div><div class="reveal result" data-cue="hasilnya"><span data-tex="\frac43t\left(t+\frac12\right)"></span><svg viewBox="0 0 420 116" preserveAspectRatio="none" aria-hidden="true"><path d="M 343 17 C 244 -2 41 0 17 43 C -20 103 198 122 359 95 C 439 82 437 31 361 17 C 339 12 316 11 298 12"/></svg></div></div>
+    <p class="note">Faktor t dan t + 1/2 tidak nol.</p>
+  </section>
+  <section class="card proof" id="tip">
+    <p class="label">JAWABAN</p><h2>Coret faktor yang sama</h2>
+    <div class="rows"><div data-tex="1\div\frac43=\frac34"></div><div class="reveal answer" data-cue="jawabannya"><b>B</b><span data-tex="\dfrac34"></span></div></div>
+    <p class="note">Trik kilat: faktorkan sebelum mengalikan.</p>
+  </section>
+  <div class="timer">
+    <div><span>WAKTU MENGERJAKAN</span><strong id="seconds">12</strong></div>
+    <div class="track"><i></i></div>
+    <p>Butuh waktu lagi? Pause dulu.</p>
+  </div>
+  <div class="caption" aria-hidden="true"></div>
+  <footer><span>BAB 03</span><span>MATEMATIKA SMA</span></footer>
+</main>
+</body>
+</html>

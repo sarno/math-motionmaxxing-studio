@@ -1,0 +1,7 @@
+Bentuk yang setara apa? Lima belas detik!
+Syarat awalnya ye lebih dari nol, dan eks tambah satu juga harus positif.
+Gunakan sifat pangkat logaritma. Dua kali logaritma basis tiga dari ye sama dengan logaritma basis tiga dari ye kuadrat.
+Lalu ubah angka dua menjadi logaritma basis tiga dari sembilan.
+Gabungkan dua logaritma di ruas kanan menjadi logaritma basis tiga dari sembilan kali eks tambah satu.
+Kedua ruas punya basis yang sama. Samakan argumennya, sehingga ye kuadrat sama dengan sembilan kali eks tambah satu.
+Jawabannya D! Ingat, bentuk itu tetap mengikuti syarat awal, yaitu ye positif dan eks lebih dari minus satu.

@@ -1,0 +1,7 @@
+Cari hasil kali kedua akar dalam dua puluh detik!
+Karena ada logaritma eks sebagai penyebut, eks harus positif dan tidak sama dengan satu. Misalkan te sama dengan logaritma basis dua dari eks, jadi te tidak nol.
+Logaritma basis dua dari eks kuadrat per empat sama dengan dua te kurang dua. Logaritma basis dua dari empat eks sama dengan dua tambah te.
+Masukkan ke persamaan. Kita dapat pecahan dua te kurang dua per te, ditambah dua tambah te, sama dengan empat per te.
+Kalikan semua dengan te, lalu susun ulang. Hasilnya te kuadrat tambah empat te kurang enam sama dengan nol.
+Jumlah kedua akar te adalah minus empat. Kedua akar bukan nol, sehingga keduanya sah untuk penyebut asal.
+Karena eks adalah dua pangkat te, hasil kali kedua akar eks sama dengan dua pangkat jumlah kedua te, yaitu dua pangkat minus empat. Jawabannya D!

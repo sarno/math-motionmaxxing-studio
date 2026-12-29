@@ -1,0 +1,7 @@
+Pecahan dengan dua logaritma ini setara dengan pilihan yang mana? Coba dalam dua puluh detik!
+Kita sederhanakan dengan membagi pembilang dan penyebut oleh aa. Hasilnya satu tambah dua per aa, dibagi be tambah satu.
+Karena aa adalah logaritma basis tujuh dari dua, satu per aa adalah logaritma basis dua dari tujuh.
+Jadi pembilang menjadi satu tambah dua logaritma basis dua dari tujuh. Ubah satu menjadi logaritma basis dua dari dua.
+Gabungkan pembilangnya. Kita dapat logaritma basis dua dari dua kali tujuh kuadrat, yaitu logaritma basis dua dari sembilan puluh delapan.
+Di penyebut, be tambah satu menjadi logaritma basis dua dari tiga ditambah logaritma basis dua dari dua, yaitu logaritma basis dua dari enam.
+Bagi kedua logaritma yang basisnya sama. Dengan perubahan basis, hasilnya logaritma basis enam dari sembilan puluh delapan. Jawabannya C! Trik kilat, ubah angka satu menjadi logaritma dengan basis yang sama.

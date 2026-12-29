@@ -1,0 +1,7 @@
+Cari jumlah kedua akar dalam dua puluh detik!
+Suku pertama langsung menjadi empat eks kuadrat tambah tiga. Syarat logaritma pada suku kedua adalah eks kuadrat lebih dari satu.
+Tulis empat sebagai dua kuadrat. Maka suku kedua menjadi kuadrat dari eks kuadrat kurang satu.
+Persamaannya sekarang empat eks kuadrat tambah tiga ditambah kuadrat dari eks kuadrat kurang satu sama dengan tiga puluh sembilan.
+Misalkan u sama dengan eks kuadrat. Setelah disederhanakan, kita dapat u kuadrat tambah dua u kurang tiga puluh lima sama dengan nol.
+Faktorkan menjadi u tambah tujuh kali u kurang lima. Karena u tidak negatif, ambil u sama dengan lima. Jadi kedua akar eks adalah akar lima dan minus akar lima.
+Jumlah kedua akar adalah nol. Jawabannya D! Trik kilat, ubah basis pangkat agar logaritma bisa disederhanakan.

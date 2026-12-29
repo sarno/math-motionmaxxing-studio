@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Logaritma pakai nilai mutlak di dalam pecahan? Tenang, coba kerjain dalam dua puluh detik!",
+    "start": 0.0,
+    "end": 6.925
+  },
+  {
+    "text": "Agar log satu kurang mutlak te terdefinisi, numerusnya harus positif. Artinya mutlak te kurang dari satu, atau minus satu kurang dari te kurang dari satu.",
+    "start": 28.178,
+    "end": 39.766
+  },
+  {
+    "text": "Cek dulu te lebih dari minus satu, kita dapat eks kuadrat tambah tiga eks tambah empat per tiga eks tambah tujuh lebih dari nol. Pembilangnya definit positif, jadi wajib tiga eks tambah tujuh lebih dari nol.",
+    "start": 41.036,
+    "end": 55.868
+  },
+  {
+    "text": "Sekarang cek te kurang dari satu, hasilnya eks kuadrat kurang tiga eks kurang sepuluh per tiga eks tambah tujuh kurang dari nol. Karena penyebutnya sudah positif, cukup pembilangnya yang negatif.",
+    "start": 57.134,
+    "end": 70.728
+  },
+  {
+    "text": "Faktorkan jadi eks kurang lima kali eks tambah dua kurang dari nol. Intervalnya minus dua kurang dari eks kurang dari lima.",
+    "start": 71.984,
+    "end": 81.313
+  },
+  {
+    "text": "Iris dengan syarat eks lebih dari minus tujuh per tiga. Hasil akhirnya tetap minus dua kurang dari eks kurang dari lima.",
+    "start": 82.586,
+    "end": 91.662
+  },
+  {
+    "text": "Jawabannya B! Trik kilat, cek diskriminan kuadrat dulu biar langsung ketahuan mana yang selalu positif.",
+    "start": 92.924,
+    "end": 100.943
+  }
+]

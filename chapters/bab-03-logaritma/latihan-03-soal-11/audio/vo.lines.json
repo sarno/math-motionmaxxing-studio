@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Tentukan nilai aa dalam lima belas detik!",
+    "start": 0.0,
+    "end": 2.684
+  },
+  {
+    "text": "Supaya rapi, misalkan el sama dengan logaritma basis dua dari aa. Sekarang faktorkan tiga pangkat empat puluh dan el dari kedua suku.",
+    "start": 17.804,
+    "end": 28.383
+  },
+  {
+    "text": "Yang tersisa dalam kurung adalah enam tambah tiga. Jadi ruas kiri sama dengan tiga pangkat empat puluh kali el kali sembilan.",
+    "start": 29.654,
+    "end": 38.827
+  },
+  {
+    "text": "Karena sembilan adalah tiga kuadrat, ruas kiri menjadi tiga pangkat empat puluh dua kali el.",
+    "start": 40.088,
+    "end": 46.605
+  },
+  {
+    "text": "Samakan dengan ruas kanan, lalu bagi dengan tiga pangkat empat puluh dua. Kita dapat el sama dengan tiga.",
+    "start": 47.858,
+    "end": 56.382
+  },
+  {
+    "text": "Kembalikan el ke logaritma. Logaritma basis dua dari aa sama dengan tiga, sehingga aa sama dengan dua pangkat tiga, yaitu delapan.",
+    "start": 57.644,
+    "end": 68.151
+  },
+  {
+    "text": "Jawabannya D! Trik kilat, keluarkan faktor pangkat yang sama sebelum menghitung.",
+    "start": 69.422,
+    "end": 75.878
+  }
+]

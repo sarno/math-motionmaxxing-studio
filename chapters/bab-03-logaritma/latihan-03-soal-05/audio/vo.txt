@@ -1,0 +1,7 @@
+Bisa hitung perkalian tiga logaritma ini? Kamu punya lima belas detik!
+Sudah coba? Pertama, ubah setiap pecahan menjadi pangkat negatif. Satu per be kuadrat sama dengan be pangkat minus dua, dan seterusnya.
+Keluarkan pangkat masing-masing dari logaritma. Kita dapat minus dua logaritma basis aa dari be, minus dua logaritma basis be dari ce, dan minus tiga logaritma basis ce dari aa.
+Kalikan angka di depannya. Minus dua kali minus dua kali minus tiga hasilnya minus dua belas.
+Sekarang perhatikan rantai logaritmanya. Logaritma basis aa dari be dikali logaritma basis be dari ce menjadi logaritma basis aa dari ce. Dikali logaritma basis ce dari aa, hasilnya satu.
+Jadi minus dua belas kali satu sama dengan minus dua belas. Jawabannya B!
+Trik kilat. Pada rantai tertutup seperti ini, hasil kali logaritmanya satu, asalkan semua logaritma terdefinisi.

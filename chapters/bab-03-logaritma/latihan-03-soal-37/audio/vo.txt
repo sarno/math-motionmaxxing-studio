@@ -1,0 +1,7 @@
+Basis dan numerusnya tukeran tempat! Bisa selesaikan ini dalam dua puluh detik?
+Syaratnya eks positif dan tidak sama dengan satu. Ingat sifat kebalikan, log eks dua itu sama dengan seper log dua eks.
+Misalkan te sama dengan log dua eks. Pertidaksamaan jadi te kurang seper te lebih dari nol, atau te kuadrat kurang satu per te lebih dari nol.
+Faktorkan pembilangnya. Kita punya tiga titik kritis, yaitu minus satu, nol, dan satu.
+Uji tanda di garis bilangan. Daerah positif ada di antara minus satu sampai nol, atau te lebih dari satu.
+Ubah balik jadi pangkat dua. Kita dapat setengah kurang dari eks kurang dari satu, atau eks lebih dari dua.
+Jawabannya C! Trik kilat, jangan pernah kali silang variabel yang belum tentu positif.

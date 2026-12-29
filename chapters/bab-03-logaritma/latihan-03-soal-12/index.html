@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Latihan Soal 3 · Logaritma · Nomor 12</title>
+<link rel="stylesheet" href="../../../runtime/fonts.css">
+<link rel="stylesheet" href="../../../katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../../../katex/katex.min.js"></script>
+<script defer src="../../../runtime/vendor/gsap.min.js"></script>
+<script defer src="../../../runtime/motion.js"></script>
+<script defer src="audio/timing.js"></script>
+<script defer src="lesson.js"></script>
+</head>
+<body>
+<main id="main" class="stage" data-width="1080" data-height="1920">
+  <header class="masthead"><span>LATIHAN SOAL 3</span><span>NO. 12 / 40</span></header>
+  <div class="title"><h1>Kuis<br>logaritma<span>.</span></h1></div>
+  <div class="portrait" aria-hidden="true"><div class="halo"></div><img src="../../../assets/presenter.png" alt=""></div>
+  <div class="voice" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+
+
+
+
+
+
+  <section class="card quiz">
+    <p class="label">PILIH JAWABAN</p><h2>Berapa nilainya?</h2>
+    <div class="prompt"><span data-tex="\dfrac{3+\log(\log x)}{3\log(\log x^{1000})}"></span></div>
+    <div class="options">
+      <div><b>A</b><span data-tex="1+\dfrac1{\log(\log x)}"></span></div>
+      <div><b>B</b><span data-tex="\dfrac1{3000}+\dfrac1{100\log(\log x)}"></span></div>
+      <div><b>C</b><span data-tex="\dfrac13+\dfrac1{100\log(\log x)}"></span></div>
+      <div><b>D</b><span data-tex="1\dfrac13"></span></div>
+      <div><b>E</b><span data-tex="\dfrac13"></span></div>
+    </div>
+  </section>
+  <section class="card proof" id="log">
+    <p class="label">LANGKAH 1</p><h2>Ubah angka tiga</h2>
+    <div class="rows"><div data-tex="\log=\log_{10}"></div><div class="reveal result" data-cue="maka" data-tex="3=\log 1000"></div></div>
+  </section>
+  <section class="card proof" id="basis">
+    <p class="label">LANGKAH 2</p><h2>Gabungkan pembilang</h2>
+    <div class="rows"><div data-tex="3+\log(\log x)"></div><div class="reveal result" data-cue="hasilnya"><span data-tex="\log(1000\log x)"></span><svg viewBox="0 0 420 116" preserveAspectRatio="none" aria-hidden="true"><path d="M 343 17 C 244 -2 41 0 17 43 C -20 103 198 122 359 95 C 439 82 437 31 361 17 C 339 12 316 11 298 12"/></svg></div></div>
+  </section>
+  <section class="card proof" id="substitute">
+    <p class="label">LANGKAH 3</p><h2>Sederhanakan penyebut</h2>
+    <div class="rows"><div data-tex="\log(x^{1000})=1000\log x"></div><div class="reveal result" data-cue="jadi" data-tex="3\log(1000\log x)"></div></div>
+  </section>
+  <section class="card proof" id="answer">
+    <p class="label">LANGKAH 4</p><h2>Coret faktor yang sama</h2>
+    <div class="rows"><div data-tex="\dfrac{\log(1000\log x)}{3\log(1000\log x)}"></div><div class="reveal result" data-cue="boleh" data-tex="\frac13"></div></div>
+    <p class="note">Penyebut awal harus terdefinisi dan ≠ 0.</p>
+  </section>
+  <section class="card proof" id="tip">
+    <p class="label">JAWABAN</p><h2>Hasil akhirnya</h2>
+    <div class="rows"><div data-tex="\frac13"></div><div class="reveal answer" data-cue="jawabannya"><b>E</b><span data-tex="\dfrac13"></span></div></div>
+    <p class="note">Trik kilat: ubah 3 menjadi log 1000.</p>
+  </section>
+  <div class="timer">
+    <div><span>WAKTU MENGERJAKAN</span><strong id="seconds">12</strong></div>
+    <div class="track"><i></i></div>
+    <p>Butuh waktu lagi? Pause dulu.</p>
+  </div>
+  <div class="caption" aria-hidden="true"></div>
+  <footer><span>BAB 03</span><span>MATEMATIKA SMA</span></footer>
+</main>
+</body>
+</html>

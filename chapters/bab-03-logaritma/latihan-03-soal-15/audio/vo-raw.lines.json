@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Bentuk manakah yang setara dengan persamaan logaritma ini? Coba dalam lima belas detik!",
+    "start": 0.0,
+    "end": 6.288
+  },
+  {
+    "text": "Syarat awalnya ye lebih dari nol, dan eks tambah satu juga harus positif.",
+    "start": 7.554,
+    "end": 13.183
+  },
+  {
+    "text": "Gunakan sifat pangkat logaritma. Dua kali logaritma basis tiga dari ye sama dengan logaritma basis tiga dari ye kuadrat.",
+    "start": 14.436,
+    "end": 23.741
+  },
+  {
+    "text": "Lalu ubah angka dua menjadi logaritma basis tiga dari sembilan.",
+    "start": 25.014,
+    "end": 29.441
+  },
+  {
+    "text": "Gabungkan dua logaritma di ruas kanan menjadi logaritma basis tiga dari sembilan kali eks tambah satu.",
+    "start": 30.696,
+    "end": 37.214
+  },
+  {
+    "text": "Kedua ruas punya basis yang sama. Samakan argumennya, sehingga ye kuadrat sama dengan sembilan kali eks tambah satu.",
+    "start": 38.466,
+    "end": 47.663
+  },
+  {
+    "text": "Jawabannya D! Ingat, bentuk itu tetap mengikuti syarat awal, yaitu ye positif dan eks lebih dari minus satu.",
+    "start": 48.924,
+    "end": 58.061
+  }
+]

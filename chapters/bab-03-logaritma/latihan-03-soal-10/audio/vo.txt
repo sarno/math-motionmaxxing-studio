@@ -1,0 +1,7 @@
+Sederhanakan logaritma ini dalam lima belas detik!
+Supaya ringkas, misalkan u sama dengan logaritma basis dua dari aa, dan ve sama dengan logaritma basis dua dari be.
+Pembilangnya menjadi u kuadrat dikurangi ve kuadrat. Penyebutnya adalah logaritma basis dua dari aa kali be, yaitu u tambah ve.
+Gunakan selisih dua kuadrat. Pembilang berubah menjadi u kurang ve dikali u tambah ve.
+Coret faktor u tambah ve dengan penyebut. Faktor ini tidak nol, karena pada soal asal penyebut tidak boleh nol.
+Tersisa u kurang ve. Dengan sifat pengurangan logaritma, hasilnya logaritma basis dua dari aa per be.
+Jawabannya A! Trik kilat, cari selisih dua kuadrat sebelum mengembangkan aljabar.

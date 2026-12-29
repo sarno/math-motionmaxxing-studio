@@ -1,0 +1,686 @@
+[
+  {
+    "word": "Dua",
+    "start": 0.1,
+    "end": 0.461,
+    "est": false
+  },
+  {
+    "word": "akar",
+    "start": 0.461,
+    "end": 0.773,
+    "est": false
+  },
+  {
+    "word": "persamaan",
+    "start": 0.773,
+    "end": 1.362,
+    "est": false
+  },
+  {
+    "word": "logaritma",
+    "start": 1.362,
+    "end": 1.867,
+    "est": false
+  },
+  {
+    "word": "ini",
+    "start": 1.867,
+    "end": 2.275,
+    "est": false
+  },
+  {
+    "word": "berjumlah",
+    "start": 2.276,
+    "end": 2.816,
+    "est": false
+  },
+  {
+    "word": "berapa?",
+    "start": 2.816,
+    "end": 3.345,
+    "est": false
+  },
+  {
+    "word": "Coba",
+    "start": 4.149,
+    "end": 4.593,
+    "est": false
+  },
+  {
+    "word": "dalam",
+    "start": 4.593,
+    "end": 4.966,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 4.966,
+    "end": 5.254,
+    "est": false
+  },
+  {
+    "word": "puluh",
+    "start": 5.254,
+    "end": 5.519,
+    "est": false
+  },
+  {
+    "word": "detik!",
+    "start": 5.519,
+    "end": 5.903,
+    "est": false
+  },
+  {
+    "word": "Syarat",
+    "start": 7.27,
+    "end": 7.739,
+    "est": false
+  },
+  {
+    "word": "logaritma",
+    "start": 7.739,
+    "end": 8.328,
+    "est": false
+  },
+  {
+    "word": "memberi",
+    "start": 8.328,
+    "end": 8.7,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 8.7,
+    "end": 9.085,
+    "est": false
+  },
+  {
+    "word": "positif.",
+    "start": 9.085,
+    "end": 9.974,
+    "est": false
+  },
+  {
+    "word": "Misalkan",
+    "start": 10.778,
+    "end": 11.379,
+    "est": false
+  },
+  {
+    "word": "te",
+    "start": 11.379,
+    "end": 11.511,
+    "est": false
+  },
+  {
+    "word": "sama",
+    "start": 11.511,
+    "end": 11.883,
+    "est": false
+  },
+  {
+    "word": "dengan",
+    "start": 11.883,
+    "end": 12.196,
+    "est": false
+  },
+  {
+    "word": "logaritma",
+    "start": 12.196,
+    "end": 12.761,
+    "est": false
+  },
+  {
+    "word": "basis",
+    "start": 12.761,
+    "end": 13.242,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 13.242,
+    "end": 13.578,
+    "est": false
+  },
+  {
+    "word": "dari",
+    "start": 13.578,
+    "end": 13.903,
+    "est": false
+  },
+  {
+    "word": "eks.",
+    "start": 13.903,
+    "end": 14.552,
+    "est": false
+  },
+  {
+    "word": "Dengan",
+    "start": 15.904,
+    "end": 16.313,
+    "est": false
+  },
+  {
+    "word": "sifat",
+    "start": 16.313,
+    "end": 16.649,
+    "est": false
+  },
+  {
+    "word": "pangkat",
+    "start": 16.649,
+    "end": 17.046,
+    "est": false
+  },
+  {
+    "word": "logaritma,",
+    "start": 17.046,
+    "end": 17.923,
+    "est": false
+  },
+  {
+    "word": "ruas",
+    "start": 18.224,
+    "end": 18.548,
+    "est": false
+  },
+  {
+    "word": "kiri",
+    "start": 18.548,
+    "end": 18.873,
+    "est": false
+  },
+  {
+    "word": "menjadi",
+    "start": 18.873,
+    "end": 19.305,
+    "est": false
+  },
+  {
+    "word": "te",
+    "start": 19.305,
+    "end": 19.606,
+    "est": false
+  },
+  {
+    "word": "dikali",
+    "start": 19.606,
+    "end": 20.111,
+    "est": false
+  },
+  {
+    "word": "satu",
+    "start": 20.111,
+    "end": 20.628,
+    "est": false
+  },
+  {
+    "word": "tambah",
+    "start": 20.628,
+    "end": 21.156,
+    "est": false
+  },
+  {
+    "word": "te.",
+    "start": 21.156,
+    "end": 21.601,
+    "est": false
+  },
+  {
+    "word": "Jadi",
+    "start": 22.405,
+    "end": 22.861,
+    "est": false
+  },
+  {
+    "word": "te",
+    "start": 22.861,
+    "end": 23.029,
+    "est": false
+  },
+  {
+    "word": "kuadrat",
+    "start": 23.03,
+    "end": 23.45,
+    "est": false
+  },
+  {
+    "word": "tambah",
+    "start": 23.45,
+    "end": 23.811,
+    "est": false
+  },
+  {
+    "word": "te",
+    "start": 23.811,
+    "end": 23.979,
+    "est": false
+  },
+  {
+    "word": "sama",
+    "start": 23.979,
+    "end": 24.436,
+    "est": false
+  },
+  {
+    "word": "dengan",
+    "start": 24.436,
+    "end": 24.88,
+    "est": false
+  },
+  {
+    "word": "dua.",
+    "start": 24.88,
+    "end": 25.385,
+    "est": false
+  },
+  {
+    "word": "Pindahkan",
+    "start": 26.746,
+    "end": 27.395,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 27.395,
+    "end": 27.672,
+    "est": false
+  },
+  {
+    "word": "ke",
+    "start": 27.672,
+    "end": 27.792,
+    "est": false
+  },
+  {
+    "word": "kiri",
+    "start": 27.792,
+    "end": 28.14,
+    "est": false
+  },
+  {
+    "word": "lalu",
+    "start": 28.14,
+    "end": 28.561,
+    "est": false
+  },
+  {
+    "word": "faktorkan.",
+    "start": 28.561,
+    "end": 29.498,
+    "est": false
+  },
+  {
+    "word": "Te",
+    "start": 30.302,
+    "end": 30.482,
+    "est": false
+  },
+  {
+    "word": "tambah",
+    "start": 30.482,
+    "end": 30.927,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 30.927,
+    "end": 31.215,
+    "est": false
+  },
+  {
+    "word": "dikali",
+    "start": 31.215,
+    "end": 31.696,
+    "est": false
+  },
+  {
+    "word": "te",
+    "start": 31.696,
+    "end": 31.876,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 31.876,
+    "end": 32.249,
+    "est": false
+  },
+  {
+    "word": "satu",
+    "start": 32.249,
+    "end": 32.573,
+    "est": false
+  },
+  {
+    "word": "sama",
+    "start": 32.573,
+    "end": 32.994,
+    "est": false
+  },
+  {
+    "word": "dengan",
+    "start": 32.994,
+    "end": 33.403,
+    "est": false
+  },
+  {
+    "word": "nol.",
+    "start": 33.403,
+    "end": 33.811,
+    "est": false
+  },
+  {
+    "word": "Kandidat",
+    "start": 35.188,
+    "end": 35.693,
+    "est": false
+  },
+  {
+    "word": "te",
+    "start": 35.693,
+    "end": 35.945,
+    "est": false
+  },
+  {
+    "word": "adalah",
+    "start": 35.945,
+    "end": 36.438,
+    "est": false
+  },
+  {
+    "word": "minus",
+    "start": 36.438,
+    "end": 36.919,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 36.919,
+    "end": 37.255,
+    "est": false
+  },
+  {
+    "word": "dan",
+    "start": 37.255,
+    "end": 37.496,
+    "est": false
+  },
+  {
+    "word": "satu.",
+    "start": 37.496,
+    "end": 38.061,
+    "est": false
+  },
+  {
+    "word": "Kembalikan",
+    "start": 38.864,
+    "end": 39.477,
+    "est": false
+  },
+  {
+    "word": "ke",
+    "start": 39.477,
+    "end": 39.597,
+    "est": false
+  },
+  {
+    "word": "eks,",
+    "start": 39.597,
+    "end": 40.126,
+    "est": false
+  },
+  {
+    "word": "sehingga",
+    "start": 40.439,
+    "end": 40.883,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 40.883,
+    "end": 41.268,
+    "est": false
+  },
+  {
+    "word": "adalah",
+    "start": 41.268,
+    "end": 41.737,
+    "est": false
+  },
+  {
+    "word": "seperempat",
+    "start": 41.737,
+    "end": 42.386,
+    "est": false
+  },
+  {
+    "word": "dan",
+    "start": 42.386,
+    "end": 42.686,
+    "est": false
+  },
+  {
+    "word": "dua.",
+    "start": 42.686,
+    "end": 43.191,
+    "est": false
+  },
+  {
+    "word": "Keduanya",
+    "start": 43.996,
+    "end": 44.549,
+    "est": false
+  },
+  {
+    "word": "positif",
+    "start": 44.549,
+    "end": 45.294,
+    "est": false
+  },
+  {
+    "word": "dan",
+    "start": 45.294,
+    "end": 45.595,
+    "est": false
+  },
+  {
+    "word": "memenuhi.",
+    "start": 45.595,
+    "end": 46.412,
+    "est": false
+  },
+  {
+    "word": "Jumlahnya",
+    "start": 47.782,
+    "end": 48.407,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 48.407,
+    "end": 48.72,
+    "est": false
+  },
+  {
+    "word": "seperempat,",
+    "start": 48.72,
+    "end": 49.369,
+    "est": false
+  },
+  {
+    "word": "yaitu",
+    "start": 49.669,
+    "end": 50.138,
+    "est": false
+  },
+  {
+    "word": "pilihan",
+    "start": 50.138,
+    "end": 50.715,
+    "est": false
+  },
+  {
+    "word": "A.",
+    "start": 50.715,
+    "end": 51.196,
+    "est": false
+  },
+  {
+    "word": "Namun",
+    "start": 51.999,
+    "end": 52.456,
+    "est": false
+  },
+  {
+    "word": "kunci",
+    "start": 52.456,
+    "end": 52.816,
+    "est": false
+  },
+  {
+    "word": "buku",
+    "start": 52.816,
+    "end": 53.165,
+    "est": false
+  },
+  {
+    "word": "menunjuk",
+    "start": 53.165,
+    "end": 53.597,
+    "est": false
+  },
+  {
+    "word": "C,",
+    "start": 53.597,
+    "end": 54.006,
+    "est": false
+  },
+  {
+    "word": "sehingga",
+    "start": 54.331,
+    "end": 54.775,
+    "est": false
+  },
+  {
+    "word": "kunci",
+    "start": 54.775,
+    "end": 55.208,
+    "est": false
+  },
+  {
+    "word": "tidak",
+    "start": 55.208,
+    "end": 55.484,
+    "est": false
+  },
+  {
+    "word": "cocok",
+    "start": 55.484,
+    "end": 55.953,
+    "est": false
+  },
+  {
+    "word": "dengan",
+    "start": 55.953,
+    "end": 56.242,
+    "est": false
+  },
+  {
+    "word": "soal",
+    "start": 56.242,
+    "end": 56.674,
+    "est": false
+  },
+  {
+    "word": "yang",
+    "start": 56.674,
+    "end": 56.843,
+    "est": false
+  },
+  {
+    "word": "tercetak.",
+    "start": 56.843,
+    "end": 57.396,
+    "est": false
+  },
+  {
+    "word": "Trik",
+    "start": 58.768,
+    "end": 59.008,
+    "est": false
+  },
+  {
+    "word": "kilat,",
+    "start": 59.008,
+    "end": 59.429,
+    "est": false
+  },
+  {
+    "word": "setelah",
+    "start": 59.73,
+    "end": 60.186,
+    "est": false
+  },
+  {
+    "word": "menemukan",
+    "start": 60.186,
+    "end": 60.703,
+    "est": false
+  },
+  {
+    "word": "nilai",
+    "start": 60.703,
+    "end": 61.004,
+    "est": false
+  },
+  {
+    "word": "logaritma,",
+    "start": 61.004,
+    "end": 61.845,
+    "est": false
+  },
+  {
+    "word": "ubah",
+    "start": 62.145,
+    "end": 62.422,
+    "est": false
+  },
+  {
+    "word": "kembali",
+    "start": 62.422,
+    "end": 62.939,
+    "est": false
+  },
+  {
+    "word": "ke",
+    "start": 62.939,
+    "end": 63.071,
+    "est": false
+  },
+  {
+    "word": "nilai",
+    "start": 63.071,
+    "end": 63.383,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 63.383,
+    "end": 63.78,
+    "est": false
+  },
+  {
+    "word": "sebelum",
+    "start": 63.78,
+    "end": 64.249,
+    "est": false
+  },
+  {
+    "word": "menjumlahkan.",
+    "start": 64.249,
+    "end": 65.198,
+    "est": false
+  }
+]

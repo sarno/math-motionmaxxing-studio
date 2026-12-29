@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Dua hubungan logaritma ini menentukan nilai yang ditanya. Bisa cari jawabannya dalam dua puluh detik?",
+    "start": 0.0,
+    "end": 7.129
+  },
+  {
+    "text": "Kita mulai dari pecahan logaritma. Dengan perubahan basis, pecahan itu sama dengan logaritma basis aa dari aa kali be.",
+    "start": 28.394,
+    "end": 38.023
+  },
+  {
+    "text": "Karena nilainya tiga, kita ubah ke bentuk pangkat. Aa kali be sama dengan aa pangkat tiga, sehingga be sama dengan aa kuadrat.",
+    "start": 39.284,
+    "end": 49.214
+  },
+  {
+    "text": "Sekarang gunakan persamaan kedua. Logaritma basis be ce dari aa sama dengan dua per tiga, berarti be ce sama dengan aa pangkat tiga per dua.",
+    "start": 50.486,
+    "end": 61.341
+  },
+  {
+    "text": "Ganti be dengan aa kuadrat. Maka ce sama dengan aa pangkat minus setengah.",
+    "start": 62.6,
+    "end": 68.696
+  },
+  {
+    "text": "Terakhir, logaritma basis ce dari aa adalah pangkat yang membuat ce menjadi aa. Karena ce sama dengan aa pangkat minus setengah, pangkatnya minus dua.",
+    "start": 69.962,
+    "end": 81.356
+  },
+  {
+    "text": "Jawabannya A! Trik kilat, ubah logaritma ke bentuk pangkat untuk melihat hubungan antarvariabel.",
+    "start": 82.628,
+    "end": 90.322
+  }
+]

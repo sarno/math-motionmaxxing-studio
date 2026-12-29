@@ -1,0 +1,7 @@
+Cari jumlah dua logaritma ini dalam dua puluh detik!
+Misalkan te sama dengan logaritma basis dua dari eks. Karena eks menjadi basis logaritma, eks harus positif dan tidak sama dengan satu, sehingga te tidak nol.
+Logaritma basis eks dari dua sama dengan satu per te. Masukkan ke persamaan dan kalikan, kita dapat te kali te kurang satu sama dengan dua.
+Pindahkan ke kiri lalu faktorkan. Kandidat te adalah dua dan minus satu. Nilai eks yang sesuai adalah empat dan seperdua.
+Hitung logaritma basis empat dari seperdua. Hasilnya minus setengah, karena empat pangkat minus setengah adalah seperdua.
+Sebaliknya, logaritma basis seperdua dari empat adalah minus dua. Jumlahkan minus setengah dengan minus dua, hasilnya minus lima per dua.
+Jawabannya E! Trik kilat, gunakan hubungan kebalikan saat basis dan bilangan ditukar.

@@ -1,0 +1,7 @@
+Tentukan nilai aa dalam lima belas detik!
+Supaya rapi, misalkan el sama dengan logaritma basis dua dari aa. Sekarang faktorkan tiga pangkat empat puluh dan el dari kedua suku.
+Yang tersisa dalam kurung adalah enam tambah tiga. Jadi ruas kiri sama dengan tiga pangkat empat puluh kali el kali sembilan.
+Karena sembilan adalah tiga kuadrat, ruas kiri menjadi tiga pangkat empat puluh dua kali el.
+Samakan dengan ruas kanan, lalu bagi dengan tiga pangkat empat puluh dua. Kita dapat el sama dengan tiga.
+Kembalikan el ke logaritma. Logaritma basis dua dari aa sama dengan tiga, sehingga aa sama dengan dua pangkat tiga, yaitu delapan.
+Jawabannya D! Trik kilat, keluarkan faktor pangkat yang sama sebelum menghitung.

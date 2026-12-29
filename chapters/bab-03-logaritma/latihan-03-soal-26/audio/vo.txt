@@ -1,0 +1,7 @@
+Cari nilai logaritma ini dalam dua puluh detik!
+Misalkan te sama dengan logaritma basis dua dari eks. Syarat logaritma bertingkat membuat te harus positif.
+Dengan perubahan basis, logaritma basis empat dari te sama dengan setengah logaritma basis dua dari te. Selain itu, logaritma basis empat dari eks sama dengan setengah te.
+Maka persamaannya menjadi satu setengah kali logaritma basis dua dari te, dikurangi satu, sama dengan dua.
+Tambahkan satu dan bagi satu setengah. Kita dapat logaritma basis dua dari te sama dengan dua, jadi te sama dengan empat dan eks sama dengan enam belas.
+Masukkan eks sama dengan enam belas ke akar. Hasil di dalam akar dua puluh lima, sehingga akarnya lima.
+Logaritma basis lima dari lima sama dengan satu. Jawabannya A! Trik kilat, mulai dengan memisalkan logaritma yang berulang.

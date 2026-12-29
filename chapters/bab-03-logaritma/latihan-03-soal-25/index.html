@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Latihan Soal 3 · Logaritma · Nomor 25</title>
+<link rel="stylesheet" href="../../../runtime/fonts.css">
+<link rel="stylesheet" href="../../../katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="../../../katex/katex.min.js"></script>
+<script defer src="../../../runtime/vendor/gsap.min.js"></script>
+<script defer src="../../../runtime/motion.js"></script>
+<script defer src="audio/timing.js"></script>
+<script defer src="lesson.js"></script>
+</head>
+<body>
+<main id="main" class="stage" data-width="1080" data-height="1920">
+  <header class="masthead"><span>LATIHAN SOAL 3</span><span>NO. 25 / 40</span></header>
+  <div class="title"><h1>Kuis<br>logaritma<span>.</span></h1></div>
+  <div class="portrait" aria-hidden="true"><div class="halo"></div><img src="../../../assets/presenter.png" alt=""></div>
+  <div class="voice" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+
+
+
+
+
+<section class="card quiz"><p class="label">PILIH JAWABAN</p><h2>Berapa nilai |x₁ − x₂|?</h2><div class="prompt"><span data-tex="(\log_5(x+3))^2+3\log_5(x+3)=\log_5\frac1{25}"></span></div><div class="options"><div><b>A</b><span data-tex="0{,}12"></span></div><div><b>B</b><span data-tex="0{,}14"></span></div><div><b>C</b><span data-tex="0{,}16"></span></div><div><b>D</b><span data-tex="0{,}18"></span></div><div><b>E</b><span data-tex="0{,}20"></span></div></div></section>
+<section class="card proof" id="log"><p class="label">LANGKAH 1</p><h2>Misalkan logaritmanya</h2><div class="rows"><div><span data-tex="t=\log_5(x+3)"></span></div><div class="reveal result" data-cue="minus"><span data-tex="\log_5\frac1{25}=-2"></span></div></div><p class="note">Syarat: x + 3 &gt; 0.</p></section>
+<section class="card proof" id="basis"><p class="label">LANGKAH 2</p><h2>Faktorkan</h2><div class="rows"><div><span data-tex="t^2+3t+2=0"></span></div><div class="reveal result" data-cue="faktorkan"><span data-tex="(t+1)(t+2)=0"></span></div></div></section>
+<section class="card proof" id="substitute"><p class="label">LANGKAH 3</p><h2>Kembalikan ke x</h2><div class="rows"><div><span data-tex="t=-1\;\text{atau}\;-2"></span></div><div class="reveal result" data-cue="sehingga"><span data-tex="x+3=\frac15\;\text{atau}\;\frac1{25}"></span><svg viewBox="0 0 420 116" preserveAspectRatio="none" aria-hidden="true"><path d="M 343 17 C 244 -2 41 0 17 43 C -20 103 198 122 359 95 C 439 82 437 31 361 17 C 339 12 316 11 298 12"/></svg></div></div><p class="note">Kedua nilai x + 3 positif.</p></section>
+<section class="card proof" id="answer"><p class="label">LANGKAH 4</p><h2>Cari selisih akar</h2><div class="rows"><div><span data-tex="\left|\left(\frac15-3\right)-\left(\frac1{25}-3\right)\right|"></span></div><div class="reveal result" data-cue="menghilangkan"><span data-tex="\left|\frac15-\frac1{25}\right|"></span></div></div></section>
+<section class="card proof" id="issue"><p class="label">LANGKAH 5</p><h2>Hitung selisihnya</h2><div class="rows"><div><span data-tex="\frac15-\frac1{25}=\frac4{25}"></span></div><div class="reveal result" data-cue="yaitu"><span data-tex="0{,}16"></span></div></div></section>
+<section class="card proof" id="tip"><p class="label">JAWABAN</p><h2>Hasil akhirnya</h2><div class="rows"><div><span data-tex="0{,}16"></span></div><div class="reveal answer" data-cue="jawabannya"><b>C</b><span data-tex="0{,}16"></span></div></div><p class="note">Gunakan bagian yang sama untuk menyederhanakan selisih.</p></section>
+  <div class="timer">
+    <div><span>WAKTU MENGERJAKAN</span><strong id="seconds">12</strong></div>
+    <div class="track"><i></i></div>
+    <p>Butuh waktu lagi? Pause dulu.</p>
+  </div>
+  <div class="caption" aria-hidden="true"></div>
+  <footer><span>BAB 03</span><span>MATEMATIKA SMA</span></footer>
+</main>
+</body>
+</html>

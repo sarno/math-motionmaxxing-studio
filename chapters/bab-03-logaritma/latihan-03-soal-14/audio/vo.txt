@@ -1,0 +1,7 @@
+Cari himpunan penyelesaiannya dalam lima belas detik!
+Basis kedua logaritma sama, yaitu dua. Jadi untuk solusi yang sah, argumen kiri harus sama dengan argumen kanan.
+Pindahkan semuanya ke satu ruas. Kita dapat eks kuadrat kurang lima eks tambah tujuh sama dengan nol.
+Cek diskriminannya. Minus lima di dalam kurung dikuadratkan, dikurangi empat kali satu kali tujuh sama dengan dua puluh lima dikurangi dua puluh delapan, yaitu minus tiga.
+Diskriminan negatif, jadi persamaan kuadrat ini tidak punya akar real. Himpunan penyelesaian persamaan logaritma juga kosong.
+Kunci buku menunjuk C, yaitu dua dan tiga. Tetapi keduanya tidak memenuhi persamaan yang tercetak, dan tidak ada pilihan himpunan kosong. Ada ketidaksesuaian pada soal atau kuncinya.
+Trik kilat, setelah menyamakan argumen, periksa akar real dan syarat logaritmanya.

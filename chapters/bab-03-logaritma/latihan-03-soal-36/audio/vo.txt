@@ -1,0 +1,7 @@
+Pecahan logaritma bikin pusing? Ubah jadi variabel sederhana dalam dua puluh detik!
+Misalkan te sama dengan log dua eks, dengan syarat eks lebih dari nol. Karena ada di penyebut, te tidak boleh nol atau satu.
+Pindahkan satu ke kiri lalu samakan penyebutnya. Kita satukan jadi minus te kuadrat tambah te kurang satu per te kali te kurang satu, kurang dari nol.
+Kalikan kedua ruas dengan minus satu, tanda berbalik jadi lebih dari nol. Lihat pembilangnya, diskriminannya minus tiga, jadi selalu definit positif.
+Artinya penyebutnya harus positif, te kali te kurang satu lebih dari nol. Kita dapat te kurang dari nol atau te lebih dari satu.
+Kembalikan ke log dua eks. Dari syarat eks lebih dari nol, hasil akhirnya nol kurang dari eks kurang dari satu, atau eks lebih dari dua.
+Jawabannya E! Trik kilat, jangan pernah lupa batas bawah nol saat mengubah log negatif balik ke eks.

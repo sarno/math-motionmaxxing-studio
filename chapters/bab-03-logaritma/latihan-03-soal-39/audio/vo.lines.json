@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Grafiknya cuma geser dikit nih! Bisa tebak persamaan Ce dua dalam dua puluh detik?",
+    "start": 0.0,
+    "end": 6.324
+  },
+  {
+    "text": "Lihat titik potongnya dengan sumbu eks. Grafik awal Ce satu lewat di satu koma nol, sedangkan Ce dua lewat di minus satu koma nol. Artinya grafiknya geser dua satuan ke kiri.",
+    "start": 27.578,
+    "end": 41.258
+  },
+  {
+    "text": "Di transformasi fungsi, geser ke kiri sejauh dua satuan artinya ganti eks di dalam kurung dengan eks tambah dua.",
+    "start": 42.524,
+    "end": 50.412
+  },
+  {
+    "text": "Jadi dari ye sama dengan log dua eks, hasilnya langsung berubah jadi ye sama dengan log dua dari eks tambah dua.",
+    "start": 51.686,
+    "end": 59.55
+  },
+  {
+    "text": "Biar makin yakin, uji titik minus satu koma nol. Minus satu tambah dua itu satu, dan log dua dari satu hasilnya nol, cocok banget.",
+    "start": 60.824,
+    "end": 71.691
+  },
+  {
+    "text": "Cek asimtotnya juga, eks tambah dua sama dengan nol memberi asimtot tegak di eks sama dengan minus dua.",
+    "start": 72.962,
+    "end": 80.081
+  },
+  {
+    "text": "Jawabannya C! Trik kilat, geser ke kiri berarti ditambah di dalam kurung, bukan di luar kurung.",
+    "start": 81.332,
+    "end": 89.375
+  }
+]

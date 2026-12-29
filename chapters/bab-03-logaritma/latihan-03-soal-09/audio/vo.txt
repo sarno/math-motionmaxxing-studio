@@ -1,0 +1,7 @@
+Dua hubungan logaritma ini menentukan nilai yang ditanya. Bisa cari jawabannya dalam dua puluh detik?
+Kita mulai dari pecahan logaritma. Dengan perubahan basis, pecahan itu sama dengan logaritma basis aa dari aa kali be.
+Karena nilainya tiga, kita ubah ke bentuk pangkat. Aa kali be sama dengan aa pangkat tiga, sehingga be sama dengan aa kuadrat.
+Sekarang gunakan persamaan kedua. Logaritma basis be ce dari aa sama dengan dua per tiga, berarti be ce sama dengan aa pangkat tiga per dua.
+Ganti be dengan aa kuadrat. Maka ce sama dengan aa pangkat minus setengah.
+Terakhir, logaritma basis ce dari aa adalah pangkat yang membuat ce menjadi aa. Karena ce sama dengan aa pangkat minus setengah, pangkatnya minus dua.
+Jawabannya A! Trik kilat, ubah logaritma ke bentuk pangkat untuk melihat hubungan antarvariabel.

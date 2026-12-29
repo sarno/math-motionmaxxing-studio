@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Logaritma kiri dan kanan mirip banget! Cari batas nilai eks dalam dua puluh detik!",
+    "start": 0.0,
+    "end": 6.012
+  },
+  {
+    "text": "Pertama cek syarat numerusnya. Karena ada log eks kurang satu, wajib eks lebih dari satu.",
+    "start": 27.266,
+    "end": 35.163
+  },
+  {
+    "text": "Basis logaritma di sini sepuluh, lebih dari satu. Jadi arah tandanya tetap, kita dapat eks kurang satu kuadrat kurang dari eks kurang satu.",
+    "start": 36.428,
+    "end": 47.151
+  },
+  {
+    "text": "Pindahkan semuanya ke kiri biar nggak salah tanda. Keluarkan faktor eks kurang satu supaya hitungnya ringan.",
+    "start": 48.422,
+    "end": 56.475
+  },
+  {
+    "text": "Di dalam kurung tersisa eks kurang dua. Jadi hasilnya ada di antara satu dan dua.",
+    "start": 57.752,
+    "end": 64.569
+  },
+  {
+    "text": "Kalau diiris dengan syarat eks lebih dari satu, intervalnya tetap cocok, yaitu satu kurang dari eks kurang dari dua.",
+    "start": 65.834,
+    "end": 73.783
+  },
+  {
+    "text": "Jawabannya D! Trik kilat, pindahkan ke satu ruas dan faktorkan daripada buru-buru mencoret.",
+    "start": 75.044,
+    "end": 82.089
+  }
+]

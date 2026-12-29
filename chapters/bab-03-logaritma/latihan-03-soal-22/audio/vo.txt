@@ -1,0 +1,6 @@
+Cari jumlah kedua akar dalam lima belas detik!
+Syarat logaritma dan akar memberi eks lebih dari nol. Misalkan te sama dengan logaritma basis empat dari eks.
+Logaritma basis empat dari akar eks sama dengan setengah te. Masukkan ke persamaan, sehingga dua te kuadrat kurang te sama dengan satu.
+Pindahkan satu ke kiri, lalu faktorkan. Dua te tambah satu dikali te kurang satu sama dengan nol.
+Jadi te sama dengan satu atau minus setengah. Karena te adalah logaritma basis empat dari eks, kedua nilai eks adalah empat dan satu per dua.
+Jumlah keduanya empat setengah. Jawabannya B! Trik kilat, ubah akar menjadi pangkat setengah sebelum menyelesaikan logaritma.

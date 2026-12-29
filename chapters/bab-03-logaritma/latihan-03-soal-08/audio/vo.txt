@@ -1,0 +1,6 @@
+Dua logaritma ini saling berkaitan. Bisa tebak hasil akhirnya dalam lima belas detik?
+Kita mulai dari hubungan eks dan ye. Basis dan bilangannya saling bertukar, sehingga eks sama dengan satu per ye.
+Karena itu, eks tambah satu per ye sama dengan dua eks.
+Ganti eks dengan logaritma basis dua dari tiga, lalu kalikan dengan logaritma basis tiga dari lima.
+Dua logaritma itu membentuk rantai. Logaritma basis dua dari tiga dikali logaritma basis tiga dari lima sama dengan logaritma basis dua dari lima.
+Jadi hasil akhirnya dua kali logaritma basis dua dari lima. Jawabannya C! Trik kilat, cari pasangan logaritma yang saling berkebalikan sebelum menghitung.

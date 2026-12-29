@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Tentukan himpunan penyelesaian pertidaksamaan ini dalam dua puluh detik!",
+    "start": 0.0,
+    "end": 4.331
+  },
+  {
+    "text": "Syarat pertama, eks tambah dua positif. Syarat kedua, eks kurang dua positif. Gabungannya adalah eks lebih dari dua.",
+    "start": 25.586,
+    "end": 36.778
+  },
+  {
+    "text": "Karena kedua logaritma punya basis sama, gabungkan menjadi logaritma basis dua dari eks tambah dua dikali eks kurang dua.",
+    "start": 38.036,
+    "end": 46.26
+  },
+  {
+    "text": "Basis dua lebih dari satu, jadi arah tanda tetap. Kita dapat eks kuadrat kurang empat kurang dari atau sama dengan lima.",
+    "start": 47.534,
+    "end": 56.743
+  },
+  {
+    "text": "Tambahkan empat. Eks kuadrat kurang dari atau sama dengan sembilan, sehingga minus tiga kurang dari atau sama dengan eks, dan eks kurang dari atau sama dengan tiga.",
+    "start": 58.016,
+    "end": 69.737
+  },
+  {
+    "text": "Ambil irisan dengan domain eks lebih dari dua. Hasilnya dua kurang dari eks dan eks kurang dari atau sama dengan tiga.",
+    "start": 70.994,
+    "end": 80.215
+  },
+  {
+    "text": "Jawabannya D! Trik kilat, perhatikan tanda sama dengan pada batas dan syarat domain yang ketat.",
+    "start": 81.476,
+    "end": 88.485
+  }
+]

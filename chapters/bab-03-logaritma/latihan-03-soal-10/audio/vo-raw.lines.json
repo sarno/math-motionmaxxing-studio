@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Pecahan logaritma ini bisa disederhanakan. Pilihan mana yang benar? Kamu punya lima belas detik!",
+    "start": 0.0,
+    "end": 8.451
+  },
+  {
+    "text": "Supaya ringkas, misalkan u sama dengan logaritma basis dua dari aa, dan ve sama dengan logaritma basis dua dari be.",
+    "start": 9.714,
+    "end": 18.059
+  },
+  {
+    "text": "Pembilangnya menjadi u kuadrat dikurangi ve kuadrat. Penyebutnya adalah logaritma basis dua dari aa kali be, yaitu u tambah ve.",
+    "start": 19.332,
+    "end": 29.356
+  },
+  {
+    "text": "Gunakan selisih dua kuadrat. Pembilang berubah menjadi u kurang ve dikali u tambah ve.",
+    "start": 30.63,
+    "end": 37.543
+  },
+  {
+    "text": "Coret faktor u tambah ve dengan penyebut. Faktor ini tidak nol, karena pada soal asal penyebut tidak boleh nol.",
+    "start": 38.808,
+    "end": 47.187
+  },
+  {
+    "text": "Tersisa u kurang ve. Dengan sifat pengurangan logaritma, hasilnya logaritma basis dua dari aa per be.",
+    "start": 48.45,
+    "end": 56.793
+  },
+  {
+    "text": "Jawabannya A! Trik kilat, cari selisih dua kuadrat sebelum mengembangkan aljabar.",
+    "start": 58.068,
+    "end": 64.861
+  }
+]

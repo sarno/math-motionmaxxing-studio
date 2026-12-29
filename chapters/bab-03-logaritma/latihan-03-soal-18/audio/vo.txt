@@ -1,0 +1,7 @@
+Cari logaritma basis enam belas dari eks. Dua puluh detik!
+Mulai dari logaritma bertingkat yang memuat enam belas. Kerjakan dari dalam. Logaritma basis empat dari enam belas adalah dua.
+Logaritma basis empat dari dua adalah setengah. Lalu logaritma basis empat dari setengah adalah minus setengah.
+Maka persamaan awal menjadi logaritma basis empat dari logaritma basis empat eks ditambah setengah sama dengan dua.
+Pindahkan setengah ke kanan. Nilai logaritma terluarnya menjadi tiga per dua. Jadi logaritma basis empat dari eks sama dengan empat pangkat tiga per dua, yaitu delapan.
+Yang ditanya logaritma basis enam belas dari eks. Karena enam belas sama dengan empat kuadrat, nilainya setengah kali logaritma basis empat dari eks.
+Hasilnya empat. Jawabannya A! Trik kilat, kerjakan logaritma bertingkat dari yang paling dalam.

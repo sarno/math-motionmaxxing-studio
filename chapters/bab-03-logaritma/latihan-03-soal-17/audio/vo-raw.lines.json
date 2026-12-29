@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Dari persamaan pangkat ini, berapa nilai logaritma basis seratus dari eks? Coba dalam lima belas detik!",
+    "start": 0.0,
+    "end": 7.874
+  },
+  {
+    "text": "Karena ada logaritma eks, syaratnya eks positif. Misalkan te sama dengan logaritma basis sepuluh dari eks.",
+    "start": 9.138,
+    "end": 18.034
+  },
+  {
+    "text": "Berarti eks sama dengan sepuluh pangkat te. Substitusi ke persamaan memberi sepuluh pangkat te kuadrat sama dengan sepuluh ribu.",
+    "start": 19.308,
+    "end": 28.312
+  },
+  {
+    "text": "Sepuluh ribu sama dengan sepuluh pangkat empat. Jadi te kuadrat sama dengan empat, sehingga te sama dengan minus dua atau dua.",
+    "start": 29.574,
+    "end": 39.107
+  },
+  {
+    "text": "Yang ditanya logaritma basis seratus dari eks. Dengan perubahan basis, nilainya setengah kali te.",
+    "start": 40.368,
+    "end": 48.447
+  },
+  {
+    "text": "Maka hasilnya minus satu atau satu. Jawabannya D! Trik kilat, saat variabel muncul sebagai basis dan di logaritma, coba ubah ke pangkat sepuluh.",
+    "start": 49.722,
+    "end": 62.284
+  }
+]

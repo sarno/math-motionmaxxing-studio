@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Berapa nilai selisih dua pecahan logaritma ini? Periksa juga pilihan jawabannya. Kamu punya lima belas detik!",
+    "start": 0.0,
+    "end": 9.257
+  },
+  {
+    "text": "Sudah coba? Kita mulai dari sifat kebalikan. Satu dibagi logaritma basis aa dari be sama dengan logaritma basis be dari aa.",
+    "start": 10.53,
+    "end": 21.554
+  },
+  {
+    "text": "Jadi pecahan pertama berubah menjadi logaritma basis empat dari delapan puluh satu. Pecahan kedua menjadi logaritma basis dua dari tiga.",
+    "start": 22.812,
+    "end": 32.909
+  },
+  {
+    "text": "Sekarang ubah delapan puluh satu menjadi tiga pangkat empat, dan empat menjadi dua kuadrat. Hasilnya dua kali logaritma basis dua dari tiga.",
+    "start": 34.182,
+    "end": 44.833
+  },
+  {
+    "text": "Kurangi dengan satu logaritma basis dua dari tiga. Hasilnya satu logaritma basis dua dari tiga.",
+    "start": 46.104,
+    "end": 54.183
+  },
+  {
+    "text": "Nah, kunci buku menunjuk C, tetapi pilihan C tertulis logaritma basis dua dari dua, nilainya satu. Hasil kita berbeda, dan tidak ada opsi yang cocok. Jadi ada ketidaksesuaian pada pilihan jawaban.",
+    "start": 55.434,
+    "end": 72.299
+  },
+  {
+    "text": "Trik kilat. Pecahan satu dibagi logaritma bisa dibalik dengan menukar basis dan bilangannya.",
+    "start": 73.572,
+    "end": 80.784
+  }
+]

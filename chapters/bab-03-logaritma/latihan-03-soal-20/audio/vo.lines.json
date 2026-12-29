@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Cari nilai eks dalam dua puluh detik!",
+    "start": 0.0,
+    "end": 2.432
+  },
+  {
+    "text": "Karena ada logaritma basis dua dari eks, syarat awalnya eks harus positif.",
+    "start": 22.552,
+    "end": 28.397
+  },
+  {
+    "text": "Ubah satu menjadi logaritma basis dua dari dua. Ruas kanan menjadi logaritma basis dua dari dua eks.",
+    "start": 29.65,
+    "end": 37.873
+  },
+  {
+    "text": "Basis logaritma terluar sama. Maka logaritma basis dua dari dua dipangkatkan dengan hasil eks tambah satu, kemudian ditambah tiga, sama dengan dua eks.",
+    "start": 39.148,
+    "end": 51.145
+  },
+  {
+    "text": "Ubah ke bentuk pangkat. Dua dipangkatkan dengan hasil eks tambah satu, kemudian ditambah tiga, sama dengan dua pangkat dua eks.",
+    "start": 52.414,
+    "end": 62.356
+  },
+  {
+    "text": "Misalkan te sama dengan dua pangkat eks. Kita dapat te kuadrat kurang dua te kurang tiga sama dengan nol, sehingga te tiga atau minus satu.",
+    "start": 63.616,
+    "end": 73.894
+  },
+  {
+    "text": "Te adalah pangkat dari dua, jadi harus positif. Ambil te tiga. Maka eks sama dengan logaritma basis dua dari tiga. Jawabannya B!",
+    "start": 75.154,
+    "end": 87.788
+  }
+]

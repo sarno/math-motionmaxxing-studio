@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Bisa hitung perkalian tiga logaritma ini? Kamu punya lima belas detik!",
+    "start": 0.0,
+    "end": 5.555
+  },
+  {
+    "text": "Sudah coba? Pertama, ubah setiap pecahan menjadi pangkat negatif. Satu per be kuadrat sama dengan be pangkat minus dua, dan seterusnya.",
+    "start": 6.81,
+    "end": 18.507
+  },
+  {
+    "text": "Keluarkan pangkat masing-masing dari logaritma. Kita dapat minus dua logaritma basis aa dari be, minus dua logaritma basis be dari ce, dan minus tiga logaritma basis ce dari aa.",
+    "start": 19.764,
+    "end": 33.468
+  },
+  {
+    "text": "Kalikan angka di depannya. Minus dua kali minus dua kali minus tiga hasilnya minus dua belas.",
+    "start": 34.734,
+    "end": 43.005
+  },
+  {
+    "text": "Sekarang perhatikan rantai logaritmanya. Logaritma basis aa dari be dikali logaritma basis be dari ce menjadi logaritma basis aa dari ce. Dikali logaritma basis ce dari aa, hasilnya satu.",
+    "start": 44.28,
+    "end": 60.183
+  },
+  {
+    "text": "Jadi minus dua belas kali satu sama dengan minus dua belas. Jawabannya B!",
+    "start": 61.458,
+    "end": 68.107
+  },
+  {
+    "text": "Trik kilat. Pada rantai tertutup seperti ini, hasil kali logaritmanya satu, asalkan semua logaritma terdefinisi.",
+    "start": 69.372,
+    "end": 78.399
+  }
+]

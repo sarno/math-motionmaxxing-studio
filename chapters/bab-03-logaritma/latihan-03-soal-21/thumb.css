@@ -1,0 +1,21 @@
+.thumbnail .title { top: 275px; }
+.thumbnail .title h1 { font-size: 122px; }
+.thumbnail .portrait { right: 56px; top: 255px; }
+.thumbnail .card { top: 690px; height: auto; padding: 65px 48px; }
+.thumbnail h2 { font-size: 58px; }
+.thumbnail .prompt { font-size: 49px; }
+.thumbnail .wide { width: 1280px; height: 720px; }
+.wide .masthead { top: 48px; left: 58px; right: 58px; font-size: 20px; }
+.thumbnail .wide .title { top: 153px; left: 58px; }
+.thumbnail .wide h1 { font-size: 98px; }
+.thumbnail .wide .portrait { width: 430px; top: 107px; right: 40px; }
+.thumbnail .wide .portrait img { width: 405px; right: 5px; }
+.thumbnail .wide .card { top: 390px; left: 58px; right: auto; width: 720px; padding: 34px; }
+.thumbnail .wide h2 { font-size: 49px; }
+.thumbnail .wide .prompt { font-size: 34px; min-height: 88px; margin-top: 22px; gap: 16px; }
+.thumbnail .wide .join { font-size: 21px; }
+.thumbnail .prompt { font-size: 33px; }
+.thumbnail .wide .prompt { font-size: 30px; }
+
+.thumbnail .prompt { flex-direction: column; gap: 7px; font-size: 37px; }
+.thumbnail .wide .prompt { font-size: 30px; }

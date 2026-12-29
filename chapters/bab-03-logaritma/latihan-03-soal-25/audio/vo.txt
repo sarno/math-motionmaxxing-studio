@@ -1,0 +1,7 @@
+Berapa selisih mutlak kedua akar persamaan ini? Coba dalam dua puluh detik!
+Misalkan te sama dengan logaritma basis lima dari eks tambah tiga. Ruas kanan adalah minus dua, karena satu per dua puluh lima sama dengan lima pangkat minus dua.
+Masukkan te lalu pindahkan semuanya ke kiri. Kita dapat te kuadrat tambah tiga te tambah dua sama dengan nol. Faktorkan menjadi te tambah satu dikali te tambah dua.
+Jadi te sama dengan minus satu atau minus dua. Ubah ke bentuk pangkat, sehingga eks tambah tiga sama dengan seperlima atau satu per dua puluh lima.
+Kedua akar memenuhi syarat, sebab eks tambah tiga positif. Untuk selisihnya, angka minus tiga di kedua akar saling menghilangkan.
+Jadi selisih mutlaknya seperlima kurang satu per dua puluh lima, yaitu empat per dua puluh lima atau nol koma enam belas.
+Jawabannya C! Trik kilat, saat mencari selisih akar, perhatikan bagian yang saling menghilangkan.

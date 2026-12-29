@@ -1,0 +1,7 @@
+Soal penutup nomor empat puluh! Jangan sampai ketipu angka seratus ribu, coba dua puluh detik!
+Hitung dulu populasi awal saat te sama dengan nol. Masukkan nol ke pangkatnya, kita dapat en nol sama dengan seratus ribu dikali dua pangkat minus dua.
+Targetnya tiga kali lipat populasi awal. Masukkan ke persamaan, seratus ribu dikali dua pangkat te kurang dua sama dengan tiga kali seratus ribu dikali dua pangkat minus dua.
+Coret seratus ribu dan dua pangkat minus dua di kedua ruas. Rapi banget, tersisa cuma dua pangkat te sama dengan tiga.
+Ubah bentuk pangkat ini ke logaritma basis dua. Langsung ketemu te sama dengan log dua tiga.
+Kalau dicek balik, dua pangkat te kurang dua memang tepat tiga kali dua pangkat minus dua. Terbukti benar.
+Jawabannya E! Trik kilat, selalu substitusi te sama dengan nol untuk mencari nilai awal.

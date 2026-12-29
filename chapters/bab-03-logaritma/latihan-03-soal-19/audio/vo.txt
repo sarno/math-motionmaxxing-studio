@@ -1,0 +1,7 @@
+Tentukan nilai ye dalam dua puluh detik!
+Syarat basis logaritma memberi eks positif dan tidak sama dengan satu. Gabungkan logaritma di persamaan pertama.
+Tiga kali logaritma empat menjadi logaritma enam puluh empat. Jadi logaritma basis eks dari pecahan ini sama dengan minus satu.
+Ubah ke bentuk pangkat. Dua eks tambah delapan dibagi enam puluh empat sama dengan satu per eks.
+Kalikan dan sederhanakan. Kita dapat eks kuadrat tambah empat eks kurang tiga puluh dua sama dengan nol. Kandidatnya empat dan minus delapan.
+Minus delapan tidak bisa menjadi basis logaritma. Jadi eks adalah empat. Pada persamaan kedua, satu per delapan puluh satu adalah tiga pangkat minus empat.
+Maka eks tambah empat ye sama dengan minus empat. Masukkan eks sama dengan empat, sehingga ye sama dengan minus dua. Jawabannya D!

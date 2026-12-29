@@ -1,0 +1,7 @@
+Hitung selisih logaritma ini. Cek pilihanmu dalam lima belas detik!
+Sudah coba? Kita mulai dari sifat kebalikan. Satu dibagi logaritma basis aa dari be sama dengan logaritma basis be dari aa.
+Jadi pecahan pertama berubah menjadi logaritma basis empat dari delapan puluh satu. Pecahan kedua menjadi logaritma basis dua dari tiga.
+Sekarang ubah delapan puluh satu menjadi tiga pangkat empat, dan empat menjadi dua kuadrat. Hasilnya dua kali logaritma basis dua dari tiga.
+Kurangi dengan satu logaritma basis dua dari tiga. Hasilnya satu logaritma basis dua dari tiga.
+Nah, kunci buku menunjuk C, tetapi pilihan C tertulis logaritma basis dua dari dua, nilainya satu. Hasil kita berbeda, dan tidak ada opsi yang cocok. Jadi ada ketidaksesuaian pada pilihan jawaban.
+Trik kilat. Pecahan satu dibagi logaritma bisa dibalik dengan menukar basis dan bilangannya.

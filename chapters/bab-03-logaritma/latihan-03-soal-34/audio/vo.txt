@@ -1,0 +1,7 @@
+Logaritma kiri dan kanan mirip banget! Cari batas nilai eks dalam dua puluh detik!
+Pertama cek syarat numerusnya. Karena ada log eks kurang satu, wajib eks lebih dari satu.
+Basis logaritma di sini sepuluh, lebih dari satu. Jadi arah tandanya tetap, kita dapat eks kurang satu kuadrat kurang dari eks kurang satu.
+Pindahkan semuanya ke kiri biar nggak salah tanda. Keluarkan faktor eks kurang satu supaya hitungnya ringan.
+Di dalam kurung tersisa eks kurang dua. Jadi hasilnya ada di antara satu dan dua.
+Kalau diiris dengan syarat eks lebih dari satu, intervalnya tetap cocok, yaitu satu kurang dari eks kurang dari dua.
+Jawabannya D! Trik kilat, pindahkan ke satu ruas dan faktorkan daripada buru-buru mencoret.

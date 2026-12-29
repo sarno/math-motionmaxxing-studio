@@ -1,0 +1,7 @@
+Dua akar ini punya selisih berapa? Coba dalam dua puluh detik!
+Misalkan ye sama dengan eks kurang aa. Karena muncul logaritma, ye harus positif.
+Persamaan menjadi ye dibagi ye pangkat logaritma ye sama dengan satu. Kita gabungkan menjadi ye pangkat satu kurang logaritma ye sama dengan satu.
+Ada dua cara yang membuat hasil pangkat itu satu. Basisnya satu, atau pangkatnya nol.
+Jika ye satu, kita mendapat akar pertama aa tambah satu. Jika satu kurang logaritma ye nol, maka ye sepuluh dan akar kedua aa tambah sepuluh.
+Karena sepuluh lebih besar dari satu, selisih akar terbesar dan terkecil adalah aa tambah sepuluh dikurangi aa tambah satu, yaitu sembilan.
+Jawabannya D! Trik kilat, untuk pangkat bernilai satu, periksa basis satu dan pangkat nol.

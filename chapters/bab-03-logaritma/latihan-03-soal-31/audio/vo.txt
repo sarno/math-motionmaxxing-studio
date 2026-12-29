@@ -1,0 +1,7 @@
+Tentukan himpunan penyelesaian pertidaksamaan ini dalam dua puluh detik!
+Pertama, kedua argumen logaritma harus positif. Dari eks kuadrat kurang tiga eks tambah dua lebih dari nol, kita dapat eks kurang dari satu atau eks lebih dari dua.
+Dari sepuluh kurang eks lebih dari nol, kita juga perlu eks kurang dari sepuluh.
+Basis dua lebih dari satu, jadi arah pertidaksamaan tetap. Bandingkan kedua argumen, lalu pindahkan ke satu ruas.
+Kita dapat eks kuadrat kurang dua eks kurang delapan kurang dari nol. Faktornya eks kurang empat dan eks tambah dua, sehingga minus dua kurang dari eks kurang dari empat.
+Ambil irisan hasil itu dengan domain awal. Bagian yang lolos adalah antara minus dua dan satu, atau antara dua dan empat, tanpa titik ujung.
+Jawabannya E! Trik kilat, selalu iriskan hasil pertidaksamaan logaritma dengan domainnya.

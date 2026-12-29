@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Basis dan numerusnya tukeran tempat! Bisa selesaikan ini dalam dua puluh detik?",
+    "start": 0.0,
+    "end": 5.867
+  },
+  {
+    "text": "Syaratnya eks positif dan tidak sama dengan satu. Ingat sifat kebalikan, log eks dua itu sama dengan seper log dua eks.",
+    "start": 7.122,
+    "end": 16.811
+  },
+  {
+    "text": "Misalkan te sama dengan log dua eks. Pertidaksamaan jadi te kurang seper te lebih dari nol, atau te kuadrat kurang satu per te lebih dari nol.",
+    "start": 18.084,
+    "end": 28.469
+  },
+  {
+    "text": "Faktorkan pembilangnya. Kita punya tiga titik kritis, yaitu minus satu, nol, dan satu.",
+    "start": 29.742,
+    "end": 38.205
+  },
+  {
+    "text": "Uji tanda di garis bilangan. Daerah positif ada di antara minus satu sampai nol, atau te lebih dari satu.",
+    "start": 39.48,
+    "end": 48.184
+  },
+  {
+    "text": "Ubah balik jadi pangkat dua. Kita dapat setengah kurang dari eks kurang dari satu, atau eks lebih dari dua.",
+    "start": 49.434,
+    "end": 57.765
+  },
+  {
+    "text": "Jawabannya C! Trik kilat, jangan pernah kali silang variabel yang belum tentu positif.",
+    "start": 59.028,
+    "end": 65.977
+  }
+]

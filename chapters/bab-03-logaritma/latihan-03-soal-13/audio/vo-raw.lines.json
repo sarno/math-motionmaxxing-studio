@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Persamaan logaritma ini punya himpunan penyelesaian apa? Coba dulu dalam lima belas detik!",
+    "start": 0.0,
+    "end": 6.624
+  },
+  {
+    "text": "Langkah pertama, cek syarat logaritmanya. Eks harus lebih dari nol, dan eks tambah dua juga harus lebih dari nol. Gabungannya eks lebih dari nol.",
+    "start": 7.89,
+    "end": 20.139
+  },
+  {
+    "text": "Karena basis kedua logaritma sama, gabungkan penjumlahannya menjadi logaritma basis dua dari eks kali eks tambah dua.",
+    "start": 21.396,
+    "end": 29.405
+  },
+  {
+    "text": "Ubah ke bentuk pangkat. Eks kali eks tambah dua sama dengan dua pangkat tiga, yaitu delapan.",
+    "start": 30.678,
+    "end": 37.952
+  },
+  {
+    "text": "Pindahkan semua ke satu ruas dan faktorkan. Eks tambah empat dikali eks kurang dua sama dengan nol, sehingga kandidatnya minus empat dan dua.",
+    "start": 39.216,
+    "end": 49.711
+  },
+  {
+    "text": "Ingat syarat awal, eks harus positif. Minus empat gugur, dan dua memenuhi. Jadi himpunan penyelesaiannya dua, jawaban C!",
+    "start": 50.97,
+    "end": 62.763
+  },
+  {
+    "text": "Trik kilat, cek domain setelah menemukan kandidat agar akar yang tidak sah tidak ikut.",
+    "start": 64.02,
+    "end": 69.433
+  }
+]

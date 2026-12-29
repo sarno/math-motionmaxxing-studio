@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Persamaan logaritma bertingkat ini punya nilai eks berapa? Coba dalam dua puluh detik!",
+    "start": 0.0,
+    "end": 6.408
+  },
+  {
+    "text": "Karena ada logaritma basis dua dari eks, syarat awalnya eks harus positif.",
+    "start": 7.674,
+    "end": 13.519
+  },
+  {
+    "text": "Ubah satu menjadi logaritma basis dua dari dua. Ruas kanan menjadi logaritma basis dua dari dua eks.",
+    "start": 14.772,
+    "end": 22.995
+  },
+  {
+    "text": "Basis logaritma terluar sama. Maka logaritma basis dua dari dua dipangkatkan dengan hasil eks tambah satu, kemudian ditambah tiga, sama dengan dua eks.",
+    "start": 24.27,
+    "end": 36.267
+  },
+  {
+    "text": "Ubah ke bentuk pangkat. Dua dipangkatkan dengan hasil eks tambah satu, kemudian ditambah tiga, sama dengan dua pangkat dua eks.",
+    "start": 37.536,
+    "end": 47.478
+  },
+  {
+    "text": "Misalkan te sama dengan dua pangkat eks. Kita dapat te kuadrat kurang dua te kurang tiga sama dengan nol, sehingga te tiga atau minus satu.",
+    "start": 48.738,
+    "end": 59.016
+  },
+  {
+    "text": "Te adalah pangkat dari dua, jadi harus positif. Ambil te tiga. Maka eks sama dengan logaritma basis dua dari tiga. Jawabannya B!",
+    "start": 60.276,
+    "end": 72.91
+  }
+]

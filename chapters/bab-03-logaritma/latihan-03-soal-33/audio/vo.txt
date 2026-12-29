@@ -1,0 +1,7 @@
+Pertidaksamaan logaritma basis setengah ini sering bikin kejebak tanda! Coba dalam dua puluh detik!
+Lihat basisnya setengah, berada di antara nol dan satu. Jadi tanda pertidaksamaannya wajib berbalik menjadi lebih dari setengah pangkat nol.
+Setengah pangkat nol itu satu. Karena numerusnya lebih dari satu, syarat positif otomatis terpenuhi, aman.
+Pindahkan satu ke kiri, angka satunya saling habis. Yang sisa tinggal dua eks kuadrat tambah tiga eks lebih dari nol.
+Faktorkan jadi eks dikali dua eks tambah tiga. Pembuat nolnya adalah eks sama dengan nol atau minus tiga per dua.
+Karena tandanya lebih dari nol, ambil daerah luar. Jadi eks kurang dari minus tiga per dua atau eks lebih dari nol.
+Jawabannya D! Trik kilat, ketemu basis pecahan di bawah satu, langsung balik tandanya sebelum hitung.

@@ -1,0 +1,6 @@
+Berapa hasil gabungan logaritma dan pangkat ini? Coba jawab dalam lima belas detik!
+Sudah pilih? Pisahkan dulu soal ini jadi dua bagian. Kita hitung perkalian dua logaritma, lalu suku pangkatnya.
+Logaritma basis seperlima dari akar dua puluh tujuh sama dengan minus tiga per dua kali logaritma basis lima dari tiga. Tanda minus muncul karena basisnya seperlima.
+Logaritma basis akar tiga dari dua puluh lima sama dengan empat kali logaritma basis tiga dari lima. Saat keduanya dikalikan, logaritma itu saling berkebalikan. Hasil bagian pertama minus enam.
+Sekarang suku pangkatnya. Sembilan sama dengan tiga kuadrat. Jadi sembilan pangkat logaritma basis tiga dari empat sama dengan empat kuadrat, yaitu enam belas.
+Terakhir, minus enam ditambah enam belas sama dengan sepuluh. Jawabannya C! Trik kilat, balik pasangan logaritma untuk menyederhanakan perkalian.

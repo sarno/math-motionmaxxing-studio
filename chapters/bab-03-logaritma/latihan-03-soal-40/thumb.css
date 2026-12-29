@@ -1,0 +1,17 @@
+.thumbnail .title { top: 275px; }
+.thumbnail .title h1 { font-size: 122px; }
+.thumbnail .portrait { right: 56px; top: 255px; }
+.thumbnail .card { top: 690px; height: auto; padding: 54px 44px; }
+.thumbnail h2 { font-size: 54px; }
+.thumbnail .prompt { font-size: 34px; gap: 10px; }
+.thumbnail .options div { font-size: 30px; gap: 12px; padding: 10px 14px; min-height: 82px; }
+.thumbnail .wide { width: 1280px; height: 720px; }
+.wide .masthead { top: 48px; left: 58px; right: 58px; font-size: 20px; }
+.thumbnail .wide .title { top: 148px; left: 58px; }
+.thumbnail .wide h1 { font-size: 98px; }
+.thumbnail .wide .portrait { width: 430px; top: 107px; right: 40px; }
+.thumbnail .wide .portrait img { width: 405px; right: 5px; }
+.thumbnail .wide .card { top: 382px; left: 58px; right: auto; width: 730px; padding: 30px 34px; }
+.thumbnail .wide h2 { font-size: 46px; }
+.thumbnail .wide .prompt { font-size: 29px; min-height: 88px; margin-top: 18px; gap: 10px; }
+.thumbnail .wide .graph-svg { width: 430px; height: 158px; }

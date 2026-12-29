@@ -1,0 +1,7 @@
+Cari himpunan penyelesaiannya dalam lima belas detik!
+Langkah pertama, cek syarat logaritmanya. Eks harus lebih dari nol, dan eks tambah dua juga harus lebih dari nol. Gabungannya eks lebih dari nol.
+Karena basis kedua logaritma sama, gabungkan penjumlahannya menjadi logaritma basis dua dari eks kali eks tambah dua.
+Ubah ke bentuk pangkat. Eks kali eks tambah dua sama dengan dua pangkat tiga, yaitu delapan.
+Pindahkan semua ke satu ruas dan faktorkan. Eks tambah empat dikali eks kurang dua sama dengan nol, sehingga kandidatnya minus empat dan dua.
+Ingat syarat awal, eks harus positif. Minus empat gugur, dan dua memenuhi. Jadi himpunan penyelesaiannya dua, jawaban C!
+Trik kilat, cek domain setelah menemukan kandidat agar akar yang tidak sah tidak ikut.

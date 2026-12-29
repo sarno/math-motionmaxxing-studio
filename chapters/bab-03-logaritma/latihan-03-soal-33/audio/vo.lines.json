@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Pertidaksamaan logaritma basis setengah ini sering bikin kejebak tanda! Coba dalam dua puluh detik!",
+    "start": 0.0,
+    "end": 7.25
+  },
+  {
+    "text": "Lihat basisnya setengah, berada di antara nol dan satu. Jadi tanda pertidaksamaannya wajib berbalik menjadi lebih dari setengah pangkat nol.",
+    "start": 28.514,
+    "end": 39.045
+  },
+  {
+    "text": "Setengah pangkat nol itu satu. Karena numerusnya lebih dari satu, syarat positif otomatis terpenuhi, aman.",
+    "start": 40.316,
+    "end": 49.248
+  },
+  {
+    "text": "Pindahkan satu ke kiri, angka satunya saling habis. Yang sisa tinggal dua eks kuadrat tambah tiga eks lebih dari nol.",
+    "start": 50.51,
+    "end": 59.695
+  },
+  {
+    "text": "Faktorkan jadi eks dikali dua eks tambah tiga. Pembuat nolnya adalah eks sama dengan nol atau minus tiga per dua.",
+    "start": 60.968,
+    "end": 69.983
+  },
+  {
+    "text": "Karena tandanya lebih dari nol, ambil daerah luar. Jadi eks kurang dari minus tiga per dua atau eks lebih dari nol.",
+    "start": 71.258,
+    "end": 80.443
+  },
+  {
+    "text": "Jawabannya D! Trik kilat, ketemu basis pecahan di bawah satu, langsung balik tandanya sebelum hitung.",
+    "start": 81.716,
+    "end": 89.795
+  }
+]

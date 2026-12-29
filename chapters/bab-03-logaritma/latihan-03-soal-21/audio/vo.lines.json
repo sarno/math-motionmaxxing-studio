@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Cari jumlah semua akar dalam dua puluh detik!",
+    "start": 0.0,
+    "end": 2.888
+  },
+  {
+    "text": "Misalkan es sama dengan eks kuadrat kurang eks kurang dua belas. Syarat logaritma dan pangkat di soal memberi es lebih dari nol.",
+    "start": 23.00801,
+    "end": 32.18101
+  },
+  {
+    "text": "Karena es dapat difaktorkan menjadi hasil kali eks kurang empat dengan eks tambah tiga, ruas kanan sama dengan es kuadrat.",
+    "start": 33.44201,
+    "end": 41.70101
+  },
+  {
+    "text": "Ambil logaritma basis sepuluh pada kedua ruas. Misalkan te sama dengan logaritma es. Kita peroleh satu tambah te kuadrat sama dengan dua te.",
+    "start": 42.96401,
+    "end": 54.82901
+  },
+  {
+    "text": "Pindahkan semua ke kiri. Kuadrat dari te kurang satu sama dengan nol, jadi te sama dengan satu. Maka es sama dengan sepuluh.",
+    "start": 56.08601,
+    "end": 66.64101
+  },
+  {
+    "text": "Kembalikan es ke bentuk eks. Persamaan menjadi eks kuadrat kurang eks kurang dua puluh dua sama dengan nol. Kedua akarnya memenuhi es sama dengan sepuluh yang positif.",
+    "start": 67.91201,
+    "end": 80.93101
+  },
+  {
+    "text": "Jumlah akar persamaan kuadrat itu adalah satu. Jawabannya D! Trik kilat, perhatikan bentuk yang sama sebelum menghitung.",
+    "start": 82.18601,
+    "end": 92.41601
+  }
+]

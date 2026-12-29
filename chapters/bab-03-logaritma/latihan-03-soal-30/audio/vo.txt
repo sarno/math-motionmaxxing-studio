@@ -1,0 +1,7 @@
+Cari hasil kali semua nilai eks dalam dua puluh detik!
+Karena ada logaritma eks dan eks di penyebut, eks harus positif. Misalkan te sama dengan logaritma basis sepuluh dari eks.
+Kalikan kedua ruas dengan seribu dan eks kuadrat. Eks pangkat dua te kurang empat sama dengan satu juta.
+Karena eks sama dengan sepuluh pangkat te, dan satu juta sama dengan sepuluh pangkat enam, kita peroleh dua te kuadrat kurang empat te sama dengan enam.
+Bagi dua dan pindahkan semua ke kiri. Te kuadrat kurang dua te kurang tiga sama dengan nol.
+Faktorkan menjadi te kurang tiga dikali te tambah satu. Jadi te tiga atau minus satu, dan nilai eks adalah seribu atau sepersepuluh.
+Hasil kalinya seratus, yaitu sepuluh kuadrat. Jawabannya D! Trik kilat, jumlahkan eksponen untuk mencari hasil kali.

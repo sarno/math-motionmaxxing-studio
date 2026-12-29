@@ -1,0 +1,6 @@
+Cari logaritma basis seratus dari eks. Lima belas detik!
+Karena ada logaritma eks, syaratnya eks positif. Misalkan te sama dengan logaritma basis sepuluh dari eks.
+Berarti eks sama dengan sepuluh pangkat te. Substitusi ke persamaan memberi sepuluh pangkat te kuadrat sama dengan sepuluh ribu.
+Sepuluh ribu sama dengan sepuluh pangkat empat. Jadi te kuadrat sama dengan empat, sehingga te sama dengan minus dua atau dua.
+Yang ditanya logaritma basis seratus dari eks. Dengan perubahan basis, nilainya setengah kali te.
+Maka hasilnya minus satu atau satu. Jawabannya D! Trik kilat, saat variabel muncul sebagai basis dan di logaritma, coba ubah ke pangkat sepuluh.

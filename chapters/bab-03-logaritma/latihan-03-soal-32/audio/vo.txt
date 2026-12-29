@@ -1,0 +1,7 @@
+Tentukan himpunan penyelesaian pertidaksamaan ini dalam dua puluh detik!
+Syarat pertama, eks tambah dua positif. Syarat kedua, eks kurang dua positif. Gabungannya adalah eks lebih dari dua.
+Karena kedua logaritma punya basis sama, gabungkan menjadi logaritma basis dua dari eks tambah dua dikali eks kurang dua.
+Basis dua lebih dari satu, jadi arah tanda tetap. Kita dapat eks kuadrat kurang empat kurang dari atau sama dengan lima.
+Tambahkan empat. Eks kuadrat kurang dari atau sama dengan sembilan, sehingga minus tiga kurang dari atau sama dengan eks, dan eks kurang dari atau sama dengan tiga.
+Ambil irisan dengan domain eks lebih dari dua. Hasilnya dua kurang dari eks dan eks kurang dari atau sama dengan tiga.
+Jawabannya D! Trik kilat, perhatikan tanda sama dengan pada batas dan syarat domain yang ketat.

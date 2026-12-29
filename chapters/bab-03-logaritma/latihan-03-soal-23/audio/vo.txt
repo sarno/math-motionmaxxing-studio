@@ -1,0 +1,7 @@
+Cari jumlah kedua akar dalam dua puluh detik!
+Syarat logaritma memberi eks positif. Misalkan te sama dengan logaritma basis dua dari eks.
+Dengan sifat pangkat logaritma, ruas kiri menjadi te dikali satu tambah te. Jadi te kuadrat tambah te sama dengan dua.
+Pindahkan dua ke kiri lalu faktorkan. Te tambah dua dikali te kurang satu sama dengan nol.
+Kandidat te adalah minus dua dan satu. Kembalikan ke eks, sehingga eks adalah seperempat dan dua. Keduanya positif dan memenuhi.
+Jumlahnya dua seperempat, yaitu pilihan A. Namun kunci buku menunjuk C, sehingga kunci tidak cocok dengan soal yang tercetak.
+Trik kilat, setelah menemukan nilai logaritma, ubah kembali ke nilai eks sebelum menjumlahkan.
