@@ -1,0 +1,244 @@
+;FFMETADATA1
+title=Kompilasi Latihan Soal 3 Logaritma (No. 1-40)
+artist=Math Motionmaxxing Studio
+comment=40 soal kuis & pembahasan Bab 3 Logaritma SMA (TKA & UTBK-SNBT)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=71829
+title=Bag. 1 · Soal 01 — Sistem Logaritma dan Eksponen
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=71829
+END=155843
+title=Bag. 1 · Soal 02 — Sifat Rantai dan Tukar Basis
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=155843
+END=246529
+title=Bag. 1 · Soal 03 — Logaritma Basis Pecahan dan Eksponen
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=246529
+END=338714
+title=Bag. 1 · Soal 04 — Kebalikan Logaritma (Koreksi Opsi C)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=338714
+END=433326
+title=Bag. 1 · Soal 05 — Sifat Pangkat dan Rantai Logaritma
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=433326
+END=531445
+title=Bag. 1 · Soal 06 — Pecahan Logaritma dan Substitusi
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=531445
+END=631076
+title=Bag. 1 · Soal 07 — Logaritma dan Pecahan Aljabar
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=631076
+END=703666
+title=Bag. 1 · Soal 08 — Logaritma Kebalikan dan Rantai
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=703666
+END=797723
+title=Bag. 2 · Soal 09 — Persamaan Logaritma Basis Variabel
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=797723
+END=872475
+title=Bag. 2 · Soal 10 — Selisih Kuadrat Logaritma
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=872475
+END=949669
+title=Bag. 2 · Soal 11 — Faktorisasi Eksponen dan Logaritma
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=949669
+END=1032098
+title=Bag. 2 · Soal 12 — Logaritma Bertingkat Basis 10
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1032098
+END=1113208
+title=Bag. 2 · Soal 13 — Persamaan Logaritma dan Domain
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1113208
+END=1199756
+title=Bag. 2 · Soal 14 — Diskriminan Negatif (Koreksi Kunci)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1199756
+END=1270166
+title=Bag. 2 · Soal 15 — Sifat Logaritma dan Syarat Domain
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1270166
+END=1367060
+title=Bag. 2 · Soal 16 — Persamaan Logaritma Beda Basis
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1367060
+END=1444134
+title=Bag. 3 · Soal 17 — Eksponen dan Logaritma Basis 100
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1444134
+END=1536691
+title=Bag. 3 · Soal 18 — Logaritma Bertingkat Basis 4
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1536691
+END=1627816
+title=Bag. 3 · Soal 19 — Persamaan Logaritma dan Eksponen
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1627816
+END=1716910
+title=Bag. 3 · Soal 20 — Logaritma Bertingkat dan Substitusi
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1716910
+END=1810569
+title=Bag. 3 · Soal 21 — Persamaan Eksponen Logaritma
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1810569
+END=1882793
+title=Bag. 3 · Soal 22 — Persamaan Logaritma dengan Akar
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1882793
+END=1965083
+title=Bag. 3 · Soal 23 — Pangkat Log dan Jumlah Akar (Koreksi Kunci)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1965083
+END=2056605
+title=Bag. 3 · Soal 24 — Hasil Kali Akar Logaritma
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2056605
+END=2156125
+title=Bag. 4 · Soal 25 — Persamaan Log dan Selisih Akar
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2156125
+END=2247701
+title=Bag. 4 · Soal 26 — Logaritma Bertingkat dan Akar
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2247701
+END=2340597
+title=Bag. 4 · Soal 27 — Persamaan Log dan Tukar Basis
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2340597
+END=2429564
+title=Bag. 4 · Soal 28 — Persamaan Eksponen Log (Koreksi Cetak)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2429564
+END=2517579
+title=Bag. 4 · Soal 29 — Persamaan Log dan Selisih Akar
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2517579
+END=2605867
+title=Bag. 4 · Soal 30 — Eksponen Log dan Hasil Kali Akar
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2605867
+END=2697602
+title=Bag. 4 · Soal 31 — Pertidaksamaan Log dan Domain
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2697602
+END=2787302
+title=Bag. 4 · Soal 32 — Pertidaksamaan Log dan Irisan Syarat
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2787302
+END=2880898
+title=Bag. 5 · Soal 33 — Pertidaksamaan Log Basis Setengah
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2880898
+END=2964290
+title=Bag. 5 · Soal 34 — Pertidaksamaan Log dan Numerus
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2964290
+END=3066546
+title=Bag. 5 · Soal 35 — Domain Log dengan Nilai Mutlak
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=3066546
+END=3163018
+title=Bag. 5 · Soal 36 — Pertidaksamaan Pecahan Logaritma
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=3163018
+END=3250298
+title=Bag. 5 · Soal 37 — Pertidaksamaan Log Kebalikan Basis
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=3250298
+END=3351714
+title=Bag. 5 · Soal 38 — Pertidaksamaan Log Bentuk Pecahan
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=3351714
+END=3442402
+title=Bag. 5 · Soal 39 — Pergeseran Grafik Fungsi Logaritma
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=3442402
+END=3534814
+title=Bag. 5 · Soal 40 — Soal Cerita Pertumbuhan Populasi

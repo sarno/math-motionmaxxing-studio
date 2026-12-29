@@ -1,0 +1,26 @@
+[
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "enter",
+  "label": ".bumper-top"
+ },
+ {
+  "t": 0.1333,
+  "frame": 4,
+  "type": "enter",
+  "label": ".bumper-hero"
+ },
+ {
+  "t": 0.2,
+  "frame": 6,
+  "type": "enter",
+  "label": ".bumper-presenter"
+ },
+ {
+  "t": 0.2667,
+  "frame": 8,
+  "type": "enter",
+  "label": ".bumper-card"
+ }
+]
