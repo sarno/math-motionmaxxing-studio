@@ -1,0 +1,108 @@
+{
+  "slug": "contoh-soal-14",
+  "mode": "soal",
+  "number": 14,
+  "seriesBadgeLeft": "SOAL 14",
+  "seriesBadgeRight": "PERSAMAAN LOG",
+  "accent": "#B86B14",
+  "thumbChip": "CONTOH SOAL 14",
+  "thumbSubchip": "TARGET PINTAR",
+  "thumbTitle": "Nggak Perlu Cari Nilai x!",
+  "thumbSubtitle": "Pangkatnya 2, basisnya 2² — langsung saling coret!",
+  "thumbPill": "ANTI-JEBAKAN",
+  "thumbCallout": "Jangan berhenti di x = 4 atau 1/4!",
+  "thumbMath": [
+    "x^{\\log_2 x}=16,\\quad \\log_4 x^2=\\dots"
+  ],
+  "thumbCta": "Trik cepat 15 detik tanpa ribet",
+  "title": "Contoh Soal 14 · Persamaan Logaritma",
+  "miniSoal": "x^{\\log_2 x}=16 \\;\\Rightarrow\\; \\log_4 x^2 = \\dots",
+  "question": [
+    "x^{\\log_2 x}=16,\\quad \\log_4 x^2=\\dots"
+  ],
+  "options": [
+    "2\\text{ atau }-2",
+    "4\\text{ atau }\\frac{1}{4}",
+    "1\\text{ atau }-1",
+    "4\\text{ atau }-4",
+    "2\\text{ atau }\\frac{1}{2}"
+  ],
+  "answer": "A",
+  "beats": [
+    {
+      "kicker": "SOAL 14 · HLM 50–51",
+      "title": "Logaritma duduk di atas pangkat!",
+      "subtitle": "Cek dulu yang ditanya soal: bukan x, tapi log₄ x².",
+      "prompt": "Jika x memenuhi persamaan di atas, maka nilai log₄ x² adalah…",
+      "voice": "Soal empat belas! Ada eks dipangkatkan log dua eks sama dengan enam belas. Eits, jangan langsung kalap nyari eks-nya dulu, baca baik-baik apa yang sebenarnya ditanya soal!"
+    },
+    {
+      "kicker": "LANGKAH 1 · LOG KEDUA RUAS",
+      "title": "Pasang log basis 2 di kiri & kanan",
+      "subtitle": "Supaya pangkat log₂ x langsung turun ke bawah.",
+      "rows": [
+        {
+          "tex": "\\log_2\\!\\left(x^{\\log_2 x}\\right) = \\log_2 16",
+          "lead": true
+        },
+        {
+          "tex": "(\\log_2 x)\\cdot(\\log_2 x) = 4"
+        },
+        {
+          "tex": "(\\log_2 x)^2 = 4"
+        }
+      ],
+      "note": "Karena basis pangkatnya log₂ x, pilih log₂ biar langsung kembar.",
+      "voice": "Kita pasang log basis dua di kedua ruas. Pangkatnya turun jadi pengali, ketemu log dua eks lagi! Jadinya log dua eks dikuadratkan sama dengan empat."
+    },
+    {
+      "kicker": "LANGKAH 2 · TARIK AKAR",
+      "title": "Jangan lupakan tanda minus!",
+      "subtitle": "Persamaan kuadrat u² = 4 punya dua solusi.",
+      "rows": [
+        {
+          "tex": "(\\log_2 x)^2 = 4",
+          "lead": true
+        },
+        {
+          "tex": "\\log_2 x = \\pm\\sqrt{4} = \\pm 2"
+        }
+      ],
+      "note": "Kedua nilai x (4 dan 1/4) memenuhi syarat x > 0 dan x ≠ 1.",
+      "voice": "Tarik akar kedua ruas. Ingat ya, bukan cuma dua, tapi plus minus dua! Karena minus dua dikuadratkan juga empat. Dua-duanya aman karena eks jadi empat atau seperempat, semuanya positif."
+    },
+    {
+      "kicker": "LANGKAH 3 · SEDERHANAKAN TARGET",
+      "title": "Lihat keajaiban di log₄ x²!",
+      "subtitle": "Basis 4 = 2² dan argumennya x² — pangkatnya sama-sama 2.",
+      "rows": [
+        {
+          "tex": "\\log_4(x^2) = \\log_{2^2}(x^2) = \\frac{2}{2}\\log_2 x",
+          "lead": true
+        },
+        {
+          "tex": "\\log_4(x^2) = \\log_2 x = \\pm 2"
+        }
+      ],
+      "trap": {
+        "title": "Awas Ketipu Opsi B!",
+        "text": "Opsi B (4 atau 1/4) itu nilai x-nya, padahal soal menanyakan log₄ x²."
+      },
+      "voice": "Sekarang lihat yang ditanya: log empat dari eks kuadrat. Empat itu dua kuadrat! Rasio pangkatnya dua bagi dua, ya satu! Jadi log empat dari eks kuadrat itu sama persis dengan log dua eks, yaitu dua atau minus dua. Jangan terkecoh opsi B ya!"
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Cepat banget: 2 atau −2!",
+      "subtitle": "Nggak perlu repot hitung nilai x satu-satu.",
+      "answerBanner": {
+        "label": "Jawaban A",
+        "tex": "2\\text{ atau }-2"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Sifat log_(aⁿ)(bⁿ) = log_a(b): pangkat sama di basis & numerus langsung saling habis!"
+      },
+      "voice": "Jawabannya dua atau minus dua, opsi A! Trik kilatnya: sebelum sibuk nyari nilai eks, cek dulu bentuk yang ditanya. Pangkat kembar di basis dan numerus langsung coret aja!"
+    }
+  ]
+}

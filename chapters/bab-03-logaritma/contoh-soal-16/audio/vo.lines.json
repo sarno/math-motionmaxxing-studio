@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Soal enam belas! Persamaan kuadrat versi logaritma yang jadi langganan ujian. Yang ditanya bukan akar satu-satu, tapi hasil kali eks satu dan eks dua. Ada cara kilat yang super enak dipakai!",
+    "start": 0.0,
+    "end": 12.429
+  },
+  {
+    "text": "Misalkan pe sama dengan log tiga eks. Persamaannya langsung berubah jinak jadi pe kuadrat kurang tiga pe tambah dua sama dengan nol. A-nya satu, be-nya minus tiga, ce-nya dua.",
+    "start": 13.698,
+    "end": 24.709
+  },
+  {
+    "text": "Nah, ini triknya! Untuk mencari eks satu kali eks dua, kita justru pakai rumus jumlah akar pe satu tambah pe dua, yaitu minus be per aa, hasilnya tiga. Saat digabung, tambah berubah jadi kali di dalam satu log. Jangan ketipu pakai hasil kali pe ya!",
+    "start": 25.98,
+    "end": 42.123
+  },
+  {
+    "text": "Tinggal balik ke pangkat: eks satu kali eks dua sama dengan tiga pangkat tiga, yaitu dua puluh tujuh. Kalau mau cek manual: akarnya sembilan dan tiga, dikali ya tetap dua puluh tujuh. Bedanya, cara Vieta tetap ampuh walau angka kuadratnya jelek.",
+    "start": 43.398,
+    "end": 58.195
+  },
+  {
+    "text": "Jawabannya dua puluh tujuh, opsi E! Simpan rumus cepat ini: untuk bentuk kuadrat log berbasis pe dengan akar real, hasil kali eks satu dan eks dua langsung pe pangkat minus be per aa. Praktis parah!",
+    "start": 59.448,
+    "end": 71.854
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "slug": "contoh-soal-12",
+  "mode": "soal",
+  "number": 12,
+  "seriesBadgeLeft": "SOAL 12",
+  "seriesBadgeRight": "PERSAMAAN LOG",
+  "accent": "#2D5DA1",
+  "thumbChip": "CONTOH SOAL 12",
+  "thumbSubchip": "ANTI-RIBET",
+  "thumbTitle": "Nggak Usah Log 192!",
+  "thumbSubtitle": "Pecah 24 jadi 8×3, solusi langsung ketemu 2 baris.",
+  "thumbPill": "JALUR CEPAT",
+  "thumbCallout": "Basis log-nya 2 atau 3? Awas ketukar!",
+  "thumbMath": [
+    "8^{x+1} = 24^{x-1}"
+  ],
+  "thumbCta": "Lihat cara anti-brute-force",
+  "title": "Contoh Soal 12 · Persamaan Logaritma",
+  "miniSoal": "8^{x+1} = 24^{x-1}",
+  "question": [
+    "8^{x+1} = 24^{x-1}"
+  ],
+  "options": [
+    "1 + 6\\log_2 3",
+    "1 + 4\\log_2 3",
+    "1 + 6\\log_3 2",
+    "1 - 4\\log_3 2",
+    "1 - 6\\log_3 2"
+  ],
+  "answer": "C",
+  "beats": [
+    {
+      "kicker": "SOAL 12 · HLM 49–50",
+      "title": "Eksponen beda basis? Jangan panik!",
+      "subtitle": "Ada jalan pintas biar nggak ketemu angka 192.",
+      "prompt": "Nilai x yang memenuhi persamaan di atas adalah…",
+      "voice": "Soal dua belas! Kiri basis delapan, kanan basis dua puluh empat. Di buku dihitung sampai log seratus sembilan puluh dua, tapi kita pakai jalur hemat energi aja biar otak nggak panas duluan!"
+    },
+    {
+      "kicker": "LANGKAH 1 · PECAH 24",
+      "title": "Pecah 24 jadi 8 kali 3",
+      "subtitle": "Biar langsung ketemu faktor kembar dengan ruas kiri.",
+      "rows": [
+        {
+          "tex": "8^{x+1} = (8 \\cdot 3)^{x-1}",
+          "lead": true
+        },
+        {
+          "tex": "8^{x+1} = 8^{x-1} \\cdot 3^{x-1}"
+        }
+      ],
+      "note": "Satu langkah ini memangkas separuh hitungan panjang.",
+      "voice": "Lihat baik-baik: dua puluh empat itu delapan kali tiga. Jadi ruas kanan kita pecah jadi delapan pangkat eks kurang satu dikali tiga pangkat eks kurang satu. Cakep, udah kembar!"
+    },
+    {
+      "kicker": "LANGKAH 2 · BAGI 8^(x-1)",
+      "title": "Coret pangkat yang basisnya 8",
+      "subtitle": "Pembagian pangkat kembar berarti eksponennya dikurang.",
+      "rows": [
+        {
+          "tex": "\\frac{8^{x+1}}{8^{x-1}} = 3^{x-1}",
+          "lead": true
+        },
+        {
+          "tex": "8^{(x+1)-(x-1)} = 3^{x-1}"
+        },
+        {
+          "tex": "8^2 = 3^{x-1} \\;\\Rightarrow\\; 2^6 = 3^{x-1}"
+        }
+      ],
+      "note": "Ingat: 8 = 2³, jadi 8² = (2³)² = 2⁶ = 64.",
+      "voice": "Bagi kedua ruas dengan delapan pangkat eks kurang satu. Di kiri, eks dikurang eks habis, satu dikurang minus satu jadi dua. Dapat delapan kuadrat, yaitu dua pangkat enam, sama dengan tiga pangkat eks kurang satu!"
+    },
+    {
+      "kicker": "LANGKAH 3 · UBAH KE LOG",
+      "title": "Tulis x − 1 sebagai logaritma",
+      "subtitle": "Perhatikan baik-baik siapa yang jadi basis log.",
+      "rows": [
+        {
+          "tex": "3^{x-1} = 2^6 \\;\\Rightarrow\\; x - 1 = \\log_3(2^6)",
+          "lead": true
+        },
+        {
+          "tex": "x - 1 = 6\\log_3 2 \\;\\Rightarrow\\; x = 1 + 6\\log_3 2"
+        }
+      ],
+      "trap": {
+        "title": "Awas Ketukar Opsi A!",
+        "text": "Basis pangkatnya 3, jadi basis log wajib 3 (log₃ 2), bukan log₂ 3!"
+      },
+      "voice": "Ubah ke logaritma: karena tiga yang dipangkatkan, basis lognya wajib tiga! Jadi eks kurang satu sama dengan log tiga dari dua pangkat enam. Turunkan angka enamnya, lalu pindah minus satu ke kanan. Hati-hati jangan ketukar sama opsi A ya!"
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Simpel banget, nggak perlu 192!",
+      "subtitle": "Jauh lebih cepat dan minim salah hitung.",
+      "answerBanner": {
+        "label": "Jawaban C",
+        "tex": "1 + 6\\log_3 2"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Ketemu dua basis yang punya faktor sama (8 & 24)? Pecah secukupnya lalu bagi sebelum pakai log!"
+      },
+      "voice": "Hasilnya satu ditambah enam log tiga dari dua, opsi C! Trik kilatnya: jangan buru-buru mengalikan angka besar. Kalau basis kiri dan kanan punya faktor sekutu kayak delapan dan dua puluh empat, pecah dan bagi dulu baru di-log."
+    }
+  ]
+}

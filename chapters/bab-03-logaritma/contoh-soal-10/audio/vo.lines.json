@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Soal nomor sepuluh! Kita punya pengurangan dua logaritma dengan basis setengah, hasilnya minus satu. Coba tebak dulu, apakah kedua akarnya nanti bakal lolos, atau ada satu yang nyungsep?",
+    "start": 0.0,
+    "end": 11.203
+  },
+  {
+    "text": "Basisnya sama-sama setengah, jadi pengurangan kita ubah jadi pembagian di dalam satu log. Terus balik ke bentuk pangkat: setengah pangkat minus satu itu cukup dibalik aja, hasilnya dua.",
+    "start": 12.474,
+    "end": 22.835
+  },
+  {
+    "text": "Kali silang, dapat eks kuadrat kurang tiga sama dengan dua eks. Pindah semua ke kiri, terus faktorkan jadi eks kurang tiga kali eks tambah satu sama dengan nol. Kandidat sementaranya tiga dan minus satu.",
+    "start": 24.108,
+    "end": 35.828
+  },
+  {
+    "text": "Nah, di sini jebakannya! Jangan buru-buru klik opsi A kayak refleks. Cek syarat numerus dulu: eks harus lebih dari nol dan eks kuadrat kurang tiga juga harus positif. Kalau minus satu dimasukin, langsung merah semua alias gugur. Cuma tiga yang lolos.",
+    "start": 37.086,
+    "end": 53.758
+  },
+  {
+    "text": "Jadi yang memenuhi itu eks sama dengan tiga saja. Jawabannya E! Trik kilatnya: tiap kali lihat opsi bertuliskan 'saja', itu kode keras buat kamu wajib cek syarat numerus biar nggak kena prank soal.",
+    "start": 55.008,
+    "end": 66.859
+  }
+]

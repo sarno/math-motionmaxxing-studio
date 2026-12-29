@@ -1,0 +1,146 @@
+{
+  "slug": "contoh-soal-15",
+  "mode": "soal",
+  "number": 15,
+  "seriesBadgeLeft": "SOAL 15",
+  "seriesBadgeRight": "PERSAMAAN LOG",
+  "accent": "#1F7A4D",
+  "thumbChip": "CONTOH SOAL 15",
+  "thumbSubchip": "BASIS VARIABEL",
+  "thumbTitle": "Opsi 0 & 1 Auto Gugur!",
+  "thumbSubtitle": "Eliminasi opsi mustahil sebelum mulai ngitung.",
+  "thumbPill": "FILTER BASIS",
+  "thumbCallout": "Mana nilai x yang lolos syarat basis?",
+  "thumbMath": [
+    "\\log_x(x+2)-3\\log_x 2+1=0"
+  ],
+  "thumbCta": "Gabungkan jadi satu log, beres!",
+  "title": "Contoh Soal 15 · Persamaan Logaritma",
+  "miniSoal": "\\log_x(x+2)-3\\log_x 2+1=0",
+  "question": [
+    "\\log_x(x+2)-3\\log_x 2+1=0"
+  ],
+  "options": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "answer": "C",
+  "beats": [
+    {
+      "kicker": "SOAL 15 · HLM 51",
+      "title": "Variabel x muncul di basis lagi!",
+      "subtitle": "Dari awal aja, opsi 0 dan 1 sudah pasti mustahil.",
+      "prompt": "Solusi persamaan logaritma di atas adalah…",
+      "voice": "Soal lima belas! Variabel eks ada di basis sekaligus di dalam log. Fun fact sebelum ngitung: opsi A nol dan opsi B satu udah pasti gugur karena syarat basis melarang keduanya. Yuk kita cek mana yang bener!"
+    },
+    {
+      "kicker": "LANGKAH 1 · GABUNG SEMUA",
+      "title": "Ubah ke basis x lalu satukan",
+      "subtitle": "3 log 2 jadi log 2³ = log 8, dan 1 jadi log x dari x.",
+      "rows": [
+        {
+          "tex": "\\log_x(x+2) - \\log_x 8 + \\log_x x = 0",
+          "lead": true
+        },
+        {
+          "tex": "\\log_x\\!\\left(\\frac{x(x+2)}{8}\\right) = 0"
+        }
+      ],
+      "note": "Tambah jadi kali, kurang jadi bagi — rapi dalam satu log.",
+      "voice": "Naikkan angka tiga jadi pangkat dua alias delapan, dan ubah angka satu jadi log eks dari eks. Sekarang semuanya satu basis! Tambah jadi kali, kurang jadi bagi, tinggal gabung jadi satu pecahan di dalam log."
+    },
+    {
+      "kicker": "LANGKAH 2 · FAKTORKAN",
+      "title": "Balik ke pangkat: x⁰ = 1",
+      "subtitle": "Berapa pun basis validnya, pangkat nol selalu satu.",
+      "rows": [
+        {
+          "tex": "\\frac{x(x+2)}{8} = x^0 = 1",
+          "lead": true
+        },
+        {
+          "tex": "x^2 + 2x - 8 = 0"
+        },
+        {
+          "tex": "(x + 4)(x - 2) = 0"
+        }
+      ],
+      "note": "Kandidat sementara: x = -4 atau x = 2.",
+      "voice": "Balikin ke bentuk pangkat: eks pangkat nol itu satu. Kali silang dengan delapan, terus pindah ke kiri jadi eks kuadrat tambah dua eks kurang delapan sama dengan nol. Faktorkan, dapat kandidat minus empat dan dua."
+    },
+    {
+      "kicker": "LANGKAH 3 · CEK SYARAT BASIS",
+      "title": "Saring di garis bilangan syarat!",
+      "subtitle": "Basis wajib x > 0 dan x ≠ 1.",
+      "compact": true,
+      "numberLine": {
+        "title": "Syarat basis & numerus",
+        "domainTex": "x > 0,\\; x \\neq 1",
+        "range": [
+          -5,
+          4
+        ],
+        "regions": [
+          {
+            "from": 0,
+            "to": 3.8
+          }
+        ],
+        "boundaries": [
+          {
+            "at": 0,
+            "label": "0",
+            "filled": false
+          },
+          {
+            "at": 1,
+            "label": "1",
+            "filled": false
+          }
+        ],
+        "markers": [
+          {
+            "at": -4,
+            "label": "x = -4",
+            "status": "fail"
+          },
+          {
+            "at": 2,
+            "label": "x = 2",
+            "status": "pass"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "expr": "x = 2",
+          "status": "pass",
+          "reason": "2 > 0, 2 ≠ 1, dan 2 + 2 = 4 > 0. Lolos!"
+        },
+        {
+          "expr": "x = -4",
+          "status": "fail",
+          "reason": "Basis & numerus negatif. Gugur!"
+        }
+      ],
+      "voice": "Sekarang kita saring di garis bilangan. Minus empat jelas jauh di kiri nol, langsung gugur karena basis dan numerusnya negatif. Sementara dua berada di daerah aman, bukan nol, bukan satu, dan bikin eks tambah dua jadi empat. Lolos sempurna!"
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Solusi validnya adalah 2",
+      "subtitle": "Bonus: cepat juga kalau dicek dari opsi!",
+      "answerBanner": {
+        "label": "Jawaban C",
+        "tex": "x = 2"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Angka 0 dan 1 nggak pernah boleh jadi basis logaritma — coret dulu dari opsi pilihan ganda!"
+      },
+      "voice": "Jawabannya dua, opsi C! Trik kilatnya: tiap kali variabel eks duduk sebagai basis, langsung coret opsi nol, satu, atau bilangan negatif sebelum mulai menghitung. Hemat waktu banget!"
+    }
+  ]
+}

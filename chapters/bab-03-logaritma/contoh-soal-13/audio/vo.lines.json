@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Soal tiga belas! Kelihatan seram karena ada log di dalam log, kayak drama berlapis. Tapi tenang, kita kupas aja satu per satu dari luar. Catatan kecil, di buku opsi ketiga salah ketik jadi E, kita rapikan jadi C ya.",
+    "start": 0.0,
+    "end": 14.231
+  },
+  {
+    "text": "Pertama, ubah angka satu di kanan jadi log dua dari dua, terus gabung dengan log dua eks menjadi log dua dari dua eks. Karena basis log terluarnya sudah sama, langsung kita coret! Sisa satu lapis log aja.",
+    "start": 15.498,
+    "end": 28.059
+  },
+  {
+    "text": "Balikin lagi ke bentuk pangkat, dapat dua pangkat eks tambah satu ditambah tiga sama dengan dua pangkat dua eks. Misalkan pe sama dengan dua pangkat eks. Jadinya pe kuadrat kurang dua pe kurang tiga sama dengan nol. Faktorkan jadi pe kurang tiga kali pe tambah satu.",
+    "start": 29.316,
+    "end": 44.726
+  },
+  {
+    "text": "Hati-hati ya, banyak yang tergoda pilih opsi D karena lihat minus satu dan tiga. Padahal itu nilai pe alias dua pangkat eks, bukan nilai eks! Nah, dua pangkat eks sama dengan minus satu jelas mustahil, gugur. Cuma dua pangkat eks sama dengan tiga yang lolos, artinya eks sama dengan log dua dari tiga.",
+    "start": 45.99,
+    "end": 64.271
+  },
+  {
+    "text": "Jawabannya log dua dari tiga, opsi A! Trik kilatnya: tiap kali memisalkan pe sama dengan dua pangkat eks, selalu ingat pe itu pasti positif dan jangan sampai berhenti sebelum kamu balikin ke nilai eks.",
+    "start": 65.544,
+    "end": 76.818
+  }
+]

@@ -1,0 +1,258 @@
+{
+  "slug": "02-persamaan-logaritma",
+  "mode": "materi",
+  "seriesBadgeLeft": "BAB 3",
+  "seriesBadgeRight": "PERSAMAAN LOG",
+  "accent": "#147A6F",
+  "thumbChip": "MATERI BAB 3",
+  "thumbSubchip": "PERSAMAAN LOGARITMA",
+  "thumbTitle": "Persamaan Logaritma Gampang!",
+  "thumbSubtitle": "Cukup hafal 3 pola ini + 1 aturan emas biar akar nggak salah.",
+  "thumbPill": "3 POLA INTI",
+  "thumbCallout": "Kenapa satu akar sering gugur?",
+  "thumbMath": [
+    "\\log_2(x+1)=3",
+    "2^{x+1}=3^{x-1}"
+  ],
+  "thumbCta": "Pelajari polanya dari nol",
+  "title": "Persamaan Logaritma: 3 Pola Inti",
+  "beats": [
+    {
+      "kicker": "PEMBUKA",
+      "accent": "#147A6F",
+      "title": "Ada x di dalam log? Santai aja!",
+      "subtitle": "Kelompokkan jadi 3 pola utama, auto beres.",
+      "heroQuestion": true,
+      "rows": [
+        {
+          "tex": "\\log_2(x+1) = 3",
+          "lead": true
+        },
+        {
+          "tex": "2^{x+1} = 3^{x-1}"
+        }
+      ],
+      "note": "Kelihatan ribet di awal, tapi aslinya cuma tiga pola yang diulang-ulang.",
+      "voice": "Ketemu eks yang ngumpet di dalam logaritma atau di pangkat yang basisnya beda? Tenang dulu, nggak usah panik kayak lagi ujian dadakan. Semua persamaan logaritma itu aslinya cukup kamu kenali lewat tiga pola aja."
+    },
+    {
+      "kicker": "POLA 1A · BASIS SAMA",
+      "accent": "#147A6F",
+      "title": "Basis kembar? Samakan numerus!",
+      "subtitle": "Kalau kiri dan kanan lognya sama, langsung coret lognya.",
+      "rows": [
+        {
+          "tex": "\\log_a f(x) = \\log_a p \\;\\Rightarrow\\; f(x) = p",
+          "lead": true
+        },
+        {
+          "tex": "\\log_a f(x) = \\log_a g(x) \\;\\Rightarrow\\; f(x) = g(x)"
+        },
+        {
+          "label": "Contoh",
+          "tex": "\\log_2(x+1) = \\log_2 5 \\;\\Rightarrow\\; x = 4"
+        }
+      ],
+      "note": "Catatan: basis a wajib positif dan tidak sama dengan satu.",
+      "voice": "Pola satu A. Kalau basis di kiri dan kanan udah kembar, kamu tinggal samakan aja numerusnya. Contohnya, log dua dari eks tambah satu sama dengan log dua dari lima. Langsung dapat eks tambah satu sama dengan lima, jadi eks sama dengan empat."
+    },
+    {
+      "kicker": "POLA 1B · BALIK KE PANGKAT",
+      "accent": "#2D5DA1",
+      "title": "Ruas kanan angka? Balik jadi pangkat",
+      "subtitle": "Definisi logaritma jadi senjata paling cepat.",
+      "rows": [
+        {
+          "tex": "\\log_a f(x) = c \\;\\Rightarrow\\; f(x) = a^c",
+          "lead": true
+        },
+        {
+          "tex": "\\log_{g(x)} f(x) = c \\;\\Rightarrow\\; f(x) = \\bigl(g(x)\\bigr)^c"
+        },
+        {
+          "label": "Contoh",
+          "tex": "\\log_3(2x-1) = 2 \\;\\Rightarrow\\; 2x-1 = 9 \\;\\Rightarrow\\; x = 5"
+        }
+      ],
+      "note": "Berlaku juga saat variabel x duduk di posisi basis.",
+      "voice": "Pola satu B. Kalau di kanan cuma ada konstanta ce, balikin aja ke bentuk pangkat. Log tiga dari dua eks kurang satu sama dengan dua, artinya dua eks kurang satu sama dengan tiga kuadrat, yaitu sembilan. Jadi eks sama dengan lima. Gampang kan?"
+    },
+    {
+      "kicker": "POLA 1C · NUMERUS SAMA",
+      "accent": "#7C3F6B",
+      "title": "Basis beda tapi numerus sama?",
+      "subtitle": "Satu-satunya nilai yang bikin keduanya cocok adalah 1.",
+      "rows": [
+        {
+          "tex": "\\log_a f(x) = \\log_b f(x) \\;\\;(a \\neq b)",
+          "lead": true
+        },
+        {
+          "tex": "\\Longrightarrow\\quad f(x) = 1"
+        },
+        {
+          "label": "Contoh",
+          "tex": "\\log_2(x-3) = \\log_5(x-3) \\;\\Rightarrow\\; x-3 = 1 \\;\\Rightarrow\\; x = 4"
+        }
+      ],
+      "note": "Karena log basis apa pun dari 1 hasilnya selalu 0.",
+      "voice": "Pola satu C. Basisnya beda, tapi isi lognya malah sama persis. Nah, kapan dua log beda basis bisa menghasilkan angka yang sama? Cuma saat isinya sama dengan satu, karena log berapa pun dari satu itu nol. Jadi tinggal buat efek sama dengan satu."
+    },
+    {
+      "kicker": "POLA 2 · EKSPONEN BEDA BASIS",
+      "accent": "#B86B14",
+      "title": "Pangkat beda basis? Kasih log!",
+      "subtitle": "Operasikan log di kedua ruas biar pangkatnya turun.",
+      "rows": [
+        {
+          "tex": "a^{f(x)} = b^{g(x)}",
+          "lead": true
+        },
+        {
+          "tex": "\\log\\!\\left(a^{f(x)}\\right) = \\log\\!\\left(b^{g(x)}\\right)"
+        },
+        {
+          "tex": "f(x)\\log a = g(x)\\log b"
+        }
+      ],
+      "note": "Trik ekstra: kalau 24 bisa dipecah jadi 8 kali 3, bagi dulu sebelum di-log!",
+      "voice": "Pola dua. Ketemu persamaan pangkat yang basisnya beda kayak aa pangkat efek sama dengan be pangkat ge eks. Cara paling aman, kasih log di kedua ruas supaya pangkatnya turun jadi pengali. Setelah itu kumpulkan eks di satu sisi, beres deh."
+    },
+    {
+      "kicker": "POLA 3 · BENTUK KUADRAT",
+      "accent": "#4B4699",
+      "title": "Bentuk kuadrat? Pakai permisalan!",
+      "subtitle": "Biar mata nggak pusing lihat log bertumpuk.",
+      "rows": [
+        {
+          "tex": "a(\\log_p x)^2 + b(\\log_p x) + c = 0",
+          "lead": true
+        },
+        {
+          "label": "Misal",
+          "tex": "u = \\log_p x"
+        },
+        {
+          "tex": "au^2 + bu + c = 0"
+        }
+      ],
+      "note": "Kalau yang ditanya hasil kali akar, pakai rumus jumlah akar Vieta: u₁ + u₂ = -b/a.",
+      "voice": "Pola tiga. Kalau ketemu log dikuadratkan lalu diulang lagi, jangan langsung dihitung mentah. Misalkan aja u sama dengan log pe dari eks, biar berubah jadi persamaan kuadrat biasa. Nah, ini jauh lebih ramah di mata daripada baca log bolak-balik."
+    },
+    {
+      "kicker": "ATURAN EMAS",
+      "accent": "#C8453D",
+      "title": "Wajib cek syarat logaritma!",
+      "subtitle": "Satu langkah kecil yang paling sering menyelamatkan nilai.",
+      "rules": [
+        {
+          "badge": "1",
+          "title": "Syarat Basis",
+          "desc": "Harus positif dan nggak boleh 1.",
+          "tex": "a > 0,\\; a \\neq 1"
+        },
+        {
+          "badge": "2",
+          "title": "Syarat Numerus",
+          "desc": "Isi di dalam log wajib positif.",
+          "tex": "f(x) > 0"
+        }
+      ],
+      "trap": {
+        "title": "Jangan Buru-Buru Senang!",
+        "text": "Dapat dua akar dari pemfaktoran belum tentu keduanya lolos. Yang melanggar syarat langsung gugur!"
+      },
+      "voice": "Ini aturan emas yang paling sering bikin anak sekolah kecolongan. Sebelum melingkari jawaban, wajib cek syarat logaritma! Basisnya harus lebih dari nol dan nggak boleh satu. Numerus di dalam log juga wajib lebih dari nol. Kalau ada akar yang melanggar, coret aja, langsung gugur."
+    },
+    {
+      "kicker": "DEMO FILTER AKAR",
+      "accent": "#1F7A4D",
+      "title": "Lihat gimana satu akar gugur",
+      "subtitle": "Contoh kasus dari persamaan logaritma.",
+      "compact": true,
+      "rows": [
+        {
+          "tex": "\\log_{\\frac12}(x^2 - 3) - \\log_{\\frac12} x = -1",
+          "lead": true
+        }
+      ],
+      "numberLine": {
+        "title": "Syarat domain awal",
+        "domainTex": "x > \\sqrt{3} \\approx 1{,}73",
+        "range": [
+          -2.5,
+          4.5
+        ],
+        "regions": [
+          {
+            "from": 1.73,
+            "to": 4.4
+          }
+        ],
+        "boundaries": [
+          {
+            "at": 1.73,
+            "label": "√3",
+            "filled": false
+          }
+        ],
+        "markers": [
+          {
+            "at": -1,
+            "label": "x = -1",
+            "status": "fail"
+          },
+          {
+            "at": 3,
+            "label": "x = 3",
+            "status": "pass"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "expr": "x = 3",
+          "status": "pass",
+          "reason": "Masuk domain x > √3. Aman!"
+        },
+        {
+          "expr": "x = -1",
+          "status": "fail",
+          "reason": "Bikin numerus negatif. Gugur!"
+        }
+      ],
+      "voice": "Nih liat contohnya di garis bilangan. Syarat awal minta eks lebih dari akar tiga, sekitar satu koma tujuh tiga. Pas kita dapat dua kandidat, yaitu tiga dan minus satu, langsung kelihatan. Tiga lolos karena di daerah aman, sementara minus satu di luar daerah hijau jadi langsung gugur."
+    },
+    {
+      "kicker": "RANGKUMAN",
+      "accent": "#147A6F",
+      "title": "Tiga pola, satu kebiasaan",
+      "subtitle": "Simpan checklist ini sebelum lanjut latihan soal.",
+      "rules": [
+        {
+          "badge": "1",
+          "title": "Pola Dasar",
+          "desc": "Basis sama, balik pangkat, atau numerus sama dengan 1.",
+          "tex": "f(x)=g(x)"
+        },
+        {
+          "badge": "2",
+          "title": "Beda Basis",
+          "desc": "Kasih log di kedua ruas biar pangkat turun.",
+          "tex": "\\log a^{f}=\\log b^{g}"
+        },
+        {
+          "badge": "3",
+          "title": "Kuadrat",
+          "desc": "Pakai permisalan u biar rapi.",
+          "tex": "au^2+bu+c=0"
+        }
+      ],
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Tentukan polanya di awal, dan selalu cek syarat basis & numerus di paling akhir!"
+      },
+      "voice": "Gampang kan? Rangkumannya simpel banget: kenali salah satu dari tiga pola tadi, selesaikan dengan rapi, lalu tutup dengan cek syarat basis dan numerus. Yuk lanjut ke contoh soal nomor sepuluh sampai tujuh belas biar tanganmu makin panas!"
+    }
+  ]
+}

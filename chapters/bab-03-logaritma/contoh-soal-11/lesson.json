@@ -1,0 +1,111 @@
+{
+  "slug": "contoh-soal-11",
+  "mode": "soal",
+  "number": 11,
+  "seriesBadgeLeft": "SOAL 11",
+  "seriesBadgeRight": "PERSAMAAN LOG",
+  "accent": "#147A6F",
+  "thumbChip": "CONTOH SOAL 11",
+  "thumbSubchip": "BASIS PECAHAN",
+  "thumbTitle": "Desimal Jadi Akar Cepat!",
+  "thumbSubtitle": "Pindah pangkat pecahan? Jangan lupa dibalik!",
+  "thumbPill": "SUPER SIMPEL",
+  "thumbCallout": "Berapa nilai basis x yang pas?",
+  "thumbMath": [
+    "\\log_x 3 = 0{,}4"
+  ],
+  "thumbCta": "Tiga langkah langsung kelar",
+  "title": "Contoh Soal 11 · Persamaan Logaritma",
+  "miniSoal": "\\log_x 3 = 0{,}4 \\;\\Rightarrow\\; x = \\dots",
+  "question": [
+    "\\log_x 3 = 0{,}4,\\quad x = \\dots"
+  ],
+  "options": [
+    "2\\sqrt{3}",
+    "4\\sqrt{3}",
+    "5\\sqrt{3}",
+    "6\\sqrt{3}",
+    "9\\sqrt{3}"
+  ],
+  "answer": "E",
+  "beats": [
+    {
+      "kicker": "SOAL 11 · HLM 49",
+      "title": "Basis lognya malah dicari!",
+      "subtitle": "Ada angka desimal 0,4. Ubah jadi pecahan dulu biar jinak.",
+      "prompt": "Jika logaritma di atas bernilai 0,4, maka nilai x adalah…",
+      "voice": "Soal sebelas ini pendek tapi sering bikin salah balik pangkat. Basis eks yang dicari, hasilnya nol koma empat. Yuk kita beresin dalam tiga langkah santai."
+    },
+    {
+      "kicker": "LANGKAH 1 · UBAH DESIMAL",
+      "title": "Sulap desimal ke pecahan biasa",
+      "subtitle": "0,4 itu sama dengan 4/10, disederhanakan jadi 2/5.",
+      "rows": [
+        {
+          "tex": "0{,}4 = \\frac{4}{10} = \\frac{2}{5}",
+          "lead": true
+        },
+        {
+          "tex": "\\log_x 3 = \\frac{2}{5} \\;\\Rightarrow\\; x^{\\frac25} = 3"
+        }
+      ],
+      "note": "Langsung ubah ke bentuk pangkat dasar.",
+      "voice": "Pertama, ubah nol koma empat jadi pecahan biasa, yaitu dua per lima. Terus balikin logaritma ke bentuk pangkat, dapat eks pangkat dua per lima sama dengan tiga."
+    },
+    {
+      "kicker": "LANGKAH 2 · BALIK PANGKAT",
+      "title": "Pangkatkan kedua ruas dengan 5/2",
+      "subtitle": "Supaya pangkat 2/5 di sebelah x berubah jadi 1.",
+      "rows": [
+        {
+          "tex": "\\left(x^{\\frac25}\\right)^{\\frac52} = 3^{\\frac52}",
+          "lead": true
+        },
+        {
+          "tex": "x = 3^{\\frac52}"
+        }
+      ],
+      "trap": {
+        "title": "Jebakan Pangkat Pecahan!",
+        "text": "Pindah pangkat ke ruas kanan harus dibalik: 2/5 jadi 5/2, bukan tetap 2/5."
+      },
+      "voice": "Biar eks sendirian, pangkatkan kedua ruas dengan kebalikan dua per lima, yaitu lima per dua. Ingat ya, pecahannya wajib dibalik! Jangan malas terus ditulis tiga pangkat dua per lima."
+    },
+    {
+      "kicker": "LANGKAH 3 · PECAH PANGKAT",
+      "title": "Pisahkan bilangan bulat dan akar",
+      "subtitle": "5/2 itu sama dengan 2 ditambah 1/2.",
+      "rows": [
+        {
+          "tex": "3^{\\frac52} = 3^{2 + \\frac12} = 3^2 \\cdot 3^{\\frac12}",
+          "lead": true
+        },
+        {
+          "tex": "x = 9\\sqrt{3}"
+        }
+      ],
+      "checks": [
+        {
+          "expr": "x = 9\\sqrt{3}",
+          "status": "pass",
+          "reason": "Basis positif dan bukan 1. Valid!"
+        }
+      ],
+      "voice": "Lima per dua itu dua setengah, alias dua ditambah setengah. Jadi tiga pangkat dua kali tiga pangkat setengah, hasilnya sembilan akar tiga. Cek syarat basis: jelas positif dan bukan satu. Auto aman!"
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Nilai x adalah 9√3",
+      "subtitle": "Cepat, bersih, tanpa hitung akar panjang.",
+      "answerBanner": {
+        "label": "Jawaban E",
+        "tex": "9\\sqrt{3}"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Ketemu x^(a/b) = k? Langsung balik jadi x = k^(b/a), lalu pisahkan pangkat bulatnya!"
+      },
+      "voice": "Jawabannya sembilan akar tiga, alias opsi E! Trik kilatnya gampang diingat: tiap kali eks pangkat pecahan sama dengan konstanta, tinggal pindahkan pecahannya dalam posisi kebalik. Mantap!"
+    }
+  ]
+}

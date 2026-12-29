@@ -1,0 +1,111 @@
+{
+  "slug": "contoh-soal-16",
+  "mode": "soal",
+  "number": 16,
+  "seriesBadgeLeft": "SOAL 16",
+  "seriesBadgeRight": "PERSAMAAN LOG",
+  "accent": "#4B4699",
+  "thumbChip": "CONTOH SOAL 16",
+  "thumbSubchip": "SOLUSI SMART",
+  "thumbTitle": "Rumus Kilat x₁·x₂!",
+  "thumbSubtitle": "Pakai jumlah akar Vieta, nggak perlu faktorkan pun jadi.",
+  "thumbPill": "VIETA LOG",
+  "thumbCallout": "Jangan ketipu hasil kali 2!",
+  "thumbMath": [
+    "(\\log_3 x)^2 - 3(\\log_3 x) + 2 = 0"
+  ],
+  "thumbCta": "Hasil kali x₁·x₂ cuma 10 detik",
+  "title": "Contoh Soal 16 · Persamaan Logaritma",
+  "miniSoal": "(\\log_3 x)^2 - 3(\\log_3 x) + 2 = 0,\\quad x_1 x_2 = ?",
+  "question": [
+    "(\\log_3 x)^2 - 3(\\log_3 x) + 2 = 0",
+    "x_1 \\cdot x_2 = \\dots"
+  ],
+  "options": [
+    "2",
+    "3",
+    "8",
+    "24",
+    "27"
+  ],
+  "answer": "E",
+  "beats": [
+    {
+      "kicker": "SOAL 16 · HLM 51–52",
+      "title": "Cari hasil kali akar tanpa ribet!",
+      "subtitle": "Ini pola 3 (bentuk kuadrat log) yang paling sering keluar.",
+      "prompt": "Jika x₁ dan x₂ adalah akar-akar persamaan di atas, maka nilai x₁ · x₂ adalah…",
+      "voice": "Soal enam belas! Persamaan kuadrat versi logaritma yang jadi langganan ujian. Yang ditanya bukan akar satu-satu, tapi hasil kali eks satu dan eks dua. Ada cara kilat yang super enak dipakai!"
+    },
+    {
+      "kicker": "LANGKAH 1 · PERMISALAN",
+      "title": "Ubah ke bentuk kuadrat biasa",
+      "subtitle": "Misalkan p = log₃ x supaya rapi dan enak dibaca.",
+      "rows": [
+        {
+          "label": "Misal",
+          "tex": "p = \\log_3 x",
+          "lead": true
+        },
+        {
+          "tex": "p^2 - 3p + 2 = 0"
+        }
+      ],
+      "note": "Nilai koefisien: a = 1, b = −3, dan c = 2.",
+      "voice": "Misalkan pe sama dengan log tiga eks. Persamaannya langsung berubah jinak jadi pe kuadrat kurang tiga pe tambah dua sama dengan nol. A-nya satu, be-nya minus tiga, ce-nya dua."
+    },
+    {
+      "kicker": "LANGKAH 2 · JUMLAH AKAR VIETA",
+      "title": "Pakai jumlah, bukan hasil kali!",
+      "subtitle": "Karena di logaritma, penjumlahan berubah jadi perkalian.",
+      "rows": [
+        {
+          "tex": "p_1 + p_2 = -\\frac{b}{a} = -\\frac{-3}{1} = 3",
+          "lead": true
+        },
+        {
+          "tex": "\\log_3 x_1 + \\log_3 x_2 = 3"
+        },
+        {
+          "tex": "\\log_3(x_1 \\cdot x_2) = 3"
+        }
+      ],
+      "trap": {
+        "title": "Jebakan Paling Sering!",
+        "text": "Jangan pakai p₁ · p₂ = c/a = 2 (opsi A). Log(x₁x₂) berasal dari penjumlahan p₁ + p₂!"
+      },
+      "voice": "Nah, ini triknya! Untuk mencari eks satu kali eks dua, kita justru pakai rumus jumlah akar pe satu tambah pe dua, yaitu minus be per aa, hasilnya tiga. Saat digabung, tambah berubah jadi kali di dalam satu log. Jangan ketipu pakai hasil kali pe ya!"
+    },
+    {
+      "kicker": "LANGKAH 3 · BALIK KE PANGKAT",
+      "title": "Satu langkah langsung ketemu 27",
+      "subtitle": "Cek cepat lewat pemfaktoran: p = 2 (x = 9) dan p = 1 (x = 3).",
+      "rows": [
+        {
+          "tex": "\\log_3(x_1 \\cdot x_2) = 3 \\;\\Rightarrow\\; x_1 \\cdot x_2 = 3^3 = 27",
+          "lead": true
+        },
+        {
+          "label": "Cek manual",
+          "tex": "x_1 = 3^2 = 9,\\; x_2 = 3^1 = 3 \\;\\Rightarrow\\; 9 \\cdot 3 = 27"
+        }
+      ],
+      "note": "Cocok 100%, bahkan saat persamaan nanti susah difaktorkan!",
+      "voice": "Tinggal balik ke pangkat: eks satu kali eks dua sama dengan tiga pangkat tiga, yaitu dua puluh tujuh. Kalau mau cek manual: akarnya sembilan dan tiga, dikali ya tetap dua puluh tujuh. Bedanya, cara Vieta tetap ampuh walau angka kuadratnya jelek."
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Hasil kalinya adalah 27!",
+      "subtitle": "Bonus rumus cepat yang wajib disimpan.",
+      "answerBanner": {
+        "label": "Jawaban E",
+        "tex": "x_1 \\cdot x_2 = 27"
+      },
+      "tip": {
+        "label": "SOLUSI SMART",
+        "text": "Untuk a(log_p x)² + b(log_p x) + c = 0 (akar real), langsung pakai x₁ · x₂ = p^(−b/a)!"
+      },
+      "voice": "Jawabannya dua puluh tujuh, opsi E! Simpan rumus cepat ini: untuk bentuk kuadrat log berbasis pe dengan akar real, hasil kali eks satu dan eks dua langsung pe pangkat minus be per aa. Praktis parah!"
+    }
+  ]
+}

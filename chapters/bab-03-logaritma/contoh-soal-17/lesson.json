@@ -1,0 +1,110 @@
+{
+  "slug": "contoh-soal-17",
+  "mode": "soal",
+  "number": 17,
+  "seriesBadgeLeft": "SOAL 17",
+  "seriesBadgeRight": "PERSAMAAN LOG",
+  "accent": "#B53F4B",
+  "thumbChip": "CONTOH SOAL 17",
+  "thumbSubchip": "PENUTUP SERI",
+  "thumbTitle": "Awas Tanda Minus −b/a!",
+  "thumbSubtitle": "Pangkat di numerus turun dulu, baru pakai trik soal #16.",
+  "thumbPill": "COMBO KILAT",
+  "thumbCallout": "Hasilnya 9 atau 1/9?",
+  "thumbMath": [
+    "\\log_3 x^{(2+\\log_3 x)}=15"
+  ],
+  "thumbCta": "Turunkan pangkatnya, langsung selesai",
+  "title": "Contoh Soal 17 · Persamaan Logaritma",
+  "miniSoal": "\\log_3 x^{(2+\\log_3 x)} = 15",
+  "question": [
+    "\\log_3 x^{(2+\\log_3 x)} = 15"
+  ],
+  "options": [
+    "\\frac{1}{9}",
+    "\\frac{1}{3}",
+    "1",
+    "3",
+    "9"
+  ],
+  "answer": "A",
+  "beats": [
+    {
+      "kicker": "SOAL 17 · HLM 52",
+      "title": "Turunkan pangkat di dalam log!",
+      "subtitle": "Setelah turun, langsung ketemu pola yang sama persis dengan soal 16.",
+      "prompt": "Hasil kali akar-akar persamaan di atas adalah…",
+      "voice": "Soal tujuh belas, penutup seri! Kelihatannya sangar karena ada pangkat berbentuk log di dalam log. Padahal begitu pangkatnya diturunkan, ini langsung jadi kembaran soal nomor enam belas. Gas!"
+    },
+    {
+      "kicker": "LANGKAH 1 · TURUNKAN PANGKAT",
+      "title": "Pindahkan pangkat ke depan log",
+      "subtitle": "Pakai sifat log(xⁿ) = n · log x.",
+      "rows": [
+        {
+          "tex": "(2 + \\log_3 x)\\cdot \\log_3 x = 15",
+          "lead": true
+        },
+        {
+          "tex": "(\\log_3 x)^2 + 2(\\log_3 x) - 15 = 0"
+        }
+      ],
+      "note": "Jangan lupa pindahkan angka 15 ke kiri agar ruas kanan = 0.",
+      "voice": "Turunkan seluruh pangkat dua tambah log tiga eks ke depan. Kalikan masuk, terus pindahkan lima belas ke kiri. Jadinya log tiga eks kuadrat ditambah dua log tiga eks kurang lima belas sama dengan nol."
+    },
+    {
+      "kicker": "LANGKAH 2 · PERMISALAN",
+      "title": "Cek koefisien dengan p = log₃ x",
+      "subtitle": "Pastikan akarnya real (D = b² − 4ac > 0).",
+      "rows": [
+        {
+          "label": "Misal",
+          "tex": "p = \\log_3 x",
+          "lead": true
+        },
+        {
+          "tex": "p^2 + 2p - 15 = 0"
+        },
+        {
+          "label": "Cek",
+          "tex": "D = 2^2 - 4(1)(-15) = 64 > 0"
+        }
+      ],
+      "note": "a = 1, b = +2, c = −15. Dua akar real pasti ada.",
+      "voice": "Misalkan pe sama dengan log tiga eks, dapat pe kuadrat tambah dua pe kurang lima belas sama dengan nol. Diskriminannya enam puluh empat, positif, jadi dua akar realnya pasti ada dan sah pakai Vieta."
+    },
+    {
+      "kicker": "LANGKAH 3 · RUMUS VIETA",
+      "title": "Hati-hati tanda minus di −b/a!",
+      "subtitle": "Satu tanda minus membedakan opsi A dan opsi E.",
+      "rows": [
+        {
+          "tex": "p_1 + p_2 = -\\frac{b}{a} = -\\frac{2}{1} = -2",
+          "lead": true
+        },
+        {
+          "tex": "\\log_3(x_1 \\cdot x_2) = -2 \\;\\Rightarrow\\; x_1 \\cdot x_2 = 3^{-2} = \\frac{1}{9}"
+        }
+      ],
+      "trap": {
+        "title": "Jebakan Tanda Minus!",
+        "text": "Kalau lupa minus di −b/a, kamu dapat 3² = 9 dan ketipu pilih opsi E!"
+      },
+      "voice": "Masukkan ke rumus jumlah akar: minus be per aa itu minus dua per satu, yaitu minus dua! Jangan sampai tanda minusnya kececer di jalan ya, nanti malah dapat sembilan dan klik opsi E. Tiga pangkat minus dua itu sepersembilan!"
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Hasil kali akarnya 1/9!",
+      "subtitle": "Semua soal 10 sampai 17 tuntas!",
+      "answerBanner": {
+        "label": "Jawaban A",
+        "tex": "\\frac{1}{9}"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Pangkat negatif artinya pecahan: x₁·x₂ = 3^(−b/a) = 3^(−2) = 1/9. Cek tanda b sebelum jawab!"
+      },
+      "voice": "Jawabannya sepersembilan, opsi A! Mantap, seri persamaan logaritma dari materi sampai soal tujuh belas resmi kelar. Trik penutupnya: selalu double-check tanda minus di minus be per aa sebelum milih opsi!"
+    }
+  ]
+}

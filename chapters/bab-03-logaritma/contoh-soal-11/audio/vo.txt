@@ -1,0 +1,5 @@
+Soal sebelas ini pendek tapi sering bikin salah balik pangkat. Basis eks yang dicari, hasilnya nol koma empat. Yuk kita beresin dalam tiga langkah santai.
+Pertama, ubah nol koma empat jadi pecahan biasa, yaitu dua per lima. Terus balikin logaritma ke bentuk pangkat, dapat eks pangkat dua per lima sama dengan tiga.
+Biar eks sendirian, pangkatkan kedua ruas dengan kebalikan dua per lima, yaitu lima per dua. Ingat ya, pecahannya wajib dibalik! Jangan malas terus ditulis tiga pangkat dua per lima.
+Lima per dua itu dua setengah, alias dua ditambah setengah. Jadi tiga pangkat dua kali tiga pangkat setengah, hasilnya sembilan akar tiga. Cek syarat basis: jelas positif dan bukan satu. Auto aman!
+Jawabannya sembilan akar tiga, alias opsi E! Trik kilatnya gampang diingat: tiap kali eks pangkat pecahan sama dengan konstanta, tinggal pindahkan pecahannya dalam posisi kebalik. Mantap!

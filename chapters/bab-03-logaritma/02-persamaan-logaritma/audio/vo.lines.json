@@ -1,0 +1,47 @@
+[
+  {
+    "text": "Ketemu eks yang ngumpet di dalam logaritma atau di pangkat yang basisnya beda? Tenang dulu, nggak usah panik kayak lagi ujian dadakan. Semua persamaan logaritma itu aslinya cukup kamu kenali lewat tiga pola aja.",
+    "start": 0.0,
+    "end": 11.612
+  },
+  {
+    "text": "Pola satu A. Kalau basis di kiri dan kanan udah kembar, kamu tinggal samakan aja numerusnya. Contohnya, log dua dari eks tambah satu sama dengan log dua dari lima. Langsung dapat eks tambah satu sama dengan lima, jadi eks sama dengan empat.",
+    "start": 12.882,
+    "end": 27.714
+  },
+  {
+    "text": "Pola satu B. Kalau di kanan cuma ada konstanta ce, balikin aja ke bentuk pangkat. Log tiga dari dua eks kurang satu sama dengan dua, artinya dua eks kurang satu sama dengan tiga kuadrat, yaitu sembilan. Jadi eks sama dengan lima. Gampang kan?",
+    "start": 28.98,
+    "end": 45.1
+  },
+  {
+    "text": "Pola satu C. Basisnya beda, tapi isi lognya malah sama persis. Nah, kapan dua log beda basis bisa menghasilkan angka yang sama? Cuma saat isinya sama dengan satu, karena log berapa pun dari satu itu nol. Jadi tinggal buat efek sama dengan satu.",
+    "start": 46.35,
+    "end": 61.76
+  },
+  {
+    "text": "Pola dua. Ketemu persamaan pangkat yang basisnya beda kayak aa pangkat efek sama dengan be pangkat ge eks. Cara paling aman, kasih log di kedua ruas supaya pangkatnya turun jadi pengali. Setelah itu kumpulkan eks di satu sisi, beres deh.",
+    "start": 63.024,
+    "end": 77.436
+  },
+  {
+    "text": "Pola tiga. Kalau ketemu log dikuadratkan lalu diulang lagi, jangan langsung dihitung mentah. Misalkan aja u sama dengan log pe dari eks, biar berubah jadi persamaan kuadrat biasa. Nah, ini jauh lebih ramah di mata daripada baca log bolak-balik.",
+    "start": 78.714,
+    "end": 94.015
+  },
+  {
+    "text": "Ini aturan emas yang paling sering bikin anak sekolah kecolongan. Sebelum melingkari jawaban, wajib cek syarat logaritma! Basisnya harus lebih dari nol dan nggak boleh satu. Numerus di dalam log juga wajib lebih dari nol. Kalau ada akar yang melanggar, coret aja, langsung gugur.",
+    "start": 95.268,
+    "end": 112.553
+  },
+  {
+    "text": "Nih liat contohnya di garis bilangan. Syarat awal minta eks lebih dari akar tiga, sekitar satu koma tujuh tiga. Pas kita dapat dua kandidat, yaitu tiga dan minus satu, langsung kelihatan. Tiga lolos karena di daerah aman, sementara minus satu di luar daerah hijau jadi langsung gugur.",
+    "start": 113.814,
+    "end": 131.29
+  },
+  {
+    "text": "Gampang kan? Rangkumannya simpel banget: kenali salah satu dari tiga pola tadi, selesaikan dengan rapi, lalu tutup dengan cek syarat basis dan numerus. Yuk lanjut ke contoh soal nomor sepuluh sampai tujuh belas biar tanganmu makin panas!",
+    "start": 132.552,
+    "end": 146.003
+  }
+]
