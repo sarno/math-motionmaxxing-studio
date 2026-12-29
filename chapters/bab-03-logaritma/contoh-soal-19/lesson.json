@@ -1,0 +1,215 @@
+{
+  "slug": "contoh-soal-19",
+  "mode": "soal",
+  "number": 19,
+  "seriesBadgeLeft": "SOAL 19",
+  "seriesBadgeRight": "PERTIDAKSAMAAN",
+  "modePill": "a = ½ · DIBALIK",
+  "accent": "#F4B860",
+  "thumbChip": "CONTOH SOAL 19",
+  "thumbSubchip": "BASIS PECAHAN",
+  "thumbTitle": "Balik Tanda + Iris Domain!",
+  "thumbSubtitle": "Awas ketipu opsi B gara-gara lupa syarat x² − 3 > 0.",
+  "thumbPill": "JEBAKAN KLASIK",
+  "thumbCallout": "Kenapa ada lubang di tengah interval?",
+  "thumbMath": [
+    "\\log_{\\frac12}(x^2-3) > 0"
+  ],
+  "thumbCta": "Cek irisan 3 jalurnya",
+  "title": "Contoh Soal 19 · Pertidaksamaan Logaritma",
+  "miniSoal": "\\log_{\\frac12}(x^2-3) > 0",
+  "question": [
+    "\\log_{\\frac12}(x^2-3) > 0"
+  ],
+  "options": [
+    "-\\sqrt{3} < x < \\sqrt{3}",
+    "-2 < x < 2",
+    "-2 < x < -\\sqrt{3}\\text{ atau }\\sqrt{3} < x < 2",
+    "x \\ge 2\\text{ atau }x \\le -2",
+    "x > 2\\text{ atau }x < \\sqrt{3}"
+  ],
+  "answer": "C",
+  "beats": [
+    {
+      "kicker": "SOAL 19 · HLM 55",
+      "title": "Basis setengah: tanda wajib dibalik!",
+      "subtitle": "Ini soal paling ikonik buat menguji refleksmu.",
+      "prompt": "Nilai-nilai x yang memenuhi pertidaksamaan ini adalah…",
+      "voice": "Soal sembilan belas! Basisnya setengah, artinya lampu kuning nyala: tanda wajib dibalik! Dan di tengah nanti ada bolongan gara-gara syarat numerus."
+    },
+    {
+      "kicker": "LANGKAH 1 · BALIK TANDA",
+      "title": "Tanda > berubah jadi < !",
+      "subtitle": "Karena 0 < ½ < 1, kurva logaritmanya turun.",
+      "rows": [
+        {
+          "tex": "x^2 - 3 < \\left(\\frac12\\right)^0 = 1",
+          "lead": true
+        },
+        {
+          "tex": "x^2 - 4 < 0 \\;\\Rightarrow\\; (x-2)(x+2) < 0"
+        },
+        {
+          "tex": "-2 < x < 2"
+        }
+      ],
+      "note": "Berapa pun basis valid dipangkatkan 0 selalu sama dengan 1.",
+      "voice": "Balik tanda lebih besar menjadi lebih kecil, lalu tulis setengah pangkat nol sama dengan satu. Pindah ke kiri jadi eks kuadrat kurang empat lebih kecil dari nol, artinya daerah antara minus dua dan dua."
+    },
+    {
+      "kicker": "LANGKAH 2 · SYARAT NUMERUS",
+      "title": "Numerus wajib positif: x² − 3 > 0",
+      "subtitle": "Jangan berhenti di −2 < x < 2!",
+      "rows": [
+        {
+          "tex": "x^2 - 3 > 0",
+          "lead": true
+        },
+        {
+          "tex": "(x - \\sqrt{3})(x + \\sqrt{3}) > 0"
+        },
+        {
+          "tex": "x < -\\sqrt{3} \\;\\;\\text{atau}\\;\\; x > \\sqrt{3}"
+        }
+      ],
+      "note": "Akar 3 kira-kira 1,73 — masih di dalam rentang (-2, 2).",
+      "voice": "Sekarang syarat numerus: eks kuadrat kurang tiga harus lebih dari nol. Faktorkan dengan akar tiga, ambil daerah luar: kurang dari minus akar tiga atau lebih dari akar tiga. Ingat, akar tiga itu sekitar satu koma tujuh tiga."
+    },
+    {
+      "kicker": "LANGKAH 3 · IRISAN 3 JALUR",
+      "title": "Bagian tengah bolong oleh syarat!",
+      "subtitle": "Irisan menghasilkan dua potongan interval terpisah.",
+      "compact": true,
+      "intersectionLine": {
+        "title": "Irisan pertidaksamaan & syarat",
+        "resultTex": "-2<x<-\\sqrt{3}\\text{ atau }\\sqrt{3}<x<2",
+        "range": [
+          -2.7,
+          2.7
+        ],
+        "guides": [
+          {
+            "at": -2
+          },
+          {
+            "at": -1.73
+          },
+          {
+            "at": 1.73
+          },
+          {
+            "at": 2
+          }
+        ],
+        "tracks": [
+          {
+            "label": "Pertidaksamaan",
+            "kind": "ineq",
+            "color": "#F4B860",
+            "intervals": [
+              {
+                "from": -2,
+                "to": 2
+              }
+            ],
+            "points": [
+              {
+                "at": -2,
+                "label": "-2",
+                "filled": false
+              },
+              {
+                "at": 2,
+                "label": "2",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Syarat Log",
+            "kind": "domain",
+            "color": "#7FB8F6",
+            "intervals": [
+              {
+                "from": -2.6,
+                "to": -1.73
+              },
+              {
+                "from": 1.73,
+                "to": 2.6
+              }
+            ],
+            "points": [
+              {
+                "at": -1.73,
+                "label": "-√3",
+                "filled": false
+              },
+              {
+                "at": 1.73,
+                "label": "√3",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Irisan Akhir",
+            "kind": "final",
+            "color": "#74D4B0",
+            "intervals": [
+              {
+                "from": -2,
+                "to": -1.73
+              },
+              {
+                "from": 1.73,
+                "to": 2
+              }
+            ],
+            "points": [
+              {
+                "at": -2,
+                "label": "-2",
+                "filled": false
+              },
+              {
+                "at": -1.73,
+                "label": "-√3",
+                "filled": false
+              },
+              {
+                "at": 1.73,
+                "label": "√3",
+                "filled": false
+              },
+              {
+                "at": 2,
+                "label": "2",
+                "filled": false
+              }
+            ]
+          }
+        ]
+      },
+      "trap": {
+        "title": "Jangan Klik Opsi B!",
+        "text": "Opsi B (−2 < x < 2) memasukkan x = 0 yang bikin numerus jadi −3 (negatif!)."
+      },
+      "voice": "Iris kedua jalur! Lihat opsi B minus dua sampai dua itu jebakan karena nol masuk di sana dan bikin isi log jadi minus tiga. Jadi hasil sahnya terpotong dua sayap: minus dua sampai minus akar tiga, atau akar tiga sampai dua."
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Dua interval simetris: opsi C!",
+      "subtitle": "Cek cepat: x = 0 memang bikin numerus negatif.",
+      "answerBanner": {
+        "label": "Jawaban C",
+        "tex": "-2<x<-\\sqrt{3}\\text{ atau }\\sqrt{3}<x<2"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Pada 0 < a < 1 dan logₐ f(x) > 0, langsung gabung jadi satu baris: 0 < f(x) < 1!"
+      },
+      "voice": "Jawabannya C! Trik kilatnya keren banget: kalau basis pecahan dan log lebih dari nol, langsung aja apit numerusnya di antara nol dan satu! Nol kurang dari eks kuadrat kurang tiga kurang dari satu. Super ngebut!"
+    }
+  ]
+}

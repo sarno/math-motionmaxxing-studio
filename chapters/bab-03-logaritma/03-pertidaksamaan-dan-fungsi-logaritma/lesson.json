@@ -1,0 +1,327 @@
+{
+  "slug": "03-pertidaksamaan-dan-fungsi-logaritma",
+  "mode": "materi",
+  "seriesBadgeLeft": "BAB 3",
+  "seriesBadgeRight": "PERTIDAKSAMAAN",
+  "modePill": "KURVA & ATURAN",
+  "accent": "#74D4B0",
+  "thumbChip": "MATERI BAB 3",
+  "thumbSubchip": "FUNGSI & PERTIDAKSAMAAN",
+  "thumbTitle": "Kapan Tanda Log Dibalik?",
+  "thumbSubtitle": "Pahami lewat grafik, langsung hafal tanpa nebak!",
+  "thumbPill": "CEK BASISNYA",
+  "thumbCallout": "Basis pecahan bikin kurva turun & tanda berbalik!",
+  "thumbMath": [
+    "\\log_2 x \\ge \\log_2 8",
+    "\\log_{\\frac12} x \\ge \\log_{\\frac12} 8"
+  ],
+  "thumbCta": "Lihat kurva & irisan syaratnya",
+  "title": "Pertidaksamaan dan Fungsi Logaritma",
+  "beats": [
+    {
+      "kicker": "PEMBUKA",
+      "modePill": "CEK BASISNYA",
+      "accent": "#74D4B0",
+      "title": "Kapan tanda pertidaksamaan dibalik?",
+      "subtitle": "Jawabannya nggak perlu dihafal kaku, lihat aja grafiknya.",
+      "heroQuestion": true,
+      "rows": [
+        {
+          "tex": "\\log_2 x \\ge \\log_2 8",
+          "lead": true
+        },
+        {
+          "tex": "\\log_{\\frac12} x \\ge \\log_{\\frac12} 8"
+        }
+      ],
+      "note": "Dua soal kelihatan kembar, tapi arah tanda akhirnya berlawanan!",
+      "voice": "Di pertidaksamaan logaritma, masalah paling klasik itu satu: kapan tandanya tetap, dan kapan harus dibalik? Santai, jangan dihafal kayak password Wi-Fi. Kalau kamu lihat grafiknya sekali aja, auto nempel di kepala."
+    },
+    {
+      "kicker": "GRAFIK FUNGSI",
+      "modePill": "KURVA LOG",
+      "accent": "#74D4B0",
+      "title": "Dua wajah kurva fungsi logaritma",
+      "subtitle": "Bentuk dasar y = logₐ x dengan a > 0, a ≠ 1, dan x > 0.",
+      "compact": true,
+      "logGraph": {
+        "title": "Bandingkan arah kurva"
+      },
+      "note": "Koreksi cetak hlm. 54: kurva menurun memakai syarat 0 < a < 1 (bukan a > 1).",
+      "voice": "Nih lihat dua kurva ini. Saat basisnya lebih dari satu kayak dua, kurvanya naik terus ke kanan. Sebaliknya, saat basisnya pecahan antara nol dan satu kayak setengah, kurvanya malah meluncur turun. Catatan kecil, di buku label kurva turun salah cetak jadi lebih dari satu, yang benar antara nol dan satu ya."
+    },
+    {
+      "kicker": "5 SIFAT KURVA",
+      "modePill": "FUNGSI & INVERS",
+      "accent": "#7FB8F6",
+      "title": "Ciri wajib grafik logaritma",
+      "subtitle": "Paling sering muncul di soal teori dan pilihan ganda.",
+      "compact": true,
+      "rules": [
+        {
+          "badge": "1",
+          "title": "Selalu di kanan sumbu-y",
+          "desc": "Karena domainnya x > 0.",
+          "tex": "x > 0"
+        },
+        {
+          "badge": "2",
+          "title": "Memotong sumbu-x di (1, 0)",
+          "desc": "Log basis apa pun dari 1 adalah 0.",
+          "tex": "\\log_a 1 = 0"
+        },
+        {
+          "badge": "3",
+          "title": "Asimtot tegak x = 0",
+          "desc": "Kurva makin mepet tapi tak pernah menyentuh.",
+          "tex": "x = 0"
+        },
+        {
+          "badge": "4",
+          "title": "Monoton naik vs turun",
+          "desc": "Naik untuk a > 1, turun untuk 0 < a < 1.",
+          "tex": "a > 1"
+        },
+        {
+          "badge": "5",
+          "title": "Invers fungsi eksponen",
+          "desc": "Kebalikan langsung dari pangkat.",
+          "tex": "f^{-1}(x)=a^x"
+        }
+      ],
+      "voice": "Lima sifat wajib grafik logaritma: selalu di kanan sumbu ye, memotong sumbu eks di satu koma nol, punya asimtot tegak eks sama dengan nol, naik kalau basis lebih dari satu dan turun kalau pecahan, serta jadi invers dari fungsi eksponen."
+    },
+    {
+      "kicker": "ATURAN PERTIDAKSAMAAN",
+      "modePill": "TETAP VS BALIK",
+      "accent": "#F4B860",
+      "title": "Intinya cuma lihat besar basisnya!",
+      "subtitle": "Arah tanda mengikuti arah kurva naik atau turun.",
+      "compareCards": [
+        {
+          "kind": "keep",
+          "badge": "a > 1 · Tetap",
+          "title": "Kurva Naik",
+          "tex": "\\log_a f \\ge \\log_a g \\Rightarrow f \\ge g",
+          "note": "Berlaku juga untuk ≤, >, dan <. Arah tanda tidak berubah."
+        },
+        {
+          "kind": "flip",
+          "badge": "0 < a < 1 · Balik",
+          "title": "Kurva Turun",
+          "tex": "\\log_a f \\ge \\log_a g \\Rightarrow f \\le g",
+          "note": "Hati-hati! Tanda ≥ dibalik jadi ≤, dan > dibalik jadi <."
+        }
+      ],
+      "note": "Koreksi cetak hlm. 53: simbol rusak pada buku berarti tanda ≤.",
+      "voice": "Dari grafik tadi langsung keluar aturan pertidaksamaan. Kalau basis lebih dari satu, kurvanya naik, jadi tanda tetap! Kalau basisnya pecahan antara nol dan satu, kurvanya turun, jadi tanda wajib dibalik. Sesimpel itu."
+    },
+    {
+      "kicker": "CONTOH KILAT",
+      "modePill": "BANDINGKAN",
+      "accent": "#B7A6F6",
+      "title": "Lihat bedanya di dua contoh ini",
+      "subtitle": "Bandingkan hasil akhir basis 2 dengan basis ½.",
+      "rows": [
+        {
+          "label": "a = 2",
+          "tex": "\\log_2(x-1) \\ge 2 \\;\\Rightarrow\\; x-1 \\ge 4 \\;\\Rightarrow\\; x \\ge 5",
+          "lead": true
+        },
+        {
+          "label": "a = ½",
+          "tex": "\\log_{\\frac12}(x-1) \\ge 2 \\;\\Rightarrow\\; x-1 \\le \\frac14 \\;\\Rightarrow\\; 1 < x \\le \\frac54"
+        }
+      ],
+      "note": "Pada contoh kedua, batas bawah x > 1 muncul dari syarat numerus x − 1 > 0.",
+      "voice": "Nih bedanya langsung kelihatan. Kalau basis dua, eks kurang satu tetap lebih besar atau sama dengan empat, jadi eks lebih dari atau sama dengan lima. Tapi kalau basis setengah, tandanya berbalik jadi kurang dari atau sama dengan seperempat, lalu dikunci batas syarat eks lebih dari satu."
+    },
+    {
+      "kicker": "ATURAN EMAS",
+      "modePill": "WAJIB IRISAN",
+      "accent": "#F08A7E",
+      "title": "Hasil akhir = irisan dengan syarat log!",
+      "subtitle": "Hampir semua jebakan pilihan ganda berasal dari lupa mengiris.",
+      "rows": [
+        {
+          "tex": "\\text{HP Akhir} = \\text{Solusi Soal} \\;\\cap\\; \\text{Syarat Log}",
+          "lead": true
+        },
+        {
+          "label": "Syarat",
+          "tex": "f(x) > 0,\\quad g(x) > 0,\\quad a > 0,\\; a \\neq 1"
+        }
+      ],
+      "trap": {
+        "title": "Kesalahan Paling Sering!",
+        "text": "Dapat interval dari pemfaktoran lalu langsung memilih opsi tanpa mengiris syarat numerus > 0."
+      },
+      "voice": "Dan ini aturan emas yang nggak boleh ditawar: jawaban akhir selalu irisan antara hasil pertidaksamaan dan syarat logaritma. Numerus wajib positif, basis kalau berupa variabel wajib positif dan bukan satu. Lupa mengiris? Auto kena jebakan opsi."
+    },
+    {
+      "kicker": "DEMO IRISAN",
+      "modePill": "3 TRACK",
+      "accent": "#74D4B0",
+      "title": "Begini cara mengiris di garis bilangan",
+      "subtitle": "Contoh dari log½(x² − 3) > 0 (akan dibahas tuntas di soal 19).",
+      "compact": true,
+      "intersectionLine": {
+        "title": "Contoh irisan 3 jalur",
+        "resultTex": "-2 < x < -\\sqrt{3} \\text{ atau } \\sqrt{3} < x < 2",
+        "range": [
+          -2.7,
+          2.7
+        ],
+        "guides": [
+          {
+            "at": -2
+          },
+          {
+            "at": -1.73
+          },
+          {
+            "at": 1.73
+          },
+          {
+            "at": 2
+          }
+        ],
+        "tracks": [
+          {
+            "label": "Pertidaksamaan",
+            "kind": "ineq",
+            "color": "#F4B860",
+            "intervals": [
+              {
+                "from": -2,
+                "to": 2
+              }
+            ],
+            "points": [
+              {
+                "at": -2,
+                "label": "-2",
+                "filled": false
+              },
+              {
+                "at": 2,
+                "label": "2",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Syarat Log",
+            "kind": "domain",
+            "color": "#7FB8F6",
+            "intervals": [
+              {
+                "from": -2.6,
+                "to": -1.73
+              },
+              {
+                "from": 1.73,
+                "to": 2.6
+              }
+            ],
+            "points": [
+              {
+                "at": -1.73,
+                "label": "-√3",
+                "filled": false
+              },
+              {
+                "at": 1.73,
+                "label": "√3",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Irisan Akhir",
+            "kind": "final",
+            "color": "#74D4B0",
+            "intervals": [
+              {
+                "from": -2,
+                "to": -1.73
+              },
+              {
+                "from": 1.73,
+                "to": 2
+              }
+            ],
+            "points": [
+              {
+                "at": -2,
+                "label": "-2",
+                "filled": false
+              },
+              {
+                "at": -1.73,
+                "label": "-√3",
+                "filled": false
+              },
+              {
+                "at": 1.73,
+                "label": "√3",
+                "filled": false
+              },
+              {
+                "at": 2,
+                "label": "2",
+                "filled": false
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Daerah yang diarsir di kedua jalur atas itulah himpunan penyelesaian akhirnya.",
+      "voice": "Lihat tiga jalur garis bilangan ini. Jalur pertama hasil pertidaksamaan antara minus dua dan dua. Jalur kedua syarat numerus di luar minus akar tiga sampai akar tiga. Bagian yang kena dua-duanya langsung turun jadi irisan akhir di jalur hijau paling bawah. Enak banget dilihat!"
+    },
+    {
+      "kicker": "CHECKLIST 3 LANGKAH",
+      "modePill": "ANTI-SALAH",
+      "accent": "#F4B860",
+      "title": "Urutan kerja biar anti-kecele",
+      "subtitle": "Pakai resep yang sama untuk semua soal 18 sampai 24.",
+      "rules": [
+        {
+          "badge": "1",
+          "title": "Cek basisnya dulu",
+          "desc": "Lebih dari 1 tetap, pecahan 0 < a < 1 balik tanda.",
+          "tex": "a > 1 \\;\\text{vs}\\; \\frac{1}{n}"
+        },
+        {
+          "badge": "2",
+          "title": "Selesaikan pertidaksamaan",
+          "desc": "Hati-hati uji tanda + / − / + pada bentuk kuadrat & pecahan.",
+          "tex": "+\\mid -\\mid +"
+        },
+        {
+          "badge": "3",
+          "title": "Iris dengan syarat log",
+          "desc": "Numerus > 0, basis > 0 & ≠ 1, penyebut ≠ 0.",
+          "tex": "S_1 \\cap S_2"
+        }
+      ],
+      "voice": "Catat tiga langkah sakti ini: pertama cek basis biar arah tanda aman, kedua selesaikan pertidaksamaan dan uji tandanya, ketiga wajib iris dengan syarat logaritma. Mau soal sepanjang apa pun, resepnya tetap ini."
+    },
+    {
+      "kicker": "PENUTUP",
+      "modePill": "SIAP LATIHAN",
+      "accent": "#74D4B0",
+      "title": "Paham kurva, bebas jebakan!",
+      "subtitle": "Yuk lanjut hajar Contoh Soal nomor 18 sampai 24.",
+      "answerBanner": {
+        "label": "Rumus Inti",
+        "tex": "a>1:\\text{ tetap},\\;\\; 0<a<1:\\text{ balik}"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Ingat kurva naik (tetap) vs turun (balik), lalu selalu kunci jawaban lewat irisan syarat domain!"
+      },
+      "voice": "Gampang banget kan? Ingat kurva naik berarti tetap, kurva turun berarti balik, dan wajib iris syarat domain di akhir. Yuk langsung gas ke contoh soal delapan belas sampai dua puluh empat!"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Soal dua puluh tiga! Bentuknya kelihatan kayak boss terakhir, padahal aslinya cuma butuh satu sifat tukar silang! Dan bonus: opsi A dan B negatif, jadi auto gugur sejak awal.
+Bagi eks pangkat log empat eks dengan eks pangkat log dua eks. Kurangkan pangkatnya: log empat eks kurang log dua eks jadi log empat eks bagi dua eks, yaitu log dua! Langsung bersih banget.
+Sekarang pakai sifat ajaib: eks pangkat log dua itu sama dengan dua pangkat log eks. Tukar tempat! Gabungkan dengan dua pangkat satu di depan, jadinya dua pangkat satu tambah log eks kurang dari dua pangkat minus satu. Samakan pangkatnya, dapat log eks kurang dari minus dua.
+Karena basis sepuluh lebih dari satu, eks kurang dari sepuluh pangkat minus dua alias seperseratus. Iris dengan syarat awal eks lebih dari nol, langsung terkunci di antara nol dan seperseratus!
+Jawabannya C, nol kurang dari eks kurang dari seperseratus! Simpan sifat tukar silang tadi, soal eksponen-logaritma sekeren apa pun langsung tunduk.

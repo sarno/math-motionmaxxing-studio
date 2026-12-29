@@ -1,0 +1,189 @@
+{
+  "slug": "contoh-soal-20",
+  "mode": "soal",
+  "number": 20,
+  "seriesBadgeLeft": "SOAL 20",
+  "seriesBadgeRight": "PERTIDAKSAMAAN",
+  "modePill": "BASIS 10 · TETAP",
+  "accent": "#7FB8F6",
+  "thumbChip": "CONTOH SOAL 20",
+  "thumbSubchip": "SOLUSI SMART",
+  "thumbTitle": "Selesai 3 Detik dari Syarat!",
+  "thumbSubtitle": "Cuma syarat x > 0 langsung eliminasi 4 opsi lain.",
+  "thumbPill": "SOLUSI SMART",
+  "thumbCallout": "Lihat opsi mana yang seluruhnya positif!",
+  "thumbMath": [
+    "2\\log x \\le \\log(2x+5) + 2\\log 2"
+  ],
+  "thumbCta": "Pembahasan lengkap + trik kilat",
+  "title": "Contoh Soal 20 · Pertidaksamaan Logaritma",
+  "miniSoal": "2\\log x \\le \\log(2x+5) + 2\\log 2",
+  "question": [
+    "2\\log x \\le \\log(2x+5) + 2\\log 2"
+  ],
+  "options": [
+    "-\\frac52 < x \\le 10",
+    "-2 \\le x \\le 10",
+    "0 < x \\le 10",
+    "-2 < x < 0",
+    "-\\frac52 \\le x < 0"
+  ],
+  "answer": "C",
+  "beats": [
+    {
+      "kicker": "SOAL 20 · HLM 55–56",
+      "title": "Tanpa tulis basis artinya basis 10!",
+      "subtitle": "Ada cara normal yang rapi, dan ada Solusi Smart 3 detik.",
+      "prompt": "Nilai x yang memenuhi pertidaksamaan ini adalah…",
+      "voice": "Soal dua puluh! Kalau logaritma nggak nulis basis, artinya basis sepuluh alias tanda tetap. Kita bahas cara lengkapnya dulu, terus di akhir aku kasih liat trik tiga detiknya!"
+    },
+    {
+      "kicker": "LANGKAH 1 · GABUNG LOG",
+      "title": "Naikkan koefisien 2 jadi pangkat",
+      "subtitle": "Satukan ruas kanan menjadi satu logaritma.",
+      "rows": [
+        {
+          "tex": "\\log(x^2) \\le \\log(2x+5) + \\log(2^2)",
+          "lead": true
+        },
+        {
+          "tex": "\\log(x^2) \\le \\log\\bigl(4(2x+5)\\bigr)"
+        },
+        {
+          "tex": "x^2 \\le 8x + 20"
+        }
+      ],
+      "note": "Karena basis 10 > 1, tanda ≤ tetap.",
+      "voice": "Naikkan angka dua ke pangkat masing-masing: eks kuadrat dan dua kuadrat alias empat. Gabung penjumlahan log di kanan jadi perkalian. Lepas lognya karena basis sepuluh lebih dari satu, dapat eks kuadrat kurang dari sama dengan delapan eks tambah dua puluh."
+    },
+    {
+      "kicker": "LANGKAH 2 · FAKTORKAN",
+      "title": "Cari daerah negatif di antara akar",
+      "subtitle": "Bentuk (x − 10)(x + 2) ≤ 0.",
+      "rows": [
+        {
+          "tex": "x^2 - 8x - 20 \\le 0",
+          "lead": true
+        },
+        {
+          "tex": "(x - 10)(x + 2) \\le 0"
+        },
+        {
+          "tex": "-2 \\le x \\le 10"
+        }
+      ],
+      "note": "Awas, ini belum final — masih harus diiris syarat awal!",
+      "voice": "Pindah semua ke kiri lalu faktorkan jadi eks kurang sepuluh kali eks tambah dua. Karena tandanya kurang dari sama dengan nol, ambil daerah tengah: dari minus dua sampai sepuluh."
+    },
+    {
+      "kicker": "LANGKAH 3 · IRIS SYARAT",
+      "title": "Kunci dengan syarat awal x > 0!",
+      "subtitle": "Dari x > 0 dan 2x + 5 > 0 (x > −5/2), paling ketat x > 0.",
+      "compact": true,
+      "intersectionLine": {
+        "title": "Irisan pertidaksamaan & syarat",
+        "resultTex": "0 < x \\le 10",
+        "range": [
+          -3.2,
+          11.2
+        ],
+        "guides": [
+          {
+            "at": -2
+          },
+          {
+            "at": 0
+          },
+          {
+            "at": 10
+          }
+        ],
+        "tracks": [
+          {
+            "label": "Pertidaksamaan",
+            "kind": "ineq",
+            "color": "#F4B860",
+            "intervals": [
+              {
+                "from": -2,
+                "to": 10
+              }
+            ],
+            "points": [
+              {
+                "at": -2,
+                "label": "-2",
+                "filled": true
+              },
+              {
+                "at": 10,
+                "label": "10",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "label": "Syarat Log",
+            "kind": "domain",
+            "color": "#7FB8F6",
+            "intervals": [
+              {
+                "from": 0,
+                "to": 11.0
+              }
+            ],
+            "points": [
+              {
+                "at": 0,
+                "label": "0",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Irisan Akhir",
+            "kind": "final",
+            "color": "#74D4B0",
+            "intervals": [
+              {
+                "from": 0,
+                "to": 10
+              }
+            ],
+            "points": [
+              {
+                "at": 0,
+                "label": "0",
+                "filled": false
+              },
+              {
+                "at": 10,
+                "label": "10",
+                "filled": true
+              }
+            ]
+          }
+        ]
+      },
+      "trap": {
+        "title": "Awas Ketipu Opsi B!",
+        "text": "Opsi B (−2 ≤ x ≤ 10) lupa syarat x > 0 dari suku 2 log x."
+      },
+      "voice": "Iris dengan syarat numerus paling ketat, yaitu eks lebih dari nol. Hati-hati, nolnya bulat kosong karena tidak ikut! Semua angka negatif terpotong bersih, tinggal nol kurang dari eks kurang dari sama dengan sepuluh."
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Bonus Solusi Smart 3 detik!",
+      "subtitle": "Trik eliminasi super cepat untuk soal pilihan ganda.",
+      "answerBanner": {
+        "label": "Jawaban C",
+        "tex": "0 < x \\le 10"
+      },
+      "tip": {
+        "label": "SOLUSI SMART",
+        "text": "Dari syarat x > 0 saja, langsung coret opsi A, B, D, E yang memuat angka negatif. Sisa C!"
+      },
+      "voice": "Jawabannya C! Nah, ini Solusi Smart tiga detik: dari soal awal aja kelihatan ada log eks, jadi eks wajib positif. Cek semua opsi: cuma C yang seratus persen positif! Hemat banget buat ujian."
+    }
+  ]
+}

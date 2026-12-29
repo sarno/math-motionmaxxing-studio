@@ -1,0 +1,181 @@
+{
+  "slug": "contoh-soal-23",
+  "mode": "soal",
+  "number": 23,
+  "seriesBadgeLeft": "SOAL 23",
+  "seriesBadgeRight": "PERTIDAKSAMAAN",
+  "modePill": "TUKAR SILANG",
+  "accent": "#9EE078",
+  "thumbChip": "CONTOH SOAL 23",
+  "thumbSubchip": "SIFAT UNIK",
+  "thumbTitle": "Tukar x dan 2, Auto Beres!",
+  "thumbSubtitle": "Pecahan kelihatan serem, padahal cukup 1 sifat ajaib.",
+  "thumbPill": "TRIK AJAIB",
+  "thumbCallout": "Opsi A & B negatif, langsung coret!",
+  "thumbMath": [
+    "\\frac{2x^{\\log 4x}}{x^{\\log 2x}} < \\frac12"
+  ],
+  "thumbCta": "Lihat sifat tukar silang log",
+  "title": "Contoh Soal 23 · Pertidaksamaan Logaritma",
+  "miniSoal": "\\frac{2x^{\\log 4x}}{x^{\\log 2x}} < \\frac12",
+  "question": [
+    "\\frac{2x^{\\log 4x}}{x^{\\log 2x}} < \\frac12"
+  ],
+  "options": [
+    "x < -100",
+    "x < -10",
+    "0 < x < \\frac{1}{100}",
+    "\\frac{1}{100} < x < \\frac{1}{10}",
+    "2 < x < 10"
+  ],
+  "answer": "C",
+  "beats": [
+    {
+      "kicker": "SOAL 23 · HLM 57–58",
+      "title": "Pecahan eksponen log? Tenang, gampang!",
+      "subtitle": "Dari syarat awal x > 0 saja, opsi A dan B sudah gugur.",
+      "prompt": "Nilai x yang memenuhi pertidaksamaan ini adalah…",
+      "voice": "Soal dua puluh tiga! Bentuknya kelihatan kayak boss terakhir, padahal aslinya cuma butuh satu sifat tukar silang! Dan bonus: opsi A dan B negatif, jadi auto gugur sejak awal."
+    },
+    {
+      "kicker": "LANGKAH 1 · KURANGKAN PANGKAT",
+      "title": "Gabung pangkat x di pembilang & penyebut",
+      "subtitle": "log 4x − log 2x langsung menciut jadi log 2!",
+      "rows": [
+        {
+          "tex": "2\\cdot x^{\\log 4x - \\log 2x} < 2^{-1}",
+          "lead": true
+        },
+        {
+          "tex": "2\\cdot x^{\\log\\!\\left(\\frac{4x}{2x}\\right)} < 2^{-1}"
+        },
+        {
+          "tex": "2\\cdot x^{\\log 2} < 2^{-1}"
+        }
+      ],
+      "note": "Huruf x di dalam log langsung saling habis membagi.",
+      "voice": "Bagi eks pangkat log empat eks dengan eks pangkat log dua eks. Kurangkan pangkatnya: log empat eks kurang log dua eks jadi log empat eks bagi dua eks, yaitu log dua! Langsung bersih banget."
+    },
+    {
+      "kicker": "LANGKAH 2 · TUKAR SILANG",
+      "title": "Pakai sifat x^(log 2) = 2^(log x)!",
+      "subtitle": "Satukan basis 2 di kiri, jangan lupa faktor 2¹.",
+      "rows": [
+        {
+          "tex": "2^1 \\cdot 2^{\\log x} < 2^{-1}",
+          "lead": true
+        },
+        {
+          "tex": "2^{1 + \\log x} < 2^{-1}"
+        },
+        {
+          "tex": "1 + \\log x < -1 \\;\\Rightarrow\\; \\log x < -2"
+        }
+      ],
+      "note": "Basis 2 > 1, jadi tanda < tetap.",
+      "voice": "Sekarang pakai sifat ajaib: eks pangkat log dua itu sama dengan dua pangkat log eks. Tukar tempat! Gabungkan dengan dua pangkat satu di depan, jadinya dua pangkat satu tambah log eks kurang dari dua pangkat minus satu. Samakan pangkatnya, dapat log eks kurang dari minus dua."
+    },
+    {
+      "kicker": "LANGKAH 3 · IRIS SYARAT",
+      "title": "Ubah ke pecahan lalu kunci x > 0!",
+      "subtitle": "Basis 10: log x < −2 artinya x < 10⁻² = 1/100.",
+      "compact": true,
+      "intersectionLine": {
+        "title": "Irisan pertidaksamaan & syarat",
+        "resultTex": "0 < x < \\frac{1}{100}",
+        "range": [
+          -0.008,
+          0.018
+        ],
+        "guides": [
+          {
+            "at": 0
+          },
+          {
+            "at": 0.01
+          }
+        ],
+        "tracks": [
+          {
+            "label": "Pertidaksamaan",
+            "kind": "ineq",
+            "color": "#F4B860",
+            "intervals": [
+              {
+                "from": -0.007,
+                "to": 0.01
+              }
+            ],
+            "points": [
+              {
+                "at": 0.01,
+                "label": "1/100",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Syarat Log",
+            "kind": "domain",
+            "color": "#7FB8F6",
+            "intervals": [
+              {
+                "from": 0,
+                "to": 0.017
+              }
+            ],
+            "points": [
+              {
+                "at": 0,
+                "label": "0",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Irisan Akhir",
+            "kind": "final",
+            "color": "#74D4B0",
+            "intervals": [
+              {
+                "from": 0,
+                "to": 0.01
+              }
+            ],
+            "points": [
+              {
+                "at": 0,
+                "label": "0",
+                "filled": false
+              },
+              {
+                "at": 0.01,
+                "label": "1/100",
+                "filled": false
+              }
+            ]
+          }
+        ]
+      },
+      "trap": {
+        "title": "Awas Opsi A & Faktor 2¹!",
+        "text": "Jangan lupa menambahkan pangkat 1 dari angka 2 di depan 2^(log x), dan wajib kunci x > 0."
+      },
+      "voice": "Karena basis sepuluh lebih dari satu, eks kurang dari sepuluh pangkat minus dua alias seperseratus. Iris dengan syarat awal eks lebih dari nol, langsung terkunci di antara nol dan seperseratus!"
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Solusi bersih: 0 < x < 1/100!",
+      "subtitle": "Dari kelihatan ribet jadi super memuaskan.",
+      "answerBanner": {
+        "label": "Jawaban C",
+        "tex": "0 < x < \\frac{1}{100}"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Hafalkan sifat x^(log b) = b^(log x): menukar posisi basis pangkat & numerus sering jadi kunci!"
+      },
+      "voice": "Jawabannya C, nol kurang dari eks kurang dari seperseratus! Simpan sifat tukar silang tadi, soal eksponen-logaritma sekeren apa pun langsung tunduk."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Soal dua puluh satu! Bentuk kuadrat logaritma ketemu pertidaksamaan. Tenang, jangan langsung bingung sama dua eks di dalam log. Begitu dipecah, angkanya langsung ramah banget!",
+    "start": 0.0,
+    "end": 11.66
+  },
+  {
+    "text": "Pecah log dua dari dua eks menjadi satu ditambah log dua eks. Kalikan dua masuk kurung, muncul angka tambah dua di kiri dan dua di kanan. Langsung coret habis!",
+    "start": 12.93,
+    "end": 22.728
+  },
+  {
+    "text": "Misalkan pe sama dengan log dua eks, faktorkan jadi pe kali pe tambah dua lebih dari nol. Ambil daerah luar: pe kurang dari minus dua, atau pe lebih dari nol. Balikin ke eks dengan basis dua: kurang dari seperempat, atau lebih dari satu.",
+    "start": 23.988,
+    "end": 38.495
+  },
+  {
+    "text": "Nah, hati-hati di sini! Opsi C dan D kelihatan mirip banget. Bedanya, opsi C lupa mengunci eks harus lebih dari nol. Setelah diiris syarat domain, sayap kiri terpotong jadi nol sampai seperempat.",
+    "start": 39.75,
+    "end": 53.008
+  },
+  {
+    "text": "Jawabannya D! Trik kilatnya gampang banget: tiap kali ketemu eks lebih kecil dari pecahan positif, langsung pasang rem nol di sebelah kiri biar syarat logaritma nggak pernah kelewat.",
+    "start": 54.264,
+    "end": 63.579
+  }
+]

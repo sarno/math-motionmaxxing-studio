@@ -1,0 +1,232 @@
+{
+  "slug": "contoh-soal-22",
+  "mode": "soal",
+  "number": 22,
+  "seriesBadgeLeft": "SOAL 22",
+  "seriesBadgeRight": "PERTIDAKSAMAAN",
+  "modePill": "PECAHAN · x ≠ 1",
+  "accent": "#F08A7E",
+  "thumbChip": "CONTOH SOAL 22",
+  "thumbSubchip": "KOREKSI PENTING",
+  "thumbTitle": "Awas Penyebut Nol x ≠ 1!",
+  "thumbSubtitle": "Pecahan logaritma + syarat basis 1/x bikin x = 1 wajib bolong.",
+  "thumbPill": "CEK KOREKSI",
+  "thumbCallout": "Kenapa angka 1 nggak boleh ikut?",
+  "thumbMath": [
+    "\\log_2 x - \\log_{\\frac1x}\\!\\left(\\frac12\\right) \\ge 0"
+  ],
+  "thumbCta": "Simak uji tanda pecahannya",
+  "title": "Contoh Soal 22 · Pertidaksamaan Logaritma",
+  "miniSoal": "\\log_2 x - \\log_{\\frac1x}\\!\\left(\\frac12\\right) \\ge 0",
+  "question": [
+    "\\log_2 x - \\log_{\\frac1x}\\!\\left(\\frac12\\right) \\ge 0"
+  ],
+  "options": [
+    "\\frac12 \\le x < 1",
+    "1 \\le x \\le 2",
+    "1 < x \\le 2",
+    "\\frac12 \\le x < 1 \\text{ atau } x > 2",
+    "\\frac12 \\le x < 1 \\text{ atau } x \\ge 2"
+  ],
+  "answer": "E",
+  "beats": [
+    {
+      "kicker": "SOAL 22 · HLM 57",
+      "title": "Pecahan logaritma & koreksi penting!",
+      "subtitle": "Ada simbol cetak rusak di buku — kita rapikan sekaligus luruskan x ≠ 1.",
+      "prompt": "Nilai-nilai x yang memenuhi pertidaksamaan ini adalah…",
+      "note": "Koreksi cetak hlm. 57: simbol rusak \" diganti ≤, dan x = 1 wajib dikeluarkan (x < 1).",
+      "voice": "Soal dua puluh dua! Ini soal level mantap. Sekalian info jujur: di buku tanda pertidaksamaannya sempat rusak cetaknya dan masih ngikutin angka satu. Di sini kita rapikan simbolnya dan pakai langkah yang seratus persen benar ya."
+    },
+    {
+      "kicker": "LANGKAH 1 · SAMAKAN BASIS",
+      "title": "Ubah log₁/ₓ(½) jadi 1 / log₂ x",
+      "subtitle": "Pangkat −1 di basis dan argumen saling membagi (+1).",
+      "rows": [
+        {
+          "tex": "\\log_{\\frac1x}\\!\\left(\\frac12\\right) = \\log_{x^{-1}}(2^{-1}) = \\log_x 2",
+          "lead": true
+        },
+        {
+          "tex": "\\log_x 2 = \\frac{1}{\\log_2 x}"
+        }
+      ],
+      "note": "Ingat syarat basis 1/x ≠ 1 → x ≠ 1 dan x > 0.",
+      "voice": "Lihat suku kedua: seper eks itu eks pangkat minus satu, setengah itu dua pangkat minus satu. Minus satu bagi minus satu jadi positif satu! Jadi tinggal log eks dari dua, alias satu per log dua eks."
+    },
+    {
+      "kicker": "LANGKAH 2 · UJI TANDA PECAHAN",
+      "title": "Samakan penyebut dengan p = log₂ x",
+      "subtitle": "Jangan sekali-kali kali silang dengan p (bisa negatif!).",
+      "rows": [
+        {
+          "tex": "p - \\frac{1}{p} \\ge 0 \\;\\Rightarrow\\; \\frac{p^2 - 1}{p} \\ge 0",
+          "lead": true
+        },
+        {
+          "tex": "\\frac{(p - 1)(p + 1)}{p} \\ge 0"
+        },
+        {
+          "tex": "-1 \\le p < 0 \\;\\;\\text{atau}\\;\\; p \\ge 1"
+        }
+      ],
+      "note": "Pembuat nol penyebut (p = 0) wajib bulat kosong!",
+      "voice": "Misalkan pe sama dengan log dua eks. Samakan penyebut jadi pe kuadrat kurang satu per pe, jangan dikali silang ya karena pe bisa negatif! Faktorkan pembilangnya, uji tanda pecahan: dapat minus satu sampai kurang dari nol, atau lebih dari sama dengan satu."
+    },
+    {
+      "kicker": "LANGKAH 3 · KEMBALIKAN KE x",
+      "title": "Bulatan di 1 wajib kosong (x ≠ 1)!",
+      "subtitle": "Basis 2 > 1, konversi tiap batas tanpa membalik tanda.",
+      "compact": true,
+      "intersectionLine": {
+        "title": "Uji tanda & syarat x > 0, x ≠ 1",
+        "resultTex": "\\frac12 \\le x < 1 \\text{ atau } x \\ge 2",
+        "range": [
+          0.0,
+          2.8
+        ],
+        "guides": [
+          {
+            "at": 0.5
+          },
+          {
+            "at": 1.0
+          },
+          {
+            "at": 2.0
+          }
+        ],
+        "tracks": [
+          {
+            "label": "Dari Nilai p",
+            "kind": "ineq",
+            "color": "#F4B860",
+            "intervals": [
+              {
+                "from": 0.5,
+                "to": 1.0
+              },
+              {
+                "from": 2.0,
+                "to": 2.7
+              }
+            ],
+            "signs": [
+              {
+                "at": 0.25,
+                "sign": "−"
+              },
+              {
+                "at": 0.75,
+                "sign": "+"
+              },
+              {
+                "at": 1.5,
+                "sign": "−"
+              },
+              {
+                "at": 2.35,
+                "sign": "+"
+              }
+            ],
+            "points": [
+              {
+                "at": 0.5,
+                "label": "1/2",
+                "filled": true
+              },
+              {
+                "at": 1.0,
+                "label": "1",
+                "filled": false
+              },
+              {
+                "at": 2.0,
+                "label": "2",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "label": "Syarat Basis",
+            "kind": "domain",
+            "color": "#7FB8F6",
+            "intervals": [
+              {
+                "from": 0.08,
+                "to": 1.0
+              },
+              {
+                "from": 1.0,
+                "to": 2.7
+              }
+            ],
+            "points": [
+              {
+                "at": 0.08,
+                "label": "0",
+                "filled": false
+              },
+              {
+                "at": 1.0,
+                "label": "1",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Irisan Akhir",
+            "kind": "final",
+            "color": "#74D4B0",
+            "intervals": [
+              {
+                "from": 0.5,
+                "to": 1.0
+              },
+              {
+                "from": 2.0,
+                "to": 2.7
+              }
+            ],
+            "points": [
+              {
+                "at": 0.5,
+                "label": "1/2",
+                "filled": true
+              },
+              {
+                "at": 1.0,
+                "label": "1",
+                "filled": false
+              },
+              {
+                "at": 2.0,
+                "label": "2",
+                "filled": true
+              }
+            ]
+          }
+        ]
+      },
+      "trap": {
+        "title": "Jangan Kali Silang & Jangan Ikutkan x = 1!",
+        "text": "Jika x = 1, penyebut log₂ 1 = 0 DAN basis 1/x = 1 (terlarang di logaritma)."
+      },
+      "voice": "Kembalikan ke eks: dua pangkat minus satu itu setengah, dua pangkat nol itu satu, dua pangkat satu itu dua. Ingat, angka satu wajib bulat kosong karena bikin penyebut nol dan basis seper eks jadi satu. Dua-duanya terlarang!"
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Jawaban bersih: opsi E (dengan x < 1)!",
+      "subtitle": "Teliti pembilang penuh, penyebut selalu kosong.",
+      "answerBanner": {
+        "label": "Jawaban E",
+        "tex": "\\frac12 \\le x < 1 \\text{ atau } x \\ge 2"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Pertidaksamaan pecahan: nol pembilang ikut kalau ada '=', tapi nol penyebut SELAMANYA bolong!"
+      },
+      "voice": "Jawabannya E, setengah kurang dari sama dengan eks kurang dari satu, atau eks lebih dari sama dengan dua! Trik kilatnya: pada pecahan, pembuat nol di bawah selamanya bulat kosong!"
+    }
+  ]
+}

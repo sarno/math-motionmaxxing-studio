@@ -1,0 +1,47 @@
+[
+  {
+    "text": "Di pertidaksamaan logaritma, masalah paling klasik itu satu: kapan tandanya tetap, dan kapan harus dibalik? Santai, jangan dihafal kayak password Wi-Fi. Kalau kamu lihat grafiknya sekali aja, auto nempel di kepala.",
+    "start": 0.0,
+    "end": 13.75
+  },
+  {
+    "text": "Nih lihat dua kurva ini. Saat basisnya lebih dari satu kayak dua, kurvanya naik terus ke kanan. Sebaliknya, saat basisnya pecahan antara nol dan satu kayak setengah, kurvanya malah meluncur turun. Catatan kecil, di buku label kurva turun salah cetak jadi lebih dari satu, yang benar antara nol dan satu ya.",
+    "start": 15.018,
+    "end": 33.576
+  },
+  {
+    "text": "Lima sifat wajib grafik logaritma: selalu di kanan sumbu ye, memotong sumbu eks di satu koma nol, punya asimtot tegak eks sama dengan nol, naik kalau basis lebih dari satu dan turun kalau pecahan, serta jadi invers dari fungsi eksponen.",
+    "start": 34.836,
+    "end": 47.049
+  },
+  {
+    "text": "Dari grafik tadi langsung keluar aturan pertidaksamaan. Kalau basis lebih dari satu, kurvanya naik, jadi tanda tetap! Kalau basisnya pecahan antara nol dan satu, kurvanya turun, jadi tanda wajib dibalik. Sesimpel itu.",
+    "start": 48.318,
+    "end": 63.019
+  },
+  {
+    "text": "Nih bedanya langsung kelihatan. Kalau basis dua, eks kurang satu tetap lebih besar atau sama dengan empat, jadi eks lebih dari atau sama dengan lima. Tapi kalau basis setengah, tandanya berbalik jadi kurang dari atau sama dengan seperempat, lalu dikunci batas syarat eks lebih dari satu.",
+    "start": 64.272,
+    "end": 79.945
+  },
+  {
+    "text": "Dan ini aturan emas yang nggak boleh ditawar: jawaban akhir selalu irisan antara hasil pertidaksamaan dan syarat logaritma. Numerus wajib positif, basis kalau berupa variabel wajib positif dan bukan satu. Lupa mengiris? Auto kena jebakan opsi.",
+    "start": 81.21,
+    "end": 96.668
+  },
+  {
+    "text": "Lihat tiga jalur garis bilangan ini. Jalur pertama hasil pertidaksamaan antara minus dua dan dua. Jalur kedua syarat numerus di luar minus akar tiga sampai akar tiga. Bagian yang kena dua-duanya langsung turun jadi irisan akhir di jalur hijau paling bawah. Enak banget dilihat!",
+    "start": 97.932,
+    "end": 115.013
+  },
+  {
+    "text": "Catat tiga langkah sakti ini: pertama cek basis biar arah tanda aman, kedua selesaikan pertidaksamaan dan uji tandanya, ketiga wajib iris dengan syarat logaritma. Mau soal sepanjang apa pun, resepnya tetap ini.",
+    "start": 116.262,
+    "end": 128.451
+  },
+  {
+    "text": "Gampang banget kan? Ingat kurva naik berarti tetap, kurva turun berarti balik, dan wajib iris syarat domain di akhir. Yuk langsung gas ke contoh soal delapan belas sampai dua puluh empat!",
+    "start": 129.72,
+    "end": 140.502
+  }
+]

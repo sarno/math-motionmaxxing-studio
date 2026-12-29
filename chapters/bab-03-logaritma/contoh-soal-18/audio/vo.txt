@@ -1,0 +1,5 @@
+Soal delapan belas! Pemanasan yang enak banget buat pertidaksamaan logaritma. Basisnya dua, jadi tanda aman tetap. Yang penting nanti jangan lupa syarat domain di akhir!
+Ubah penjumlahan log jadi perkalian di dalam satu log. Karena basisnya dua alias lebih dari satu, lepas lognya tanpa membalik tanda. Dapat eks kuadrat kurang sembilan lebih dari atau sama dengan enam belas.
+Pindah enam belas ke kiri jadi eks kuadrat kurang dua puluh lima. Faktorkan jadi eks kurang lima kali eks tambah lima. Karena tandanya lebih dari atau sama dengan nol, ambil daerah luar: kurang dari sama dengan minus lima, atau lebih dari sama dengan lima.
+Cek syarat numerus: eks kurang tiga positif artinya eks lebih dari tiga, dan eks tambah tiga positif artinya eks lebih dari minus tiga. Catatan kecil, buku sempat salah tulis jadi eks tambah lima. Irisan keduanya tetap eks lebih dari tiga, lalu iris lagi dengan daerah luar tadi: cuma tersisa eks lebih dari atau sama dengan lima!
+Jawabannya eks lebih dari atau sama dengan lima, opsi A! Trik kilatnya: dari beberapa syarat numerus, langsung ambil batas paling ketat biar proses irisannya super cepat.

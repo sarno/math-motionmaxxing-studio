@@ -1,0 +1,5 @@
+Soal dua puluh! Kalau logaritma nggak nulis basis, artinya basis sepuluh alias tanda tetap. Kita bahas cara lengkapnya dulu, terus di akhir aku kasih liat trik tiga detiknya!
+Naikkan angka dua ke pangkat masing-masing: eks kuadrat dan dua kuadrat alias empat. Gabung penjumlahan log di kanan jadi perkalian. Lepas lognya karena basis sepuluh lebih dari satu, dapat eks kuadrat kurang dari sama dengan delapan eks tambah dua puluh.
+Pindah semua ke kiri lalu faktorkan jadi eks kurang sepuluh kali eks tambah dua. Karena tandanya kurang dari sama dengan nol, ambil daerah tengah: dari minus dua sampai sepuluh.
+Iris dengan syarat numerus paling ketat, yaitu eks lebih dari nol. Hati-hati, nolnya bulat kosong karena tidak ikut! Semua angka negatif terpotong bersih, tinggal nol kurang dari eks kurang dari sama dengan sepuluh.
+Jawabannya C! Nah, ini Solusi Smart tiga detik: dari soal awal aja kelihatan ada log eks, jadi eks wajib positif. Cek semua opsi: cuma C yang seratus persen positif! Hemat banget buat ujian.

@@ -1,0 +1,5 @@
+Soal sembilan belas! Basisnya setengah, artinya lampu kuning nyala: tanda wajib dibalik! Dan di tengah nanti ada bolongan gara-gara syarat numerus.
+Balik tanda lebih besar menjadi lebih kecil, lalu tulis setengah pangkat nol sama dengan satu. Pindah ke kiri jadi eks kuadrat kurang empat lebih kecil dari nol, artinya daerah antara minus dua dan dua.
+Sekarang syarat numerus: eks kuadrat kurang tiga harus lebih dari nol. Faktorkan dengan akar tiga, ambil daerah luar: kurang dari minus akar tiga atau lebih dari akar tiga. Ingat, akar tiga itu sekitar satu koma tujuh tiga.
+Iris kedua jalur! Lihat opsi B minus dua sampai dua itu jebakan karena nol masuk di sana dan bikin isi log jadi minus tiga. Jadi hasil sahnya terpotong dua sayap: minus dua sampai minus akar tiga, atau akar tiga sampai dua.
+Jawabannya C! Trik kilatnya keren banget: kalau basis pecahan dan log lebih dari nol, langsung aja apit numerusnya di antara nol dan satu! Nol kurang dari eks kuadrat kurang tiga kurang dari satu. Super ngebut!

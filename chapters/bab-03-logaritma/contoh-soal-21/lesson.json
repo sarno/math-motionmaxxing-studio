@@ -1,0 +1,203 @@
+{
+  "slug": "contoh-soal-21",
+  "mode": "soal",
+  "number": 21,
+  "seriesBadgeLeft": "SOAL 21",
+  "seriesBadgeRight": "PERTIDAKSAMAAN",
+  "modePill": "KUADRAT LOG",
+  "accent": "#B7A6F6",
+  "thumbChip": "CONTOH SOAL 21",
+  "thumbSubchip": "PERMISALAN",
+  "thumbTitle": "Hati-Hati Batas Nol!",
+  "thumbSubtitle": "Pecah log₂(2x) dulu, nanti angka 2 langsung saling habis.",
+  "thumbPill": "ANTI-LUPA",
+  "thumbCallout": "Bedanya opsi C dan D cuma 1 syarat!",
+  "thumbMath": [
+    "(\\log_2 x)^2 + 2\\log_2(2x) > 2"
+  ],
+  "thumbCta": "Jangan sampai ketipu opsi C",
+  "title": "Contoh Soal 21 · Pertidaksamaan Logaritma",
+  "miniSoal": "(\\log_2 x)^2 + 2\\log_2(2x) > 2",
+  "question": [
+    "(\\log_2 x)^2 + 2\\log_2(2x) > 2"
+  ],
+  "options": [
+    "\\{x \\mid 1 < x < 4\\}",
+    "\\{x \\mid \\frac14 < x < 1\\}",
+    "\\{x \\mid x < \\frac14 \\text{ atau } x > 1\\}",
+    "\\{x \\mid 0 < x < \\frac14 \\text{ atau } x > 1\\}",
+    "\\{x \\mid 0 < x < 1 \\text{ atau } x > 4\\}"
+  ],
+  "answer": "D",
+  "beats": [
+    {
+      "kicker": "SOAL 21 · HLM 56",
+      "title": "Pecah dulu log₂(2x), jadi super rapi!",
+      "subtitle": "Ada angka 2 yang nanti langsung saling menghapus.",
+      "prompt": "Himpunan penyelesaian pertidaksamaan ini adalah…",
+      "voice": "Soal dua puluh satu! Bentuk kuadrat logaritma ketemu pertidaksamaan. Tenang, jangan langsung bingung sama dua eks di dalam log. Begitu dipecah, angkanya langsung ramah banget!"
+    },
+    {
+      "kicker": "LANGKAH 1 · PECAH LOG₂(2x)",
+      "title": "log₂(2x) = 1 + log₂ x",
+      "subtitle": "Angka 2 di kiri dan kanan saling coret.",
+      "rows": [
+        {
+          "tex": "(\\log_2 x)^2 + 2(1 + \\log_2 x) > 2",
+          "lead": true
+        },
+        {
+          "tex": "(\\log_2 x)^2 + 2 + 2\\log_2 x > 2"
+        },
+        {
+          "tex": "(\\log_2 x)^2 + 2\\log_2 x > 0"
+        }
+      ],
+      "note": "Jauh lebih ringan setelah konstanta 2 hilang!",
+      "voice": "Pecah log dua dari dua eks menjadi satu ditambah log dua eks. Kalikan dua masuk kurung, muncul angka tambah dua di kiri dan dua di kanan. Langsung coret habis!"
+    },
+    {
+      "kicker": "LANGKAH 2 · PERMISALAN",
+      "title": "Misalkan p = log₂ x lalu faktorkan",
+      "subtitle": "Tanda > berarti ambil daerah luar akar.",
+      "rows": [
+        {
+          "label": "Misal p = log₂ x",
+          "tex": "p(p + 2) > 0",
+          "lead": true
+        },
+        {
+          "tex": "p < -2 \\;\\;\\text{atau}\\;\\; p > 0"
+        },
+        {
+          "tex": "x < 2^{-2} = \\frac14 \\;\\;\\text{atau}\\;\\; x > 2^0 = 1"
+        }
+      ],
+      "note": "Basis 2 > 1, jadi saat balik ke x arah tanda tetap.",
+      "voice": "Misalkan pe sama dengan log dua eks, faktorkan jadi pe kali pe tambah dua lebih dari nol. Ambil daerah luar: pe kurang dari minus dua, atau pe lebih dari nol. Balikin ke eks dengan basis dua: kurang dari seperempat, atau lebih dari satu."
+    },
+    {
+      "kicker": "LANGKAH 3 · IRIS SYARAT",
+      "title": "Kunci sayap kiri dengan x > 0!",
+      "subtitle": "Opsi C dan D hampir kembar — beda satu batas nol.",
+      "compact": true,
+      "intersectionLine": {
+        "title": "Irisan pertidaksamaan & syarat",
+        "resultTex": "0 < x < \\frac14 \\text{ atau } x > 1",
+        "range": [
+          -0.5,
+          2.0
+        ],
+        "guides": [
+          {
+            "at": 0
+          },
+          {
+            "at": 0.25
+          },
+          {
+            "at": 1
+          }
+        ],
+        "tracks": [
+          {
+            "label": "Pertidaksamaan",
+            "kind": "ineq",
+            "color": "#F4B860",
+            "intervals": [
+              {
+                "from": -0.4,
+                "to": 0.25
+              },
+              {
+                "from": 1,
+                "to": 1.9
+              }
+            ],
+            "points": [
+              {
+                "at": 0.25,
+                "label": "1/4",
+                "filled": false
+              },
+              {
+                "at": 1,
+                "label": "1",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Syarat Log",
+            "kind": "domain",
+            "color": "#7FB8F6",
+            "intervals": [
+              {
+                "from": 0,
+                "to": 1.9
+              }
+            ],
+            "points": [
+              {
+                "at": 0,
+                "label": "0",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Irisan Akhir",
+            "kind": "final",
+            "color": "#74D4B0",
+            "intervals": [
+              {
+                "from": 0,
+                "to": 0.25
+              },
+              {
+                "from": 1,
+                "to": 1.9
+              }
+            ],
+            "points": [
+              {
+                "at": 0,
+                "label": "0",
+                "filled": false
+              },
+              {
+                "at": 0.25,
+                "label": "1/4",
+                "filled": false
+              },
+              {
+                "at": 1,
+                "label": "1",
+                "filled": false
+              }
+            ]
+          }
+        ]
+      },
+      "trap": {
+        "title": "Jangan Ketipu Opsi C!",
+        "text": "Opsi C menulis x < 1/4 tanpa batas bawah 0 — angka negatif langsung melanggar syarat log!"
+      },
+      "voice": "Nah, hati-hati di sini! Opsi C dan D kelihatan mirip banget. Bedanya, opsi C lupa mengunci eks harus lebih dari nol. Setelah diiris syarat domain, sayap kiri terpotong jadi nol sampai seperempat."
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Himpunan penyelesaiannya: opsi D!",
+      "subtitle": "Teliti satu batas nol = poin aman.",
+      "answerBanner": {
+        "label": "Jawaban D",
+        "tex": "0 < x < \\frac14 \\text{ atau } x > 1"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Kalau hasilmu mengandung 'x < angka positif', otomatis tambah batas '0 <' dari syarat logaritma!"
+      },
+      "voice": "Jawabannya D! Trik kilatnya gampang banget: tiap kali ketemu eks lebih kecil dari pecahan positif, langsung pasang rem nol di sebelah kiri biar syarat logaritma nggak pernah kelewat."
+    }
+  ]
+}

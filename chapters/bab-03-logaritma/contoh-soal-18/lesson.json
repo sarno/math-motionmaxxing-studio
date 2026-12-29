@@ -1,0 +1,179 @@
+{
+  "slug": "contoh-soal-18",
+  "mode": "soal",
+  "number": 18,
+  "seriesBadgeLeft": "SOAL 18",
+  "seriesBadgeRight": "PERTIDAKSAMAAN",
+  "modePill": "a = 2 · TETAP",
+  "accent": "#74D4B0",
+  "thumbChip": "CONTOH SOAL 18",
+  "thumbSubchip": "BASIS > 1",
+  "thumbTitle": "Jangan Lupa Iris Domain!",
+  "thumbSubtitle": "Basis 2 bikin tanda tetap, tapi x ≤ −5 wajib gugur.",
+  "thumbPill": "IRISAN DOMAIN",
+  "thumbCallout": "Mana interval x yang beneran lolos?",
+  "thumbMath": [
+    "\\log_2(x-3)+\\log_2(x+3)\\ge 4"
+  ],
+  "thumbCta": "Tebak opsinya dulu, baru simak",
+  "title": "Contoh Soal 18 · Pertidaksamaan Logaritma",
+  "miniSoal": "\\log_2(x-3)+\\log_2(x+3)\\ge 4",
+  "question": [
+    "\\log_2(x-3)+\\log_2(x+3)\\ge 4"
+  ],
+  "options": [
+    "x \\ge 5",
+    "x \\ge 3",
+    "-3 < x < 3",
+    "-3 < x \\le 5",
+    "3 \\le x < 5"
+  ],
+  "answer": "A",
+  "beats": [
+    {
+      "kicker": "SOAL 18 · HLM 54–55",
+      "title": "Basis 2, tanda tetap — hati-hati syarat!",
+      "subtitle": "Gabungkan dua log jadi satu, lalu iris dengan syarat awal.",
+      "prompt": "Penyelesaian dari pertidaksamaan logaritma ini adalah…",
+      "voice": "Soal delapan belas! Pemanasan yang enak banget buat pertidaksamaan logaritma. Basisnya dua, jadi tanda aman tetap. Yang penting nanti jangan lupa syarat domain di akhir!"
+    },
+    {
+      "kicker": "LANGKAH 1 · GABUNG LOG",
+      "title": "Tambah jadi kali, lalu lepas log",
+      "subtitle": "Karena basis 2 > 1, tanda ≥ tidak dibalik.",
+      "rows": [
+        {
+          "tex": "\\log_2\\bigl((x-3)(x+3)\\bigr) \\ge 4",
+          "lead": true
+        },
+        {
+          "tex": "x^2 - 9 \\ge 2^4 = 16"
+        }
+      ],
+      "note": "Selisih kuadrat: (x − 3)(x + 3) = x² − 9.",
+      "voice": "Ubah penjumlahan log jadi perkalian di dalam satu log. Karena basisnya dua alias lebih dari satu, lepas lognya tanpa membalik tanda. Dapat eks kuadrat kurang sembilan lebih dari atau sama dengan enam belas."
+    },
+    {
+      "kicker": "LANGKAH 2 · FAKTORKAN",
+      "title": "Cari daerah positif dari (x − 5)(x + 5) ≥ 0",
+      "subtitle": "Uji tanda: + | − | + dengan batas tertutup.",
+      "rows": [
+        {
+          "tex": "x^2 - 25 \\ge 0 \\;\\Rightarrow\\; (x-5)(x+5) \\ge 0",
+          "lead": true
+        },
+        {
+          "tex": "x \\le -5 \\;\\;\\text{atau}\\;\\; x \\ge 5"
+        }
+      ],
+      "note": "Karena tandanya ≥, bulatan di -5 dan 5 penuh (ikut).",
+      "voice": "Pindah enam belas ke kiri jadi eks kuadrat kurang dua puluh lima. Faktorkan jadi eks kurang lima kali eks tambah lima. Karena tandanya lebih dari atau sama dengan nol, ambil daerah luar: kurang dari sama dengan minus lima, atau lebih dari sama dengan lima."
+    },
+    {
+      "kicker": "LANGKAH 3 · IRIS SYARAT",
+      "title": "Iris dengan syarat awal x > 3!",
+      "subtitle": "Dari x − 3 > 0 (x > 3) dan x + 3 > 0 (x > −3).",
+      "compact": true,
+      "intersectionLine": {
+        "title": "Irisan pertidaksamaan & syarat",
+        "resultTex": "x \\ge 5",
+        "range": [
+          -6.5,
+          6.8
+        ],
+        "guides": [
+          {
+            "at": -5
+          },
+          {
+            "at": 3
+          },
+          {
+            "at": 5
+          }
+        ],
+        "tracks": [
+          {
+            "label": "Pertidaksamaan",
+            "kind": "ineq",
+            "color": "#F4B860",
+            "intervals": [
+              {
+                "from": -6.3,
+                "to": -5
+              },
+              {
+                "from": 5,
+                "to": 6.6
+              }
+            ],
+            "points": [
+              {
+                "at": -5,
+                "label": "-5",
+                "filled": true
+              },
+              {
+                "at": 5,
+                "label": "5",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "label": "Syarat Log",
+            "kind": "domain",
+            "color": "#7FB8F6",
+            "intervals": [
+              {
+                "from": 3,
+                "to": 6.6
+              }
+            ],
+            "points": [
+              {
+                "at": 3,
+                "label": "3",
+                "filled": false
+              }
+            ]
+          },
+          {
+            "label": "Irisan Akhir",
+            "kind": "final",
+            "color": "#74D4B0",
+            "intervals": [
+              {
+                "from": 5,
+                "to": 6.6
+              }
+            ],
+            "points": [
+              {
+                "at": 5,
+                "label": "5",
+                "filled": true
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Koreksi cetak hlm. 55: syarat kedua berasal dari x + 3 > 0 (bukan x + 5 > 0).",
+      "voice": "Cek syarat numerus: eks kurang tiga positif artinya eks lebih dari tiga, dan eks tambah tiga positif artinya eks lebih dari minus tiga. Catatan kecil, buku sempat salah tulis jadi eks tambah lima. Irisan keduanya tetap eks lebih dari tiga, lalu iris lagi dengan daerah luar tadi: cuma tersisa eks lebih dari atau sama dengan lima!"
+    },
+    {
+      "kicker": "HASIL AKHIR",
+      "title": "Solusi akhirnya x ≥ 5!",
+      "subtitle": "Sisi negatif gugur oleh syarat domain.",
+      "answerBanner": {
+        "label": "Jawaban A",
+        "tex": "x \\ge 5"
+      },
+      "tip": {
+        "label": "TRIK KILAT",
+        "text": "Ambil syarat numerus paling ketat dulu (x > 3), langsung coret semua kandidat di kirinya!"
+      },
+      "voice": "Jawabannya eks lebih dari atau sama dengan lima, opsi A! Trik kilatnya: dari beberapa syarat numerus, langsung ambil batas paling ketat biar proses irisannya super cepat."
+    }
+  ]
+}
