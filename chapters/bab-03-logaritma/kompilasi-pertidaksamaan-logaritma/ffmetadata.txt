@@ -1,0 +1,52 @@
+;FFMETADATA1
+title=Kompilasi Pertidaksamaan & Fungsi Logaritma + Contoh Soal 18-24
+artist=Math Motionmaxxing Studio
+comment=Materi Bab 3 Bagian C + Contoh Soal & Pembahasan - 3 (No. 18-24)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=144064
+title=Materi C — Kurva Fungsi & Aturan Pertidaksamaan Logaritma
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=144064
+END=217361
+title=Soal 18 — Basis 2 Tetap & Irisan Domain (Koreksi Buku)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=217361
+END=284117
+title=Soal 19 — Basis ½ Balik Tanda & Garis Bilangan 3 Jalur
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=284117
+END=349950
+title=Soal 20 — Basis 10 & Trik Eliminasi Opsi 3 Detik
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=349950
+END=417172
+title=Soal 21 — Kuadrat Logaritma: Beda 1 Syarat C vs D
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=417172
+END=488669
+title=Soal 22 — Pecahan Log Anti-Kali-Silang (Koreksi x < 1)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=488669
+END=555045
+title=Soal 23 — Trik Tukar Silang x^(log 2) \= 2^(log x)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=555045
+END=631529
+title=Soal 24 — Eksponen-Log Tanpa Bagi 2 Kasus

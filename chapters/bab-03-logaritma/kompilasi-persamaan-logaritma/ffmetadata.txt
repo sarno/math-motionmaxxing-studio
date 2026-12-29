@@ -1,0 +1,58 @@
+;FFMETADATA1
+title=Kompilasi Persamaan Logaritma & Contoh Soal 10-17
+artist=Math Motionmaxxing Studio
+comment=Materi Bab 3 Bagian B + Contoh Soal & Pembahasan - 2 (No. 10-17)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=149561
+title=Materi B — Persamaan Logaritma: 3 Pola Inti & Syarat Akar
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=149561
+END=220050
+title=Soal 10 — Persamaan Log Basis ½ & Filter Akar
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=220050
+END=282133
+title=Soal 11 — Mencari Basis x dari Desimal 0,4
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=282133
+END=351736
+title=Soal 12 — Eksponen Beda Basis Tanpa Log 192
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=351736
+END=432144
+title=Soal 13 — Log Bertumpuk (Koreksi Opsi C)
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=432144
+END=498560
+title=Soal 14 — Log di Eksponen & Target log₄ x²
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=498560
+END=570256
+title=Soal 15 — Basis Variabel x & Eliminasi Opsi
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=570256
+END=645732
+title=Soal 16 — Hasil Kali Akar & Solusi Smart
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=645732
+END=712211
+title=Soal 17 — Pangkat Log & Jebakan Tanda −b/a
