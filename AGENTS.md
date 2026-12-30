@@ -26,6 +26,13 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
 - **Coret-coret papan tulis:** sertakan animasi SVG *hand-drawn* (lingkaran, garis bawah, coret silang, panah, sparkle via `strokeDashoffset` + `M.kf`) yang sinkron dengan voiceover untuk mengarahkan fokus siswa ke bagian rumus yang sedang dibahas.
 - **Larangan visual:** **Jangan** menampilkan AI chat prompt box / slash-command dock, atau label stack internal (`KaTeX`, `Edge TTS`, `Motionmaxxing`) di dalam video edukasi.
 
+### Keterbacaan di HP (wajib untuk video baru dan revisi visual)
+
+- Jadikan soal, rumus, atau diagram yang sedang dibahas sebagai fokus terbesar. Manfaatkan lebar kartu, ringkas judul dan badge, serta kecilkan presenter setelah pembuka agar materi mendapat ruang.
+- Untuk kanvas `1080×1920`, gunakan ukuran awal **72–90 px untuk rumus utama** dan **48–60 px untuk teks soal, opsi, dan caption**. Ukur rumus dari hasil render KaTeX. Sesuaikan ukuran berdasarkan keterbacaan di HP, terutama untuk basis logaritma, pangkat, tanda minus, dan penyebut.
+- Tampilkan satu perubahan rumus per beat. Usahakan hanya satu atau dua baris rumus aktif dalam satu tampilan. Pecah rumus panjang di titik yang masuk akal atau lanjutkan di beat berikutnya agar ukuran tetap nyaman. Sorot bagian yang berubah saat disebut dan beri waktu untuk membacanya.
+- Untuk kuis, pertahankan soal lengkap dan semua opsi selama hitung mundur. Setelah timer selesai, pakai ruang opsi untuk memperbesar langkah penyelesaian. Pertahankan posisi caption yang konsisten dan jauhkan materi penting dari area overlay aplikasi.
+
 ## 4. Pedagogik & Gaya Bahasa
 - Ikuti standar pedagogik di [.agents/skills/math-pedagogy-id/SKILL.md](.agents/skills/math-pedagogy-id/SKILL.md):
   - **Gaya bahasa teman sebaya (peer-to-peer):** santai, kekinian, dan terasa seperti teman yang lagi ngasih tahu temannya — **bukan** guru ke murid. Hindari sapaan formal/menggurui (*"adik-adik"*, *"anak-anak"*) dan frasa kaku buku paket (*"marilah kita perhatikan"*, *"diperoleh"*, *"berdasarkan sifat tersebut maka"*).
@@ -52,6 +59,7 @@ Untuk seri **Latihan Soal 3 Logaritma**, buat satu video per soal. Gunakan prese
 ## 6. Quality Gate Visual & Teknis (Wajib)
 Sebelum menyatakan video selesai:
 1. Render PNG stills untuk tiap beat & kedua thumbnail terlebih dahulu dan periksa semua gambar secara visual (cek overflow/clipping KaTeX, posisi coret-coret SVG, overlap presenter/subtitle, keterbacaan font, kebenaran rumus, ukuran thumbnail `< 2 MB`).
+   - Untuk video vertikal, periksa juga still setiap beat pada lebar **360 px**, tanpa zoom, sebelum render MP4. Soal, opsi, caption, dan simbol kecil pada rumus harus langsung terbaca saat tampil. Jika ada yang sulit dibaca, perbaiki ukuran atau tata letak dan ulangi pemeriksaan.
    - Untuk video kuis, periksa keterbacaan soal dan opsi pada ukuran layar HP, tampilnya hitung mundur sampai akhir, dan sinkronisasi sorotan rumus dengan narasi. Pastikan jawaban dan pembahasan muncul setelah waktu berpikir habis.
 2. Render MP4 final dengan audio yang sudah dinormalisasi.
 3. Verifikasi stream MP4 akhir dengan:

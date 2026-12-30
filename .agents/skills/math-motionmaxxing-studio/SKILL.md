@@ -51,6 +51,7 @@ Gunakan workflow ini dari root repo `math-motionmaxxing-studio` agar tetap **100
 
 ## Step 4: Bangun HTML Video & Thumbnail
 - Stage `1080×1920`, `30 fps`, dark-mode UI SaaS, **kartu opaque** (`#1C1F28`/`#12141A`, `z-index: 10`), avatar `assets/presenter.png` (`z-index: 5`) terselip rapi di balik tepi atas card dengan animasi ekspresif & voice pill sinkron suara.
+- Ikuti bagian *Keterbacaan di HP* di [AGENTS.md](../../../AGENTS.md). Utamakan soal dan langkah aktif dalam hierarki visual. Saat kuis, tampilkan soal beserta semua opsi selama hitung mundur, lalu pakai ruang opsi untuk menampilkan pembahasan dengan rumus lebih besar. Ringkas judul dan kecilkan presenter saat pembahasan.
 - **Coret-coret papan tulis SVG** (`strokeDashoffset` + `M.kf`), diukur via `getBoundingClientRect()` **setelah** `katex.render(...)` dan **sebelum** `M.show(...)` / `M.enter(...)`. Gunakan `displayMode: false` untuk baris rumus yang dilingkari agar oval pas membungkus teks.
 - **CaptionBar** bawah sinkron kata dengan highlight kuning (`#FACC15`) + progress bar tipis.
 - Sertakan `anti-trap tip pill` (Beat 4) dan `TRIK KILAT` (Beat 5). **Jangan** menampilkan AI chat prompt box atau label stack internal (`KaTeX`, `Edge TTS`, `Motionmaxxing`).
@@ -63,6 +64,8 @@ node scripts/render.mjs chapters/<bab>/<nn-topik>/thumb-vertical.html --still 0 
 node scripts/render.mjs chapters/<bab>/<nn-topik>/thumb-youtube.html --still 0 chapters/<bab>/<nn-topik>/stills_ty
 ```
 Periksa **semua** PNG: tidak ada KaTeX overflow/clipping, coret-coret tidak memotong angka/operator, tidak ada overlap presenter/caption, ukuran thumbnail `< 2 MB`. Pakai kembali audio untuk revisi visual.
+
+Untuk video vertikal, lihat juga still tiap beat pada lebar **360 px** tanpa zoom. Periksa keterbacaan soal, opsi, caption, basis logaritma, pangkat, tanda minus, dan penyebut. Jika ada yang sulit dibaca, sesuaikan tata letak atau pecah rumus ke beat berikutnya, lalu render ulang still sebelum membuat MP4.
 
 ## Step 6: Render Full MP4, Verifikasi & Metadata
 ```bash

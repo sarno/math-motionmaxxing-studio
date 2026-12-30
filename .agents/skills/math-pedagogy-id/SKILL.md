@@ -45,6 +45,7 @@ Pilih metode dengan beban hitung paling ringan bagi siswa SMA:
 - Tulis 1 kalimat ringkas yang gampang dihafal sebagai intisari di beat penutup (`TRIK KILAT` / rangkuman akhir).
 
 ## 5. Visual & Keterbacaan KaTeX (Motionmaxxing)
-- Pecah persamaan panjang menjadi baris-baris bertahap di dalam glass cards supaya mata penonton langsung mengikuti alur tanpa sesak.
+- Tampilkan satu perubahan rumus per beat. Saat siswa perlu membandingkan, tampilkan bentuk sebelum dan sesudah secara berdekatan. Pecah persamaan panjang di batas operasi yang masuk akal dan lanjutkan ke beat berikutnya jika perlu.
+- Selaraskan sorotan dengan narasi dan beri waktu untuk membaca setelah perubahan penting. Pastikan simbol yang menjadi inti penjelasan, seperti pangkat, basis, atau tanda minus, mudah dibedakan pada preview selebar 360 px tanpa zoom.
 - Jaga teks badge/pill penekanan tetap pendek dan kontras, dengan font size yang nyaman dibaca di layar HP (`9:16`).
 - Pastikan formula KaTeX offline tidak overflow/clipping dan tidak bertabrakan dengan maskot maupun subtitle bar di bagian bawah.
