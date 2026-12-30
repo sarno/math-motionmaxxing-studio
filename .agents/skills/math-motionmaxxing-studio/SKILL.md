@@ -4,7 +4,7 @@ description: >-
   Workflow produksi default (self-contained & portable) untuk membuat video
   matematika landscape untuk YouTube reguler dan portrait untuk Shorts berbahasa
   Indonesia menggunakan Motionmaxxing (HTML/CSS/GSAP + Chrome headless + FFmpeg),
-  Edge TTS (suara default Ardi), dan offline KaTeX.
+  Edge TTS dengan suara sesuai aset presenter, dan offline KaTeX.
 ---
 
 # Math Motionmaxxing Studio — Portable Production SOP
@@ -13,13 +13,12 @@ Gunakan workflow ini dari root repo `math-motionmaxxing-studio` agar tetap **100
 
 ## Aset & Skrip Lokal Repo
 - **Renderer:** `scripts/render.mjs` (+ helper `scripts/_cdp.mjs`, auto-detect Chrome/Chromium di macOS/Linux/Windows atau via `CHROME_PATH`).
-- **TTS:** `scripts/edge_vo.py` dengan suara laki-laki `id-ID-ArdiNeural`, laju `+4%`, dan pitch `+0Hz`. Sintesis membutuhkan internet.
+- **TTS:** `scripts/edge_vo.py`, laju `+4%`, dan pitch `+0Hz`. Pilih `--presenter presenter.png` untuk Gadis atau `--presenter presenter-azzam.png` untuk Ardi. Sintesis membutuhkan internet.
 - **Python runtime:** `.venv/bin/python` (macOS/Linux) atau `.venv\Scripts\python.exe` (Windows), dengan dependensi dari `requirements.txt`.
 - **Runtime animasi:** `runtime/` (`fonts.css`, `motion.js`, `vendor/gsap.min.js`).
 - **Offline KaTeX:** `katex/` (`katex.min.css`, `katex.min.js`, `fonts/`).
-- **Avatar presenter:** `assets/presenter.png` (foto transparan presenter, dianimasikan sinkron voiceover).
+- **Avatar presenter:** `assets/presenter.png` sebagai default, atau `assets/presenter-azzam.png` untuk Azzam. Sinkronkan gerak dengan suara yang sesuai.
 - **Pedagogik & gaya bahasa:** `.agents/skills/math-pedagogy-id/SKILL.md`.
-- **Acuan produksi dengan Ardi:** `chapters/bab-03-logaritma/01-pengertian-dan-sifat/`.
 
 ## Step 1: Verifikasi Matematika Terlebih Dahulu
 1. Transkripsi soal, informasi yang diketahui, ekspresi, dan opsi A–E secara akurat.
@@ -31,14 +30,14 @@ Gunakan workflow ini dari root repo `math-motionmaxxing-studio` agar tetap **100
 - Output: `out/<bab>/` (`<nn-topik>.mp4`, `thumbnail-<nn-topik>-vertical.png`, `thumbnail-<nn-topik>-youtube.png`, `<nn-topik>.txt`)
 - Gunakan path relatif dari `chapters/<bab>/<nn-topik>/`: `../../../runtime/...`, `../../../katex/...`, `../../../assets/presenter.png`.
 
-## Step 3: Generate Voiceover Indonesia dengan Ardi
+## Step 3: Generate Voiceover Indonesia
 1. Tulis `audio/vo.txt` dengan satu baris per beat. Gunakan kalimat pendek bergaya teman sebaya, humor ringan, kata utuh, dan ejaan fonetik variabel bila perlu (`"aa"` untuk `a`, `"be"` untuk `b`, `"eks"` untuk `x`).
 2. Jalankan TTS:
    ```bash
    .venv/bin/python scripts/edge_vo.py \
      --script chapters/<bab>/<nn-topik>/audio/vo.txt \
      --out chapters/<bab>/<nn-topik>/audio/vo.mp3 \
-     --voice id-ID-ArdiNeural --rate=+4% --pitch=+0Hz --pause 0.45
+     --presenter presenter.png --rate=+4% --pitch=+0Hz --pause 0.45
    ```
 3. Cek pelafalan sampel dan pastikan `vo.words.json` berisi timestamp `WordBoundary` (`est: false`). Hitung cut beat dari `vo.lines.json`, durasi total dengan hold penutup sekitar satu detik, dan `CAPTION_CHUNKS` per baris dari timestamp kata. Jika menambah jeda tebak, geser timestamp baris dan kata setelah jeda dengan durasi yang sama.
 4. Normalisasi audio ke `-14 LUFS`, `48 kHz` stereo WAV:

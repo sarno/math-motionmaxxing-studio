@@ -21,7 +21,10 @@ import edge_tts
 import numpy as np
 import soundfile as sf
 
-DEFAULT_VOICE = "id-ID-ArdiNeural"
+PRESENTER_VOICES = {
+    "presenter.png": "id-ID-GadisNeural",
+    "presenter-azzam.png": "id-ID-ArdiNeural",
+}
 DEFAULT_RATE = "+4%"
 DEFAULT_PITCH = "+0Hz"
 DEFAULT_PAUSE = 0.45
@@ -208,11 +211,16 @@ def main() -> None:
     ap.add_argument("--text", help="Teks narasi langsung")
     ap.add_argument("--script", help="File .txt berisi narasi (1 baris per beat)")
     ap.add_argument("--out", required=True, help="Output audio (.mp3 atau .wav)")
-    ap.add_argument("--voice", default=DEFAULT_VOICE)
+    ap.add_argument(
+        "--presenter", choices=PRESENTER_VOICES, default="presenter.png",
+        help="Nama aset presenter untuk memilih suara. Default: presenter.png (Gadis).",
+    )
+    ap.add_argument("--voice", help="Override suara Edge TTS yang dipilih dari presenter")
     ap.add_argument("--rate", default=DEFAULT_RATE)
     ap.add_argument("--pitch", default=DEFAULT_PITCH)
     ap.add_argument("--pause", type=float, default=DEFAULT_PAUSE)
     args = ap.parse_args()
+    args.voice = args.voice or PRESENTER_VOICES[args.presenter]
     asyncio.run(run_all(args))
 
 

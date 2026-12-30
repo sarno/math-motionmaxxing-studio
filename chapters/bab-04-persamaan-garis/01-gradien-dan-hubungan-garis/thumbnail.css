@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #f4f7fb; }
+main {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 79% 25%, #28585c, transparent 53%), #10151d;
+}
+header { position: relative; z-index: 2; }
+p { margin: 0; color: #a1f5e3; font-weight: 770; letter-spacing: .06em; }
+h1 { margin: .14em 0; letter-spacing: -.045em; line-height: .98; }
+.subtitle { color: #ffd279; font-weight: 750; letter-spacing: -.035em; }
+.diagram { position: absolute; z-index: 1; }
+.diagram rect { fill: #17232f; stroke: #54747a; stroke-width: 3; }
+.diagram .axes { stroke: #7b8eaa; fill: none; stroke-width: 3; }
+.diagram .line { stroke: #91f3df; fill: none; stroke-width: 10; stroke-linecap: round; }
+.diagram .cross { stroke: #ffd279; fill: none; stroke-width: 7; stroke-linecap: round; }
+.portrait { width: 1080px; height: 1920px; padding: 208px 92px; }
+.portrait p { font-size: 43px; }
+.portrait h1 { font-size: 151px; }
+.portrait .subtitle { font-size: 55px; }
+.portrait .diagram { width: 890px; left: 92px; top: 890px; }
+.landscape { width: 1280px; height: 720px; padding: 128px 70px; }
+.landscape p { font-size: 30px; }
+.landscape h1 { font-size: 103px; }
+.landscape .subtitle { font-size: 36px; }
+.landscape .diagram { width: 505px; right: 46px; top: 143px; }

@@ -1,0 +1,11 @@
+Dua garis ini sejajar atau tegak lurus? Cek gradiennya.
+Dari titik A ke B, naik dua dan geser dua ke kanan.
+Gradien itu selisih ye dibagi selisih eks. Dua bagi dua, hasilnya satu.
+Kalau tahu sudut dari sumbu eks positif, gradiennya tangen alfa.
+Di bentuk ye sama dengan em eks tambah en, ambil koefisien eks.
+Di bentuk umum, gradiennya minus A bagi B, selama B bukan nol.
+Dua garis berbeda dengan gradien sama itu sejajar. Contohnya satu dan satu.
+Kalau hasil kalinya minus satu, garisnya tegak lurus. Satu kali minus satu, pas!
+Untuk sudut terkecil, bagi selisih gradien dengan satu tambah hasil kalinya. Ambil nilai mutlaknya.
+Coba gradien satu dan nol. Tangen sudutnya satu. Sudutnya berapa?
+Empat puluh lima derajat. Ingat, bandingkan gradien untuk baca hubungan dua garis.

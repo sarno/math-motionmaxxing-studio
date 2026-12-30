@@ -1,0 +1,8 @@
+Sudutnya enam puluh derajat. Tapi berapa gradien garis ge? Coba dulu.
+Nah, sudut enam puluh ini diukur dari sumbu ye.
+Untuk gradien, mulai dari arah sumbu eks positif. Garis putus-putus ini sejajar sumbu eks.
+Dari kanan ke atas, sembilan puluh derajat. Tambah enam puluh, jadi seratus lima puluh derajat.
+Gradiennya tangen seratus lima puluh. Sudut acuannya tiga puluh derajat.
+Di kuadran dua, tangen negatif. Jadi minus tangen tiga puluh.
+Hasilnya minus akar tiga per tiga. Jawabannya B.
+Ingat, ukur dari kanan. Kalau garis turun ke kanan, gradiennya negatif.

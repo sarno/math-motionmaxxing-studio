@@ -5,7 +5,9 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
 ## 1. Arsitektur & Stack (Portable / Repo-Relative)
 - **Video Engine:** **Motionmaxxing** (`HTML/CSS/GSAP` + `runtime/motion.js` + Chrome headless `scripts/render.mjs` + `scripts/_cdp.mjs` + FFmpeg).
 - **Math Rendering:** **Offline KaTeX** lokal (nol CDN) dari folder `katex/` bersama (`../../katex/` atau `../../../katex/` relatif terhadap subfolder materi `chapters/<bab>/<nn-topik>/index.html`).
-- **Narasi & Audio:** Gunakan **Edge TTS** dengan suara laki-laki **Ardi** (`id-ID-ArdiNeural`), `--rate=+4%` dan `--pitch=+0Hz`. Sintesis membutuhkan internet.
+- **Narasi & Audio:** Gunakan **Edge TTS** dengan `--rate=+4%` dan `--pitch=+0Hz`. Pilih suara sesuai aset yang benar-benar tampil, termasuk di intro. Sintesis membutuhkan internet.
+  - `assets/presenter.png` (default) → suara perempuan **Gadis** (`id-ID-GadisNeural`), `--presenter presenter.png`.
+  - `assets/presenter-azzam.png` → suara laki-laki **Ardi** (`id-ID-ArdiNeural`), `--presenter presenter-azzam.png`.
   - Python runtime: `./.venv/bin/python` (macOS/Linux) atau `.\.venv\Scripts\python.exe` (Windows), dengan dependensi dari `requirements.txt`.
   - Skrip TTS: `scripts/edge_vo.py`. Gunakan timestamp `WordBoundary` di `vo.words.json` untuk caption dan cek pelafalan bagian yang padat rumus.
 - **Skill lokal repo:** `.agents/skills/math-motionmaxxing-studio/SKILL.md` dan `.agents/skills/math-pedagogy-id/SKILL.md`.
@@ -24,7 +26,7 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
 - **Intro video panjang dan kompilasi:** buka dengan **Intro — Full Materi** landscape, memakai [template lokal](runtime/templates/intro-full-materi.html) yang diadaptasi dari project Ahsan. Sesuaikan judul, ringkasan, kartu topik, presenter, dan narasi dengan video. Untuk kompilasi, letakkan intro sekali di awal dan hitung ulang timestamp bab/soal dari durasi hasil render, termasuk intro dan transisi. Gunakan timestamp yang sama di metadata video dan deskripsi.
 - **Tema:** dark-mode UI SaaS yang bersih, kontras tinggi, hierarki jelas, dengan **kartu opaque** (`#1C1F28`/`#12141A`, `z-index: 10`) berisi KaTeX offline dan badge warna per langkah.
 - **Subtitle bar:** word-synced bottom subtitle bar (`CaptionBar` style) yang sinkron dari `vo.words.json`, dengan highlight kata kunci matematika.
-- **Avatar presenter:** gunakan `assets/presenter.png` (foto transparan presenter, `z-index: 5`) yang diselipkan rapi di tepi atas card dengan animasi ekspresif & indikator suara sinkron voiceover (menggantikan maskot terracotta lama).
+- **Avatar presenter:** gunakan `assets/presenter.png` sebagai default. Jika memakai `assets/presenter-azzam.png`, pilih suara Ardi. Letakkan foto transparan (`z-index: 5`) di tepi atas kartu dan sinkronkan indikator bicara dengan narasi.
 - **Coret-coret papan tulis:** sertakan animasi SVG *hand-drawn* (lingkaran, garis bawah, coret silang, panah, sparkle via `strokeDashoffset` + `M.kf`) yang sinkron dengan voiceover untuk mengarahkan fokus siswa ke bagian rumus yang sedang dibahas.
 - **Larangan visual:** **Jangan** menampilkan AI chat prompt box / slash-command dock, atau label stack internal (`KaTeX`, `Edge TTS`, `Motionmaxxing`) di dalam video edukasi.
 
@@ -39,7 +41,7 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
 - Ikuti standar pedagogik di [.agents/skills/math-pedagogy-id/SKILL.md](.agents/skills/math-pedagogy-id/SKILL.md):
   - **Gaya bahasa teman sebaya (peer-to-peer):** santai, kekinian, dan terasa seperti teman yang lagi ngasih tahu temannya — **bukan** guru ke murid. Hindari sapaan formal/menggurui (*"adik-adik"*, *"anak-anak"*) dan frasa kaku buku paket (*"marilah kita perhatikan"*, *"diperoleh"*, *"berdasarkan sifat tersebut maka"*).
   - **Sisipkan humor ringan:** tambahkan celetukan lucu yang natural dan relate dengan anak sekolah (mis. analogi santai, bukan lebay/cringe) agar pembahasan terasa cair dan nggak ngebosenin.
-  - **Ramah TTS:** tulis kata secara utuh dan gunakan kalimat pendek agar pelafalan Ardi jelas.
+  - **Ramah TTS:** tulis kata secara utuh dan gunakan kalimat pendek agar pelafalan jelas.
   - Verifikasi aljabar & kunci jawaban sebelum menyusun narasi dan visual; gaya boleh santai, tapi konsep dan langkah matematika wajib 100% benar.
   - Jika ada salah cetak pada sumber/buku, ajarkan langkah yang benar secara matematis dan beri catatan singkat.
 

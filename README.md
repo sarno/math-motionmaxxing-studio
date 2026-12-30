@@ -1,6 +1,6 @@
 # Math Motionmaxxing Studio
 
-Project portable untuk produksi video pembelajaran matematika berbahasa Indonesia berbasis **Motionmaxxing** (`HTML/CSS/GSAP` + Chrome headless + FFmpeg), **KaTeX offline**, dan **Edge TTS** dengan suara laki-laki **Ardi**.
+Project portable untuk produksi video pembelajaran matematika berbahasa Indonesia berbasis **Motionmaxxing** (`HTML/CSS/GSAP` + Chrome headless + FFmpeg), **KaTeX offline**, dan **Edge TTS**.
 
 Semua skrip render, TTS, runtime, KaTeX, aset presenter, aturan workspace, dan skill produksi sudah terbundel di dalam repo ini — siap dilanjutkan di laptop mana pun.
 
@@ -72,13 +72,15 @@ Gunakan [template intro landscape](runtime/templates/intro-full-materi.html) seb
 
 ## Alur Produksi Shorts (Contoh: `chapters/bab-02-bentuk-akar/contoh-soal-06`)
 
-### 1. Generate Voiceover dengan Ardi
+### 1. Generate Voiceover
+
+Edge TTS memakai Gadis untuk `assets/presenter.png` secara default. Jika video memakai `assets/presenter-azzam.png`, gunakan `--presenter presenter-azzam.png` untuk memilih Ardi.
 
 ```bash
 .venv/bin/python scripts/edge_vo.py \
   --script chapters/bab-02-bentuk-akar/contoh-soal-06/audio/vo.txt \
   --out chapters/bab-02-bentuk-akar/contoh-soal-06/audio/vo.mp3 \
-  --voice id-ID-ArdiNeural --rate=+4% --pitch=+0Hz --pause 0.45
+  --presenter presenter.png --rate=+4% --pitch=+0Hz --pause 0.45
 ```
 
 ### 2. Normalisasi Audio (`-14 LUFS`, `48 kHz` Stereo WAV)
