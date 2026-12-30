@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Intro — Full Materi</title>
+  <link rel="stylesheet" href="../fonts.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #f6f8fc; font-family: Inter, system-ui, sans-serif; }
+    #main {
+      width: 1920px;
+      height: 1080px;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 83% 38%, #245457 0%, transparent 47%),
+        radial-gradient(ellipse at 12% 100%, #2a2531 0%, transparent 53%),
+        #0b0f18;
+    }
+    #main::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(#78e5cf0c 1px, transparent 1px),
+        linear-gradient(90deg, #78e5cf0c 1px, transparent 1px);
+      background-size: 56px 56px;
+    }
+    .copy {
+      position: absolute;
+      inset: 126px auto auto 108px;
+      width: 1144px;
+      z-index: 1;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 13px 24px;
+      border: 2px solid #4e9d93;
+      border-radius: 99px;
+      background: #163135;
+      color: #86efdb;
+      font-size: 34px;
+      font-weight: 750;
+    }
+    h1 { margin: 36px 0 12px; font-size: 112px; line-height: 1.02; letter-spacing: -4px; }
+    .summary { margin: 0; color: #ffdd86; font-size: 52px; font-weight: 700; }
+    .topics {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: 1fr;
+      gap: 18px;
+      margin: 48px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .topic { padding: 22px 24px; background: #171d29; border: 2px solid #36475c; border-radius: 24px; }
+    .topic strong { display: block; font-size: 40px; line-height: 1.1; }
+    .topic span { display: block; margin-top: 14px; color: #86efdb; font-size: 32px; }
+    .hint { margin-top: 40px; border-left: 6px solid #86efdb; padding-left: 20px; color: #e0e8f1; font-size: 34px; }
+    .presenter {
+      position: absolute;
+      right: 42px;
+      bottom: 0;
+      width: 660px;
+      height: 918px;
+      object-fit: contain;
+      object-position: center bottom;
+    }
+  </style>
+</head>
+<body>
+  <main id="main" data-composition-id="main" data-width="1920" data-height="1080" data-duration="8">
+    <section class="copy" aria-labelledby="title">
+      <!-- Sesuaikan judul, ringkasan, dan kartu dengan video yang sedang dibuat. -->
+      <div class="eyebrow">Full Materi · Bab 3</div>
+      <h1 id="title">Logaritma</h1>
+      <p class="summary">Konsep dasar dan 9 contoh soal</p>
+      <ul class="topics">
+        <li class="topic"><strong>Pangkat dan akar</strong><span>Soal 1, 4, 7</span></li>
+        <li class="topic"><strong>Identitas kuadrat</strong><span>Soal 2, 3, 8</span></li>
+        <li class="topic"><strong>Perubahan basis</strong><span>Soal 5, 6, 9</span></li>
+      </ul>
+      <!-- Pakai petunjuk ini jika metadata publikasi memuat timestamp. -->
+      <p class="hint">Pilih topik lewat timestamp di deskripsi.</p>
+    </section>
+    <img class="presenter" src="../../assets/presenter.png" alt="">
+  </main>
+  <script src="../vendor/gsap.min.js"></script>
+  <script src="../motion.js"></script>
+  <script>
+    const duration = Number(document.querySelector('#main').dataset.duration);
+    const M = Motion.film({ fps: 30, duration, width: 1920, height: 1080 });
+
+    function reveal(target, frame, distance) {
+      M.show(target, frame);
+      M.kf(target, 'opacity', [[frame, 0], [frame + 14, 1]]);
+      M.kf(target, 'y', [[frame, distance], [frame + 14, 0, 'softLand']]);
+    }
+
+    reveal('.eyebrow', 0, 16);
+    reveal('.presenter', 2, 36);
+    reveal('#title', 5, 24);
+    reveal('.summary', 13, 20);
+    document.querySelectorAll('.topic').forEach((card, index) => reveal(card, 24 + index * 8, 20));
+    reveal('.hint', 52, 16);
+  </script>
+</body>
+</html>

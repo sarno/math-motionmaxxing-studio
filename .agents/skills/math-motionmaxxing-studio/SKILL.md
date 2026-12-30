@@ -2,7 +2,7 @@
 name: math-motionmaxxing-studio
 description: >-
   Workflow produksi default (self-contained & portable) untuk membuat video
-  pembahasan soal matematika vertikal (9:16, 1080x1920, 30 fps) berbahasa
+  matematika landscape untuk YouTube reguler dan portrait untuk Shorts berbahasa
   Indonesia menggunakan Motionmaxxing (HTML/CSS/GSAP + Chrome headless + FFmpeg),
   Edge TTS (suara default Ardi), dan offline KaTeX.
 ---
@@ -50,7 +50,8 @@ Gunakan workflow ini dari root repo `math-motionmaxxing-studio` agar tetap **100
    ```
 
 ## Step 4: Bangun HTML Video & Thumbnail
-- Stage `1080×1920`, `30 fps`, dark-mode UI SaaS, **kartu opaque** (`#1C1F28`/`#12141A`, `z-index: 10`), avatar `assets/presenter.png` (`z-index: 5`) terselip rapi di balik tepi atas card dengan animasi ekspresif & voice pill sinkron suara.
+- Atur dimensi komposisi HTML `1920×1080` (YouTube reguler dan kompilasi) atau `1080×1920` (Shorts), keduanya `30 fps`. Gunakan dark-mode UI SaaS, kartu opaque, dan presenter dari `assets/presenter.png`.
+- Untuk YouTube reguler dan kompilasi, salin [template Intro — Full Materi](../../../runtime/templates/intro-full-materi.html) menjadi `intro.html` di folder materi. Perbarui path aset relatif, isi kartu, narasi, dan `data-duration` sesuai audio intro. Untuk materi landscape, buat tata letak langsung dalam komposisi 16:9. Saat menggabungkan klip portrait, gunakan panel samping seperti pada kompilasi Ahsan dan cek keterbacaan klip setelah diperkecil. Buka Shorts langsung dengan hook atau soal.
 - Ikuti bagian *Keterbacaan di HP* di [AGENTS.md](../../../AGENTS.md). Utamakan soal dan langkah aktif dalam hierarki visual. Saat kuis, tampilkan soal beserta semua opsi selama hitung mundur, lalu pakai ruang opsi untuk menampilkan pembahasan dengan rumus lebih besar. Ringkas judul dan kecilkan presenter saat pembahasan.
 - **Coret-coret papan tulis SVG** (`strokeDashoffset` + `M.kf`), diukur via `getBoundingClientRect()` **setelah** `katex.render(...)` dan **sebelum** `M.show(...)` / `M.enter(...)`. Gunakan `displayMode: false` untuk baris rumus yang dilingkari agar oval pas membungkus teks.
 - **CaptionBar** bawah sinkron kata dengan highlight kuning (`#FACC15`) + progress bar tipis.
@@ -66,6 +67,8 @@ node scripts/render.mjs chapters/<bab>/<nn-topik>/thumb-youtube.html --still 0 c
 Periksa **semua** PNG: tidak ada KaTeX overflow/clipping, coret-coret tidak memotong angka/operator, tidak ada overlap presenter/caption, ukuran thumbnail `< 2 MB`. Pakai kembali audio untuk revisi visual.
 
 Untuk video vertikal, lihat juga still tiap beat pada lebar **360 px** tanpa zoom. Periksa keterbacaan soal, opsi, caption, basis logaritma, pangkat, tanda minus, dan penyebut. Jika ada yang sulit dibaca, sesuaikan tata letak atau pecah rumus ke beat berikutnya, lalu render ulang still sebelum membuat MP4.
+
+Untuk video landscape, cek intro dan pembahasan dalam preview HP yang diputar landscape. Periksa klip portrait di dalam layout kompilasi, termasuk caption, pangkat, basis, serta waktu tampilnya jawaban.
 
 ## Step 6: Render Full MP4, Verifikasi & Metadata
 ```bash
@@ -83,6 +86,7 @@ ffprobe -v error \
 ```
 Tulis `out/<bab>/<nn-topik>.txt` berisi: 3 opsi judul YouTube/Shorts (`≤ 100` karakter, tanpa `<`/`>`), deskripsi lengkap YouTube, tag/keyword, caption TikTok/Reels, dan daftar file aset.
 
+- Untuk kompilasi, buka dengan `00:00 Intro — Full Materi`. Hitung posisi segmen berikutnya dari jumlah frame hasil render, termasuk intro dan seluruh transisi. Verifikasi timestamp bab/soal di deskripsi dan chapter MP4 terhadap awal segmen pada MP4 final.
 - Pilih satu topik utama dan satu frasa persiapan ujian yang cocok untuk tiap opsi judul. Gunakan keduanya secara natural pada baris awal deskripsi. Bedakan pembuka tiap video lewat keterampilan yang dilatih. [Panduan deskripsi YouTube](https://support.google.com/youtube/answer/12948449?hl=id)
 - Gunakan nama mata uji TKA sesuai cakupan resmi. Untuk latihan konsep pendukung UTBK-SNBT, sebutkan keterampilan yang dituju seperti manipulasi aljabar, Pengetahuan Kuantitatif atau Penalaran Matematika. [Kerangka TKA](https://pusmendik.kemdikbud.go.id/tka/) · [Informasi UTBK-SNBT](https://snpmb.id/utbk-snbt/informasi-umum)
 - Cantumkan sumber soal setelah ringkasan materi. Pakai label `latihan` atau `bekal` untuk soal buku. Gunakan sebutan soal resmi, kisi-kisi, atau tahun ujian hanya jika sumber dan isi mendukung klaim tersebut.

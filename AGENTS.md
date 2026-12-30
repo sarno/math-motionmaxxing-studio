@@ -19,7 +19,9 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
 - **Dilarang** menimpa atau menghapus aset bab/materi sebelumnya.
 
 ## 3. Gaya Visual & Konten
-- **Default format:** vertikal `1080×1920` (`9:16`), `30 fps` (format `16:9` / `1920×1080` opsional bila diminta pengguna).
+- **YouTube reguler:** video materi panjang dan kompilasi menggunakan landscape `1920×1080` (`16:9`), `30 fps`. Gunakan lebar layar untuk materi. Untuk kompilasi klip portrait, pertahankan rasio klip dan gunakan panel samping untuk nomor soal, topik, atau progres. Tampilkan jawaban dan petunjuk setelah waktu berpikir selesai.
+- **Video pendek / Shorts:** gunakan portrait `1080×1920` (`9:16`), `30 fps`. Buka langsung dengan hook atau soal.
+- **Intro video panjang dan kompilasi:** buka dengan **Intro — Full Materi** landscape, memakai [template lokal](runtime/templates/intro-full-materi.html) yang diadaptasi dari project Ahsan. Sesuaikan judul, ringkasan, kartu topik, presenter, dan narasi dengan video. Untuk kompilasi, letakkan intro sekali di awal dan hitung ulang timestamp bab/soal dari durasi hasil render, termasuk intro dan transisi. Gunakan timestamp yang sama di metadata video dan deskripsi.
 - **Tema:** dark-mode UI SaaS yang bersih, kontras tinggi, hierarki jelas, dengan **kartu opaque** (`#1C1F28`/`#12141A`, `z-index: 10`) berisi KaTeX offline dan badge warna per langkah.
 - **Subtitle bar:** word-synced bottom subtitle bar (`CaptionBar` style) yang sinkron dari `vo.words.json`, dengan highlight kata kunci matematika.
 - **Avatar presenter:** gunakan `assets/presenter.png` (foto transparan presenter, `z-index: 5`) yang diselipkan rapi di tepi atas card dengan animasi ekspresif & indikator suara sinkron voiceover (menggantikan maskot terracotta lama).
@@ -43,7 +45,7 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
 
 ### Format video kuis pembahasan
 
-- **Buka langsung dengan soal.** Tampilkan soal dan semua opsi sejak frame pertama. Ajukan satu pertanyaan singkat dengan gaya teman sebaya dan mulai hitung mundur segera setelah ajakan. Contoh narasi untuk nomor 1: “Dua persamaan, satu jawaban. Bisa cari nilai eks kali ye dalam dua belas detik?”
+- **Buka segmen kuis langsung dengan soal.** Tampilkan soal dan semua opsi sejak frame pertama segmen. Ajukan satu pertanyaan singkat dengan gaya teman sebaya dan mulai hitung mundur segera setelah ajakan. Contoh narasi untuk nomor 1: “Dua persamaan, satu jawaban. Bisa cari nilai eks kali ye dalam dua belas detik?”
 - **Beri waktu berpikir sesuai tingkat soal.** Pakai 12 detik sebagai titik awal dan tambah jeda untuk soal yang perlu beberapa langkah. Pertahankan soal dan opsi di layar selama hitung mundur. Untuk soal yang lebih panjang, tampilkan “Butuh waktu lagi? Pause dulu.” Mulai narasi pembahasan setelah hitung mundur selesai.
 - **Tunjukkan perubahan rumus saat dijelaskan.** Munculkan satu perubahan per langkah dan sinkronkan anotasi SVG dengan narasi. Pada nomor 1, sorot 4 saat ditulis sebagai \(2^2\), lalu sorot eksponen yang dikurangkan saat \(2x-2\) muncul.
 - **Akhiri dengan satu trik yang bisa dipakai lagi.** Berikan jawaban setelah langkah penyelesaiannya, lalu rangkum konsep dalam satu kalimat. Sebutkan satu jebakan khas soal bila relevan.
@@ -60,10 +62,11 @@ Untuk seri **Latihan Soal 3 Logaritma**, buat satu video per soal. Gunakan prese
 Sebelum menyatakan video selesai:
 1. Render PNG stills untuk tiap beat & kedua thumbnail terlebih dahulu dan periksa semua gambar secara visual (cek overflow/clipping KaTeX, posisi coret-coret SVG, overlap presenter/subtitle, keterbacaan font, kebenaran rumus, ukuran thumbnail `< 2 MB`).
    - Untuk video vertikal, periksa juga still setiap beat pada lebar **360 px**, tanpa zoom, sebelum render MP4. Soal, opsi, caption, dan simbol kecil pada rumus harus langsung terbaca saat tampil. Jika ada yang sulit dibaca, perbaiki ukuran atau tata letak dan ulangi pemeriksaan.
+   - Untuk landscape, cek pada preview layar HP dalam orientasi landscape. Periksa judul dan kartu intro, keterbacaan rumus dan caption, serta panel samping jika memakai klip portrait. Cocokkan timestamp dengan awal segmen pada hasil akhir.
    - Untuk video kuis, periksa keterbacaan soal dan opsi pada ukuran layar HP, tampilnya hitung mundur sampai akhir, dan sinkronisasi sorotan rumus dengan narasi. Pastikan jawaban dan pembahasan muncul setelah waktu berpikir habis.
 2. Render MP4 final dengan audio yang sudah dinormalisasi.
 3. Verifikasi stream MP4 akhir dengan:
-   - `ffprobe` (`h264`, `yuv420p`, `30/1`, `aac`, `48000` Hz, stereo)
+   - `ffprobe` (dimensi sesuai format, `h264`, `yuv420p`, `30/1`, `aac`, `48000` Hz, stereo)
    - `ffmpeg -v error -i <file>.mp4 -f null -`
 
 ## 7. Komunikasi

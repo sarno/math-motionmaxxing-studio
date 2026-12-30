@@ -61,7 +61,16 @@ Setelah setup selesai, **buka folder `math-motionmaxxing-studio` langsung di Ant
 
 ---
 
-## Alur Produksi (Contoh: `chapters/bab-02-bentuk-akar/contoh-soal-06`)
+## Format Video
+
+| Publikasi | Ukuran | Pembuka |
+| --- | --- | --- |
+| YouTube reguler dan kompilasi | Landscape 1920 × 1080, 30 fps | Intro — Full Materi |
+| Video pendek / Shorts | Portrait 1080 × 1920, 30 fps | Langsung ke hook atau soal |
+
+Gunakan [template intro landscape](runtime/templates/intro-full-materi.html) sebagai acuan. Salin menjadi `intro.html` di folder materi, sesuaikan path aset, isi, narasi, dan durasi. Untuk kompilasi klip portrait, tampilkan klip dengan rasio aslinya dan manfaatkan panel samping untuk konteks. Hitung timestamp bab atau soal dari hasil render final dengan intro di `00:00`. Lihat [aturan produksi](AGENTS.md) untuk pengecekan di layar HP.
+
+## Alur Produksi Shorts (Contoh: `chapters/bab-02-bentuk-akar/contoh-soal-06`)
 
 ### 1. Generate Voiceover dengan Ardi
 
