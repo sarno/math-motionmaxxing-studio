@@ -14,6 +14,7 @@ import asyncio
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -81,25 +82,41 @@ async def synth_line(
     pitch: str,
     tmp_mp3: Path,
 ) -> list[dict[str, Any]]:
-    comm = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
-    word_events: list[dict[str, Any]] = []
-    with open(tmp_mp3, "wb") as fp:
-        async for chunk in comm.stream():
-            ctype = chunk.get("type")
-            if ctype == "audio":
-                fp.write(chunk["data"])
-            elif ctype == "WordBoundary":
-                offset_s = float(chunk["offset"]) / 10_000_000.0
-                dur_s = float(chunk["duration"]) / 10_000_000.0
-                word_events.append(
-                    {
-                        "word": str(chunk["text"]),
-                        "start": offset_s,
-                        "end": offset_s + max(dur_s, 0.04),
-                        "est": False,
-                    }
-                )
-    return word_events
+    backoffs = [2, 4, 8, 12]
+    for attempt in range(1, 6):
+        word_events: list[dict[str, Any]] = []
+        try:
+            comm = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
+            with open(tmp_mp3, "wb") as fp:
+                async for chunk in comm.stream():
+                    ctype = chunk.get("type")
+                    if ctype == "audio":
+                        fp.write(chunk["data"])
+                    elif ctype == "WordBoundary":
+                        offset_s = float(chunk["offset"]) / 10_000_000.0
+                        dur_s = float(chunk["duration"]) / 10_000_000.0
+                        word_events.append(
+                            {
+                                "word": str(chunk["text"]),
+                                "start": offset_s,
+                                "end": offset_s + max(dur_s, 0.04),
+                                "est": False,
+                            }
+                        )
+            return word_events
+        except Exception as exc:
+            if tmp_mp3.exists():
+                tmp_mp3.unlink()
+            if attempt == 5:
+                raise
+            wait_s = backoffs[attempt - 1]
+            print(
+                f"[edge_vo] attempt {attempt}/5 failed ({type(exc).__name__}: {exc}); retrying in {wait_s}s...",
+                file=sys.stderr,
+                flush=True,
+            )
+            await asyncio.sleep(wait_s)
+    return []
 
 
 def decode_mp3_to_array(mp3_path: Path, sr: int = TARGET_SR) -> np.ndarray:
@@ -129,6 +146,8 @@ async def run_all(args: argparse.Namespace) -> None:
     cursor_sec = 0.0
 
     for idx, line_text in enumerate(lines):
+        if idx > 0:
+            await asyncio.sleep(0.4)
         tmp_mp3 = out_path.parent / f".{out_path.stem}.edge_{idx}.mp3"
         try:
             events = await synth_line(line_text, args.voice, args.rate, args.pitch, tmp_mp3)

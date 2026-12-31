@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Segitiga A B C punya titik sudut A satu koma sepuluh, B lima koma dua, dan C sembilan koma enam. Bisa cari persamaan garis tinggi A D dalam dua belas detik?",
+    "start": 0.0,
+    "end": 9.845
+  },
+  {
+    "text": "Ingat definisinya dulu! Garis tinggi A D itu ditarik dari titik A dan tegak lurus ke sisi depannya, yaitu garis B C.",
+    "start": 11.106,
+    "end": 18.366
+  },
+  {
+    "text": "Hitung gradien B C. Enam kurang dua dibagi sembilan kurang lima, dapat empat per empat, hasilnya satu.",
+    "start": 19.62,
+    "end": 26.423
+  },
+  {
+    "text": "Karena tegak lurus, gradien A D itu minus satu! Langsung tulis eks tambah ye sama dengan ce.",
+    "start": 27.678,
+    "end": 33.532
+  },
+  {
+    "text": "Masukin titik A satu koma sepuluh. Satu tambah sepuluh sama dengan sebelas, lalu pindah ke kiri jadi eks tambah ye kurang sebelas sama dengan nol.",
+    "start": 34.8,
+    "end": 42.829
+  },
+  {
+    "text": "Jawabannya B. Trik kilatnya, jangan kejebak opsi A yang plus sebelas, selalu cek tanda saat pindah ruas.",
+    "start": 44.082,
+    "end": 49.949
+  }
+]

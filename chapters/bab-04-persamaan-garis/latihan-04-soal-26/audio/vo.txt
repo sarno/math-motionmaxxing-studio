@@ -1,0 +1,6 @@
+Garis ge dan ha ditulis pakai determinan ini. Mereka berpotongan di A, titik B ada di ge, dan C ada di ha. Cari garis ka lewat A yang sejajar B C dalam dua belas detik.
+Buka determinannya pakai kali silang diagonal! Garis ge jadi ye kurang eks sama dengan nol alias ye sama dengan eks. Garis ha jadi eks tambah ye sama dengan satu.
+Titik potong A tinggal dibagi dua, dapat setengah koma setengah. Masukin B ke ge berarti pe satu, dan C ke ha berarti qi minus satu.
+Hitung gradien B C. Minus satu kurang satu dibagi dua kurang satu, hasilnya minus dua.
+Karena sejajar, gradien ka juga minus dua. Masukin titik A setengah koma setengah. Hati-hati tanda ya, minus dua kali minus setengah itu plus satu! Tambah setengah jadi satu setengah.
+Jawabannya E. Trik kilatnya, awas jebakan opsi C yang lupa tanda plus satu saat kali minus ketemu minus.

@@ -1,0 +1,6 @@
+Segitiga A B C punya titik sudut A satu koma sepuluh, B lima koma dua, dan C sembilan koma enam. Bisa cari persamaan garis tinggi A D dalam dua belas detik?
+Ingat definisinya dulu! Garis tinggi A D itu ditarik dari titik A dan tegak lurus ke sisi depannya, yaitu garis B C.
+Hitung gradien B C. Enam kurang dua dibagi sembilan kurang lima, dapat empat per empat, hasilnya satu.
+Karena tegak lurus, gradien A D itu minus satu! Langsung tulis eks tambah ye sama dengan ce.
+Masukin titik A satu koma sepuluh. Satu tambah sepuluh sama dengan sebelas, lalu pindah ke kiri jadi eks tambah ye kurang sebelas sama dengan nol.
+Jawabannya B. Trik kilatnya, jangan kejebak opsi A yang plus sebelas, selalu cek tanda saat pindah ruas.

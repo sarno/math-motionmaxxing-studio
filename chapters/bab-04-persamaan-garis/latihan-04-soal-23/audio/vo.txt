@@ -1,0 +1,6 @@
+Segitiga A B C punya titik A di minus enam koma nol, B di sumbu eks, dan C di sumbu ye. Kalau panjang A B sama dengan A C sama dengan sepuluh, apa persamaan garis B C dalam dua belas detik?
+Karena A di minus enam koma nol dan B di sumbu eks dengan jarak sepuluh, geser kanan sepuluh langkah. Ketemu B empat koma nol.
+Lanjut cari titik C di sumbu ye! Sisi miringnya sepuluh dan jarak A ke nol itu enam. Pakai triple Pythagoras enam, delapan, sepuluh, ketemu C nol koma delapan.
+Nah, garis B C memotong sumbu eks di empat dan sumbu ye di delapan. Pakai rumus cepat potong sumbu, jadinya delapan eks tambah empat ye sama dengan tiga puluh dua.
+Bagi empat biar ramping jadi dua eks tambah ye sama dengan delapan. Pindahin delapan ke kiri, ketemu ye tambah dua eks kurang delapan sama dengan nol.
+Jawabannya D. Trik kilatnya, titik potong sumbu langsung kali silang koefisien, jangan sampai ketuker kayak opsi A.

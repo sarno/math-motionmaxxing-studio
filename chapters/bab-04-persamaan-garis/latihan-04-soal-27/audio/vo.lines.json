@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Titik mana aja yang berjarak lima dari tiga koma dua, sekaligus berjarak satu dari garis ye sama dengan tujuh? Jawab dalam dua belas detik.",
+    "start": 0.0,
+    "end": 7.886
+  },
+  {
+    "text": "Mulai dari syarat paling gampang! Berjarak satu dari garis ye sama dengan tujuh artinya ada dua kandidat: ye sama dengan delapan atau ye sama dengan enam.",
+    "start": 9.162,
+    "end": 17.503
+  },
+  {
+    "text": "Cek jarak vertikal ke titik tiga koma dua. Kalau ye delapan, jarak vertikalnya sudah enam, lebih dari lima! Otomatis gugur!",
+    "start": 18.78,
+    "end": 27.748
+  },
+  {
+    "text": "Kalau ye enam, jarak vertikalnya empat. Karena miringnya lima, pakai triple Pythagoras tiga, empat, lima, jarak mendatarnya pasti tiga.",
+    "start": 29.022,
+    "end": 38.601
+  },
+  {
+    "text": "Dari eks sama dengan tiga, geser kiri tiga jadi nol dan kanan tiga jadi enam. Ketemu nol koma enam dan enam koma enam.",
+    "start": 39.864,
+    "end": 47.149
+  },
+  {
+    "text": "Jawabannya D. Trik kilatnya di pilihan ganda, cukup cek opsi mana yang kedua titiknya berordinat ye sama dengan enam!",
+    "start": 48.402,
+    "end": 54.329
+  }
+]

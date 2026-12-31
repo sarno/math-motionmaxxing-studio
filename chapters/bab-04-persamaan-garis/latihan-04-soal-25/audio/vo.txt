@@ -1,0 +1,6 @@
+Titik A adalah titik potong dua garis dari persamaan matriks ini. Jika garis el satu lewat A dan titik nol, cari garis el dua lewat dua koma dua yang tegak lurus el satu dalam dua belas detik.
+Jangan repot pakai invers matriks! Langsung baca jadi dua persamaan biasa: eks kurang dua ye sama dengan empat, dan tiga eks tambah dua ye sama dengan delapan.
+Jumlahkan langsung biar ye langsung hilang! Empat eks sama dengan dua belas, dapat eks tiga dan ye minus setengah. Jadi A tiga koma minus setengah.
+Sekarang cari gradien el satu lewat nol koma nol dan A. Minus setengah bagi tiga, hasilnya minus seperenam.
+Karena tegak lurus, balik dan ubah tanda jadi enam! Masukin titik dua koma dua ke rumus garis, dapat enam eks kurang sepuluh, lalu faktorin jadi dua kali tiga eks kurang lima.
+Jawabannya C. Trik kilatnya, waspada opsi A yang juga lewat dua koma dua tapi lupa balik tanda minus jadi plus.

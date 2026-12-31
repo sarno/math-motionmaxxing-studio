@@ -1,0 +1,6 @@
+Garis eks kurang dua ye tambah tujuh sama dengan nol, dua eks tambah lima ye kurang enam sama dengan nol, dan sumbu eks membentuk segitiga apa? Jawab dalam dua belas detik.
+Jangan capek nyari titik potong pecahan! Cukup intip sudut alasnya pakai gradien karena alasnya ada di sumbu eks.
+Garis pertama punya gradien setengah. Karena kurang dari satu, sudut alas kirinya pasti kurang dari empat puluh lima derajat.
+Garis kedua punya gradien minus dua per lima. Besar miringnya dua per lima, juga kurang dari satu, jadi sudut alas kanannya kurang dari empat puluh lima derajat.
+Jumlah dua sudut alas kurang dari sembilan puluh derajat. Artinya sudut puncaknya pasti lebih dari sembilan puluh derajat, alias segitiga tumpul!
+Jawabannya A. Trik kilatnya, kalau dua garis di atas sumbu eks sama-sama landai di bawah satu, sudut puncaknya pasti tumpul!

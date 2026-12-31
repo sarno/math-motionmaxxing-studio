@@ -1,0 +1,203 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #fef7ee; font-family: Inter, system-ui, sans-serif; }
+#stage {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 18% 10%, #4a2614 0%, transparent 48%),
+    radial-gradient(ellipse at 86% 84%, #2e2416 0%, transparent 48%),
+    #120e0b;
+}
+
+/* Header Atelier Inverted: Arched-top Azzam LEFT, Title Box RIGHT */
+.top-bar {
+  position: absolute; z-index: 3; top: 90px; left: 56px; width: 882px; height: 204px;
+  display: flex; align-items: center; justify-content: space-between; gap: 28px;
+}
+.presenter {
+  position: relative; flex: 0 0 192px; width: 192px; height: 192px;
+  border-radius: 96px 96px 22px 22px; border: 3.5px solid #ea7c41;
+  background: radial-gradient(circle at 50% 78%, #472515, #160e0a 74%);
+  box-shadow: 0 0 0 5px rgba(234, 124, 65, 0.16), 0 0 28px rgba(234, 124, 65, 0.24);
+  overflow: hidden;
+}
+.presenter img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center top; padding-top: 0;
+}
+.voice {
+  position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
+  display: flex; gap: 4px; align-items: center;
+  padding: 5px 10px; border: 2px solid #ea7c41; border-radius: 99px; background: #26160e;
+}
+.voice i { width: 4px; height: 14px; border-radius: 3px; background: #f5d08a; }
+.title-box { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.badge-pill {
+  margin: 0; padding: 7px 18px; border-radius: 12px;
+  border: 2px solid #ea7c41; border-bottom: 4px solid #f5d08a;
+  background: #26170f; color: #f5d08a;
+  font-size: 25px; font-weight: 850; letter-spacing: .06em;
+}
+h1 {
+  margin: 0; font-size: 68px; font-weight: 860; line-height: .96; letter-spacing: -2.4px;
+  color: #fef7ee;
+}
+
+/* Warm Architectural Studio Paper Visual Deck with diamond corner gems */
+.visual-deck {
+  position: absolute; z-index: 2; top: 314px; left: 56px; width: 882px; height: 472px;
+  border-radius: 28px; border: 2px solid #7c4224;
+  background-color: #18120e;
+  background-image:
+    linear-gradient(rgba(234, 124, 65, 0.11) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 208, 138, 0.08) 1px, transparent 1px);
+  background-size: 36px 36px;
+  box-shadow: inset 0 0 0 6px #18120e, inset 0 0 0 7.5px rgba(245, 208, 138, 0.22);
+  overflow: hidden; padding: 22px 26px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+}
+.gem {
+  position: absolute; width: 11px; height: 11px; background: #f5d08a;
+  transform: rotate(45deg); pointer-events: none; z-index: 5;
+  box-shadow: 0 0 8px rgba(245, 208, 138, 0.45);
+}
+.gem.tl { top: 14px; left: 14px; }
+.gem.tr { top: 14px; right: 14px; }
+.gem.bl { bottom: 14px; left: 14px; }
+.gem.br { bottom: 14px; right: 14px; }
+
+.visual-deck > svg { width: 826px; height: 420px; display: block; }
+.visual-deck > svg text {
+  font-size: 27px; font-weight: 800; paint-order: stroke; stroke: #18120e;
+  stroke-width: 7px; stroke-linejoin: round;
+}
+.axis { fill: none; stroke: #a89682; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+.axis-label { fill: #f5e6d3; font-style: italic; }
+.line-copper { fill: none; stroke: #ea7c41; stroke-width: 8; stroke-linecap: round; }
+.line-sand { fill: none; stroke: #f5d08a; stroke-width: 8; stroke-linecap: round; }
+.line-patina { fill: none; stroke: #38d9c0; stroke-width: 8; stroke-linecap: round; }
+.line-rose { fill: none; stroke: #fb7185; stroke-width: 8; stroke-linecap: round; }
+.chalk-sand { fill: none; stroke: #f5d08a; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.chalk-copper { fill: none; stroke: #ea7c41; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.chalk-patina { fill: none; stroke: #38d9c0; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.chalk-rose { fill: none; stroke: #fb7185; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.copper { color: #f59e6c; fill: #f59e6c; }
+.sand { color: #fde68a; fill: #f5d08a; }
+.patina { color: #5eead4; fill: #38d9c0; }
+.rose { color: #fda4af; fill: #fb7185; }
+
+/* Structured Algebra Problem Cards inside Visual Deck */
+.info-card {
+  width: 100%; padding: 18px 24px; border-radius: 16px;
+  border: 2px solid #7c4224; background: #211711;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.info-card.compact { padding: 12px 22px; gap: 14px; }
+.info-card.col { flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 24px 26px; }
+.info-card.patina-b { border-color: #217368; background: #102421; }
+.info-card.sand-b { border-color: #9e7e3e; background: #241d11; }
+.info-tag {
+  flex: 0 0 auto; padding: 6px 15px; border-radius: 10px;
+  border: 2px solid #ea7c41; background: #331c10; color: #f5d08a;
+  font-size: 23px; font-weight: 850; letter-spacing: .05em;
+}
+.info-tag.patina { border-color: #38d9c0; background: #0e2c28; color: #5eead4; }
+.info-tag.sand { border-color: #f5d08a; background: #2e2412; color: #fde68a; }
+.info-math { font-size: 40px; color: #fef7ee; white-space: nowrap; }
+.info-math.xl { font-size: 50px; }
+.info-math.lg { font-size: 44px; }
+.info-math.md { font-size: 36px; }
+.info-math.sm { font-size: 32px; }
+.cond-row { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.cond-pill {
+  padding: 8px 17px; border-radius: 99px; border: 2px solid #f5d08a;
+  background: #2b2111; color: #fde68a; font-size: 24px; font-weight: 820;
+}
+.cond-pill.copper { border-color: #ea7c41; background: #331c10; color: #fcd5b8; }
+.cond-pill.patina { border-color: #38d9c0; background: #0e2c28; color: #99f6e4; }
+
+/* Answer Deck (Top Copper Accent Bar) */
+.answer-deck {
+  position: absolute; z-index: 3; top: 806px; left: 56px; width: 882px; height: 646px;
+  border-radius: 28px; border: 2px solid #6b3a20; border-top: 7px solid #ea7c41;
+  background: #19130f; overflow: hidden;
+}
+.headings { position: absolute; top: 26px; left: 30px; right: 32px; height: 70px; }
+h2 {
+  position: absolute; inset: 0; margin: 0; display: flex; align-items: center; gap: 14px;
+  font-size: 44px; font-weight: 820; letter-spacing: -1.3px; color: #fef7ee; white-space: nowrap;
+}
+.smart-badge {
+  display: inline-block; padding: 6px 15px; border-radius: 8px;
+  border: 2px solid #f5d08a; background: #2b2111; color: #fde68a;
+  font-size: 22px; font-weight: 850; letter-spacing: .06em;
+}
+.details { position: absolute; inset: 108px 30px 28px; }
+.options {
+  position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr;
+  gap: 14px; margin: 0; padding: 0; list-style: none;
+}
+.options li {
+  display: flex; align-items: center; gap: 18px; padding: 10px 22px;
+  border: 2px solid #5c331c; border-radius: 14px; background: #120d0a; font-size: 46px; font-weight: 760;
+}
+.options b {
+  display: grid; place-items: center; flex: 0 0 54px; height: 54px; font-size: 34px;
+  border-radius: 99px; color: #f5d08a; background: #331c10; border: 2px solid #ea7c41;
+}
+.options.frac li { font-size: 36px; gap: 14px; padding: 8px 16px; }
+.options.stack { grid-template-columns: 1fr; gap: 12px; }
+.options.stack li { font-size: 42px; padding: 8px 24px; }
+.options.stack.tall li { font-size: 37px; padding: 6px 22px; }
+.step {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 22px; padding: 14px 8px; text-align: center;
+}
+.formula { font-size: 62px; white-space: nowrap; color: #fef7ee; }
+.formula.xl { font-size: 86px; }
+.formula.lg { font-size: 70px; }
+.formula.md { font-size: 52px; }
+.formula.sm { font-size: 42px; }
+.formula.xs { font-size: 36px; }
+.formula.xxs { font-size: 31px; }
+/* Accent overrides MUST come after .formula */
+.formula.copper { color: #f59e6c; }
+.formula.sand { color: #fde68a; }
+.formula.patina { color: #5eead4; }
+.formula.rose { color: #fda4af; }
+.step p { margin: 0; font-size: 36px; font-weight: 660; line-height: 1.24; color: #e2d5c5; }
+.tip-pill {
+  padding: 8px 22px; border-radius: 99px; border: 2px solid #fb7185;
+  background: #30141c; color: #fda4af; font-size: 24px; font-weight: 820; letter-spacing: .04em;
+}
+.tip-pill.sand { border-color: #d4a656; background: #2b2111; color: #fde68a; }
+.tip-pill.patina { border-color: #38d9c0; background: #0e2c28; color: #99f6e4; }
+.answer {
+  background: #0e2421; border-radius: 20px; border: 2.5px solid #38d9c0; color: #7ef2df; gap: 18px;
+}
+.answer .formula { font-size: 80px; color: #7ef2df; }
+.answer .formula.md { font-size: 56px; }
+.answer .formula.sm { font-size: 46px; }
+.answer .formula.xs { font-size: 40px; }
+.answer p#answer-letter { font-size: 50px; color: #f5d08a; font-weight: 820; margin: 0; }
+.trick-box {
+  padding: 15px 22px; border-radius: 14px; border: 2px solid #ea7c41;
+  background: #26180f; color: #fef3dc; font-size: 29px; font-weight: 720; line-height: 1.28;
+  max-width: 780px;
+}
+.trick-box b { color: #f5d08a; letter-spacing: .04em; }
+
+/* Timer, Captions & Progress (same proven coordinates as Batch 1-3) */
+#timer { position: absolute; z-index: 4; top: 1474px; left: 56px; width: 882px; }
+.timer-row { display: flex; align-items: center; justify-content: space-between; font-size: 36px; font-weight: 800; color: #f59e6c; }
+#seconds { position: relative; width: 92px; height: 68px; text-align: right; color: #f5d08a; font-size: 58px; font-variant-numeric: tabular-nums; }
+#seconds span { position: absolute; right: 0; }
+.timer-track, .progress { height: 8px; border-radius: 99px; background: #2c1b12; overflow: hidden; }
+#timer-fill, #progress-fill {
+  height: 100%; border-radius: inherit; transform-origin: left center;
+  background: linear-gradient(90deg, #ea7c41 0%, #f5d08a 55%, #38d9c0 100%);
+}
+#timer p { margin: 14px 0 0; font-size: 36px; color: #d8c7b4; }
+#captions { position: absolute; z-index: 4; top: 1620px; left: 56px; width: 882px; height: 130px; }
+.caption { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font-size: 46px; font-weight: 760; line-height: 1.12; }
+.caption div { padding: 12px 24px; border: 2px solid #ea7c41; border-radius: 14px; background: #1c140f; }
+.progress { position: absolute; z-index: 4; top: 1774px; left: 56px; width: 882px; }
+.katex { font-size: 1.04em; }
