@@ -1,0 +1,7 @@
+Jarak nol koma nol ke garis ye sama dengan minus tiga per aa eks tambah tiga, sama dengan setengah jarak titik aa koma nol ke nol koma tiga. Cari nilai aa dalam dua belas detik.
+Pertama, ubah garisnya ke bentuk umum. Kali kedua ruas dengan aa biar bebas pecahan, jadi tiga eks tambah aa ye kurang tiga aa sama dengan nol.
+Sekarang hitung de satu, jarak nol koma nol ke garis. Masukin nol semua, sisa mutlak minus tiga aa, yaitu tiga mutlak aa per akar aa kuadrat tambah sembilan.
+Lanjut hitung de dua, jarak aa koma nol ke nol koma tiga. Pakai rumus dua titik, hasilnya pas banget, akar aa kuadrat tambah sembilan.
+Nah, ini trik anti ribetnya. Jangan langsung kuadratin jadi pangkat empat ya. Kali silang aja, akarnya langsung hilang jadi enam mutlak aa sama dengan aa kuadrat tambah sembilan.
+Pindah semua ke kanan, jadi mutlak aa kuadrat kurang enam mutlak aa tambah sembilan sama dengan nol. Itu kuadrat sempurna, mutlak aa kurang tiga kuadrat sama dengan nol.
+Berarti mutlak aa sama dengan tiga, jadi aa sama dengan plus minus tiga. Jawabannya C. Bonus trik kilat, garisnya lewat aa koma nol dan nol koma tiga, jadi segitiganya siku-siku sama kaki.

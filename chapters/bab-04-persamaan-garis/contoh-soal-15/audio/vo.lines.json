@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Jarak nol koma nol ke garis ye sama dengan minus tiga per aa eks tambah tiga, sama dengan setengah jarak titik aa koma nol ke nol koma tiga. Cari nilai aa dalam dua belas detik.",
+    "start": 0.0,
+    "end": 12.754
+  },
+  {
+    "text": "Pertama, ubah garisnya ke bentuk umum. Kali kedua ruas dengan aa biar bebas pecahan, jadi tiga eks tambah aa ye kurang tiga aa sama dengan nol.",
+    "start": 14.01,
+    "end": 25.406
+  },
+  {
+    "text": "Sekarang hitung de satu, jarak nol koma nol ke garis. Masukin nol semua, sisa mutlak minus tiga aa, yaitu tiga mutlak aa per akar aa kuadrat tambah sembilan.",
+    "start": 26.676,
+    "end": 39.815
+  },
+  {
+    "text": "Lanjut hitung de dua, jarak aa koma nol ke nol koma tiga. Pakai rumus dua titik, hasilnya pas banget, akar aa kuadrat tambah sembilan.",
+    "start": 41.07,
+    "end": 52.188
+  },
+  {
+    "text": "Nah, ini trik anti ribetnya. Jangan langsung kuadratin jadi pangkat empat ya. Kali silang aja, akarnya langsung hilang jadi enam mutlak aa sama dengan aa kuadrat tambah sembilan.",
+    "start": 53.448,
+    "end": 67.512
+  },
+  {
+    "text": "Pindah semua ke kanan, jadi mutlak aa kuadrat kurang enam mutlak aa tambah sembilan sama dengan nol. Itu kuadrat sempurna, mutlak aa kurang tiga kuadrat sama dengan nol.",
+    "start": 68.778,
+    "end": 81.088
+  },
+  {
+    "text": "Berarti mutlak aa sama dengan tiga, jadi aa sama dengan plus minus tiga. Jawabannya C. Bonus trik kilat, garisnya lewat aa koma nol dan nol koma tiga, jadi segitiganya siku-siku sama kaki.",
+    "start": 82.356,
+    "end": 97.863
+  }
+]

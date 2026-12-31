@@ -1,0 +1,10 @@
+Di Bab empat bagian C, cuma ada tiga rumus jarak. Kerennya, semua akarnya sama, pakai Pythagoras.
+Pertama, jarak titik A ke titik B. Cari selisih eks dan selisih ye, kuadratin, jumlahin, lalu tarik akar.
+Kedua, jarak titik ke garis. Masukin titiknya ke persamaan garis, kasih mutlak, lalu bagi akar A kuadrat tambah B kuadrat.
+Wajib ingat jebakannya ya. Garis harus sama dengan nol dulu. Misalnya dua koma satu ke tiga eks tambah empat ye kurang lima sama dengan nol, hasilnya satu.
+Ketiga, jarak dua garis sejajar. Karena koefisien eks dan ye udah sama, pembilangnya tinggal mutlak C kurang D.
+Jangan langsung gas kalau angkanya beda ya. Untuk enam eks tambah delapan ye tambah enam belas, bagi dua dulu biar sama, baru hitung hasilnya dua.
+Trik hemat waktu. Penyebut akar A kuadrat tambah B kuadrat sering keluar tripel Pythagoras, kayak tiga empat lima atau lima dua belas tiga belas.
+Coba cepat tiga detik. Berapa jarak garis tiga eks tambah empat ye kurang satu sama dengan nol ke tiga eks tambah empat ye tambah empat belas sama dengan nol?
+Koefisiennya udah sama. Mutlak minus satu kurang empat belas itu lima belas, dibagi lima, hasilnya tiga.
+Nah, tiga rumus jarak udah beres. Screenshot rangkuman ini biar pas ujian tinggal pakai.

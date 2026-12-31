@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Jarak Titik ke Garis · Contoh Soal 15</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <!-- Header: Title LEFT with accent bar, Circular Presenter RIGHT -->
+    <header class="top-bar">
+      <div class="title-box">
+        <p class="eyebrow">BAB 4 · CONTOH SOAL 15</p>
+        <h1>Jarak Titik<br>ke Garis</h1>
+      </div>
+      <div class="presenter">
+        <img src="../../../assets/presenter.png" alt="">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <!-- Crosshair Visual Deck (with complete given condition visible during countdown) -->
+    <section class="visual-deck">
+      <svg viewBox="0 0 822 416" role="img" aria-label="Segitiga siku-siku dengan titik (0,0), (a,0), dan (0,3) serta jarak d1 dan d2">
+        <!-- Axes -->
+        <path class="axis" d="M68 338H486m-14-8 14 8-14 8M166 392V34m-8 14 8-14 8 14"/>
+        <text x="470" y="378" class="axis-label" font-size="30">x</text>
+        <text x="184" y="54" class="axis-label" font-size="30">y</text>
+
+        <!-- Faint preview guide for d1 during Beat 0 countdown -->
+        <path class="guide-d1" d="M166 338L278 226"/>
+
+        <!-- Main Line through (0, 3) and (a, 0) -->
+        <path class="line-violet" d="M116 64L424 372"/>
+
+        <!-- Synced chalk d2: hypotenuse from (0, 3) to (a, 0) -->
+        <g id="hl-d2">
+          <path class="chalk-coral" d="M166 114L390 338" pathLength="100"/>
+          <text x="334" y="198" class="coral" font-size="34">d₂</text>
+        </g>
+
+        <!-- Synced chalk d1: perpendicular from (0, 0) to line -->
+        <g id="hl-d1">
+          <path class="chalk-lime" d="M166 338L278 226" pathLength="100"/>
+          <path class="chalk-violet" d="M260 208L242 226L260 244" pathLength="100"/>
+          <circle cx="278" cy="226" r="9" fill="#4ade80"/>
+          <text x="200" y="264" class="lime" font-size="34">d₁</text>
+        </g>
+
+        <!-- Key points -->
+        <circle cx="166" cy="338" r="10" fill="#86efac" stroke="#110f1d" stroke-width="3.5"/>
+        <circle cx="166" cy="114" r="10" fill="#c4b5fd" stroke="#110f1d" stroke-width="3.5"/>
+        <circle cx="390" cy="338" r="10" fill="#c4b5fd" stroke="#110f1d" stroke-width="3.5"/>
+        <text x="58" y="382" class="lime" font-size="30">(0, 0)</text>
+        <text x="58" y="122" class="violet" font-size="30">(0, 3)</text>
+        <text x="342" y="386" text-anchor="middle" class="violet" font-size="30">(a, 0)</text>
+
+        <!-- Right Info Box: Full Problem Condition -->
+        <rect x="516" y="42" width="290" height="332" rx="20" fill="#181529" stroke="#4e3f82" stroke-width="2.5"/>
+        <text x="661" y="84" text-anchor="middle" fill="#c4b5fd" font-size="24" letter-spacing="1.5">DIKETAHUI</text>
+        <line x1="544" y1="100" x2="778" y2="100" stroke="#352e52" stroke-width="2"/>
+        <text x="661" y="148" text-anchor="middle" fill="#f5f3ff" font-size="29">y = −(3/a)x + 3</text>
+        <text x="661" y="206" text-anchor="middle" class="lime" font-size="25">d₁: (0,0) → garis</text>
+        <text x="661" y="252" text-anchor="middle" class="coral" font-size="25">d₂: (a,0) ↔ (0,3)</text>
+        <rect x="556" y="284" width="210" height="58" rx="14" fill="#231a3d" stroke="#a78bfa" stroke-width="2.5"/>
+        <text x="661" y="324" text-anchor="middle" fill="#fde047" font-size="34">d₁ = ½ d₂</text>
+      </svg>
+    </section>
+
+    <!-- Answer Deck -->
+    <article class="answer-deck">
+      <div class="headings">
+        <h2>Berapa nilai <em>a</em>?</h2>
+        <h2>Ubah ke bentuk umum</h2>
+        <h2>Jarak (0, 0) ke garis</h2>
+        <h2>Jarak (a, 0) ke (0, 3)</h2>
+        <h2><span class="smart-badge">ANTI RIBET</span> Kali silang langsung</h2>
+        <h2>Faktorkan kuadrat sempurna</h2>
+        <h2>Hasil akhir ketemu</h2>
+      </div>
+
+      <div class="details">
+        <!-- Beat 0: Options A-E -->
+        <ul class="options" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="\pm 1"></span></li>
+          <li><b>B</b><span data-math="\pm 2"></span></li>
+          <li><b>C</b><span data-math="\pm 3"></span></li>
+          <li><b>D</b><span data-math="\pm 4"></span></li>
+          <li><b>E</b><span data-math="\pm 5"></span></li>
+        </ul>
+        <!-- Beat 1 -->
+        <section class="step">
+          <div class="formula md" data-math="y = -\dfrac{3}{a}x + 3"></div>
+          <div class="formula lg violet" id="step1-gen" data-math="3x + ay - 3a = 0"></div>
+          <p>Kalikan kedua ruas dengan <em>a</em>.</p>
+        </section>
+        <!-- Beat 2 -->
+        <section class="step">
+          <div class="formula sm" data-math="d_1 = \dfrac{|3(0) + a(0) - 3a|}{\sqrt{3^2 + a^2}}"></div>
+          <div class="formula md lime" id="step2-d1" data-math="d_1 = \dfrac{3|a|}{\sqrt{a^2 + 9}}"></div>
+        </section>
+        <!-- Beat 3 -->
+        <section class="step">
+          <div class="formula sm" data-math="d_2 = \sqrt{(a - 0)^2 + (0 - 3)^2}"></div>
+          <div class="formula lg coral" id="step3-d2" data-math="d_2 = \sqrt{a^2 + 9}"></div>
+        </section>
+        <!-- Beat 4 -->
+        <section class="step">
+          <div class="formula sm" data-math="\dfrac{3|a|}{\sqrt{a^2 + 9}} = \dfrac{1}{2}\sqrt{a^2 + 9}"></div>
+          <div class="formula lg violet" id="step4-cross" data-math="6|a| = a^2 + 9"></div>
+          <p>Akar yang sama dikali langsung hilang!</p>
+        </section>
+        <!-- Beat 5 -->
+        <section class="step">
+          <div class="tip-pill">ANTI-JEBAKAN · JAGA TANDA MUTLAK</div>
+          <div class="formula md" data-math="|a|^2 - 6|a| + 9 = 0"></div>
+          <div class="formula lg coral" id="step5-fac" data-math="(|a| - 3)^2 = 0"></div>
+        </section>
+        <!-- Beat 6: Answer -->
+        <section class="step answer">
+          <div class="formula" data-math="a = \pm 3"></div>
+          <p id="answer-letter">Jawaban <b>C</b></p>
+          <div class="trick-box"><b>TRIK KILAT:</b> Tinggi = ½ sisi miring → segitiga siku-siku sama kaki (|a| = 3).</div>
+        </section>
+      </div>
+    </article>
+
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #f5f3ff; font-family: Inter, system-ui, sans-serif; }
+#stage {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 86% 12%, #311b5e 0%, transparent 46%),
+    radial-gradient(ellipse at 14% 82%, #11353b 0%, transparent 48%),
+    #0c0b14;
+}
+
+/* Header: Title LEFT with violet accent bar, Circular Presenter RIGHT */
+.top-bar {
+  position: absolute; z-index: 3; top: 96px; left: 56px; width: 882px; height: 204px;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+}
+.title-box {
+  flex: 1; min-width: 0;
+  border-left: 6px solid #a78bfa;
+  padding-left: 22px;
+}
+.eyebrow {
+  margin: 0; font-size: 32px; font-weight: 800; letter-spacing: .07em; color: #c4b5fd;
+}
+h1 {
+  margin: 8px 0 0; font-size: 74px; font-weight: 860; line-height: .96; letter-spacing: -2.8px;
+  color: #f5f3ff;
+}
+.presenter {
+  position: relative; flex: 0 0 196px; width: 196px; height: 196px;
+  border-radius: 50%; border: 4px solid #a78bfa;
+  background: radial-gradient(circle at 50% 75%, #342161, #151126 72%);
+  box-shadow: 0 0 28px rgba(167, 139, 250, 0.28);
+  overflow: hidden;
+}
+.presenter img {
+  width: 100%; height: 100%; object-fit: contain; object-position: center bottom; padding-top: 8px;
+}
+.voice {
+  position: absolute; left: 50%; transform: translateX(-50%); bottom: 8px;
+  display: flex; gap: 4px; align-items: center;
+  padding: 5px 10px; border: 2px solid #a78bfa; border-radius: 16px; background: #151126;
+}
+.voice i { width: 4px; height: 14px; border-radius: 3px; background: #c4b5fd; }
+
+/* 3-Tab Segmented Progress Strip */
+.tab-strip {
+  position: absolute; z-index: 3; top: 322px; left: 56px; width: 882px; height: 52px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+}
+.tab {
+  position: relative; border-radius: 14px; border: 2px solid #352e52; background: #141222;
+  display: grid; place-items: center; font-size: 25px; font-weight: 800; letter-spacing: .04em;
+  color: #7c7499;
+}
+.tab-on {
+  position: absolute; inset: -2px; border-radius: 14px;
+  border: 2px solid #a78bfa; background: #261b47; color: #e2d9ff;
+  display: grid; place-items: center;
+}
+.tab-on.coral { border-color: #fb7185; background: #331626; color: #fecdd3; }
+.tab-on.lime { border-color: #4ade80; background: #122d1f; color: #bbf7d0; }
+
+/* Upper Formula Hero Card (Top Violet Bar) */
+.formula-deck {
+  position: absolute; z-index: 3; top: 394px; left: 56px; width: 882px; height: 396px;
+  border-radius: 26px; border: 2px solid #352e52; border-top: 6px solid #a78bfa;
+  background: #161424; overflow: hidden;
+}
+.f-beat {
+  position: absolute; inset: 0; padding: 26px 32px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 18px; text-align: center;
+}
+.cat-pill {
+  padding: 8px 22px; border-radius: 99px; border: 2px solid #7c5ce6;
+  background: #231a3d; color: #c4b5fd; font-size: 27px; font-weight: 800; letter-spacing: .05em;
+}
+.cat-pill.coral { border-color: #be3e58; background: #2e1522; color: #fda4af; }
+.cat-pill.lime { border-color: #2f8f57; background: #11291e; color: #86efac; }
+.hero-math { font-size: 68px; color: #f5f3ff; white-space: nowrap; }
+.hero-math.xl { font-size: 92px; }
+.hero-math.lg { font-size: 78px; }
+.hero-math.md { font-size: 56px; }
+.hero-math.sm { font-size: 46px; }
+.hero-stack { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.hero-note { margin: 0; font-size: 38px; font-weight: 660; line-height: 1.18; color: #d4cde8; }
+.violet { color: #c4b5fd; fill: #c4b5fd; }
+.coral { color: #fda4af; fill: #fda4af; }
+.lime { color: #86efac; fill: #86efac; }
+
+/* Lower Crosshair Blueprint Visual Deck */
+.visual-deck {
+  position: absolute; z-index: 2; top: 810px; left: 56px; width: 882px; height: 644px;
+  border-radius: 26px; border: 2px solid #352e52; border-top: 6px solid #7c5ce6;
+  background-color: #110f1d;
+  background-image:
+    linear-gradient(rgba(167, 139, 250, .11) 1.5px, transparent 1.5px),
+    linear-gradient(90deg, rgba(167, 139, 250, .11) 1.5px, transparent 1.5px);
+  background-size: 42px 42px;
+  overflow: hidden;
+}
+.v-beat {
+  position: absolute; inset: 0; padding: 24px 28px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;
+}
+.v-beat > svg { width: 822px; height: 580px; display: block; }
+.v-beat > svg text {
+  font-size: 36px; font-weight: 780; paint-order: stroke; stroke: #110f1d;
+  stroke-width: 8px; stroke-linejoin: round;
+}
+.axis { fill: none; stroke: #8f89ab; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.axis-label { fill: #e6e1f7; font-style: italic; }
+.line-violet { fill: none; stroke: #a78bfa; stroke-width: 10; stroke-linecap: round; }
+.line-coral { fill: none; stroke: #fb7185; stroke-width: 9; stroke-linecap: round; }
+.line-lime { fill: none; stroke: #4ade80; stroke-width: 9; stroke-linecap: round; }
+.chalk-violet {
+  fill: none; stroke: #c4b5fd; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 100; stroke-dashoffset: 100;
+}
+.chalk-coral {
+  fill: none; stroke: #fb7185; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 100; stroke-dashoffset: 100;
+}
+.chalk-lime {
+  fill: none; stroke: #4ade80; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 100; stroke-dashoffset: 100;
+}
+
+/* Flow / Transformation Cards */
+.flow-card {
+  width: 100%; padding: 26px 26px; border-radius: 22px;
+  border: 2px solid #3c345c; background: #181529;
+  display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center;
+}
+.flow-card.violet-b { border-color: #7c5ce6; background: #21183c; }
+.flow-card.coral-b { border-color: #be3e58; background: #2b1420; }
+.flow-card.lime-b { border-color: #2f8f57; background: #11291e; }
+.flow-tag {
+  font-size: 24px; font-weight: 800; letter-spacing: .06em; color: #b7aed1;
+}
+.flow-math { font-size: 48px; color: #f5f3ff; white-space: nowrap; }
+.flow-math.lg { font-size: 54px; }
+.flow-math.md { font-size: 42px; }
+.flow-math.sm { font-size: 38px; }
+.flow-arrow { font-size: 36px; font-weight: 800; color: #c4b5fd; line-height: 1.1; text-align: center; }
+
+/* Pythagorean Triples */
+.triple-card {
+  width: 100%; padding: 26px 32px; border-radius: 22px;
+  border: 2px solid #3c345c; border-left: 7px solid #a78bfa; background: #181529;
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+}
+.triple-card.coral-l { border-left-color: #fb7185; }
+.triple-card.lime-l { border-left-color: #4ade80; }
+.triple-left { display: flex; flex-direction: column; gap: 4px; }
+.triple-tag { font-size: 24px; font-weight: 800; letter-spacing: .06em; color: #b7aed1; }
+.triple-pair { font-size: 50px; font-weight: 860; color: #f5f3ff; }
+.triple-eq { font-size: 44px; color: #c4b5fd; white-space: nowrap; }
+.triple-card.coral-l .triple-eq { color: #fda4af; }
+.triple-card.lime-l .triple-eq { color: #86efac; }
+
+/* 3s Mini-Challenge Bar */
+.mini-timer { width: 100%; margin-top: 8px; }
+.mini-timer-row {
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 32px; font-weight: 800; color: #fda4af; margin-bottom: 10px;
+}
+.mini-timer-row strong { position: relative; width: 64px; height: 44px; text-align: right; font-size: 40px; }
+.mini-timer-row strong span { position: absolute; right: 0; }
+.mini-track { height: 10px; border-radius: 99px; background: #2c2544; overflow: hidden; }
+#mini-fill {
+  height: 100%; border-radius: inherit; transform-origin: left center;
+  background: linear-gradient(90deg, #a78bfa 0%, #fb7185 55%, #4ade80 100%);
+}
+
+/* 3-Row Full-Width Cheat-Sheet */
+.cheat-stack {
+  width: 100%; height: 100%;
+  display: grid; grid-template-rows: repeat(3, 1fr); gap: 16px;
+}
+.cheat-item {
+  border-radius: 20px; border: 2px solid #3c345c; border-left: 7px solid #a78bfa;
+  background: #181529; padding: 16px 24px;
+  display: flex; flex-direction: column; justify-content: center; gap: 14px;
+}
+.cheat-item.coral-l { border-left-color: #fb7185; }
+.cheat-item.lime-l { border-left-color: #4ade80; }
+.cheat-item b { font-size: 24px; letter-spacing: .05em; color: #c4b5fd; }
+.cheat-item.coral-l b { color: #fda4af; }
+.cheat-item.lime-l b { color: #86efac; }
+.cheat-item span.cm { font-size: 38px; color: #f5f3ff; white-space: nowrap; text-align: center; }
+.cheat-item span.cm.xs { font-size: 34px; }
+
+/* Captions & Progress */
+#captions { position: absolute; z-index: 4; top: 1492px; left: 56px; width: 882px; height: 148px; }
+.caption {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  text-align: center; font-size: 47px; font-weight: 760; line-height: 1.14;
+}
+.caption div {
+  padding: 13px 24px; border: 2px solid #4e3f82; border-radius: 20px; background: #151224;
+}
+.progress {
+  position: absolute; z-index: 4; top: 1678px; left: 56px; width: 882px; height: 8px;
+  border-radius: 99px; background: #2c2544; overflow: hidden;
+}
+#progress-fill {
+  height: 100%; border-radius: inherit; transform-origin: left center;
+  background: linear-gradient(90deg, #a78bfa 0%, #fb7185 55%, #4ade80 100%);
+}
+.katex { font-size: 1.04em; }

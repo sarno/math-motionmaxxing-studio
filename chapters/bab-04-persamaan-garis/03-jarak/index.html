@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Rumus Jarak Titik &amp; Garis · Bab 4 Bagian C</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <!-- Header: Title LEFT with accent bar, Circular Presenter RIGHT -->
+    <header class="top-bar">
+      <div class="title-box">
+        <p class="eyebrow">BAB 4 · BAGIAN C</p>
+        <h1>Rumus Jarak<br>Titik &amp; Garis</h1>
+      </div>
+      <div class="presenter">
+        <img src="../../../assets/presenter.png" alt="">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <!-- 3-Tab Segmented Progress Strip -->
+    <div class="tab-strip" aria-label="Progres tiga rumus jarak">
+      <div class="tab">01 · DUA TITIK<span class="tab-on" id="tab-1">01 · DUA TITIK</span></div>
+      <div class="tab">02 · TITIK–GARIS<span class="tab-on coral" id="tab-2">02 · TITIK–GARIS</span></div>
+      <div class="tab">03 · SEJAJAR<span class="tab-on lime" id="tab-3">03 · SEJAJAR</span></div>
+    </div>
+
+    <!-- Upper Formula Hero Deck -->
+    <section class="formula-deck">
+      <!-- Beat 0: Hook -->
+      <div class="f-beat">
+        <span class="cat-pill">RINGKASAN MATERI</span>
+        <div class="hero-math lg violet">3 Rumus Jarak</div>
+        <p class="hero-note">Semua berawal dari segitiga Pythagoras.</p>
+      </div>
+      <!-- Beat 1: Rumus 1/3 -->
+      <div class="f-beat">
+        <span class="cat-pill">RUMUS 1/3 · DUA TITIK</span>
+        <div class="hero-math sm" data-math="|AB| = \sqrt{(x_A - x_B)^2 + (y_A - y_B)^2}"></div>
+        <p class="hero-note">Cukup hitung selisih <em>x</em> dan <em>y</em>.</p>
+      </div>
+      <!-- Beat 2: Rumus 2/3 -->
+      <div class="f-beat">
+        <span class="cat-pill coral">RUMUS 2/3 · TITIK KE GARIS</span>
+        <div class="hero-math md" data-math="d = \dfrac{|Ax_1 + By_1 + C|}{\sqrt{A^2 + B^2}}"></div>
+        <p class="hero-note">Jarak tegak lurus dari <span data-math="(x_1, y_1)"></span> ke garis.</p>
+      </div>
+      <!-- Beat 3: Anti-Jebakan Rumus 2 -->
+      <div class="f-beat">
+        <span class="cat-pill coral">ANTI-JEBAKAN · WAJIB = 0</span>
+        <div class="hero-math lg coral" data-math="3x + 4y - 5 = 0"></div>
+        <p class="hero-note">Pakai mutlak, jarak selalu positif!</p>
+      </div>
+      <!-- Beat 4: Rumus 3/3 -->
+      <div class="f-beat">
+        <span class="cat-pill lime">RUMUS 3/3 · GARIS SEJAJAR</span>
+        <div class="hero-math md" data-math="d = \dfrac{|C - D|}{\sqrt{A^2 + B^2}}"></div>
+        <p class="hero-note">Untuk koefisien <em>A</em> &amp; <em>B</em> yang sama persis.</p>
+      </div>
+      <!-- Beat 5: Anti-Jebakan Rumus 3 -->
+      <div class="f-beat">
+        <span class="cat-pill coral">ANTI-JEBAKAN · SAMAKAN A &amp; B</span>
+        <div class="hero-math md coral" data-math="6x + 8y + 16 = 0 \;\div 2"></div>
+        <p class="hero-note">Wajib samakan koefisien <em>x</em> &amp; <em>y</em> dulu!</p>
+      </div>
+      <!-- Beat 6: Trik Tripel Pythagoras -->
+      <div class="f-beat">
+        <span class="cat-pill">TRIK KILAT · PENYEBUT INSTAN</span>
+        <div class="hero-math lg violet" data-math="\sqrt{A^2 + B^2}"></div>
+        <p class="hero-note">Hafalin tripel populer biar hitung kilat!</p>
+      </div>
+      <!-- Beat 7: Mini-Challenge (3s) -->
+      <div class="f-beat">
+        <span class="cat-pill coral">COBA CEPAT · 3 DETIK</span>
+        <div class="hero-stack">
+          <div class="hero-math md" data-math="3x + 4y - 1 = 0"></div>
+          <div class="hero-math md" data-math="3x + 4y + 14 = 0"></div>
+        </div>
+        <p class="hero-note">Berapa jarak kedua garis ini?</p>
+      </div>
+      <!-- Beat 8: Jawaban Mini-Challenge -->
+      <div class="f-beat">
+        <span class="cat-pill lime">JAWABAN BENAR</span>
+        <div class="hero-math xl lime" data-math="d = 3"></div>
+        <p class="hero-note">Koefisien <em>A</em> = 3 &amp; <em>B</em> = 4 sudah sama!</p>
+      </div>
+      <!-- Beat 9: Cheat-Sheet Outro -->
+      <div class="f-beat">
+        <span class="cat-pill">RANGKUMAN BAB 4C</span>
+        <div class="hero-math lg violet">Cheat-Sheet</div>
+        <p class="hero-note">Screenshot &amp; simpan buat bekal ujian!</p>
+      </div>
+    </section>
+
+    <!-- Lower Crosshair Blueprint Visual Deck -->
+    <section class="visual-deck">
+      <!-- Beat 0: Overview 3 Concepts -->
+      <div class="v-beat">
+        <svg viewBox="0 0 822 580" role="img" aria-label="Tiga konsep jarak: dua titik, titik ke garis, dan dua garis sejajar">
+          <!-- Panel 1: Two points -->
+          <rect x="20" y="24" width="376" height="252" rx="22" fill="#181529" stroke="#7c5ce6" stroke-width="3"/>
+          <path class="line-violet" d="M88 214L312 104"/>
+          <circle cx="88" cy="214" r="11" fill="#c4b5fd" stroke="#110f1d" stroke-width="4"/>
+          <circle cx="312" cy="104" r="11" fill="#c4b5fd" stroke="#110f1d" stroke-width="4"/>
+          <text x="56" y="256" class="violet" font-size="30">A</text>
+          <text x="326" y="106" class="violet" font-size="30">B</text>
+          <text x="150" y="136" fill="#f5f3ff" font-size="30">|AB|</text>
+          <text x="208" y="62" text-anchor="middle" fill="#b7aed1" font-size="24">01 · DUA TITIK</text>
+
+          <!-- Panel 2: Point to line -->
+          <rect x="426" y="24" width="376" height="252" rx="22" fill="#181529" stroke="#be3e58" stroke-width="3"/>
+          <path class="line-coral" d="M472 230L754 118"/>
+          <path stroke="#4ade80" stroke-width="7" stroke-dasharray="10 8" fill="none" d="M558 100L594 182"/>
+          <circle cx="558" cy="100" r="11" fill="#fda4af" stroke="#110f1d" stroke-width="4"/>
+          <text x="518" y="110" class="coral" font-size="30">P</text>
+          <text x="610" y="148" class="lime" font-size="30">d ⊥</text>
+          <text x="614" y="62" text-anchor="middle" fill="#fda4af" font-size="24">02 · TITIK–GARIS</text>
+
+          <!-- Panel 3: Parallel lines -->
+          <rect x="112" y="308" width="598" height="248" rx="22" fill="#181529" stroke="#2f8f57" stroke-width="3"/>
+          <path class="line-violet" d="M188 456L628 362"/>
+          <path class="line-coral" d="M214 522L654 428"/>
+          <path stroke="#4ade80" stroke-width="7" stroke-dasharray="10 8" fill="none" d="M398 411L414 479"/>
+          <text x="646" y="382" class="violet" font-size="30">ℓ₁</text>
+          <text x="668" y="440" class="coral" font-size="30">ℓ₂</text>
+          <text x="434" y="454" class="lime" font-size="30">d</text>
+          <text x="380" y="348" text-anchor="middle" fill="#86efac" font-size="24">03 · DUA GARIS SEJAJAR</text>
+        </svg>
+      </div>
+
+      <!-- Beat 1: Distance between A(1,1) and B(4,5) -->
+      <div class="v-beat">
+        <svg viewBox="0 0 822 580" role="img" aria-label="Segitiga siku-siku jarak titik A(1,1) ke B(4,5)">
+          <path class="axis" d="M62 478H764m-18-9 18 9-18 9M148 536V38m-9 18 9-18 9 18"/>
+          <text x="740" y="526" class="axis-label">x</text>
+          <text x="172" y="66" class="axis-label">y</text>
+          <path class="line-violet" d="M250 410L574 124"/>
+          <circle cx="250" cy="410" r="13" fill="#c4b5fd" stroke="#110f1d" stroke-width="4"/>
+          <circle cx="574" cy="124" r="13" fill="#c4b5fd" stroke="#110f1d" stroke-width="4"/>
+          <text x="178" y="460" class="violet">A(1, 1)</text>
+          <text x="588" y="128" class="violet">B(4, 5)</text>
+          <text x="268" y="216" fill="#f5f3ff" font-size="40">|AB| = 5</text>
+          <g id="b1-tri">
+            <path class="chalk-lime" d="M250 410H574V124" pathLength="100"/>
+            <path class="chalk-coral" d="M542 410V378H574" pathLength="100"/>
+            <text x="412" y="466" text-anchor="middle" class="lime">Δx = 3</text>
+            <text x="602" y="278" class="lime">Δy = 4</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Beat 2: Point to Line -->
+      <div class="v-beat">
+        <svg viewBox="0 0 822 580" role="img" aria-label="Jarak tegak lurus dari titik P(x1,y1) ke garis Ax+By+C=0">
+          <path class="axis" d="M60 478H764m-18-9 18 9-18 9M148 536V36m-9 18 9-18 9 18"/>
+          <text x="740" y="526" class="axis-label">x</text>
+          <text x="172" y="64" class="axis-label">y</text>
+          <path class="line-violet" d="M180 426L704 164"/>
+          <text x="462" y="346" class="violet" font-size="34">Ax + By + C = 0</text>
+          <circle cx="348" cy="144" r="14" fill="#fb7185" stroke="#110f1d" stroke-width="4"/>
+          <text x="208" y="128" class="coral">P(x₁, y₁)</text>
+          <g id="b2-perp">
+            <path class="chalk-lime" d="M354 156L432 300" pathLength="100"/>
+            <path class="chalk-coral" d="M416 271L445 256L460 285" pathLength="100"/>
+            <circle cx="432" cy="300" r="10" fill="#4ade80"/>
+            <text x="320" y="246" class="lime" font-size="40">d ⊥</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Beat 3: Example & Anti-Trap Beat 2 -->
+      <div class="v-beat">
+        <div class="flow-card coral-b">
+          <span class="flow-tag">TITIK (2, 1) KE 3x + 4y − 5 = 0</span>
+          <div class="flow-math md" data-math="d = \dfrac{|3(2) + 4(1) - 5|}{\sqrt{3^2 + 4^2}}"></div>
+        </div>
+        <div class="flow-arrow">↓ &nbsp; Substitusi &amp; hitung mutlak</div>
+        <div class="flow-card lime-b" id="b3-res">
+          <span class="flow-tag">HASILNYA</span>
+          <div class="flow-math lg lime" data-math="d = \dfrac{|6 + 4 - 5|}{5} = \dfrac{5}{5} = 1"></div>
+        </div>
+      </div>
+
+      <!-- Beat 4: Two Parallel Lines (matching PDF p.11) -->
+      <div class="v-beat">
+        <svg viewBox="0 0 822 580" role="img" aria-label="Dua garis sejajar l1 dan l2 dengan jarak tegak lurus d">
+          <path class="line-violet" d="M96 322L690 132"/>
+          <path class="line-coral" d="M132 456L726 266"/>
+          <text x="424" y="106" class="violet" font-size="34">ℓ₁: Ax + By + C = 0</text>
+          <text x="442" y="402" class="coral" font-size="34">ℓ₂: Ax + By + D = 0</text>
+          <g id="b4-perp">
+            <path class="chalk-lime" d="M358 238L401 370" pathLength="100"/>
+            <path class="chalk-violet" d="M369 270L401 260L391 228" pathLength="100"/>
+            <path class="chalk-coral" d="M391 338L423 328L433 360" pathLength="100"/>
+            <circle cx="358" cy="238" r="9" fill="#4ade80"/>
+            <circle cx="401" cy="370" r="9" fill="#4ade80"/>
+            <text x="306" y="324" class="lime" font-size="44">d</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Beat 5: Anti-Trap Rumus 3 -->
+      <div class="v-beat">
+        <div class="flow-card">
+          <span class="flow-tag">DUA GARIS AWAL (BEDA KOEFISIEN!)</span>
+          <div class="flow-math md" data-math="3x + 4y - 2 = 0"></div>
+          <div class="flow-math md coral" data-math="6x + 8y + 16 = 0"></div>
+        </div>
+        <div class="flow-arrow">↓ &nbsp; Bagi 2 garis kedua → 3x + 4y + 8 = 0</div>
+        <div class="flow-card lime-b" id="b5-res">
+          <span class="flow-tag">BARU HITUNG JARAKNYA</span>
+          <div class="flow-math md lime" data-math="d = \dfrac{|-2 - 8|}{\sqrt{3^2 + 4^2}} = \dfrac{10}{5} = 2"></div>
+        </div>
+      </div>
+
+      <!-- Beat 6: Pythagorean Triples -->
+      <div class="v-beat">
+        <div class="triple-card">
+          <div class="triple-left">
+            <span class="triple-tag">TRIPEL POPULER 1</span>
+            <span class="triple-pair">3, 4 → 5</span>
+          </div>
+          <span class="triple-eq" data-math="\sqrt{3^2+4^2}=5"></span>
+        </div>
+        <div class="triple-card coral-l">
+          <div class="triple-left">
+            <span class="triple-tag">TRIPEL POPULER 2</span>
+            <span class="triple-pair">5, 12 → 13</span>
+          </div>
+          <span class="triple-eq" data-math="\sqrt{5^2+12^2}=13"></span>
+        </div>
+        <div class="triple-card lime-l">
+          <div class="triple-left">
+            <span class="triple-tag">TRIPEL POPULER 3</span>
+            <span class="triple-pair">8, 15 → 17</span>
+          </div>
+          <span class="triple-eq" data-math="\sqrt{8^2+15^2}=17"></span>
+        </div>
+      </div>
+
+      <!-- Beat 7: Mini-Challenge (3s Pause) -->
+      <div class="v-beat">
+        <div class="flow-card coral-b">
+          <span class="flow-tag">TEBAK JARAKNYA (d)</span>
+          <div class="flow-math lg" data-math="d = \dfrac{|\,\text{?} - \text{?}\,|}{\sqrt{3^2 + 4^2}}"></div>
+        </div>
+        <div class="flow-card">
+          <span class="flow-tag">PETUNJUK</span>
+          <div class="flow-math md violet" data-math="C = -1 \quad\text{·}\quad D = 14"></div>
+        </div>
+        <div class="mini-timer" id="mini-timer">
+          <div class="mini-timer-row"><span>WAKTU TEBAK</span><strong id="mini-sec"></strong></div>
+          <div class="mini-track"><div id="mini-fill"></div></div>
+        </div>
+      </div>
+
+      <!-- Beat 8: Mini-Challenge Answer -->
+      <div class="v-beat">
+        <div class="flow-card">
+          <span class="flow-tag">LANGKAH 1 · MUTLAK C − D</span>
+          <div class="flow-math md" data-math="|-1 - 14| = |-15| = 15"></div>
+        </div>
+        <div class="flow-arrow">↓ &nbsp; Bagi tripel Pythagoras (3, 4, 5)</div>
+        <div class="flow-card lime-b" id="b8-ans">
+          <span class="flow-tag">LANGKAH 2 · HASIL AKHIR</span>
+          <div class="flow-math lg lime" data-math="d = \dfrac{15}{5} = 3"></div>
+        </div>
+      </div>
+
+      <!-- Beat 9: 3-Row Full-Width Cheat-Sheet -->
+      <div class="v-beat">
+        <div class="cheat-stack">
+          <div class="cheat-item">
+            <b>01 · JARAK DUA TITIK</b>
+            <span class="cm xs" data-math="|AB| = \sqrt{(x_A - x_B)^2 + (y_A - y_B)^2}"></span>
+          </div>
+          <div class="cheat-item coral-l">
+            <b>02 · TITIK KE GARIS (WAJIB = 0)</b>
+            <span class="cm" data-math="d = \dfrac{|Ax_1 + By_1 + C|}{\sqrt{A^2 + B^2}}"></span>
+          </div>
+          <div class="cheat-item lime-l">
+            <b>03 · GARIS SEJAJAR (SAMAKAN A, B)</b>
+            <span class="cm" data-math="d = \dfrac{|C - D|}{\sqrt{A^2 + B^2}}"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>
