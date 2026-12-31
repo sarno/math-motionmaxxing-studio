@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Sistem Garis Berimpit · Contoh Soal 04</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header>
+      <p>BAB 4 · CONTOH SOAL 04</p>
+      <h1>Dua garis<br>berimpit</h1>
+    </header>
+    <div class="presenter">
+      <img src="../../../assets/presenter.png" alt="">
+      <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <article class="card">
+      <div class="headings">
+        <h2>Punya solusi selain (0, 0)?</h2>
+        <h2>Syarat garis berimpit</h2>
+        <h2>Bandingkan koefisien</h2>
+        <h2>Tulis perbandingannya</h2>
+        <h2>Kali silang</h2>
+        <h2>Bongkar kuadratnya</h2>
+        <h2>Hasilnya ketemu</h2>
+        <h2>TRIK KILAT</h2>
+      </div>
+
+      <div class="board" aria-label="Sistem persamaan linear homogen">
+        <div class="board-math" id="sys-eq" data-math="\begin{cases} (a - 2)x + y = 0 \\ x + (a - 2)y = 0 \end{cases}"></div>
+        <div class="board-ask">Cari <span data-math="a^2 - 4a + 3 = \,?"></span></div>
+        <div class="board-pill" id="pill-cond">Solusi tidak hanya (0, 0)</div>
+        <svg class="overlay" viewBox="0 0 819 529" aria-hidden="true">
+          <g id="hl-coeffs">
+            <rect id="hl-a1" class="chalk-mint" x="150" y="96" width="166" height="66" rx="14" pathLength="100"/>
+            <rect id="hl-b2" class="chalk" x="342" y="168" width="184" height="66" rx="14" pathLength="100"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="details">
+        <ul class="options" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="0"></span></li>
+          <li><b>B</b><span data-math="1"></span></li>
+          <li><b>C</b><span data-math="4"></span></li>
+          <li><b>D</b><span data-math="9"></span></li>
+          <li><b>E</b><span data-math="16"></span></li>
+        </ul>
+        <section class="step">
+          <div class="formula md known-label" data-math="g_1 \text{ dan } g_2 \text{ berimpit}"></div>
+          <p>Keduanya sama-sama lewat titik (0, 0).</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="\frac{A_1}{A_2} = \frac{B_1}{B_2}"></div>
+          <p>Perbandingan koefisien <em>x</em> dan <em>y</em> sama.</p>
+        </section>
+        <section class="step">
+          <div class="formula md gold-label" data-math="\frac{a - 2}{1} = \frac{1}{a - 2}"></div>
+          <p>Masukkan koefisien tiap persamaan.</p>
+        </section>
+        <section class="step">
+          <div class="formula lg" data-math="(a - 2)^2 = 1"></div>
+          <p>Hasil kali silang kedua ruas.</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="a^2 - 4a + 4 = 1"></div>
+          <div class="formula md gold-label" id="move-one" data-math="a^2 - 4a + 3 = 0"></div>
+        </section>
+        <section class="step answer">
+          <div class="formula" data-math="a^2 - 4a + 3 = 0"></div>
+          <p id="answer-letter">Jawaban <b>A</b></p>
+          <p class="note" id="errata-note">Catatan: di buku tercetak D, hitungan benarnya 0 (A).</p>
+        </section>
+        <section class="step">
+          <div class="tip-pill">TRIK KILAT · ALJABAR</div>
+          <div class="formula sm gold-label" data-math="a^2 - 4a + 4 = 1 \;\Rightarrow\; -1"></div>
+          <p>Bentuk yang ditanya langsung muncul, tanpa cari <em>a</em>.</p>
+        </section>
+      </div>
+    </article>
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

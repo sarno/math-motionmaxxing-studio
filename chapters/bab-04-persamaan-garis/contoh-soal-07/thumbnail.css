@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #f5f6fc; }
+main { position: relative; overflow: hidden; background: radial-gradient(ellipse at 83% 28%, #4d3275, transparent 59%), #17192c; }
+header { position: relative; z-index: 1; }
+p { margin: 0; font-weight: 770; color: #dfd0ff; }
+h1 { margin: .14em 0; font-weight: 820; line-height: .98; letter-spacing: -.05em; }
+.sub { color: #a0f0df; letter-spacing: -.03em; }
+.preview {
+  position: absolute; border-radius: 32px; border: 3px solid #726596; background: #141e31;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; overflow: hidden;
+}
+.preview .math { color: #f5f6fc; white-space: nowrap; }
+.preview .tag { color: #8cf2da; font-weight: 780; }
+.portrait { width: 1080px; height: 1920px; padding: 210px 90px; }
+.portrait p { font-size: 42px; }
+.portrait h1 { font-size: 136px; }
+.portrait .sub { font-size: 56px; }
+.portrait .preview { left: 90px; top: 905px; width: 900px; height: 670px; }
+.portrait .preview .math { font-size: 62px; }
+.portrait .preview .tag { font-size: 42px; }
+.landscape { width: 1280px; height: 720px; padding: 146px 70px; }
+.landscape p { font-size: 31px; }
+.landscape h1 { font-size: 94px; }
+.landscape .sub { font-size: 38px; }
+.landscape .preview { right: 56px; top: 145px; width: 510px; height: 420px; }
+.landscape .preview .math { font-size: 34px; }
+.landscape .preview .tag { font-size: 27px; }

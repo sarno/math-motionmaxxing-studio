@@ -1,0 +1,8 @@
+Sistem ini jelas lewat nol koma nol. Kalau punya solusi lain, berapa aa kuadrat kurang empat aa tambah tiga? Coba dulu.
+Dua garis sama-sama lewat titik asal. Biar solusinya enggak cuma nol koma nol, keduanya wajib berimpit.
+Artinya, perbandingan koefisien eks dan koefisien ye harus sama.
+Tulis aa kurang dua per satu, sama dengan satu per aa kurang dua.
+Kali silang dulu. Kita dapat aa kurang dua kuadrat sama dengan satu.
+Bongkar kuadratnya jadi aa kuadrat kurang empat aa tambah empat sama dengan satu.
+Kurangi satu di kedua sisi, hasilnya nol. Jawabannya A. Catatan, di buku tercetak D, tapi hitungannya nol.
+Trik kilat, enggak perlu cari nilai aa. Bentuk yang ditanya langsung muncul dari satu pindah ruas.

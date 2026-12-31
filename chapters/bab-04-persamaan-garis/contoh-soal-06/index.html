@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Garis Tegak Lurus Sudut π/3 · Contoh Soal 06</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header>
+      <p>BAB 4 · CONTOH SOAL 06</p>
+      <h1>Tegak lurus<br>sudut π/3</h1>
+    </header>
+    <div class="presenter">
+      <img src="../../../assets/presenter.png" alt="">
+      <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <article class="card">
+      <div class="headings">
+        <h2>Berapa nilai <em>a</em>?</h2>
+        <h2>Gradien garis <em>l</em></h2>
+        <h2>Ubah sudut π/3 ke tangen</h2>
+        <h2>Syarat tegak lurus</h2>
+        <h2>Kalikan akar 3</h2>
+        <h2>Pindah ruas &amp; bagi</h2>
+        <h2>Rasionalkan hasilnya</h2>
+        <h2>Awas salah sudut!</h2>
+      </div>
+      <svg id="graph" viewBox="0 0 820 530" role="img" aria-label="Garis l melalui titik asal tegak lurus terhadap garis yang membentuk sudut pi per 3 dengan sumbu x positif">
+        <defs>
+          <pattern id="grid" x="240" y="300" width="58" height="58" patternUnits="userSpaceOnUse">
+            <path d="M58 0H0V58" fill="none" stroke="#384353" stroke-width="2"/>
+          </pattern>
+        </defs>
+        <rect x="2" y="2" width="816" height="526" rx="24" fill="#121a27"/>
+        <rect x="2" y="2" width="816" height="526" rx="24" fill="url(#grid)"/>
+        <path class="axis" d="M36 300H784m-18-9 18 9-18 9M240 502V28m-9 18 9-18 9 18"/>
+        <text x="758" y="346" class="axis-label">x</text>
+        <text x="262" y="56" class="axis-label">y</text>
+        <text x="206" y="346" class="axis-label">0</text>
+        <!-- Reference line at 60 deg through (430, 300) -->
+        <path class="line2" d="M325 482L580 40"/>
+        <!-- Perpendicular line l through (240, 300) with slope -1/sqrt(3) -->
+        <path class="line" d="M70 202L580 496"/>
+        <text x="58" y="168" class="g-label" font-size="42">l</text>
+        <!-- Origin dot -->
+        <circle cx="240" cy="300" r="8" fill="#e8edf7"/>
+        <!-- Angle pi/3 arc at (430, 300) -->
+        <path class="known" d="M520 300A90 90 0 0 0 475 222.1"/>
+        <text x="536" y="242" class="known-label" font-size="42">π/3</text>
+        <!-- Equation badge in bottom-left empty quadrant -->
+        <text x="32" y="462" class="g-label" font-size="36">y = (a − √3)x</text>
+        <!-- Synced chalk overlays -->
+        <g id="hl-angle">
+          <path class="chalk" d="M532 300A102 102 0 0 0 481 211.7" pathLength="100"/>
+          <text x="614" y="242" class="gold-label" font-size="38">= 60°</text>
+        </g>
+        <g id="hl-perp">
+          <path class="chalk" d="M396.5 358.1L372.3 344.1L358.3 368.3" pathLength="100"/>
+          <text x="415" y="366" class="gold-label" font-size="36">90°</text>
+        </g>
+      </svg>
+
+      <div class="details">
+        <ul class="options" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="\tfrac{1}{3}\sqrt{3}"></span></li>
+          <li><b>B</b><span data-math="-\tfrac{1}{3}\sqrt{3}"></span></li>
+          <li><b>C</b><span data-math="\tfrac{2}{3}\sqrt{3}"></span></li>
+          <li><b>D</b><span data-math="-\tfrac{2}{3}\sqrt{3}"></span></li>
+          <li><b>E</b><span data-math="\tfrac{1}{2}\sqrt{3}"></span></li>
+        </ul>
+        <section class="step">
+          <div class="formula md" data-math="y = (a - \sqrt{3})x"></div>
+          <div class="formula md gold-label" id="m1-eq" data-math="m_1 = a - \sqrt{3}"></div>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="\frac{\pi}{3} = 60^\circ"></div>
+          <div class="formula md known-label" id="m2-eq" data-math="m_2 = \tan 60^\circ = \sqrt{3}"></div>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="m_1 \cdot m_2 = -1"></div>
+          <div class="formula sm gold-label" id="prod-eq" data-math="(a - \sqrt{3})\sqrt{3} = -1"></div>
+        </section>
+        <section class="step">
+          <div class="formula lg" data-math="a\sqrt{3} - 3 = -1"></div>
+          <p>Karena <span data-math="\sqrt{3}\cdot\sqrt{3} = 3"></span>.</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="a\sqrt{3} = 2"></div>
+          <div class="formula md gold-label" id="div-eq" data-math="a = \frac{2}{\sqrt{3}}"></div>
+        </section>
+        <section class="step answer">
+          <div class="formula" data-math="a = \frac{2}{3}\sqrt{3}"></div>
+          <p id="answer-letter">Jawaban <b>C</b></p>
+        </section>
+        <section class="step">
+          <div class="tip-pill">ANTI-JEBAKAN</div>
+          <div class="formula md gold-label" data-math="\frac{\pi}{3} = 60^\circ \;\neq\; 30^\circ"></div>
+          <p>Jangan lupa rasionalkan penyebut akar.</p>
+        </section>
+      </div>
+    </article>
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

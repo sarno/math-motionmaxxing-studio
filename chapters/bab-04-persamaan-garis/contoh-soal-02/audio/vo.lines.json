@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Matriks ini kelihatan serem, tapi aslinya dua garis sejajar. Berapa nilai aa kali be? Coba dulu.",
+    "start": 0.0,
+    "end": 8.908
+  },
+  {
+    "text": "Kalikan dulu baris pertama dengan kolom eks ye. Kita dapat aa eks tambah dua ye sama dengan enam belas.",
+    "start": 10.17,
+    "end": 18.381
+  },
+  {
+    "text": "Gradien garis pertama itu minus aa per dua. Ingat rumus minus A per B.",
+    "start": 19.644,
+    "end": 26.232
+  },
+  {
+    "text": "Baris kedua kasih eks tambah be ye sama dengan minus delapan belas. Jadi gradiennya minus satu per be.",
+    "start": 27.486,
+    "end": 35.529
+  },
+  {
+    "text": "Karena dua garisnya sejajar, gradiennya wajib sama. Tulis minus aa per dua sama dengan minus satu per be.",
+    "start": 36.792,
+    "end": 45.34
+  },
+  {
+    "text": "Coret tanda minus di kedua sisi. Lalu kali silang, langsung ketemu aa kali be.",
+    "start": 46.602,
+    "end": 53.479
+  },
+  {
+    "text": "Hasilnya dua. Jawabannya D. Enggak perlu cari aa dan be satu-satu ya.",
+    "start": 54.732,
+    "end": 60.864
+  },
+  {
+    "text": "Trik kilat, buat matriks sejajar, kali silang diagonalnya sama. Jadi aa be langsung sama dengan dua.",
+    "start": 62.118,
+    "end": 70.582
+  }
+]

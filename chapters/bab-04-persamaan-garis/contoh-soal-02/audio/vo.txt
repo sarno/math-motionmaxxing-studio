@@ -1,0 +1,8 @@
+Matriks ini kelihatan serem, tapi aslinya dua garis sejajar. Berapa nilai aa kali be? Coba dulu.
+Kalikan dulu baris pertama dengan kolom eks ye. Kita dapat aa eks tambah dua ye sama dengan enam belas.
+Gradien garis pertama itu minus aa per dua. Ingat rumus minus A per B.
+Baris kedua kasih eks tambah be ye sama dengan minus delapan belas. Jadi gradiennya minus satu per be.
+Karena dua garisnya sejajar, gradiennya wajib sama. Tulis minus aa per dua sama dengan minus satu per be.
+Coret tanda minus di kedua sisi. Lalu kali silang, langsung ketemu aa kali be.
+Hasilnya dua. Jawabannya D. Enggak perlu cari aa dan be satu-satu ya.
+Trik kilat, buat matriks sejajar, kali silang diagonalnya sama. Jadi aa be langsung sama dengan dua.

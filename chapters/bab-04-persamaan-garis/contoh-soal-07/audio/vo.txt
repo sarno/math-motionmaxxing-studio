@@ -1,0 +1,8 @@
+Persamaan matriks ini mewakili dua garis. Kira-kira hubungannya apa ya? Coba dulu.
+Jangan langsung panik lihat kurungnya. Kita kalikan baris pertama dulu dengan eks tambah dua dan ye kurang satu.
+Hasilnya eks tambah dua ye sama dengan tiga. Gradien pertamanya minus setengah.
+Sekarang baris kedua. Dua kali eks tambah dua, dikurangi satu kali ye kurang satu, sama dengan empat.
+Sederhanakan jadi dua eks kurang ye sama dengan minus satu. Gradien keduanya dua.
+Cek perkalian gradiennya. Minus setengah kali dua itu hasilnya minus satu.
+Kalau hasil kali gradien minus satu, keduanya berpotongan tegak lurus. Jawabannya D.
+Trik kilat, buat cek posisi garis, lihat gradiennya aja. Konstanta enggak ngaruh ke arah garis.

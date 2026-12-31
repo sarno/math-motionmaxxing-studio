@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Gradien dan Hubungan Garis Lurus · Kompilasi</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #f6f8fc; font-family: Inter, system-ui, sans-serif; }
+    #main {
+      position: relative; width: 1920px; height: 1080px; overflow: hidden;
+      background:
+        radial-gradient(ellipse at 3% 8%, #293f50, transparent 58%),
+        radial-gradient(ellipse at 100% 98%, #2b263c, transparent 53%),
+        #0e1520;
+    }
+    #main::before {
+      content: ""; position: absolute; inset: 0;
+      background-image: linear-gradient(#a2c4d00b 1px, transparent 1px),
+                        linear-gradient(90deg, #a2c4d00b 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+    .clip { position: absolute; inset: 0 auto 0 656px; width: 608px; background: #111924; box-shadow: 0 0 0 2px #3e5868; }
+    aside { position: absolute; width: 535px; }
+    .context { left: 62px; top: 126px; }
+    .chapters { right: 62px; top: 103px; }
+    .eyebrow { margin: 0; color: #9de5da; font-size: 34px; letter-spacing: .06em; font-weight: 780; }
+    .current { position: absolute; top: 106px; width: 100%; }
+    .current h1 { margin: 0 0 32px; font-size: 70px; line-height: 1.04; letter-spacing: -.044em; }
+    .focus { margin: 0; border-left: 5px solid #8ce7d8; padding-left: 24px; color: #e0e8f2; font-size: 37px; line-height: 1.42; }
+    .section { margin: 0 0 17px; color: #ffdc91; font-size: 30px; font-weight: 800; }
+    .progress { position: absolute; top: 901px; left: 62px; width: 535px; }
+    .progress p { margin: 0 0 20px; color: #cbd9e8; font-size: 31px; font-weight: 650; }
+    .track { height: 9px; border-radius: 99px; background: #3f5061; }
+    .track span { position: absolute; left: 0; bottom: 0; height: 9px; border-radius: 99px; background: #8ce7d8; }
+    h2 { margin: 0 0 25px; font-size: 47px; letter-spacing: -.035em; }
+    ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+    li { position: relative; }
+    .row, .active {
+      display: grid; grid-template-columns: 52px 1fr; gap: 17px; align-items: center;
+      height: 82px; padding: 0 19px; border: 2px solid #3a485b; border-radius: 15px;
+      background: #182331; color: #d5e0ec; font-size: 33px; font-weight: 670; line-height: 1.08;
+    }
+    .active { position: absolute; inset: 0; border-color: #61adac; color: #f7fafc; background: #204449; }
+    .row b, .active b { color: #9de5da; }
+  </style>
+</head>
+<body>
+  <main id="main" data-composition-id="main" data-width="1920" data-height="1080" data-duration="8">
+    <div class="clip" aria-hidden="true"></div>
+    <aside class="context" aria-label="Topik yang sedang dibahas">
+      <p class="eyebrow">BAB 4 · PERSAMAAN GARIS</p>
+    </aside>
+    <aside class="chapters">
+      <h2>Urutan pembahasan</h2>
+      <ol></ol>
+    </aside>
+    <div class="progress"><p>Materi dan 7 contoh soal</p><div class="track"></div></div>
+  </main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script>
+    window.__ready = fetch('segments.json').then(response => response.json()).then(segments => {
+      const fps = 30;
+      const M = Motion.film({ fps, duration: segments.length, width: 1920, height: 1080 });
+      const context = document.querySelector('.context');
+      const nav = document.querySelector('ol');
+      const progress = document.querySelector('.track');
+
+      segments.forEach((segment, i) => {
+        const number = i === 0 ? 'A' : String(i).padStart(2, '0');
+        const onset = i * fps;
+        const until = onset + fps;
+        const panel = document.createElement('section');
+        panel.className = 'current';
+        const section = document.createElement('p');
+        section.className = 'section';
+        section.textContent = i === 0 ? 'MATERI A' : 'CONTOH SOAL ' + number;
+        const heading = document.createElement('h1');
+        heading.textContent = segment.label;
+        const focus = document.createElement('p');
+        focus.className = 'focus';
+        focus.textContent = segment.focus;
+        panel.append(section, heading, focus);
+        context.append(panel);
+
+        const item = document.createElement('li');
+        const row = document.createElement('div');
+        row.className = 'row';
+        const marker = document.createElement('b');
+        marker.textContent = number;
+        row.append(marker, document.createTextNode(segment.label));
+        const active = row.cloneNode(true);
+        active.className = 'active';
+        active.setAttribute('aria-hidden', 'true');
+        item.append(row, active);
+        nav.append(item);
+        const progressFill = document.createElement('span');
+        progressFill.style.width = ((i + 1) / segments.length * 100) + '%';
+        progress.append(progressFill);
+        M.show(panel, onset, until);
+        M.show(active, onset, until);
+        M.show(progressFill, onset, until);
+      });
+    });
+  </script>
+</body>
+</html>

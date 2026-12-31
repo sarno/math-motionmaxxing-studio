@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Persamaan matriks ini mewakili dua garis. Kira-kira hubungannya apa ya? Coba dulu.",
+    "start": 0.0,
+    "end": 7.838
+  },
+  {
+    "text": "Jangan langsung panik lihat kurungnya. Kita kalikan baris pertama dulu dengan eks tambah dua dan ye kurang satu.",
+    "start": 9.09,
+    "end": 17.361
+  },
+  {
+    "text": "Hasilnya eks tambah dua ye sama dengan tiga. Gradien pertamanya minus setengah.",
+    "start": 18.636,
+    "end": 25.14
+  },
+  {
+    "text": "Sekarang baris kedua. Dua kali eks tambah dua, dikurangi satu kali ye kurang satu, sama dengan empat.",
+    "start": 26.406,
+    "end": 35.338
+  },
+  {
+    "text": "Sederhanakan jadi dua eks kurang ye sama dengan minus satu. Gradien keduanya dua.",
+    "start": 36.6,
+    "end": 43.441
+  },
+  {
+    "text": "Cek perkalian gradiennya. Minus setengah kali dua itu hasilnya minus satu.",
+    "start": 44.706,
+    "end": 50.958
+  },
+  {
+    "text": "Kalau hasil kali gradien minus satu, keduanya berpotongan tegak lurus. Jawabannya D.",
+    "start": 52.212,
+    "end": 59.474
+  },
+  {
+    "text": "Trik kilat, buat cek posisi garis, lihat gradiennya aja. Konstanta enggak ngaruh ke arah garis.",
+    "start": 60.726,
+    "end": 68.709
+  }
+]

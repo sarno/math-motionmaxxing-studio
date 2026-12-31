@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Matriks Dua Garis Sejajar · Contoh Soal 02</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header>
+      <p>BAB 4 · CONTOH SOAL 02</p>
+      <h1>Matriks<br>garis sejajar</h1>
+    </header>
+    <div class="presenter">
+      <img src="../../../assets/presenter.png" alt="">
+      <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <article class="card">
+      <div class="headings">
+        <h2>Berapa nilai <em>ab</em>?</h2>
+        <h2>Ubah baris pertama</h2>
+        <h2>Cari gradien garis 1</h2>
+        <h2>Ubah baris kedua</h2>
+        <h2>Syarat dua garis sejajar</h2>
+        <h2>Coret minus, kali silang</h2>
+        <h2>Nilai <em>ab</em> ketemu</h2>
+        <h2>TRIK KILAT</h2>
+      </div>
+
+      <div class="board" aria-label="Persamaan matriks dua garis sejajar">
+        <div class="board-math" id="mat-eq" data-math="\begin{pmatrix} a & 2 \\ 1 & b \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 16 \\ -18 \end{pmatrix}"></div>
+        <div class="board-pill">Dua garis sejajar · Cari <em>ab</em></div>
+        <svg class="overlay" viewBox="0 0 819 529" aria-hidden="true">
+          <g id="hl-row1">
+            <rect class="chalk-mint" x="68" y="129" width="188" height="72" rx="14" pathLength="100"/>
+            <text x="162" y="108" text-anchor="middle" fill="#83edda" font-size="34">baris 1</text>
+          </g>
+          <g id="hl-row2">
+            <rect class="chalk" x="68" y="206" width="188" height="72" rx="14" pathLength="100"/>
+            <text x="162" y="318" text-anchor="middle" fill="#ffdc92" font-size="34">baris 2</text>
+          </g>
+          <g id="hl-diag">
+            <line class="chalk-mint" x1="88" y1="142" x2="238" y2="262" pathLength="100"/>
+            <line class="chalk" x1="238" y1="142" x2="88" y2="262" pathLength="100"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="details">
+        <ul class="options" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="-4"></span></li>
+          <li><b>B</b><span data-math="-2"></span></li>
+          <li><b>C</b><span data-math="1"></span></li>
+          <li><b>D</b><span data-math="2"></span></li>
+          <li><b>E</b><span data-math="4"></span></li>
+        </ul>
+        <section class="step">
+          <div class="formula md" data-math="ax + 2y = 16"></div>
+          <p>Hasil kali baris 1 dengan kolom <em>x, y</em>.</p>
+        </section>
+        <section class="step">
+          <div class="formula lg" data-math="m_1 = -\frac{a}{2}"></div>
+          <p>Pakai rumus <span data-math="m = -\frac{A}{B}"></span>.</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="x + by = -18"></div>
+          <div class="formula known-label" id="m2-eq" data-math="m_2 = -\frac{1}{b}"></div>
+        </section>
+        <section class="step">
+          <div class="formula gold-label" data-math="m_1 = m_2"></div>
+          <div class="formula md" id="eq-parallel" data-math="-\frac{a}{2} = -\frac{1}{b}"></div>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="\frac{a}{2} = \frac{1}{b}"></div>
+          <div class="formula gold-label" id="cross-ab" data-math="ab = 2"></div>
+        </section>
+        <section class="step answer">
+          <div class="formula" data-math="ab = 2"></div>
+          <p id="answer-letter">Jawaban <b>D</b></p>
+        </section>
+        <section class="step">
+          <div class="tip-pill">TRIK KILAT · SEJAJAR</div>
+          <div class="formula md gold-label" data-math="ad = bc \implies ab = 2"></div>
+          <p>Enggak perlu cari <em>a</em> dan <em>b</em> satu-satu.</p>
+        </section>
+      </div>
+    </article>
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

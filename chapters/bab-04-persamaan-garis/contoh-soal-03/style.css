@@ -1,0 +1,80 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #f5f6fc; font-family: Inter, system-ui, sans-serif; }
+#stage {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 84% 14%, #3e2865, transparent 46%),
+              radial-gradient(ellipse at 2% 73%, #2a2743, transparent 50%), #121626;
+}
+header { position: absolute; z-index: 2; top: 128px; left: 58px; max-width: 600px; }
+header p { margin: 0; font-size: 36px; font-weight: 780; color: #d3c5ff; letter-spacing: .048em; }
+h1 { margin: 12px 0 0; font-size: 86px; line-height: .95; letter-spacing: -3.6px; }
+.presenter { position: absolute; top: 142px; right: 138px; width: 258px; height: 269px; }
+.presenter img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+.voice {
+  position: absolute; right: 9px; bottom: 56px; display: flex; gap: 5px; align-items: center;
+  padding: 8px 10px; border: 2px solid #967abb; background: #211a35; border-radius: 20px;
+}
+.voice i { width: 5px; height: 20px; border-radius: 3px; background: #d3c5ff; }
+.card {
+  position: absolute; z-index: 2; top: 367px; left: 57px; width: 883px; height: 1100px;
+  border-radius: 32px; border: 3px solid #514861; border-top-color: #cdbbff; background: #202435;
+}
+.headings { position: absolute; top: 34px; left: 32px; right: 32px; height: 78px; }
+h2 { position: absolute; margin: 0; font-size: 54px; letter-spacing: -1.6px; line-height: 1.07; white-space: nowrap; }
+#graph { position: absolute; top: 128px; left: 29px; width: 819px; height: 529px; }
+#graph text {
+  font-size: 40px; font-weight: 760; paint-order: stroke; stroke: #121a27;
+  stroke-width: 8px; stroke-linejoin: round;
+}
+.axis, .line, .line2, .chalk, .chalk-mint { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.axis { stroke: #bdc7dd; stroke-width: 5; }
+.axis-label { fill: #e8edf7; }
+.line { stroke: #cdbbff; stroke-width: 9; }
+.line2 { stroke: #83edda; stroke-width: 9; }
+.known-label { fill: #83edda; color: #83edda; }
+.gold-label { fill: #ffdc92; color: #ffdc92; }
+.lav-label { fill: #d3c5ff; color: #d3c5ff; }
+.chalk { stroke: #ffdc92; stroke-width: 7; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.chalk-mint { stroke: #83edda; stroke-width: 7; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.details { position: absolute; inset: 688px 29px 34px; }
+.options {
+  position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr;
+  gap: 13px; margin: 0; padding: 0; list-style: none;
+}
+.options li {
+  display: flex; align-items: center; gap: 26px; padding: 7px 22px;
+  border: 2px solid #4c526a; border-radius: 19px; background: #181e2d; font-size: 62px;
+}
+.options b {
+  display: grid; place-items: center; flex: 0 0 53px; height: 54px; font-size: 46px;
+  border-radius: 12px; color: #d3c5ff; background: #2d2742;
+}
+.step {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 22px; padding: 14px 12px; text-align: center;
+}
+.formula { font-size: 78px; white-space: nowrap; }
+.formula.lg { font-size: 92px; }
+.formula.md { font-size: 66px; }
+.step p { margin: 0; font-size: 46px; font-weight: 650; line-height: 1.18; }
+.tip-pill {
+  padding: 8px 20px; border-radius: 99px; border: 2px solid #a68b4f;
+  background: #282115; color: #ffdc92; font-size: 34px; font-weight: 780; letter-spacing: .04em;
+}
+.answer { background: #193231; border-radius: 22px; border: 2px solid #58a69d; color: #9ef3df; gap: 16px; }
+.answer .formula { font-size: 98px; }
+#timer { position: absolute; top: 1500px; left: 58px; width: 880px; }
+.timer-row { display: flex; align-items: center; justify-content: space-between; font-size: 39px; font-weight: 780; }
+#seconds { position: relative; width: 100px; height: 76px; text-align: right; color: #ffdc92; font-size: 62px; font-variant-numeric: tabular-nums; }
+#seconds span { position: absolute; right: 0; }
+.timer-track, .progress { height: 8px; border-radius: 99px; background: #4a4963; }
+#timer-fill, #progress-fill { height: 100%; border-radius: inherit; transform-origin: left center; background: #cdbbff; }
+#timer p { margin: 16px 0 0; font-size: 39px; color: #e2dff3; }
+#captions { position: absolute; inset: 1635px 143px auto 57px; height: 130px; }
+.caption { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font-size: 48px; font-weight: 760; line-height: 1.12; }
+.caption div { padding: 12px 24px; border: 2px solid #514861; border-radius: 20px; background: #141928; }
+.progress { position: absolute; top: 1773px; left: 57px; width: 882px; }
+.katex { font-size: 1.06em; }

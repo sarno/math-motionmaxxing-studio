@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Gradien dari Sudut · Contoh Soal 01</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header>
+      <p>BAB 4 · CONTOH SOAL 01</p>
+      <h1>Gradien<br>dari sudut</h1>
+    </header>
+    <div class="presenter">
+      <img src="../../../assets/presenter.png" alt="">
+      <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <article class="card">
+      <div class="headings">
+        <h2>Berapa gradien garis <em>g</em>?</h2>
+        <h2>Sudut yang diketahui</h2>
+        <h2>Mulai dari arah <em>x</em> positif</h2>
+        <h2>Hitung sudut kemiringan</h2>
+        <h2>Gunakan tangen</h2>
+        <h2>Cek tanda tangen</h2>
+        <h2>Nilai gradiennya</h2>
+        <h2>Ingat arah sudutnya</h2>
+      </div>
+      <svg id="graph" viewBox="0 0 820 530" role="img" aria-label="Garis g menurun ke kanan dan membentuk sudut 60 derajat dengan sumbu y positif">
+        <defs>
+          <pattern id="grid" x="328" y="414" width="62" height="62" patternUnits="userSpaceOnUse">
+            <path d="M62 0H0V62" fill="none" stroke="#384353" stroke-width="2"/>
+          </pattern>
+        </defs>
+        <rect x="2" y="2" width="816" height="526" rx="24" fill="#121a27"/>
+        <rect x="2" y="2" width="816" height="526" rx="24" fill="url(#grid)"/>
+        <path class="axis" d="M32 414H787m-18-9 18 9-18 9M328 505V30m-9 18 9-18 9 18"/>
+        <text x="759" y="466" class="axis-label">x</text>
+        <text x="352" y="61" class="axis-label">y</text>
+        <text x="291" y="469" class="axis-label">0</text>
+        <path class="line" d="M74 81.35L784 491.27M89 111 74 81.35 106 83"/>
+        <text x="79" y="63" class="g-label">g</text>
+        <path id="known-arc" class="known" d="M328 102A126 126 0 0 0 218.88 165"/>
+        <text x="244" y="120" text-anchor="middle" class="known-label">60°</text>
+        <circle cx="328" cy="228" r="8" fill="#e8edf7"/>
+        <g id="reference">
+          <path class="reference" d="M328 228H758m-18-9 18 9-18 9"/>
+          <text x="753" y="290" text-anchor="end" class="axis-label">arah x positif</text>
+        </g>
+        <g id="quarter">
+          <path class="chalk" d="M462 228A134 134 0 0 0 328 94" pathLength="100"/>
+          <text x="403" y="197" text-anchor="middle" class="gold-label">90°</text>
+        </g>
+        <g id="inclination">
+          <path class="chalk" d="M523 228A195 195 0 0 0 159.13 130.5" pathLength="100"/>
+          <text x="452" y="56" class="gold-label">150°</text>
+        </g>
+        <g id="descending">
+          <path class="chalk" d="M488 371l141 82m-32-2 32 2-15-26" pathLength="100"/>
+        </g>
+      </svg>
+
+      <div class="details">
+        <ul class="options" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="-\sqrt3"></span></li>
+          <li><b>B</b><span data-math="-\tfrac{1}{3}\sqrt3"></span></li>
+          <li><b>C</b><span data-math="-\tfrac{1}{2}\sqrt3"></span></li>
+          <li><b>D</b><span data-math="\sqrt3"></span></li>
+          <li><b>E</b><span data-math="\tfrac{1}{3}\sqrt3"></span></li>
+        </ul>
+        <section class="step">
+          <div class="formula known-label" data-math="60^\circ"></div>
+          <p>Diukur dari sumbu <em>y</em>.</p>
+        </section>
+        <section class="step">
+          <div class="formula" data-math="m=\tan\alpha"></div>
+          <p><em>α</em> diukur dari arah <em>x</em> positif.</p>
+        </section>
+        <section class="step">
+          <div class="formula" data-math="\alpha=90^\circ+60^\circ"></div>
+          <div id="total-angle" class="formula gold-label" data-math="\alpha=150^\circ"></div>
+        </section>
+        <section class="step">
+          <div class="formula" data-math="m=\tan150^\circ"></div>
+          <p id="reference-angle">Sudut acuan <span data-math="180^\circ-150^\circ=30^\circ"></span></p>
+        </section>
+        <section class="step">
+          <div class="formula" data-math="m=-\tan30^\circ"></div>
+          <p>Di kuadran II, tangen negatif.</p>
+        </section>
+        <section class="step answer">
+          <div class="formula" data-math="m=-\frac{\sqrt3}{3}"></div>
+          <p id="answer-letter">Jawaban <b>B</b></p>
+        </section>
+        <section class="step">
+          <div class="formula gold-label" data-math="m\lt0"></div>
+          <p>Turun ke kanan → gradien negatif.</p>
+        </section>
+      </div>
+    </article>
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

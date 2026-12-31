@@ -1,0 +1,8 @@
+Dua titik ini sejajar garis dua eks tambah tiga ye sama dengan enam. Berapa nilai em? Coba dulu.
+Pertama, ambil gradien garis patokan. Dari dua eks tambah tiga ye sama dengan enam.
+Gradiennya minus dua per tiga. Karena sejajar, gradien garis yang lewat dua titik itu juga sama.
+Sekarang hitung gradien lewat titik enam koma em dan minus tiga koma tiga.
+Pakai ye dua kurang ye satu per eks dua kurang eks satu. Penyebutnya enam tambah tiga, jadi sembilan.
+Samakan em kurang tiga per sembilan dengan minus dua per tiga. Kali silang, dapat em kurang tiga sama dengan minus enam.
+Pindahkan minus tiga ke kanan, hasilnya minus tiga. Jawabannya C.
+Hati-hati tanda minus di penyebut. Kurang minus tiga itu berubah jadi tambah tiga.

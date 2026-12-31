@@ -1,0 +1,50 @@
+[
+  {
+    "clip": "01-gradien-dan-hubungan-garis",
+    "title": "A. Gradien dan Hubungan Garis Lurus",
+    "label": "Gradien & hubungan garis",
+    "focus": "Hubungkan grafik, persamaan, dan kemiringan garis."
+  },
+  {
+    "clip": "contoh-soal-01",
+    "title": "Soal 01 — Gradien dari sudut",
+    "label": "Gradien dari sudut",
+    "focus": "Perhatikan arah sumbu yang menjadi acuan pada grafik."
+  },
+  {
+    "clip": "contoh-soal-02",
+    "title": "Soal 02 — Matriks dan garis sejajar",
+    "label": "Matriks & garis sejajar",
+    "focus": "Baca informasi tentang tiap garis dari bentuk matriks."
+  },
+  {
+    "clip": "contoh-soal-03",
+    "title": "Soal 03 — Gradien dari dua titik",
+    "label": "Gradien dari dua titik",
+    "focus": "Gunakan koordinat titik untuk membandingkan kemiringan."
+  },
+  {
+    "clip": "contoh-soal-04",
+    "title": "Soal 04 — SPLDV dan garis berimpit",
+    "label": "SPLDV & garis berimpit",
+    "focus": "Hubungkan banyaknya solusi dengan posisi dua garis."
+  },
+  {
+    "clip": "contoh-soal-05",
+    "title": "Soal 05 — Parameter garis tegak lurus",
+    "label": "Garis tegak lurus",
+    "focus": "Perhatikan bagaimana parameter memengaruhi kemiringan."
+  },
+  {
+    "clip": "contoh-soal-06",
+    "title": "Soal 06 — Gradien dan sudut radian",
+    "label": "Gradien & sudut radian",
+    "focus": "Hubungkan sudut dalam radian dengan arah garis."
+  },
+  {
+    "clip": "contoh-soal-07",
+    "title": "Soal 07 — Hubungan garis dari matriks",
+    "label": "Posisi garis dari matriks",
+    "focus": "Ubah informasi dalam matriks menjadi dua persamaan garis."
+  }
+]

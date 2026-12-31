@@ -1,0 +1,8 @@
+Dua garis ini saling tegak lurus. Bisa ketemu nilai em dalam dua belas detik? Coba dulu.
+Cari dulu gradien garis pertama. Dari empat eks tambah dua ye sama dengan lima.
+Gradiennya minus empat per dua, alias minus dua.
+Karena tegak lurus, hasil kali kedua gradien harus minus satu. Jadi gradien kedua pasti setengah.
+Dari persamaan kedua, gradiennya minus em per dua em kurang satu. Samakan dengan setengah.
+Kali silang, dapat minus dua em sama dengan dua em kurang satu. Pindahkan dua em, jadi empat em sama dengan satu.
+Jadi nilai em sama dengan seperempat. Jawabannya C.
+Trik kilat, garis tegak lurus itu A satu A dua tambah B satu B dua sama dengan nol. Empat em tambah empat em kurang dua sama dengan nol.

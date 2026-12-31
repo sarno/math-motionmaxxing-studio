@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Titik pada Garis Sejajar · Contoh Soal 03</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header>
+      <p>BAB 4 · CONTOH SOAL 03</p>
+      <h1>Garis sejajar<br>dua titik</h1>
+    </header>
+    <div class="presenter">
+      <img src="../../../assets/presenter.png" alt="">
+      <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <article class="card">
+      <div class="headings">
+        <h2>Berapa nilai <em>m</em>?</h2>
+        <h2>Ambil garis patokan</h2>
+        <h2>Gradien sejajar sama</h2>
+        <h2>Pasang dua titiknya</h2>
+        <h2>Hitung selisih x dan y</h2>
+        <h2>Samakan &amp; kali silang</h2>
+        <h2>Nilai <em>m</em> ketemu</h2>
+        <h2>Awas tanda minus!</h2>
+      </div>
+      <svg id="graph" viewBox="0 0 820 530" role="img" aria-label="Dua garis sejajar, garis 2x + 3y = 6 dan garis melalui titik (-3, 3) dan (6, m)">
+        <defs>
+          <pattern id="grid" x="305" y="255" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M48 0H0V48" fill="none" stroke="#384353" stroke-width="2"/>
+          </pattern>
+        </defs>
+        <rect x="2" y="2" width="816" height="526" rx="24" fill="#121a27"/>
+        <rect x="2" y="2" width="816" height="526" rx="24" fill="url(#grid)"/>
+        <path class="axis" d="M36 255H784m-18-9 18 9-18 9M305 502V28m-9 18 9-18 9 18"/>
+        <text x="760" y="302" class="axis-label">x</text>
+        <text x="328" y="56" class="axis-label">y</text>
+        <text x="268" y="298" class="axis-label">0</text>
+        <!-- Line 1: 2x + 3y = 6 -> y = 2 - (2/3)x -->
+        <path class="line" d="M132 44L660 395"/>
+        <text x="530" y="195" class="lav-label" font-size="38">2x + 3y = 6</text>
+        <!-- Line 2: through (-3, 3) and (6, -3) -->
+        <path class="line2" d="M84 60L656 441"/>
+        <!-- Points -->
+        <circle cx="161" cy="111" r="11" fill="#83edda" stroke="#121a27" stroke-width="4"/>
+        <text x="48" y="162" class="known-label" font-size="36">(−3, 3)</text>
+        <circle cx="593" cy="399" r="11" fill="#ffdc92" stroke="#121a27" stroke-width="4"/>
+        <text id="pt2-label" x="626" y="424" class="gold-label" font-size="38">(6, m)</text>
+        <!-- Synced chalk overlays -->
+        <g id="hl-parallel">
+          <path class="chalk" d="M372 183l26-8m-16 20 26-8" pathLength="100"/>
+          <path class="chalk" d="M342 252l26-8m-16 20 26-8" pathLength="100"/>
+        </g>
+        <g id="hl-delta">
+          <path class="chalk" d="M161 124V399H580" pathLength="100"/>
+          <text x="176" y="346" class="gold-label" font-size="38">m − 3</text>
+          <text x="374" y="446" text-anchor="middle" class="gold-label" font-size="38">6 − (−3) = 9</text>
+        </g>
+        <g id="hl-pt2">
+          <circle class="chalk" cx="593" cy="399" r="26" pathLength="100"/>
+        </g>
+      </svg>
+
+      <div class="details">
+        <ul class="options" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="-1"></span></li>
+          <li><b>B</b><span data-math="-2"></span></li>
+          <li><b>C</b><span data-math="-3"></span></li>
+          <li><b>D</b><span data-math="-6"></span></li>
+          <li><b>E</b><span data-math="-9"></span></li>
+        </ul>
+        <section class="step">
+          <div class="formula md" data-math="2x + 3y = 6"></div>
+          <p>Ubah ke gradien <span data-math="m_1 = -\frac{A}{B}"></span>.</p>
+        </section>
+        <section class="step">
+          <div class="formula lg known-label" data-math="m_1 = m_2 = -\frac{2}{3}"></div>
+          <p>Dua garis sejajar gradiennya sama.</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="(-3,\,3) \;\text{ dan }\; (6,\,m)"></div>
+          <p>Pakai rumus gradien dua titik.</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="m_2 = \frac{m - 3}{6 - (-3)}"></div>
+          <div class="formula md gold-label" id="denom9" data-math="= \frac{m - 3}{9}"></div>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="\frac{m - 3}{9} = -\frac{2}{3}"></div>
+          <div class="formula md gold-label" id="cross-m" data-math="m - 3 = -6"></div>
+        </section>
+        <section class="step answer">
+          <div class="formula" data-math="m = -3"></div>
+          <p id="answer-letter">Jawaban <b>C</b></p>
+        </section>
+        <section class="step">
+          <div class="tip-pill">ANTI-JEBAKAN</div>
+          <div class="formula md gold-label" data-math="6 - (-3) = 6 + 3 = 9"></div>
+          <p>Hati-hati tanda minus di penyebut.</p>
+        </section>
+      </div>
+    </article>
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>
