@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Diketahui titik A tiga koma tiga, B empat koma minus satu, dan C minus delapan koma minus empat. Sudut perpotongan garis AB dan BC berapa derajat? Jawab dalam dua belas detik.",
+    "start": 0.0,
+    "end": 11.563
+  },
+  {
+    "text": "Nggak perlu gambar presisi pakai busur! Cukup cek gradien garis AB. Minus satu kurang tiga per empat kurang tiga, hasilnya minus empat per satu, alias minus empat.",
+    "start": 12.834,
+    "end": 23.195
+  },
+  {
+    "text": "Lanjut cek gradien garis BC. Hati-hati tanda minus ya, minus empat kurang minus satu itu minus tiga. Dibagi minus dua belas, dapat satu per empat.",
+    "start": 24.468,
+    "end": 34.373
+  },
+  {
+    "text": "Sekarang kalikan kedua gradiennya. Minus empat kali satu per empat sama dengan minus satu. Artinya AB dan BC saling tegak lurus!",
+    "start": 35.646,
+    "end": 44.121
+  },
+  {
+    "text": "Jawabannya D, sembilan puluh derajat. Trik kilatnya, kalau ada soal sudut perpotongan garis, cek perkalian gradiennya dulu siapa tahu minus satu.",
+    "start": 45.384,
+    "end": 54.038
+  }
+]

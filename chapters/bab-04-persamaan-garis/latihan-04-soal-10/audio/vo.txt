@@ -1,0 +1,6 @@
+Ada tiga garis lurus yang semuanya berpotongan di satu titik yang sama. Bisa cari nilai ka dalam dua belas detik?
+Fokus dulu ke dua garis yang angkanya sudah lengkap. Kalikan garis pertama dengan dua, garis kedua dengan tiga, biar koefisien eks sama-sama enam.
+Kurangkan kedua persamaan. Hati-hati jebakan minus ya, dua kurang minus tiga itu lima, bukan minus satu! Jadi ye sama dengan lima.
+Masukin ye sama dengan lima ke garis kedua. Dua eks kurang lima belas sama dengan minus satu, pindah ruas jadi dua eks sama dengan empat belas, ketemu eks sama dengan tujuh.
+Terakhir, tinggal masukin titik tujuh koma lima ke garis ketiga. Minus tujuh tambah dua kali lima, hasilnya tiga.
+Jawabannya E. Trik kilatnya, cari titik potong dari dua garis yang lengkap dulu, baru masukin ke garis yang ada variabel ka.

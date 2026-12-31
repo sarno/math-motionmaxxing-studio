@@ -1,0 +1,5 @@
+Persamaan garis ini ditulis dalam bentuk determinan tiga kali tiga. Bisa cari gradiennya dalam dua belas detik tanpa cara Sarrus?
+Ini trik anti ribetnya! Kalau ada dua baris determinan yang persis sama, nilainya pasti nol. Jadi langsung baca aja baris kedua dan ketiga!
+Saat eks koma ye sama dengan satu koma satu, baris pertama sama persis dengan baris kedua. Saat dua koma tiga, sama dengan baris ketiga. Berarti dua titik itu pasti dilewati garis!
+Tinggal hitung gradien dari satu koma satu dan dua koma tiga. Tiga kurang satu per dua kurang satu, hasilnya dua!
+Jawabannya C. Trik kilatnya, determinan tiga kali tiga untuk garis tinggal ambil dua titik dari baris bawahnya, nggak perlu ekspansi panjang.

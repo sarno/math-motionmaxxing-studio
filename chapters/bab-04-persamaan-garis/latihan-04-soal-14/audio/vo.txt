@@ -1,0 +1,5 @@
+Grafik produksi pabrik per tahun berbentuk garis lurus. Tahun pertama seratus sepuluh unit, tahun ketiga seratus lima puluh unit. Produksi tahun kelima belas berapa? Jawab dalam dua belas detik.
+Karena berupa garis lurus, kenaikan tiap tahunnya selalu sama alias gradien! Dari tahun satu ke tahun tiga naik empat puluh unit dalam dua tahun, jadi naik dua puluh unit per tahun.
+Nah, hati-hati jebakan di sini ya. Dari tahun pertama ke tahun kelima belas itu loncat empat belas tahun, bukan lima belas! Kalau kali lima belas nanti kepleset ke opsi C.
+Tinggal tambahin ke modal awal. Seratus sepuluh tambah empat belas kali dua puluh, yaitu seratus sepuluh tambah dua ratus delapan puluh, hasilnya tiga ratus sembilan puluh unit.
+Jawabannya B. Trik kilatnya, soal cerita garis lurus itu sama aja kayak barisan aritmatika, selalu cek selisih tahunnya.

@@ -1,0 +1,5 @@
+Garis ge memotong sumbu eks di A aa koma nol, dan sumbu ye di B nol koma be. Panjang AB lima dan gradiennya negatif. Pernyataan mana yang benar? Jawab dalam dua belas detik.
+Hitung gradiennya dulu. Be kurang nol per nol kurang aa sama dengan minus be per aa. Karena gradien negatif, maka be per aa positif, artinya aa kali be pasti lebih dari nol!
+Awas jebakan opsi E ya! Tanda sama bukan cuma positif semua di kuadran satu, tapi bisa juga negatif semua di kuadran tiga. Yang pasti aa dan be tidak boleh nol.
+Pakai Pythagoras pada segitiga OAB, aa kuadrat tambah be kuadrat sama dengan dua puluh lima. Karena be kuadrat selalu lebih dari nol, maka aa kuadrat kurang dari dua puluh lima, sehingga aa di antara minus lima dan lima.
+Jawabannya A, minus lima kurang dari aa kurang dari lima, dan aa be lebih dari nol. Trik kilatnya, cek apakah titik potongnya boleh nol sebelum pilih tanda sama dengan.

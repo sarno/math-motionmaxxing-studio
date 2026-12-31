@@ -1,0 +1,5 @@
+Garis ge yaitu ye sama dengan aa eks tambah be, dan garis ha yaitu ye sama dengan pe eks tambah ki, berpotongan membentuk sudut fi. Rumus tangen fi mana yang benar? Jawab dalam dua belas detik.
+Ingat hubungan gradien dengan sudut kemiringan terhadap sumbu eks. Gradien ge sama dengan aa yaitu tangen alfa, dan gradien ha sama dengan pe yaitu tangen beta.
+Dari segitiga di sumbu eks, sudut fi sama dengan alfa kurang beta. Pakai rumus selisih tangen, tangen fi sama dengan tangen alfa kurang tangen beta, per satu tambah tangen alfa kali tangen beta.
+Tinggal substitusi aa dan pe. Awas jangan ketuker sama opsi B ya! Pembilangnya minus, penyebutnya plus. Jadi tangen fi sama dengan aa kurang pe, per satu tambah aa pe.
+Jawabannya A. Trik kilatnya, ingat tangen selisih itu atas ikut tanda kurang, bawah kebalikannya jadi tambah.

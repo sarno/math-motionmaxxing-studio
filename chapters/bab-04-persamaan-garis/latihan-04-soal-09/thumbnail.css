@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #fff1f2; }
+main {
+  position: relative; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 86% 16%, #4a1525, transparent 52%),
+    radial-gradient(ellipse at 14% 84%, #172a4a, transparent 50%),
+    #120c0f;
+}
+header { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; }
+.pill {
+  margin: 0 0 22px; padding: 10px 24px; border-radius: 12px;
+  border: 2.5px solid #522030; border-left: 8px solid #f43f5e;
+  background: #231018; color: #fda4af;
+  font-weight: 850; letter-spacing: .06em;
+}
+h1 { margin: 0; font-weight: 860; line-height: .96; letter-spacing: -.045em; }
+.subtitle { margin: 18px 0 0; color: #93c5fd; font-weight: 780; letter-spacing: -.02em; }
+.diagram { position: absolute; z-index: 1; }
+.portrait { width: 1080px; height: 1920px; padding: 192px 84px; }
+.portrait .pill { font-size: 32px; }
+.portrait h1 { font-size: 118px; }
+.portrait .subtitle { font-size: 46px; }
+.portrait .diagram { width: 912px; left: 84px; top: 904px; }
+.landscape { width: 1280px; height: 720px; padding: 124px 66px; }
+.landscape .pill { font-size: 24px; padding: 8px 18px; margin-bottom: 18px; border-left-width: 6px; }
+.landscape h1 { font-size: 82px; }
+.landscape .subtitle { font-size: 31px; }
+.landscape .diagram { width: 516px; right: 50px; top: 152px; }

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Latihan Soal 4 No. 13 · Gradien dari Determinan 3×3</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header class="top-bar">
+      <div class="presenter">
+        <img src="../../../assets/presenter-azzam.png" alt="">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="title-box">
+        <p class="badge-pill">LATIHAN SOAL 4 · NO. 13</p>
+        <h1>Gradien dari<br>Determinan 3×3</h1>
+      </div>
+    </header>
+
+    <section class="visual-deck">
+      <div class="info-card col">
+        <span class="info-tag">PERSAMAAN GARIS</span>
+        <div class="info-math lg" data-math="\begin{vmatrix} 1 & x & y \\ 1 & 1 & 1 \\ 1 & 2 & 3 \end{vmatrix} = 0"></div>
+      </div>
+      <div class="cond-row">
+        <span class="cond-pill amber">Tanpa cara Sarrus!</span>
+        <span class="cond-pill crimson">Cari gradien (m)</span>
+      </div>
+    </section>
+
+    <article class="answer-deck">
+      <div class="headings">
+        <h2>Berapa gradiennya?</h2>
+        <h2><span class="smart-badge">ANTI RIBET</span> Sifat baris sama</h2>
+        <h2>Langsung dapat 2 titik!</h2>
+        <h2>Hitung gradien dua titik</h2>
+        <h2>Hasil akhir ketemu</h2>
+      </div>
+      <div class="details">
+        <ul class="options" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="1"></span></li>
+          <li><b>B</b><span data-math="-1"></span></li>
+          <li><b>C</b><span data-math="2"></span></li>
+          <li><b>D</b><span data-math="-2"></span></li>
+          <li><b>E</b><span data-math="\dfrac{1}{2}"></span></li>
+        </ul>
+        <section class="step">
+          <div class="tip-pill amber">2 BARIS IDENTIK → DETERMINAN = 0</div>
+          <div class="formula sm" data-math="\text{Baris 1} = \text{Baris 2} \quad\text{atau}\quad \text{Baris 3}"></div>
+          <p>Nggak perlu repot ekspansi Sarrus!</p>
+        </section>
+        <section class="step">
+          <div class="formula md crimson" data-math="(x, y) = (1, 1)"></div>
+          <div class="formula md ice" id="s2-p2" data-math="(x, y) = (2, 3)"></div>
+          <p>Kedua titik ini otomatis terletak pada garis.</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="m = \dfrac{3 - 1}{2 - 1} = \dfrac{2}{1}"></div>
+          <div class="formula xl mint" id="s3-m" data-math="m = 2"></div>
+        </section>
+        <section class="step answer">
+          <div class="formula" data-math="m = 2"></div>
+          <p id="answer-letter">Jawaban <b>C</b></p>
+          <div class="trick-box"><b>TRIK KILAT:</b> Determinan <span data-math="3\times 3"></span> garis cukup baca 2 titik di baris bawah, langsung hitung gradien!</div>
+        </section>
+      </div>
+    </article>
+
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

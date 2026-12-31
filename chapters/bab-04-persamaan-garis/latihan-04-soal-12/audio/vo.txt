@@ -1,0 +1,6 @@
+Gradien ka adalah determinan matriks BC, dan garisnya lewat titik potong A. Mana persamaan garisnya? Jawab dalam dua belas detik.
+Pakai trik anti ribet! Nggak usah kalikan matriks B dan C dulu. Determinan BC sama dengan determinan B kali determinan C. Minus dua kali minus enam, dapat ka sama dengan dua belas.
+Lanjut cari titik potong A dengan menjumlahkan kedua persamaan. Minus ye dan plus ye langsung habis! Tiga eks sama dengan enam, jadi eks sama dengan dua dan ye sama dengan minus satu.
+Sekarang susun persamaan garis lewat dua koma minus satu bergradien dua belas. Awas tanda minus ya, ye kurang minus satu jadi ye tambah satu, sama dengan dua belas kali eks kurang dua.
+Bongkar kanan jadi dua belas eks kurang dua puluh empat. Pindah semua ke kiri, ketemu ye kurang dua belas eks tambah dua puluh lima sama dengan nol.
+Jawabannya B. Trik kilatnya, pakai sifat determinan hasil kali biar nggak buang waktu mengalikan dua matriks.

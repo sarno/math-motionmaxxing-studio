@@ -1,0 +1,192 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #fff1f2; font-family: Inter, system-ui, sans-serif; }
+#stage {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 86% 12%, #451423 0%, transparent 48%),
+    radial-gradient(ellipse at 14% 84%, #172947 0%, transparent 46%),
+    #120c0f;
+}
+
+/* Header Inverted: Circular Azzam LEFT, Sharp Badge + Title RIGHT */
+.top-bar {
+  position: absolute; z-index: 3; top: 90px; left: 56px; width: 882px; height: 204px;
+  display: flex; align-items: center; justify-content: space-between; gap: 28px;
+}
+.presenter {
+  position: relative; flex: 0 0 192px; width: 192px; height: 192px;
+  border-radius: 999px; border: 4px solid #f43f5e;
+  background: radial-gradient(circle at 50% 78%, #4d192a, #160c11 72%);
+  box-shadow: 0 0 0 6px rgba(244, 63, 94, 0.16), 0 0 30px rgba(244, 63, 94, 0.28);
+  overflow: hidden;
+}
+.presenter img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center top; padding-top: 0;
+}
+.voice {
+  position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
+  display: flex; gap: 4px; align-items: center;
+  padding: 5px 10px; border: 2px solid #f43f5e; border-radius: 99px; background: #220e15;
+}
+.voice i { width: 4px; height: 14px; border-radius: 3px; background: #fde68a; }
+.title-box { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.badge-pill {
+  margin: 0; padding: 7px 18px 7px 16px; border-radius: 10px;
+  border: 2px solid #4c1d2c; border-left: 6px solid #f43f5e;
+  background: #221118; color: #fda4af;
+  font-size: 25px; font-weight: 850; letter-spacing: .06em;
+}
+h1 {
+  margin: 0; font-size: 68px; font-weight: 860; line-height: .96; letter-spacing: -2.4px;
+  color: #fff1f2;
+}
+
+/* Dot-Matrix Rose Visual Deck (top crimson accent bar) */
+.visual-deck {
+  position: absolute; z-index: 2; top: 314px; left: 56px; width: 882px; height: 472px;
+  border-radius: 24px; border: 2px solid #3f1d2a; border-top: 5px solid #f43f5e;
+  background-color: #151015;
+  background-image: radial-gradient(rgba(244, 63, 94, 0.22) 1.8px, transparent 1.8px);
+  background-size: 28px 28px;
+  overflow: hidden; padding: 22px 26px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+}
+.visual-deck > svg { width: 826px; height: 420px; display: block; }
+.visual-deck > svg text {
+  font-size: 28px; font-weight: 800; paint-order: stroke; stroke: #151015;
+  stroke-width: 7px; stroke-linejoin: round;
+}
+.axis { fill: none; stroke: #94a3b8; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+.axis-label { fill: #e2e8f0; font-style: italic; }
+.line-crimson { fill: none; stroke: #f43f5e; stroke-width: 8; stroke-linecap: round; }
+.line-ice { fill: none; stroke: #60a5fa; stroke-width: 8; stroke-linecap: round; }
+.line-mint { fill: none; stroke: #4ade80; stroke-width: 8; stroke-linecap: round; }
+.line-amber { fill: none; stroke: #fbbf24; stroke-width: 8; stroke-linecap: round; }
+.chalk-amber { fill: none; stroke: #fbbf24; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.chalk-crimson { fill: none; stroke: #fb7185; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.chalk-ice { fill: none; stroke: #60a5fa; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.chalk-mint { fill: none; stroke: #4ade80; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.crimson { color: #fb7185; fill: #fb7185; }
+.ice { color: #93c5fd; fill: #60a5fa; }
+.mint { color: #86efac; fill: #4ade80; }
+.amber { color: #fde68a; fill: #fbbf24; }
+
+/* Structured Algebra Problem Cards inside Visual Deck */
+.info-card {
+  width: 100%; padding: 17px 24px; border-radius: 18px;
+  border: 2px solid #492332; background: #1c1319;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.info-card.compact { padding: 13px 20px; gap: 12px; }
+.info-card.col { flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 24px 26px; }
+.info-card.ice-b { border-color: #2c4a7a; background: #121b2b; }
+.info-card.amber-b { border-color: #926015; background: #22190c; }
+.info-card.mint-b { border-color: #1f6b41; background: #0f2018; }
+.info-tag {
+  flex: 0 0 auto; padding: 6px 15px; border-radius: 10px;
+  border: 2px solid #f43f5e; background: #31121e; color: #fda4af;
+  font-size: 23px; font-weight: 850; letter-spacing: .05em;
+}
+.info-tag.ice { border-color: #60a5fa; background: #14243e; color: #93c5fd; }
+.info-tag.amber { border-color: #fbbf24; background: #2d200b; color: #fde68a; }
+.info-tag.mint { border-color: #4ade80; background: #102a1d; color: #86efac; }
+.info-math { font-size: 40px; color: #fff1f2; white-space: nowrap; }
+.info-math.lg { font-size: 46px; }
+.info-math.md { font-size: 36px; }
+.info-math.sm { font-size: 31px; }
+.info-math.xs { font-size: 31px; }
+.mat-pair { display: flex; align-items: center; justify-content: center; gap: 22px; flex-wrap: nowrap; }
+.cond-row { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.cond-pill {
+  padding: 9px 22px; border-radius: 10px; border: 2px solid #60a5fa;
+  background: #14243e; color: #bfdbfe; font-size: 27px; font-weight: 820;
+}
+.cond-pill.crimson { border-color: #f43f5e; background: #31121e; color: #fda4af; }
+.cond-pill.amber { border-color: #fbbf24; background: #2d200b; color: #fde68a; }
+.cond-pill.mint { border-color: #4ade80; background: #102a1d; color: #86efac; }
+
+/* Answer Deck (Left Crimson Accent Stripe) */
+.answer-deck {
+  position: absolute; z-index: 3; top: 806px; left: 56px; width: 882px; height: 646px;
+  border-radius: 24px; border: 2px solid #3f1d2a; border-left: 7px solid #f43f5e;
+  background: #181217; overflow: hidden;
+}
+.headings { position: absolute; top: 26px; left: 32px; right: 28px; height: 70px; }
+h2 {
+  position: absolute; inset: 0; margin: 0; display: flex; align-items: center; gap: 14px;
+  font-size: 44px; font-weight: 820; letter-spacing: -1.3px; color: #fff1f2; white-space: nowrap;
+}
+.smart-badge {
+  display: inline-block; padding: 6px 15px; border-radius: 10px;
+  border: 2px solid #fbbf24; background: #2d200b; color: #fde68a;
+  font-size: 22px; font-weight: 850; letter-spacing: .06em;
+}
+.details { position: absolute; inset: 108px 30px 28px; }
+.options {
+  position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr;
+  gap: 14px; margin: 0; padding: 0; list-style: none;
+}
+.options li {
+  display: flex; align-items: center; gap: 20px; padding: 10px 22px;
+  border: 2px solid #492332; border-radius: 16px; background: #110c10; font-size: 48px; font-weight: 760;
+}
+.options b {
+  display: grid; place-items: center; flex: 0 0 54px; height: 54px; font-size: 36px;
+  border-radius: 12px; color: #fde68a; background: #361321; border: 2px solid #f43f5e;
+}
+.options.frac li { font-size: 42px; gap: 16px; padding: 8px 18px; }
+.options.stack { grid-template-columns: 1fr; gap: 12px; }
+.options.stack li { font-size: 42px; padding: 8px 24px; }
+.step {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 22px; padding: 14px 8px; text-align: center;
+}
+.formula { font-size: 62px; white-space: nowrap; color: #fff1f2; }
+.formula.xl { font-size: 88px; }
+.formula.lg { font-size: 72px; }
+.formula.md { font-size: 52px; }
+.formula.sm { font-size: 42px; }
+.formula.xs { font-size: 35px; }
+.formula.xxs { font-size: 31px; }
+/* Accent overrides MUST come after .formula */
+.formula.crimson { color: #fb7185; }
+.formula.ice { color: #93c5fd; }
+.formula.mint { color: #86efac; }
+.formula.amber { color: #fde68a; }
+.step p { margin: 0; font-size: 37px; font-weight: 660; line-height: 1.24; color: #e2cfd6; }
+.tip-pill {
+  padding: 8px 22px; border-radius: 99px; border: 2px solid #f43f5e;
+  background: #33131f; color: #fda4af; font-size: 24px; font-weight: 820; letter-spacing: .04em;
+}
+.tip-pill.amber { border-color: #b47817; background: #2d200b; color: #fde68a; }
+.tip-pill.ice { border-color: #3b82f6; background: #14243e; color: #bfdbfe; }
+.answer {
+  background: #11241b; border-radius: 20px; border: 2px solid #4ade80; color: #86efac; gap: 18px;
+}
+.answer .formula { font-size: 82px; color: #86efac; }
+.answer .formula.md { font-size: 58px; }
+.answer .formula.sm { font-size: 50px; }
+.answer p#answer-letter { font-size: 50px; color: #fde68a; font-weight: 800; margin: 0; }
+.trick-box {
+  padding: 15px 22px; border-radius: 16px; border: 2px solid #b47817;
+  background: #23190b; color: #fef3c7; font-size: 29px; font-weight: 720; line-height: 1.28;
+  max-width: 774px;
+}
+.trick-box b { color: #fde047; letter-spacing: .04em; }
+
+/* Timer, Captions & Progress (same coordinates as Batch 1) */
+#timer { position: absolute; z-index: 4; top: 1474px; left: 56px; width: 882px; }
+.timer-row { display: flex; align-items: center; justify-content: space-between; font-size: 36px; font-weight: 800; color: #fb7185; }
+#seconds { position: relative; width: 92px; height: 68px; text-align: right; color: #fde68a; font-size: 58px; font-variant-numeric: tabular-nums; }
+#seconds span { position: absolute; right: 0; }
+.timer-track, .progress { height: 8px; border-radius: 99px; background: #311a23; overflow: hidden; }
+#timer-fill, #progress-fill {
+  height: 100%; border-radius: inherit; transform-origin: left center;
+  background: linear-gradient(90deg, #f43f5e 0%, #fbbf24 55%, #60a5fa 100%);
+}
+#timer p { margin: 14px 0 0; font-size: 36px; color: #dfc7cf; }
+#captions { position: absolute; z-index: 4; top: 1620px; left: 56px; width: 882px; height: 130px; }
+.caption { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font-size: 46px; font-weight: 760; line-height: 1.12; }
+.caption div { padding: 12px 24px; border: 2px solid #7a2940; border-radius: 18px; background: #1c1016; }
+.progress { position: absolute; z-index: 4; top: 1774px; left: 56px; width: 882px; }
+.katex { font-size: 1.04em; }
