@@ -1,0 +1,6 @@
+Garis ge lewat satu koma minus dua dan tiga koma satu. Cari persamaan garis ha yang lewat minus satu koma dua dan sejajar ge dalam dua belas detik.
+Pertama, hitung gradien garis ge. Hati-hati tanda minus ya, satu kurang minus dua itu tiga! Dibagi tiga kurang satu, hasilnya tiga per dua.
+Ini trik anti pecahannya! Kalau gradiennya tiga per dua, persamaan garis sejajarnya pasti berbentuk tiga eks kurang dua ye sama dengan ce. Nggak usah masukin rumus panjang!
+Langsung substitusi titik minus satu koma dua ke ruas kiri. Tiga kali minus satu kurang dua kali dua, dapat minus tiga kurang empat sama dengan minus tujuh.
+Pindah minus tujuh ke kiri jadi plus tujuh. Ketemu tiga eks kurang dua ye tambah tujuh sama dengan nol.
+Jawabannya E. Trik kilatnya, gradien AA per BE langsung jadi AA eks kurang BE ye sama dengan ce, tinggal masukin titiknya.

@@ -1,0 +1,195 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #eff6ff; font-family: Inter, system-ui, sans-serif; }
+#stage {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 16% 12%, #0f2b5c 0%, transparent 48%),
+    radial-gradient(ellipse at 86% 84%, #0c3540 0%, transparent 46%),
+    #070d1a;
+}
+
+/* Header Blueprint: Technical Tag + Title LEFT, Framed Square Azzam RIGHT */
+.top-bar {
+  position: absolute; z-index: 3; top: 90px; left: 56px; width: 882px; height: 204px;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+}
+.title-box { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.badge-pill {
+  margin: 0; padding: 7px 18px; border-radius: 6px;
+  border: 2px solid #3b82f6; background: #0c1f40; color: #fde047;
+  font-size: 25px; font-weight: 850; letter-spacing: .07em;
+}
+h1 {
+  margin: 0; font-size: 68px; font-weight: 860; line-height: .96; letter-spacing: -2.4px;
+  color: #eff6ff;
+}
+.presenter {
+  position: relative; flex: 0 0 192px; width: 192px; height: 192px;
+  border-radius: 18px; border: 3px solid #60a5fa;
+  background: radial-gradient(circle at 50% 78%, #163b73, #091326 72%);
+  box-shadow: 0 0 0 4px #070d1a, 0 0 0 6px rgba(96, 165, 250, 0.45), 0 0 28px rgba(59, 130, 246, 0.25);
+  overflow: hidden;
+}
+.presenter img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center top; padding-top: 0;
+}
+.voice {
+  position: absolute; right: 10px; bottom: 10px;
+  display: flex; gap: 4px; align-items: center;
+  padding: 5px 8px; border: 2px solid #60a5fa; border-radius: 8px; background: #0a1b38;
+}
+.voice i { width: 4px; height: 14px; border-radius: 2px; background: #fde047; }
+
+/* Orthogonal Blueprint Grid Visual Deck with yellow corner ticks */
+.visual-deck {
+  position: absolute; z-index: 2; top: 314px; left: 56px; width: 882px; height: 472px;
+  border-radius: 18px; border: 2px solid #2563eb;
+  background-color: #0a1529;
+  background-image:
+    linear-gradient(rgba(59, 130, 246, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.16) 1px, transparent 1px);
+  background-size: 28px 28px;
+  overflow: hidden; padding: 22px 26px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+}
+.tick { position: absolute; width: 22px; height: 22px; border-color: #facc15; border-style: solid; pointer-events: none; z-index: 5; }
+.tick.tl { top: 8px; left: 8px; border-width: 4px 0 0 4px; }
+.tick.tr { top: 8px; right: 8px; border-width: 4px 4px 0 0; }
+.tick.bl { bottom: 8px; left: 8px; border-width: 0 0 4px 4px; }
+.tick.br { bottom: 8px; right: 8px; border-width: 0 4px 4px 0; }
+
+.visual-deck > svg { width: 826px; height: 420px; display: block; }
+.visual-deck > svg text {
+  font-size: 28px; font-weight: 800; paint-order: stroke; stroke: #0a1529;
+  stroke-width: 7px; stroke-linejoin: round;
+}
+.axis { fill: none; stroke: #94a3b8; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+.axis-label { fill: #dbeafe; font-style: italic; }
+.line-cobalt { fill: none; stroke: #60a5fa; stroke-width: 8; stroke-linecap: round; }
+.line-yellow { fill: none; stroke: #facc15; stroke-width: 8; stroke-linecap: round; }
+.line-teal { fill: none; stroke: #2dd4bf; stroke-width: 8; stroke-linecap: round; }
+.line-coral { fill: none; stroke: #fb7185; stroke-width: 8; stroke-linecap: round; }
+.chalk-yellow { fill: none; stroke: #facc15; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.chalk-cobalt { fill: none; stroke: #60a5fa; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.chalk-teal { fill: none; stroke: #2dd4bf; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.chalk-coral { fill: none; stroke: #fb7185; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.cobalt { color: #93c5fd; fill: #60a5fa; }
+.yellow { color: #fde047; fill: #facc15; }
+.teal { color: #5eead4; fill: #2dd4bf; }
+.coral { color: #fda4af; fill: #fb7185; }
+
+/* Structured Algebra Problem Cards inside Visual Deck */
+.info-card {
+  width: 100%; padding: 18px 24px; border-radius: 14px;
+  border: 2px solid #254b8a; background: #0e1d36;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.info-card.col { flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 24px 26px; }
+.info-card.teal-b { border-color: #1c6b66; background: #0c2329; }
+.info-card.yellow-b { border-color: #8f7414; background: #1f1b0a; }
+.info-tag {
+  flex: 0 0 auto; padding: 6px 15px; border-radius: 6px;
+  border: 2px solid #3b82f6; background: #0c234a; color: #93c5fd;
+  font-size: 23px; font-weight: 850; letter-spacing: .06em;
+}
+.info-tag.teal { border-color: #2dd4bf; background: #0d2f2f; color: #5eead4; }
+.info-tag.yellow { border-color: #facc15; background: #2c2408; color: #fde047; }
+.info-math { font-size: 40px; color: #eff6ff; white-space: nowrap; }
+.info-math.xl { font-size: 54px; }
+.info-math.lg { font-size: 46px; }
+.info-math.md { font-size: 36px; }
+.info-math.sm { font-size: 31px; }
+.cond-row { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.cond-pill {
+  padding: 9px 22px; border-radius: 8px; border: 2px solid #facc15;
+  background: #2b2309; color: #fde047; font-size: 27px; font-weight: 820;
+}
+.cond-pill.cobalt { border-color: #3b82f6; background: #0c234a; color: #bfdbfe; }
+.cond-pill.teal { border-color: #2dd4bf; background: #0d2f2f; color: #99f6e4; }
+
+/* Answer Deck (Right Cobalt Accent Stripe) */
+.answer-deck {
+  position: absolute; z-index: 3; top: 806px; left: 56px; width: 882px; height: 646px;
+  border-radius: 18px; border: 2px solid #1e3a8a; border-right: 7px solid #3b82f6;
+  background: #0d182d; overflow: hidden;
+}
+.headings { position: absolute; top: 26px; left: 30px; right: 32px; height: 70px; }
+h2 {
+  position: absolute; inset: 0; margin: 0; display: flex; align-items: center; gap: 14px;
+  font-size: 44px; font-weight: 820; letter-spacing: -1.3px; color: #eff6ff; white-space: nowrap;
+}
+.smart-badge {
+  display: inline-block; padding: 6px 15px; border-radius: 6px;
+  border: 2px solid #facc15; background: #2b2309; color: #fde047;
+  font-size: 22px; font-weight: 850; letter-spacing: .06em;
+}
+.details { position: absolute; inset: 108px 30px 28px; }
+.options {
+  position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr;
+  gap: 14px; margin: 0; padding: 0; list-style: none;
+}
+.options li {
+  display: flex; align-items: center; gap: 20px; padding: 10px 22px;
+  border: 2px solid #1e3a8a; border-radius: 12px; background: #081121; font-size: 48px; font-weight: 760;
+}
+.options b {
+  display: grid; place-items: center; flex: 0 0 54px; height: 54px; font-size: 36px;
+  border-radius: 8px; color: #fde047; background: #132d5e; border: 2px solid #60a5fa;
+}
+.options.frac li { font-size: 38px; gap: 14px; padding: 8px 16px; }
+.options.stack { grid-template-columns: 1fr; gap: 12px; }
+.options.stack li { font-size: 42px; padding: 8px 24px; }
+.options.stack.tall li { font-size: 36px; padding: 6px 22px; }
+.step {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 22px; padding: 14px 8px; text-align: center;
+}
+.formula { font-size: 62px; white-space: nowrap; color: #eff6ff; }
+.formula.xl { font-size: 88px; }
+.formula.lg { font-size: 72px; }
+.formula.md { font-size: 52px; }
+.formula.sm { font-size: 42px; }
+.formula.xs { font-size: 35px; }
+.formula.xxs { font-size: 31px; }
+/* Accent overrides MUST come after .formula */
+.formula.cobalt { color: #93c5fd; }
+.formula.yellow { color: #fde047; }
+.formula.teal { color: #5eead4; }
+.formula.coral { color: #fda4af; }
+.step p { margin: 0; font-size: 37px; font-weight: 660; line-height: 1.24; color: #cbd5e1; }
+.tip-pill {
+  padding: 8px 22px; border-radius: 99px; border: 2px solid #fb7185;
+  background: #2f1420; color: #fda4af; font-size: 24px; font-weight: 820; letter-spacing: .04em;
+}
+.tip-pill.yellow { border-color: #ca8a04; background: #2b2309; color: #fde047; }
+.tip-pill.teal { border-color: #2dd4bf; background: #0d2f2f; color: #99f6e4; }
+.answer {
+  background: #0c2628; border-radius: 16px; border: 2px solid #2dd4bf; color: #5eead4; gap: 18px;
+}
+.answer .formula { font-size: 82px; color: #5eead4; }
+.answer .formula.md { font-size: 56px; }
+.answer .formula.sm { font-size: 48px; }
+.answer p#answer-letter { font-size: 50px; color: #fde047; font-weight: 800; margin: 0; }
+.trick-box {
+  padding: 15px 22px; border-radius: 12px; border: 2px solid #ca8a04;
+  background: #221c07; color: #fef9c3; font-size: 29px; font-weight: 720; line-height: 1.28;
+  max-width: 774px;
+}
+.trick-box b { color: #fde047; letter-spacing: .04em; }
+
+/* Timer, Captions & Progress (same coordinates as Batch 1 & 2) */
+#timer { position: absolute; z-index: 4; top: 1474px; left: 56px; width: 882px; }
+.timer-row { display: flex; align-items: center; justify-content: space-between; font-size: 36px; font-weight: 800; color: #60a5fa; }
+#seconds { position: relative; width: 92px; height: 68px; text-align: right; color: #fde047; font-size: 58px; font-variant-numeric: tabular-nums; }
+#seconds span { position: absolute; right: 0; }
+.timer-track, .progress { height: 8px; border-radius: 99px; background: #162b4d; overflow: hidden; }
+#timer-fill, #progress-fill {
+  height: 100%; border-radius: inherit; transform-origin: left center;
+  background: linear-gradient(90deg, #3b82f6 0%, #2dd4bf 55%, #facc15 100%);
+}
+#timer p { margin: 14px 0 0; font-size: 36px; color: #cbd5e1; }
+#captions { position: absolute; z-index: 4; top: 1620px; left: 56px; width: 882px; height: 130px; }
+.caption { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font-size: 46px; font-weight: 760; line-height: 1.12; }
+.caption div { padding: 12px 24px; border: 2px solid #2563eb; border-radius: 14px; background: #0c182e; }
+.progress { position: absolute; z-index: 4; top: 1774px; left: 56px; width: 882px; }
+.katex { font-size: 1.04em; }

@@ -1,0 +1,6 @@
+Cari persamaan garis yang lewat titik potong dua garis ini dan tegak lurus garis dua eks tambah tiga ye sama dengan empat. Jawab dalam dua belas detik.
+Cari titik potong dulu pakai substitusi kilat! Dari garis kedua, ye sama dengan tiga eks tambah lima. Masukin ke garis pertama.
+Dua eks tambah sembilan eks tambah lima belas sama dengan empat. Jadi sebelas eks sama dengan minus sebelas, ketemu eks minus satu dan ye sama dengan dua.
+Sekarang pakai trik tegak lurus. Dua eks tambah tiga ye langsung ditukar jadi tiga eks kurang dua ye sama dengan ce. Masukin minus satu koma dua, dapat minus tujuh.
+Hati-hati pindah ruas! Minus tujuh ke kiri jadi plus tujuh. Ketemu tiga eks kurang dua ye tambah tujuh sama dengan nol.
+Jawabannya C. Trik kilatnya, jangan kejebak opsi D yang minus tujuh, selalu cek tanda saat pindah ruas.

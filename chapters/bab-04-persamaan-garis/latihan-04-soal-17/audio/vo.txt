@@ -1,0 +1,5 @@
+Cari persamaan garis yang memotong tegak lurus garis eks kurang tiga ye kurang lima sama dengan nol di titik dua koma minus satu. Bisa dalam dua belas detik?
+Jangan repot cari gradien pecahan! Pakai trik tukar koefisien dan balik tanda tengah. Eks kurang tiga ye langsung berubah jadi tiga eks tambah ye sama dengan ce.
+Sekarang langsung masukin titik potong dua koma minus satu. Tiga kali dua tambah minus satu, dapat enam kurang satu sama dengan lima.
+Hati-hati jebakan opsi A ya! Lima di ruas kanan kalau pindah ke kiri jadi minus lima. Jadi tiga eks tambah ye kurang lima sama dengan nol.
+Jawabannya E. Trik kilatnya, untuk garis tegak lurus tinggal tukar koefisien eks dan ye lalu balik satu tanda di tengah.

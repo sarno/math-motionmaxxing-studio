@@ -1,0 +1,872 @@
+[
+  {
+    "word": "Garis",
+    "start": 0.099,
+    "end": 0.46,
+    "est": false
+  },
+  {
+    "word": "ge",
+    "start": 0.46,
+    "end": 0.568,
+    "est": false
+  },
+  {
+    "word": "lewat",
+    "start": 0.568,
+    "end": 0.808,
+    "est": false
+  },
+  {
+    "word": "satu",
+    "start": 0.808,
+    "end": 1.061,
+    "est": false
+  },
+  {
+    "word": "koma",
+    "start": 1.061,
+    "end": 1.241,
+    "est": false
+  },
+  {
+    "word": "minus",
+    "start": 1.241,
+    "end": 1.505,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 1.505,
+    "end": 1.83,
+    "est": false
+  },
+  {
+    "word": "dan",
+    "start": 1.83,
+    "end": 2.022,
+    "est": false
+  },
+  {
+    "word": "tiga",
+    "start": 2.022,
+    "end": 2.311,
+    "est": false
+  },
+  {
+    "word": "koma",
+    "start": 2.311,
+    "end": 2.491,
+    "est": false
+  },
+  {
+    "word": "satu.",
+    "start": 2.491,
+    "end": 2.996,
+    "est": false
+  },
+  {
+    "word": "Cari",
+    "start": 3.799,
+    "end": 4.015,
+    "est": false
+  },
+  {
+    "word": "persamaan",
+    "start": 4.015,
+    "end": 4.46,
+    "est": false
+  },
+  {
+    "word": "garis",
+    "start": 4.46,
+    "end": 4.724,
+    "est": false
+  },
+  {
+    "word": "ha",
+    "start": 4.724,
+    "end": 4.917,
+    "est": false
+  },
+  {
+    "word": "yang",
+    "start": 4.917,
+    "end": 5.073,
+    "est": false
+  },
+  {
+    "word": "lewat",
+    "start": 5.073,
+    "end": 5.313,
+    "est": false
+  },
+  {
+    "word": "minus",
+    "start": 5.313,
+    "end": 5.518,
+    "est": false
+  },
+  {
+    "word": "satu",
+    "start": 5.518,
+    "end": 5.734,
+    "est": false
+  },
+  {
+    "word": "koma",
+    "start": 5.734,
+    "end": 5.926,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 5.926,
+    "end": 6.263,
+    "est": false
+  },
+  {
+    "word": "dan",
+    "start": 6.263,
+    "end": 6.431,
+    "est": false
+  },
+  {
+    "word": "sejajar",
+    "start": 6.431,
+    "end": 6.924,
+    "est": false
+  },
+  {
+    "word": "ge",
+    "start": 6.924,
+    "end": 7.116,
+    "est": false
+  },
+  {
+    "word": "dalam",
+    "start": 7.116,
+    "end": 7.393,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 7.393,
+    "end": 7.537,
+    "est": false
+  },
+  {
+    "word": "belas",
+    "start": 7.537,
+    "end": 7.777,
+    "est": false
+  },
+  {
+    "word": "detik.",
+    "start": 7.777,
+    "end": 8.162,
+    "est": false
+  },
+  {
+    "word": "Pertama,",
+    "start": 9.525,
+    "end": 10.198,
+    "est": false
+  },
+  {
+    "word": "hitung",
+    "start": 10.463,
+    "end": 10.787,
+    "est": false
+  },
+  {
+    "word": "gradien",
+    "start": 10.787,
+    "end": 11.148,
+    "est": false
+  },
+  {
+    "word": "garis",
+    "start": 11.148,
+    "end": 11.496,
+    "est": false
+  },
+  {
+    "word": "ge.",
+    "start": 11.496,
+    "end": 11.845,
+    "est": false
+  },
+  {
+    "word": "Hati-hati",
+    "start": 12.648,
+    "end": 13.177,
+    "est": false
+  },
+  {
+    "word": "tanda",
+    "start": 13.177,
+    "end": 13.405,
+    "est": false
+  },
+  {
+    "word": "minus",
+    "start": 13.405,
+    "end": 13.694,
+    "est": false
+  },
+  {
+    "word": "ya,",
+    "start": 13.694,
+    "end": 14.006,
+    "est": false
+  },
+  {
+    "word": "satu",
+    "start": 14.247,
+    "end": 14.523,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 14.523,
+    "end": 14.703,
+    "est": false
+  },
+  {
+    "word": "minus",
+    "start": 14.703,
+    "end": 14.992,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 14.992,
+    "end": 15.124,
+    "est": false
+  },
+  {
+    "word": "itu",
+    "start": 15.124,
+    "end": 15.304,
+    "est": false
+  },
+  {
+    "word": "tiga!",
+    "start": 15.304,
+    "end": 15.785,
+    "est": false
+  },
+  {
+    "word": "Dibagi",
+    "start": 16.59,
+    "end": 17.047,
+    "est": false
+  },
+  {
+    "word": "tiga",
+    "start": 17.047,
+    "end": 17.3,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 17.3,
+    "end": 17.504,
+    "est": false
+  },
+  {
+    "word": "satu,",
+    "start": 17.504,
+    "end": 18.045,
+    "est": false
+  },
+  {
+    "word": "hasilnya",
+    "start": 18.309,
+    "end": 18.814,
+    "est": false
+  },
+  {
+    "word": "tiga",
+    "start": 18.814,
+    "end": 19.102,
+    "est": false
+  },
+  {
+    "word": "per",
+    "start": 19.102,
+    "end": 19.223,
+    "est": false
+  },
+  {
+    "word": "dua.",
+    "start": 19.223,
+    "end": 19.667,
+    "est": false
+  },
+  {
+    "word": "Ini",
+    "start": 21.039,
+    "end": 21.316,
+    "est": false
+  },
+  {
+    "word": "trik",
+    "start": 21.316,
+    "end": 21.532,
+    "est": false
+  },
+  {
+    "word": "anti",
+    "start": 21.532,
+    "end": 21.76,
+    "est": false
+  },
+  {
+    "word": "pecahannya!",
+    "start": 21.76,
+    "end": 22.445,
+    "est": false
+  },
+  {
+    "word": "Kalau",
+    "start": 23.26,
+    "end": 23.476,
+    "est": false
+  },
+  {
+    "word": "gradiennya",
+    "start": 23.476,
+    "end": 23.933,
+    "est": false
+  },
+  {
+    "word": "tiga",
+    "start": 23.933,
+    "end": 24.161,
+    "est": false
+  },
+  {
+    "word": "per",
+    "start": 24.161,
+    "end": 24.281,
+    "est": false
+  },
+  {
+    "word": "dua,",
+    "start": 24.281,
+    "end": 24.726,
+    "est": false
+  },
+  {
+    "word": "persamaan",
+    "start": 24.991,
+    "end": 25.459,
+    "est": false
+  },
+  {
+    "word": "garis",
+    "start": 25.459,
+    "end": 25.676,
+    "est": false
+  },
+  {
+    "word": "sejajarnya",
+    "start": 25.676,
+    "end": 26.18,
+    "est": false
+  },
+  {
+    "word": "pasti",
+    "start": 26.18,
+    "end": 26.505,
+    "est": false
+  },
+  {
+    "word": "berbentuk",
+    "start": 26.505,
+    "end": 26.89,
+    "est": false
+  },
+  {
+    "word": "tiga",
+    "start": 26.89,
+    "end": 27.154,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 27.154,
+    "end": 27.334,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 27.334,
+    "end": 27.587,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 27.587,
+    "end": 27.743,
+    "est": false
+  },
+  {
+    "word": "ye",
+    "start": 27.743,
+    "end": 27.851,
+    "est": false
+  },
+  {
+    "word": "sama",
+    "start": 27.851,
+    "end": 28.164,
+    "est": false
+  },
+  {
+    "word": "dengan",
+    "start": 28.164,
+    "end": 28.44,
+    "est": false
+  },
+  {
+    "word": "ce.",
+    "start": 28.44,
+    "end": 28.813,
+    "est": false
+  },
+  {
+    "word": "Nggak",
+    "start": 29.619,
+    "end": 29.811,
+    "est": false
+  },
+  {
+    "word": "usah",
+    "start": 29.811,
+    "end": 30.028,
+    "est": false
+  },
+  {
+    "word": "masukin",
+    "start": 30.028,
+    "end": 30.388,
+    "est": false
+  },
+  {
+    "word": "rumus",
+    "start": 30.388,
+    "end": 30.616,
+    "est": false
+  },
+  {
+    "word": "panjang!",
+    "start": 30.616,
+    "end": 31.193,
+    "est": false
+  },
+  {
+    "word": "Langsung",
+    "start": 32.553,
+    "end": 32.95,
+    "est": false
+  },
+  {
+    "word": "substitusi",
+    "start": 32.95,
+    "end": 33.503,
+    "est": false
+  },
+  {
+    "word": "titik",
+    "start": 33.503,
+    "end": 33.767,
+    "est": false
+  },
+  {
+    "word": "minus",
+    "start": 33.767,
+    "end": 33.983,
+    "est": false
+  },
+  {
+    "word": "satu",
+    "start": 33.983,
+    "end": 34.296,
+    "est": false
+  },
+  {
+    "word": "koma",
+    "start": 34.296,
+    "end": 34.512,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 34.512,
+    "end": 34.753,
+    "est": false
+  },
+  {
+    "word": "ke",
+    "start": 34.753,
+    "end": 34.849,
+    "est": false
+  },
+  {
+    "word": "ruas",
+    "start": 34.849,
+    "end": 35.077,
+    "est": false
+  },
+  {
+    "word": "kiri.",
+    "start": 35.077,
+    "end": 35.522,
+    "est": false
+  },
+  {
+    "word": "Tiga",
+    "start": 36.336,
+    "end": 36.565,
+    "est": false
+  },
+  {
+    "word": "kali",
+    "start": 36.565,
+    "end": 36.733,
+    "est": false
+  },
+  {
+    "word": "minus",
+    "start": 36.733,
+    "end": 36.985,
+    "est": false
+  },
+  {
+    "word": "satu",
+    "start": 36.985,
+    "end": 37.226,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 37.226,
+    "end": 37.478,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 37.478,
+    "end": 37.622,
+    "est": false
+  },
+  {
+    "word": "kali",
+    "start": 37.622,
+    "end": 37.803,
+    "est": false
+  },
+  {
+    "word": "dua,",
+    "start": 37.803,
+    "end": 38.247,
+    "est": false
+  },
+  {
+    "word": "dapat",
+    "start": 38.536,
+    "end": 38.812,
+    "est": false
+  },
+  {
+    "word": "minus",
+    "start": 38.812,
+    "end": 39.053,
+    "est": false
+  },
+  {
+    "word": "tiga",
+    "start": 39.053,
+    "end": 39.281,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 39.281,
+    "end": 39.485,
+    "est": false
+  },
+  {
+    "word": "empat",
+    "start": 39.485,
+    "end": 39.714,
+    "est": false
+  },
+  {
+    "word": "sama",
+    "start": 39.714,
+    "end": 40.026,
+    "est": false
+  },
+  {
+    "word": "dengan",
+    "start": 40.026,
+    "end": 40.267,
+    "est": false
+  },
+  {
+    "word": "minus",
+    "start": 40.267,
+    "end": 40.495,
+    "est": false
+  },
+  {
+    "word": "tujuh.",
+    "start": 40.495,
+    "end": 41.012,
+    "est": false
+  },
+  {
+    "word": "Pindah",
+    "start": 42.387,
+    "end": 42.7,
+    "est": false
+  },
+  {
+    "word": "minus",
+    "start": 42.7,
+    "end": 42.916,
+    "est": false
+  },
+  {
+    "word": "tujuh",
+    "start": 42.916,
+    "end": 43.289,
+    "est": false
+  },
+  {
+    "word": "ke",
+    "start": 43.289,
+    "end": 43.373,
+    "est": false
+  },
+  {
+    "word": "kiri",
+    "start": 43.373,
+    "end": 43.685,
+    "est": false
+  },
+  {
+    "word": "jadi",
+    "start": 43.685,
+    "end": 43.914,
+    "est": false
+  },
+  {
+    "word": "plus",
+    "start": 43.914,
+    "end": 44.142,
+    "est": false
+  },
+  {
+    "word": "tujuh.",
+    "start": 44.142,
+    "end": 44.659,
+    "est": false
+  },
+  {
+    "word": "Ketemu",
+    "start": 45.462,
+    "end": 45.787,
+    "est": false
+  },
+  {
+    "word": "tiga",
+    "start": 45.787,
+    "end": 46.027,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 46.027,
+    "end": 46.219,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 46.219,
+    "end": 46.484,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 46.484,
+    "end": 46.664,
+    "est": false
+  },
+  {
+    "word": "ye",
+    "start": 46.664,
+    "end": 46.856,
+    "est": false
+  },
+  {
+    "word": "tambah",
+    "start": 46.856,
+    "end": 47.133,
+    "est": false
+  },
+  {
+    "word": "tujuh",
+    "start": 47.133,
+    "end": 47.385,
+    "est": false
+  },
+  {
+    "word": "sama",
+    "start": 47.385,
+    "end": 47.662,
+    "est": false
+  },
+  {
+    "word": "dengan",
+    "start": 47.662,
+    "end": 47.902,
+    "est": false
+  },
+  {
+    "word": "nol.",
+    "start": 47.902,
+    "end": 48.275,
+    "est": false
+  },
+  {
+    "word": "Jawabannya",
+    "start": 49.64,
+    "end": 50.217,
+    "est": false
+  },
+  {
+    "word": "E.",
+    "start": 50.217,
+    "end": 50.506,
+    "est": false
+  },
+  {
+    "word": "Trik",
+    "start": 50.506,
+    "end": 50.722,
+    "est": false
+  },
+  {
+    "word": "kilatnya,",
+    "start": 50.722,
+    "end": 51.335,
+    "est": false
+  },
+  {
+    "word": "gradien",
+    "start": 51.587,
+    "end": 51.948,
+    "est": false
+  },
+  {
+    "word": "AA",
+    "start": 51.948,
+    "end": 52.104,
+    "est": false
+  },
+  {
+    "word": "per",
+    "start": 52.104,
+    "end": 52.236,
+    "est": false
+  },
+  {
+    "word": "BE",
+    "start": 52.236,
+    "end": 52.357,
+    "est": false
+  },
+  {
+    "word": "langsung",
+    "start": 52.357,
+    "end": 52.729,
+    "est": false
+  },
+  {
+    "word": "jadi",
+    "start": 52.729,
+    "end": 52.957,
+    "est": false
+  },
+  {
+    "word": "AA",
+    "start": 52.957,
+    "end": 53.09,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 53.09,
+    "end": 53.258,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 53.258,
+    "end": 53.51,
+    "est": false
+  },
+  {
+    "word": "BE",
+    "start": 53.51,
+    "end": 53.619,
+    "est": false
+  },
+  {
+    "word": "ye",
+    "start": 53.619,
+    "end": 53.679,
+    "est": false
+  },
+  {
+    "word": "sama",
+    "start": 53.679,
+    "end": 53.931,
+    "est": false
+  },
+  {
+    "word": "dengan",
+    "start": 53.931,
+    "end": 54.159,
+    "est": false
+  },
+  {
+    "word": "ce,",
+    "start": 54.159,
+    "end": 54.508,
+    "est": false
+  },
+  {
+    "word": "tinggal",
+    "start": 54.736,
+    "end": 55.001,
+    "est": false
+  },
+  {
+    "word": "masukin",
+    "start": 55.001,
+    "end": 55.349,
+    "est": false
+  },
+  {
+    "word": "titiknya.",
+    "start": 55.349,
+    "end": 55.926,
+    "est": false
+  }
+]

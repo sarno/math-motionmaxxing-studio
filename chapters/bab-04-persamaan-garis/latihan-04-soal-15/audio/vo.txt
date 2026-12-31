@@ -1,0 +1,6 @@
+Dua garis ini berpotongan di titik dua koma minus satu. Bisa cari nilai aa tambah be dalam dua belas detik?
+Titik potong artinya titik itu dilewati kedua garis sekaligus. Langsung masukin eks sama dengan dua dan ye sama dengan minus satu ke garis pertama.
+Dua aa kurang tiga kurang lima sama dengan nol. Jadi dua aa sama dengan delapan, ketemu aa sama dengan empat.
+Sekarang masukin ke garis kedua. Hati-hati jebakan tanda ya, minus be kali minus satu itu plus be! Jadi empat tambah be kurang sembilan sama dengan nol, dapat be sama dengan lima.
+Terakhir tinggal jumlahin, empat tambah lima hasilnya sembilan.
+Jawabannya D. Trik kilatnya, wajib kasih kurung saat substitusi angka negatif biar minus ketemu minus nggak ketuker.

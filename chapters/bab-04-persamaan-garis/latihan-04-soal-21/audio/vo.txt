@@ -1,0 +1,5 @@
+Garis ha memotong sumbu eks positif di A sepanjang tiga, dan sumbu ye positif di B sepanjang empat. Apa persamaan garis ge lewat titik nol yang tegak lurus ha? Jawab dalam dua belas detik.
+Karena di sumbu positif, titik A itu tiga koma nol dan B nol koma empat. Hitung gradien ha pakai selisih ye bagi selisih eks, dapat minus empat per tiga.
+Karena garis ge tegak lurus ha, balik pecahan sekaligus balik tandanya! Minus empat per tiga langsung berubah jadi plus tiga per empat.
+Karena garis ge lewat titik pangkal nol koma nol, konstantanya nol. Jadi persamaannya langsung ye sama dengan tiga per empat eks.
+Jawabannya E. Trik kilatnya, jangan cuma balik pecahan atau cuma balik tanda, untuk tegak lurus wajib balik dua-duanya.

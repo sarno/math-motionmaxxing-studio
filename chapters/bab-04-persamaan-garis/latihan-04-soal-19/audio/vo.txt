@@ -1,0 +1,5 @@
+Titik D ada di ruas AB dengan perbandingan AD banding BD sama dengan dua banding satu. Cari garis lewat D yang tegak lurus tiga eks kurang dua ye tambah empat sama dengan nol dalam dua belas detik.
+Cari titik D dulu pakai rumus kali silang! Satu kali titik A ditambah dua kali titik B, lalu bagi total perbandingan tiga. Hasilnya lima belas per tiga dan dua belas per tiga, jadi D lima koma empat.
+Lanjut pakai trik garis tegak lurus. Tiga eks kurang dua ye ditukar jadi dua eks tambah tiga ye sama dengan ce. Perhatikan opsi, ye ditaruh di depan jadi tiga ye tambah dua eks.
+Masukin titik lima koma empat. Tiga kali empat tambah dua kali lima, hasilnya dua belas tambah sepuluh sama dengan dua puluh dua. Pindah ke kiri jadi kurang dua puluh dua.
+Jawabannya B, tiga ye tambah dua eks kurang dua puluh dua sama dengan nol. Trik kilatnya, perbandingan titik wajib kali silang bobot dan cek urutan variabel di opsi.
