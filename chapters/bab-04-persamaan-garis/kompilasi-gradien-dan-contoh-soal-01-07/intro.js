@@ -33,12 +33,13 @@ document.querySelectorAll('#voice i').forEach((bar, index) => {
 });
 
 const captions = document.querySelector('#captions');
+const captionWordLimit = Number(document.querySelector('#main').dataset.captionWordLimit || 6);
 lines.forEach(line => {
   const tokens = words.filter(word => word.start >= line.start && word.start < line.end);
   let group = [];
   tokens.forEach((word, i) => {
     group.push(word);
-    if (group.length < 6 && !/[!?.,]$/.test(word.word) && i < tokens.length - 1) return;
+    if (group.length < captionWordLimit && !/[!?.,]$/.test(word.word) && i < tokens.length - 1) return;
     const caption = document.createElement('div');
     caption.className = 'caption';
     caption.textContent = group.map(token => token.word).join(' ');

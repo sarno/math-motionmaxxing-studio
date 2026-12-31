@@ -1,0 +1,189 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #f6f4f0; font-family: Inter, system-ui, sans-serif; }
+#stage {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 18% 12%, #4a2819 0%, transparent 48%),
+    radial-gradient(ellipse at 85% 78%, #1d2b3a 0%, transparent 50%),
+    #111014;
+}
+
+/* Inverted Top Header: Presenter LEFT, Title RIGHT */
+.top-bar {
+  position: absolute; z-index: 3; top: 100px; left: 56px; width: 882px; height: 214px;
+  display: flex; align-items: center; gap: 28px;
+}
+.presenter {
+  position: relative; flex: 0 0 196px; width: 196px; height: 214px;
+  border-radius: 28px; border: 3px solid #ff9b54;
+  background: radial-gradient(circle at 50% 80%, #3d2419, #1d181b 72%);
+  overflow: hidden;
+}
+.presenter img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+.voice {
+  position: absolute; right: 10px; bottom: 10px; display: flex; gap: 4px; align-items: center;
+  padding: 6px 8px; border: 2px solid #ff9b54; border-radius: 16px; background: #1c1413;
+}
+.voice i { width: 4px; height: 16px; border-radius: 3px; background: #ffb86c; }
+.title-box { flex: 1; min-width: 0; }
+.eyebrow {
+  margin: 0; font-size: 33px; font-weight: 800; letter-spacing: .07em; color: #ffb86c;
+}
+h1 {
+  margin: 10px 0 0; font-size: 80px; font-weight: 860; line-height: .96; letter-spacing: -3.2px;
+  color: #f8f5ef;
+}
+
+/* 6-Formula Progress Strip */
+.chip-strip {
+  position: absolute; z-index: 3; top: 334px; left: 56px; width: 882px; height: 50px;
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px;
+}
+.chip {
+  position: relative; border-radius: 14px; border: 2px solid #3c3642; background: #18171f;
+  display: grid; place-items: center; font-size: 28px; font-weight: 800; color: #8c8694;
+}
+.chip-on {
+  position: absolute; inset: -2px; border-radius: 14px;
+  border: 2px solid #ff9b54; background: #362116; color: #ffd4a8;
+  display: grid; place-items: center;
+}
+
+/* Upper Formula Hero Card (Left Amber Stripe) */
+.formula-deck {
+  position: absolute; z-index: 3; top: 404px; left: 56px; width: 882px; height: 396px;
+  border-radius: 28px; border: 2px solid #423c49; border-left: 8px solid #ff9b54;
+  background: #1a1921; overflow: hidden;
+}
+.f-beat {
+  position: absolute; inset: 0; padding: 28px 34px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 20px; text-align: center;
+}
+.cat-pill {
+  padding: 8px 22px; border-radius: 99px; border: 2px solid #8a5634;
+  background: #2b1b14; color: #ffb86c; font-size: 28px; font-weight: 800; letter-spacing: .05em;
+}
+.cat-pill.sky { border-color: #36788e; background: #13252d; color: #6ee7ff; }
+.cat-pill.mint { border-color: #499c82; background: #142d28; color: #7cf0c5; }
+.hero-math { font-size: 80px; color: #f8f5ef; white-space: nowrap; }
+.hero-math.lg { font-size: 92px; }
+.hero-math.md { font-size: 62px; }
+.hero-math.sm { font-size: 56px; }
+.hero-note { margin: 0; font-size: 40px; font-weight: 660; line-height: 1.18; color: #e2ddd5; }
+.amber { color: #ffb86c; fill: #ffb86c; }
+.sky { color: #6ee7ff; fill: #6ee7ff; }
+.mint { color: #7cf0c5; fill: #7cf0c5; }
+
+/* Lower Dot-Grid Blueprint Visual Deck */
+.visual-deck {
+  position: absolute; z-index: 2; top: 822px; left: 56px; width: 882px; height: 632px;
+  border-radius: 28px; border: 2px solid #3f3847;
+  background-color: #121218;
+  background-image: radial-gradient(circle, rgba(255, 184, 108, .17) 2px, transparent 2px);
+  background-size: 36px 36px;
+  overflow: hidden;
+}
+.v-beat {
+  position: absolute; inset: 0; padding: 26px 28px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
+}
+.v-beat svg { width: 822px; height: 564px; display: block; }
+.v-beat svg text {
+  font-size: 38px; font-weight: 780; paint-order: stroke; stroke: #121218;
+  stroke-width: 8px; stroke-linejoin: round;
+}
+.axis { fill: none; stroke: #9ca7b8; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.axis-label { fill: #e3e8f0; font-style: italic; }
+.line-amber { fill: none; stroke: #ff9b54; stroke-width: 10; stroke-linecap: round; }
+.line-sky { fill: none; stroke: #6ee7ff; stroke-width: 9; stroke-linecap: round; }
+.chalk-sky {
+  fill: none; stroke: #6ee7ff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 100; stroke-dashoffset: 100;
+}
+.chalk-amber {
+  fill: none; stroke: #ffb86c; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 100; stroke-dashoffset: 100;
+}
+.chalk-mint {
+  fill: none; stroke: #7cf0c5; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 100; stroke-dashoffset: 100;
+}
+
+/* Transformation Cards (Beats 6, 7, 8, 9) */
+.flow-card {
+  width: 100%; padding: 24px 30px; border-radius: 22px;
+  border: 2px solid #3f3847; background: #191822;
+  display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center;
+}
+.flow-card.amber-border { border-color: #a36438; background: #231914; }
+.flow-card.sky-border { border-color: #36788e; background: #132229; }
+.flow-card.mint-border { border-color: #499c82; background: #142d28; }
+.flow-tag {
+  font-size: 26px; font-weight: 800; letter-spacing: .06em; color: #b7b0c0;
+}
+.flow-math { font-size: 56px; color: #f8f5ef; white-space: nowrap; }
+.flow-math.lg { font-size: 64px; }
+.flow-math.sm { font-size: 48px; }
+.flow-arrow { font-size: 40px; font-weight: 800; color: #ffb86c; line-height: 1; }
+.swap-row {
+  display: flex; align-items: center; justify-content: center; gap: 18px;
+  font-size: 34px; font-weight: 760; color: #f6f4f0;
+}
+.swap-badge {
+  padding: 10px 20px; border-radius: 16px; border: 2px solid #ff9b54; background: #2e1d15; color: #ffd09e;
+}
+.swap-badge.sky { border-color: #6ee7ff; background: #142830; color: #9cf0ff; }
+
+/* 3s Mini-Challenge Bar */
+.mini-timer { width: 100%; margin-top: 8px; }
+.mini-timer-row {
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 32px; font-weight: 800; color: #ffb86c; margin-bottom: 10px;
+}
+.mini-timer-row strong { position: relative; width: 64px; height: 44px; text-align: right; font-size: 38px; }
+.mini-timer-row strong span { position: absolute; right: 0; }
+.mini-track { height: 10px; border-radius: 99px; background: #383240; overflow: hidden; }
+#mini-fill { height: 100%; border-radius: inherit; background: linear-gradient(90deg, #ff9b54, #6ee7ff); transform-origin: left center; }
+
+/* Cheat-Sheet Grid (Beat 10) */
+.cheat-grid {
+  width: 100%; height: 100%;
+  display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 1fr);
+  gap: 14px;
+}
+.cheat-item {
+  border-radius: 18px; border: 2px solid #3f3847; border-left: 5px solid #ff9b54;
+  background: #191822; padding: 14px 16px;
+  display: flex; flex-direction: column; justify-content: center; gap: 8px;
+}
+.cheat-item.sky-l { border-left-color: #6ee7ff; }
+.cheat-item.mint-l { border-left-color: #7cf0c5; }
+.cheat-item b { font-size: 25px; letter-spacing: .04em; color: #ffb86c; }
+.cheat-item.sky-l b { color: #6ee7ff; }
+.cheat-item.mint-l b { color: #7cf0c5; }
+.cheat-item span.cm { font-size: 44px; color: #f8f5ef; white-space: nowrap; }
+.cheat-item span.cm.xs { font-size: 34px; }
+.cheat-item span.cm.frac { font-size: 31px; }
+
+/* Captions & Progress */
+#captions { position: absolute; z-index: 4; top: 1492px; left: 56px; width: 882px; height: 148px; }
+.caption {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  text-align: center; font-size: 47px; font-weight: 760; line-height: 1.14;
+}
+.caption div {
+  padding: 13px 24px; border: 2px solid #423c49; border-radius: 20px; background: #17161e;
+}
+.progress {
+  position: absolute; z-index: 4; top: 1678px; left: 56px; width: 882px; height: 8px;
+  border-radius: 99px; background: #36323d; overflow: hidden;
+}
+#progress-fill {
+  height: 100%; border-radius: inherit; transform-origin: left center;
+  background: linear-gradient(90deg, #ff9b54 0%, #6ee7ff 100%);
+}
+.katex { font-size: 1.04em; }

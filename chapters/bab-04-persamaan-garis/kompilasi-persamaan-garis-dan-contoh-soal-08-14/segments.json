@@ -1,0 +1,58 @@
+[
+  {
+    "clip": "02-persamaan-garis-lurus",
+    "title": "B. Persamaan Garis Lurus",
+    "label": "Rumus persamaan garis",
+    "focus": "Pilih bentuk persamaan sesuai titik, gradien, atau titik potong yang diketahui.",
+    "number": "B"
+  },
+  {
+    "clip": "contoh-soal-08",
+    "title": "Soal 08 — Titik potong dua garis",
+    "label": "Titik potong dua garis",
+    "focus": "Cari koordinat yang memenuhi kedua persamaan sekaligus.",
+    "number": "08"
+  },
+  {
+    "clip": "contoh-soal-09",
+    "title": "Soal 09 — Garis pada segitiga sama sisi",
+    "label": "Segitiga sama sisi",
+    "focus": "Gunakan sifat segitiga untuk menentukan arah garis.",
+    "number": "09"
+  },
+  {
+    "clip": "contoh-soal-10",
+    "title": "Soal 10 — Garis tegak lurus melalui titik",
+    "label": "Tegak lurus lewat titik",
+    "focus": "Gunakan titik yang dilalui dan arah garis acuan.",
+    "number": "10"
+  },
+  {
+    "clip": "contoh-soal-11",
+    "title": "Soal 11 — Sudut dan potong sumbu x",
+    "label": "Sudut dan potong sumbu",
+    "focus": "Hubungkan sudut kemiringan dengan titik potong sumbu x.",
+    "number": "11"
+  },
+  {
+    "clip": "contoh-soal-12",
+    "title": "Soal 12 — Titik potong dan garis sejajar",
+    "label": "Titik potong & garis sejajar",
+    "focus": "Temukan titik potong sebelum memakai syarat sejajar.",
+    "number": "12"
+  },
+  {
+    "clip": "contoh-soal-13",
+    "title": "Soal 13 — Diagonal lain persegi",
+    "label": "Diagonal persegi",
+    "focus": "Gunakan titik perpotongan dan sifat diagonal persegi.",
+    "number": "13"
+  },
+  {
+    "clip": "contoh-soal-14",
+    "title": "Soal 14 — Titik terdekat pada garis",
+    "label": "Titik terdekat pada garis",
+    "focus": "Hubungkan jarak terpendek dengan garis tegak lurus.",
+    "number": "14"
+  }
+]

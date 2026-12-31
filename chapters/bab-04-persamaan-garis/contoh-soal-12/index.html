@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Potong Garis &amp; Sejajar · Contoh Soal 12</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header class="top-bar">
+      <div class="presenter">
+        <img src="../../../assets/presenter.png" alt="">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="title-box">
+        <p class="eyebrow">BAB 4 · CONTOH SOAL 12</p>
+        <h1>Titik potong<br>&amp; sejajar</h1>
+      </div>
+    </header>
+
+    <section class="visual-deck">
+      <div class="info-card amber-b" id="card-gh">
+        <span class="info-tag">POTONG A</span>
+        <div class="info-val" data-math="y=-2x+3 \;\text{ \&amp; }\; y=2x-5"></div>
+      </div>
+      <div class="info-card sky-b" id="card-kl">
+        <span class="info-tag sky">GARIS k // ℓ</span>
+        <div class="info-val" data-math="y = 3x + 7"></div>
+      </div>
+      <div class="ask-pill">Potong sumbu y di (0, b) · Cari b</div>
+    </section>
+
+    <article class="answer-deck">
+      <div class="headings">
+        <h2>Berapa nilai <em>b</em>?</h2>
+        <h2>Jumlahkan g dan h</h2>
+        <h2>Eliminasi x cepat</h2>
+        <h2>Koordinat titik A</h2>
+        <h2><span class="smart-badge">SOLUSI SMART</span> Gradien k</h2>
+        <h2>Bentuk langsung garis k</h2>
+        <h2>Substitusi titik A</h2>
+        <h2>TRIK KILAT</h2>
+      </div>
+
+      <div class="details">
+        <ul class="options" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="-7"></span></li>
+          <li><b>B</b><span data-math="-5"></span></li>
+          <li><b>C</b><span data-math="-2"></span></li>
+          <li><b>D</b><span data-math="2"></span></li>
+          <li><b>E</b><span data-math="5"></span></li>
+        </ul>
+        <section class="step">
+          <div class="formula sm" data-math="y = -2x + 3"></div>
+          <div class="formula sm amber" data-math="y = \phantom{-}2x - 5 \;\;(+)"></div>
+          <p>Langsung jumlahkan kedua persamaan!</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="2y = -2"></div>
+          <div class="formula lg mint" id="y-val" data-math="y = -1"></div>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="-1 = -2x + 3 \;\Rightarrow\; x = 2"></div>
+          <div class="formula lg sky" id="pt-a" data-math="A(2, -1)"></div>
+        </section>
+        <section class="step">
+          <div class="tip-pill">SOLUSI SMART · SEJAJAR</div>
+          <div class="formula md amber" data-math="k \parallel (y = 3x + 7) \;\Rightarrow\; m_k = 3"></div>
+          <p>Gradien sama persis dengan garis <em>ℓ</em>.</p>
+        </section>
+        <section class="step">
+          <div class="formula lg sky" data-math="y = 3x + b"></div>
+          <p>Karena memotong sumbu <em>y</em> di (0, <em>b</em>).</p>
+        </section>
+        <section class="step answer">
+          <div class="formula sm" data-math="-1 = 3(2) + b"></div>
+          <div class="formula" data-math="b = -7"></div>
+          <p id="answer-letter">Jawaban <b>A</b></p>
+        </section>
+        <section class="step">
+          <div class="tip-pill">TRIK KILAT · SEJAJAR</div>
+          <div class="formula sm amber" data-math="3x - y = 3(2) - (-1) = 7"></div>
+          <p>Saat <em>x</em> = 0 langsung dapat <em>y</em> = −7!</p>
+        </section>
+      </div>
+    </article>
+
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

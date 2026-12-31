@@ -1,0 +1,8 @@
+Titik mana di garis ye sama dengan tiga eks kurang tujuh yang paling dekat ke satu koma satu? Cari absisnya dalam dua belas detik.
+Ingat konsep emasnya. Jarak terdekat dari titik ke garis itu selalu ditarik tegak lurus.
+Ubah garisnya ke bentuk umum. Pindah ye ke kiri jadi tiga eks kurang ye sama dengan tujuh.
+Pakai solusi smart. Untuk garis tegak lurus lewat satu koma satu, tukar koefisien dan balik tanda tengah.
+Kita langsung dapat eks tambah tiga ye sama dengan satu tambah tiga kali satu, yaitu empat.
+Sekarang substitusi ye sama dengan tiga eks kurang tujuh ke eks tambah tiga ye sama dengan empat.
+Bongkar jadi eks tambah sembilan eks kurang dua puluh satu sama dengan empat. Berarti sepuluh eks sama dengan dua puluh lima.
+Hasilnya eks sama dengan dua koma lima. Jawabannya E. Jauh lebih singkat daripada cara panjang.

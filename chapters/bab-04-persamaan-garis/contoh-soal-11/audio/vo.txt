@@ -1,0 +1,8 @@
+Garis ini memotong sumbu eks di tiga dan membentuk sudut tiga puluh derajat. Persamaannya yang mana? Coba dulu.
+Cari gradiennya dulu dari sudut. Tangen tiga puluh derajat itu sepertiga akar tiga.
+Pakai solusi smart eliminasi. Karena gradiennya positif, pilihan B dan C langsung coret.
+Karena memotong sumbu eks di eks sama dengan tiga, garisnya lewat titik tiga koma nol.
+Pakai rumus titik dan gradien. Tulis ye kurang nol sama dengan sepertiga akar tiga kali eks kurang tiga.
+Kalikan masuk ke dalam kurung. Sepertiga akar tiga kali minus tiga hasilnya minus akar tiga.
+Jadi ye sama dengan sepertiga akar tiga eks kurang akar tiga. Jawabannya A.
+Trik kilat cek cepat, masukkan eks sama dengan tiga. Kalau hasilnya nol, itulah garisnya.

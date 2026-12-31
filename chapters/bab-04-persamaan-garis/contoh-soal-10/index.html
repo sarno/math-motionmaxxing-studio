@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Tegak Lurus Lewat Titik P · Contoh Soal 10</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header class="top-bar">
+      <div class="presenter">
+        <img src="../../../assets/presenter.png" alt="">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="title-box">
+        <p class="eyebrow">BAB 4 · CONTOH SOAL 10</p>
+        <h1>Tegak lurus<br>lewat titik P</h1>
+      </div>
+    </header>
+
+    <section class="visual-deck">
+      <div class="info-card amber-b" id="card-p">
+        <span class="info-tag">TITIK P</span>
+        <div class="info-val" data-math="P(a, 2) \in \ell"></div>
+      </div>
+      <div class="info-card sky-b" id="card-l">
+        <span class="info-tag sky">GARIS ℓ</span>
+        <div class="info-val" data-math="3x - 2y + 1 = 0"></div>
+      </div>
+      <div class="ask-pill">Lewat P &amp; tegak lurus ℓ (⊥)</div>
+    </section>
+
+    <article class="answer-deck">
+      <div class="headings">
+        <h2>Persamaan garisnya?</h2>
+        <h2>Cari nilai <em>a</em> dulu</h2>
+        <h2>Substitusi titik P</h2>
+        <h2>Koordinat titik P</h2>
+        <h2><span class="smart-badge">SOLUSI SMART</span> Tanpa gradien</h2>
+        <h2>Tukar &amp; balik tanda</h2>
+        <h2>Masukkan titik (1, 2)</h2>
+        <h2>Pindah ruas kiri</h2>
+      </div>
+
+      <div class="details">
+        <ul class="options stack" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="2x + 3y - 8 = 0"></span></li>
+          <li><b>B</b><span data-math="2x + 3y - 7 = 0"></span></li>
+          <li><b>C</b><span data-math="2x + 3y + 2 = 0"></span></li>
+          <li><b>D</b><span data-math="2x + 3y + 7 = 0"></span></li>
+          <li><b>E</b><span data-math="2x + 3y + 8 = 0"></span></li>
+        </ul>
+        <section class="step">
+          <div class="formula md" data-math="3x - 2y + 1 = 0"></div>
+          <p>Substitusi <span data-math="P(a, 2)"></span> ke garis <em>ℓ</em>.</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="3a - 2(2) + 1 = 0"></div>
+          <div class="formula lg amber" id="eq-3a" data-math="3a - 3 = 0"></div>
+        </section>
+        <section class="step">
+          <div class="formula lg mint" data-math="a = 1 \;\Rightarrow\; P(1, 2)"></div>
+          <p>Titik singgung sudah ketemu.</p>
+        </section>
+        <section class="step">
+          <div class="tip-pill">SOLUSI SMART · TEGAK LURUS</div>
+          <div class="formula md amber" data-math="cx + dy = f \;\perp\; dx - cy = k"></div>
+          <p>Enggak perlu cari gradien dulu!</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="3x - 2y + 1 = 0"></div>
+          <div class="formula lg sky" id="swapped" data-math="\perp\;\; 2x + 3y = k"></div>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="2x + 3y = 2(1) + 3(2)"></div>
+          <div class="formula lg mint" id="rhs-8" data-math="2x + 3y = 8"></div>
+        </section>
+        <section class="step answer">
+          <div class="formula sm" data-math="2x + 3y - 8 = 0"></div>
+          <p id="answer-letter">Jawaban <b>A</b></p>
+        </section>
+      </div>
+    </article>
+
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

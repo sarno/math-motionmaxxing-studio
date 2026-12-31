@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""build_bab04_audio.py - Insert 12s thinking pause, generate timing.js & vo_norm.wav.
+"""build_bab04_audio.py - Insert thinking pause, generate timing.js & vo_norm.wav.
 
 Usage:
-  .venv/bin/python scripts/build_bab04_audio.py chapters/bab-04-persamaan-garis/contoh-soal-02 [...]
+  .venv/bin/python scripts/build_bab04_audio.py [--think-after 0] [--think-sec 12.0] <lesson_dir> [...]
 """
 from __future__ import annotations
 
+import argparse
 import json
 import math
 import subprocess
-import sys
 from pathlib import Path
 
 import numpy as np
@@ -17,7 +17,6 @@ import soundfile as sf
 
 FPS = 30
 SR = 44100
-THINK_SECONDS = 12.0
 INTER_LINE_GAP = 0.58
 TAIL_HOLD = 1.15
 VOICE = "id-ID-GadisNeural"
@@ -52,7 +51,7 @@ def apply_fade(seg: np.ndarray, fade_in_ms: float = 4.0, fade_out_ms: float = 25
     return out
 
 
-def process_lesson(lesson_dir: Path) -> None:
+def process_lesson(lesson_dir: Path, think_after: int = 0, think_sec: float = 12.0) -> None:
     audio_dir = lesson_dir / "audio"
     mp3_path = audio_dir / "vo.mp3"
     lines_path = audio_dir / "vo.lines.json"
@@ -64,6 +63,8 @@ def process_lesson(lesson_dir: Path) -> None:
     est_words = [w for w in words if w.get("est")]
     if est_words:
         raise RuntimeError(f"{lesson_dir.name}: found {len(est_words)} estimated word timings!")
+    if think_after >= len(lines) - 1:
+        raise RuntimeError(f"{lesson_dir.name}: think_after={think_after} out of range for {len(lines)} lines")
 
     raw = decode_mono(mp3_path, SR)
     total_samples = len(raw)
@@ -93,27 +94,27 @@ def process_lesson(lesson_dir: Path) -> None:
         old_end = float(ln["end"])
         next_old_start = float(lines[i + 1]["start"]) if i + 1 < len(lines) else total_samples / SR
 
-        # Preserve natural tail up to 0.20s after last WordBoundary without touching next line
+        # Preserve natural tail up to 0.16s after last WordBoundary without touching next line
         max_tail_end = min(total_samples / SR, next_old_start - 0.05)
         slice_start_sec = max(0.0, old_start)
         slice_end_sec = min(max_tail_end, max(old_end + 0.16, old_end))
-        if i == 0:
-            # Make timerStart land on an exact frame boundary after line 0 spoken end
-            timer_start = math.ceil(old_end * FPS) / FPS
-            slice_end_sec = min(max_tail_end, max(old_end + 0.12, timer_start))
-            slice_end_sec = min(slice_end_sec, timer_start)
-
-        s0 = int(round(slice_start_sec * SR))
-        s1 = int(round(slice_end_sec * SR))
-        seg = apply_fade(raw[s0:s1], fade_in_ms=4.0, fade_out_ms=30.0)
 
         new_start = cursor_sec
         offset = new_start - old_start
         new_end = round(old_end + offset, 6)
 
+        if i == think_after and think_sec > 0:
+            timer_start = math.ceil(new_end * FPS) / FPS
+            max_rel_tail = max(old_end, old_start + (timer_start - new_start))
+            slice_end_sec = min(max_tail_end, max(old_end + 0.12, max_rel_tail))
+            slice_end_sec = min(slice_end_sec, old_start + (timer_start - new_start))
+
+        s0 = int(round(slice_start_sec * SR))
+        s1 = int(round(slice_end_sec * SR))
+        seg = apply_fade(raw[s0:s1], fade_in_ms=4.0, fade_out_ms=30.0)
+
         out_chunks.append(seg)
-        seg_dur = len(seg) / SR
-        cursor_sec += seg_dur
+        cursor_sec += len(seg) / SR
 
         new_lines.append({
             "text": ln["text"],
@@ -128,16 +129,16 @@ def process_lesson(lesson_dir: Path) -> None:
                 "est": False,
             })
 
-        if i == 0:
-            target_next = timer_start + THINK_SECONDS
-            pad_sec = max(0.0, target_next - cursor_sec)
-            out_chunks.append(np.zeros(int(round(pad_sec * SR)), dtype=np.float32))
-            cursor_sec += int(round(pad_sec * SR)) / SR
+        if i == think_after and think_sec > 0:
+            target_next = timer_start + think_sec
+            pad_samples = max(0, int(round((target_next - cursor_sec) * SR)))
+            out_chunks.append(np.zeros(pad_samples, dtype=np.float32))
+            cursor_sec += pad_samples / SR
         elif i < len(lines) - 1:
             target_next = new_end + INTER_LINE_GAP
-            pad_sec = max(0.0, target_next - cursor_sec)
-            out_chunks.append(np.zeros(int(round(pad_sec * SR)), dtype=np.float32))
-            cursor_sec += int(round(pad_sec * SR)) / SR
+            pad_samples = max(0, int(round((target_next - cursor_sec) * SR)))
+            out_chunks.append(np.zeros(pad_samples, dtype=np.float32))
+            cursor_sec += pad_samples / SR
 
     last_end = new_lines[-1]["end"]
     duration = math.ceil((last_end + TAIL_HOLD) * FPS) / FPS
@@ -174,17 +175,22 @@ def process_lesson(lesson_dir: Path) -> None:
         "window.LESSON_TIMING = " + json.dumps(timing_data, ensure_ascii=False, indent=2) + ";\n",
         encoding="utf-8",
     )
+    after_next = new_lines[think_after + 1]["start"] if think_after + 1 < len(new_lines) else duration
     print(
         f"OK {lesson_dir.name}: duration={duration:.3f}s timerStart={timer_start:.3f}s "
-        f"lines={len(new_lines)} words={len(new_words)} line1={new_lines[1]['start']:.3f}s"
+        f"(after line {think_after}, +{think_sec:.1f}s -> line {think_after+1}={after_next:.3f}s) "
+        f"lines={len(new_lines)} words={len(new_words)}"
     )
 
 
 def main() -> None:
-    if len(sys.argv) < 2:
-        raise SystemExit("Usage: build_bab04_audio.py <lesson_dir> [...]")
-    for arg in sys.argv[1:]:
-        process_lesson(Path(arg).resolve())
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--think-after", type=int, default=0, help="Line index after which to insert thinking pause")
+    ap.add_argument("--think-sec", type=float, default=12.0, help="Thinking pause duration in seconds")
+    ap.add_argument("lesson_dirs", nargs="+", help="Lesson directory paths")
+    args = ap.parse_args()
+    for arg in args.lesson_dirs:
+        process_lesson(Path(arg).resolve(), think_after=args.think_after, think_sec=args.think_sec)
 
 
 if __name__ == "__main__":

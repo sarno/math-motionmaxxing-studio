@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Segitiga sama sisi ini sisinya dua. Apa persamaan garis yang lewat titik B dan C? Coba dulu.",
+    "start": 0.0,
+    "end": 8.596
+  },
+  {
+    "text": "Titik A di nol koma nol, dan B di sumbu eks positif. Jadi koordinat B itu dua koma nol.",
+    "start": 9.858,
+    "end": 18.165
+  },
+  {
+    "text": "Karena sama sisi, sudut di dalam B itu enam puluh derajat.",
+    "start": 19.428,
+    "end": 23.913
+  },
+  {
+    "text": "Tapi untuk gradien, kita ukur dari arah sumbu eks positif. Jadi sudutnya seratus delapan puluh kurang enam puluh, yaitu seratus dua puluh derajat.",
+    "start": 25.182,
+    "end": 36.554
+  },
+  {
+    "text": "Gradiennya tangen seratus dua puluh derajat, alias minus akar tiga.",
+    "start": 37.824,
+    "end": 43.044
+  },
+  {
+    "text": "Pakai solusi smart eliminasi. Karena gradien negatif, pilihan A, B, dan E langsung gugur.",
+    "start": 44.298,
+    "end": 53.074
+  },
+  {
+    "text": "Masukkan titik B dua koma nol ke ye sama dengan minus akar tiga kali eks kurang dua. Hasilnya minus akar tiga eks tambah dua akar tiga. Jawabannya C.",
+    "start": 54.324,
+    "end": 67.451
+  },
+  {
+    "text": "Cek cepat pakai titik dua koma nol. Kalau eks diisi dua, nilai ye harus nol.",
+    "start": 68.718,
+    "end": 75.751
+  }
+]

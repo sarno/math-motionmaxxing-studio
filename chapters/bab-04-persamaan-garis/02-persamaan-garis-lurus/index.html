@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Persamaan Garis Lurus · Bab 4 Bagian B</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <!-- Inverted Header: Presenter LEFT, Title RIGHT -->
+    <header class="top-bar">
+      <div class="presenter">
+        <img src="../../../assets/presenter.png" alt="">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="title-box">
+        <p class="eyebrow">BAB 4 · BAGIAN B</p>
+        <h1>Persamaan<br>Garis Lurus</h1>
+      </div>
+    </header>
+
+    <!-- 6-Formula Progress Strip -->
+    <div class="chip-strip" aria-label="Progres enam rumus">
+      <div class="chip">01<span class="chip-on" id="chip-1">01</span></div>
+      <div class="chip">02<span class="chip-on" id="chip-2">02</span></div>
+      <div class="chip">03<span class="chip-on" id="chip-3">03</span></div>
+      <div class="chip">04<span class="chip-on" id="chip-4">04</span></div>
+      <div class="chip">05<span class="chip-on" id="chip-5">05</span></div>
+      <div class="chip">06<span class="chip-on" id="chip-6">06</span></div>
+    </div>
+
+    <!-- Upper Formula Hero Card -->
+    <section class="formula-deck">
+      <!-- Beat 0: Hook -->
+      <div class="f-beat">
+        <span class="cat-pill">RINGKASAN MATERI</span>
+        <div class="hero-math lg amber">6 Rumus Inti</div>
+        <p class="hero-note">Satu paket lengkap buat bikin garis lurus.</p>
+      </div>
+      <!-- Beat 1: Rumus 1 -->
+      <div class="f-beat">
+        <span class="cat-pill">RUMUS 1/6 · LEWAT (0, 0)</span>
+        <div class="hero-math lg" data-math="y = mx"></div>
+        <p class="hero-note">Lewat titik asal dengan gradien <em>m</em>.</p>
+      </div>
+      <!-- Beat 2: Rumus 2 -->
+      <div class="f-beat">
+        <span class="cat-pill">RUMUS 2/6 · TITIK &amp; GRADIEN</span>
+        <div class="hero-math md" data-math="y - y_1 = m(x - x_1)"></div>
+        <p class="hero-note">Lewat <span data-math="(x_1, y_1)"></span> bergradien <em>m</em>.</p>
+      </div>
+      <!-- Beat 3: Rumus 3 -->
+      <div class="f-beat">
+        <span class="cat-pill sky">RUMUS 3/6 · DUA TITIK</span>
+        <div class="hero-math md" data-math="\dfrac{y - y_1}{y_2 - y_1} = \dfrac{x - x_1}{x_2 - x_1}"></div>
+        <p class="hero-note">Tanpa cari gradien dulu.</p>
+      </div>
+      <!-- Beat 4: Rumus 4 -->
+      <div class="f-beat">
+        <span class="cat-pill sky">RUMUS 4/6 · POTONG SUMBU</span>
+        <div class="hero-math lg" data-math="bx + ay = ab"></div>
+        <p class="hero-note">Potong X di <span data-math="(a, 0)"></span> &amp; Y di <span data-math="(0, b)"></span>.</p>
+      </div>
+      <!-- Beat 5: Anti-Jebakan Rumus 4 -->
+      <div class="f-beat">
+        <span class="cat-pill">ANTI-JEBAKAN · RUMUS 4</span>
+        <div class="hero-math amber" data-math="b \to x \quad\text{dan}\quad a \to y"></div>
+        <p class="hero-note">Jangan sampai ketuker posisinya!</p>
+      </div>
+      <!-- Beat 6: Rumus 5 -->
+      <div class="f-beat">
+        <span class="cat-pill mint">RUMUS 5/6 · SEJAJAR (//)</span>
+        <div class="hero-math sm" data-math="cx + dy = c(x_1) + d(y_1)"></div>
+        <p class="hero-note">Koefisien <em>c</em> &amp; <em>d</em> tetap sama.</p>
+      </div>
+      <!-- Beat 7: Rumus 6 -->
+      <div class="f-beat">
+        <span class="cat-pill mint">RUMUS 6/6 · TEGAK LURUS (⊥)</span>
+        <div class="hero-math sm" data-math="dx - cy = d(x_1) - c(y_1)"></div>
+        <p class="hero-note">Tukar koefisien, balik tanda tengah.</p>
+      </div>
+      <!-- Beat 8: Mini-Challenge -->
+      <div class="f-beat">
+        <span class="cat-pill">COBA CEPAT · 3 DETIK</span>
+        <div class="hero-math sm" data-math="\perp\; 3x + 2y = 5"></div>
+        <p class="hero-note">Lewat titik <span data-math="(2, 1)"></span>. Persamaannya?</p>
+      </div>
+      <!-- Beat 9: Answer -->
+      <div class="f-beat">
+        <span class="cat-pill mint">JAWABAN BENAR</span>
+        <div class="hero-math lg mint" data-math="2x - 3y = 1"></div>
+        <p class="hero-note">Tukar koefisien, balik tanda, masukin titik.</p>
+      </div>
+      <!-- Beat 10: Outro Cheat-Sheet -->
+      <div class="f-beat">
+        <span class="cat-pill">RANGKUMAN BAB 4B</span>
+        <div class="hero-math lg amber">Cheat-Sheet</div>
+        <p class="hero-note">Screenshot &amp; simpan buat bekal ujian!</p>
+      </div>
+    </section>
+
+    <!-- Lower Dot-Grid Blueprint Visual Deck -->
+    <section class="visual-deck">
+      <!-- Beat 0: Overview SVG -->
+      <div class="v-beat">
+        <svg viewBox="0 0 822 564" role="img" aria-label="Dua garis berpotongan tegak lurus pada bidang kartesius">
+          <path class="axis" d="M52 382H770m-18-9 18 9-18 9M290 526V36m-9 18 9-18 9 18"/>
+          <text x="742" y="432" class="axis-label">x</text>
+          <text x="312" y="64" class="axis-label">y</text>
+          <path class="line-amber" d="M126 516L622 44"/>
+          <path class="line-sky" d="M148 168L678 446"/>
+          <circle cx="290" cy="382" r="10" fill="#ffb86c"/>
+          <circle cx="445" cy="212" r="10" fill="#6ee7ff"/>
+          <text x="568" y="168" class="amber">y = mx + n</text>
+          <text x="502" y="486" class="sky">bx + ay = ab</text>
+        </svg>
+      </div>
+
+      <!-- Beat 1: y = 2x through (0, 0) -->
+      <div class="v-beat">
+        <svg viewBox="0 0 822 564" role="img" aria-label="Grafik garis y = 2x melalui titik asal (0,0)">
+          <path class="axis" d="M60 420H762m-18-9 18 9-18 9M260 532V34m-9 18 9-18 9 18"/>
+          <text x="738" y="468" class="axis-label">x</text>
+          <text x="282" y="64" class="axis-label">y</text>
+          <path class="line-amber" d="M211 518L457 26"/>
+          <circle cx="260" cy="420" r="12" fill="#7cf0c5" stroke="#121218" stroke-width="4"/>
+          <text x="122" y="468" class="mint">(0, 0)</text>
+          <circle cx="342" cy="256" r="10" fill="#ffb86c"/>
+          <text x="486" y="132" class="amber" font-size="44">y = 2x</text>
+          <text x="486" y="186" fill="#d9d3c9" font-size="34">m = 2</text>
+          <g id="b1-step">
+            <path class="chalk-sky" d="M260 420H342V256" pathLength="100"/>
+            <text x="301" y="468" text-anchor="middle" class="sky">+1</text>
+            <text x="364" y="350" class="sky">+2</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Beat 2: y - 3 = 1(x - 1) through (1, 3) -->
+      <div class="v-beat">
+        <svg viewBox="0 0 822 564" role="img" aria-label="Grafik garis melalui titik (1, 3) dengan gradien 1">
+          <path class="axis" d="M52 440H770m-18-9 18 9-18 9M260 534V32m-9 18 9-18 9 18"/>
+          <text x="744" y="488" class="axis-label">x</text>
+          <text x="282" y="62" class="axis-label">y</text>
+          <path class="line-amber" d="M88 464L519 33"/>
+          <circle cx="334" cy="218" r="12" fill="#7cf0c5" stroke="#121218" stroke-width="4"/>
+          <text x="150" y="206" class="mint">P(1, 3)</text>
+          <text x="530" y="114" class="amber" font-size="40">y − 3 = 1(x − 1)</text>
+          <text x="530" y="168" fill="#d9d3c9" font-size="36">y = x + 2</text>
+          <g id="b2-step">
+            <path class="chalk-sky" d="M334 218H408V144" pathLength="100"/>
+            <circle cx="408" cy="144" r="9" fill="#6ee7ff"/>
+            <text x="371" y="264" text-anchor="middle" class="sky">+1</text>
+            <text x="426" y="190" class="sky">+1</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Beat 3: Two points A(1, 1) and B(3, 5) -->
+      <div class="v-beat">
+        <svg viewBox="0 0 822 564" role="img" aria-label="Grafik garis melalui dua titik A(1, 1) dan B(3, 5)">
+          <path class="axis" d="M52 460H770m-18-9 18 9-18 9M230 534V32m-9 18 9-18 9 18"/>
+          <text x="744" y="508" class="axis-label">x</text>
+          <text x="252" y="62" class="axis-label">y</text>
+          <path class="line-sky" d="M245 506L488 20"/>
+          <circle cx="306" cy="384" r="12" fill="#ffb86c" stroke="#121218" stroke-width="4"/>
+          <text x="148" y="388" class="amber">A(1, 1)</text>
+          <circle cx="458" cy="80" r="12" fill="#ffb86c" stroke="#121218" stroke-width="4"/>
+          <text x="484" y="88" class="amber">B(3, 5)</text>
+          <g id="b3-step">
+            <path class="chalk-amber" d="M306 384H458V80" pathLength="100"/>
+            <text x="382" y="432" text-anchor="middle" class="amber">Δx = 2</text>
+            <text x="482" y="252" class="amber">Δy = 4</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Beat 4: Intercepts (3, 0) & (0, 2) -> 2x + 3y = 6 -->
+      <div class="v-beat">
+        <svg viewBox="0 0 822 564" role="img" aria-label="Grafik garis memotong sumbu X di (3,0) dan sumbu Y di (0,2)">
+          <path class="axis" d="M52 390H770m-18-9 18 9-18 9M230 526V36m-9 18 9-18 9 18"/>
+          <text x="744" y="440" class="axis-label">x</text>
+          <text x="252" y="66" class="axis-label">y</text>
+          <path class="line-sky" d="M129 99L678 465"/>
+          <circle cx="230" cy="166" r="13" fill="#ffb86c" stroke="#121218" stroke-width="4"/>
+          <text x="86" y="160" class="amber">b = 2</text>
+          <circle cx="566" cy="390" r="13" fill="#7cf0c5" stroke="#121218" stroke-width="4"/>
+          <text x="566" y="448" text-anchor="middle" class="mint">a = 3</text>
+          <g id="b4-eq">
+            <text x="458" y="196" class="sky" font-size="44">2x + 3y = 6</text>
+            <text x="458" y="246" fill="#d9d3c9" font-size="32">(2 × 3 = 6)</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Beat 5: Anti-Trap Intercept swap arrows -->
+      <div class="v-beat">
+        <div class="flow-card sky-border">
+          <span class="flow-tag">TITIK POTONG</span>
+          <div class="swap-row">
+            <span class="swap-badge">Sumbu Y: b = 2</span>
+            <span class="swap-badge sky">Sumbu X: a = 3</span>
+          </div>
+        </div>
+        <div class="flow-arrow">⇅ &nbsp; Silangkan ke variabel &nbsp; ⇅</div>
+        <div class="flow-card amber-border">
+          <span class="flow-tag">PERSAMAAN JADI</span>
+          <div class="flow-math lg"><span class="amber">2</span>x + <span class="sky">3</span>y = <span class="amber">2</span>·<span class="sky">3</span> = 6</div>
+        </div>
+        <div class="flow-card mint-border">
+          <span class="flow-tag">CEK CEPAT</span>
+          <div class="flow-math sm" data-math="(3,0) \to 6 \quad\text{·}\quad (0,2) \to 6"></div>
+        </div>
+      </div>
+
+      <!-- Beat 6: Parallel Shortcut -->
+      <div class="v-beat">
+        <div class="flow-card">
+          <span class="flow-tag">CONTOH · SEJAJAR (//)</span>
+          <div class="flow-math" data-math="2x + 3y + 5 = 0"></div>
+          <div class="swap-row"><span class="swap-badge sky">Lewat (1, 4)</span></div>
+        </div>
+        <div class="flow-arrow">↓ &nbsp; Koefisien tetap!</div>
+        <div class="flow-card mint-border">
+          <span class="flow-tag">GANTI RUAS KANAN</span>
+          <div class="flow-math sm" id="b6-sub" data-math="2x + 3y = 2(1) + 3(4)"></div>
+          <div class="flow-math lg mint" id="b6-res" data-math="2x + 3y = 14"></div>
+        </div>
+      </div>
+
+      <!-- Beat 7: Perpendicular Shortcut -->
+      <div class="v-beat">
+        <div class="flow-card">
+          <span class="flow-tag">GARIS AWAL</span>
+          <div class="flow-math lg"><span class="amber">c</span>x <span class="sky">+</span> <span class="sky">d</span>y + f = 0</div>
+        </div>
+        <div class="flow-arrow">↓ &nbsp; Tukar &amp; balik tanda tengah</div>
+        <div class="flow-card amber-border">
+          <span class="flow-tag">TEGAK LURUS (⊥)</span>
+          <div class="flow-math lg"><span class="sky">d</span>x <span class="amber">−</span> <span class="amber">c</span>y = d(x₁) − c(y₁)</div>
+        </div>
+        <div class="swap-row">
+          <span class="swap-badge">Tukar c ↔ d</span>
+          <span class="swap-badge sky">Balik + ↔ −</span>
+        </div>
+      </div>
+
+      <!-- Beat 8: Mini-Challenge (3s Pause) -->
+      <div class="v-beat">
+        <div class="flow-card amber-border">
+          <span class="flow-tag">TANTANGAN KILAT</span>
+          <div class="flow-math lg" data-math="3x + 2y = 5"></div>
+          <div class="swap-row">
+            <span class="swap-badge">Tegak lurus (⊥)</span>
+            <span class="swap-badge sky">Lewat (2, 1)</span>
+          </div>
+        </div>
+        <div class="flow-card">
+          <span class="flow-tag">TEBAK PERSAMAANNYA</span>
+          <div class="flow-math lg amber" data-math="\text{?}x - \text{?}y = \text{?}"></div>
+        </div>
+        <div class="mini-timer" id="mini-timer">
+          <div class="mini-timer-row"><span>WAKTU TEBAK</span><strong id="mini-sec"></strong></div>
+          <div class="mini-track"><div id="mini-fill"></div></div>
+        </div>
+      </div>
+
+      <!-- Beat 9: Mini-Challenge Answer -->
+      <div class="v-beat">
+        <div class="flow-card">
+          <span class="flow-tag">LANGKAH 1 · TUKAR &amp; BALIK</span>
+          <div class="flow-math" data-math="3x + 2y \;\longrightarrow\; 2x - 3y"></div>
+        </div>
+        <div class="flow-arrow">↓ &nbsp; Masukkan titik (2, 1)</div>
+        <div class="flow-card mint-border">
+          <span class="flow-tag">LANGKAH 2 · HITUNG KANAN</span>
+          <div class="flow-math sm" id="b9-sub" data-math="2(2) - 3(1) = 4 - 3 = 1"></div>
+          <div class="flow-math lg mint" id="b9-ans" data-math="2x - 3y = 1"></div>
+        </div>
+      </div>
+
+      <!-- Beat 10: 6-Formula Cheat-Sheet Grid -->
+      <div class="v-beat">
+        <div class="cheat-grid">
+          <div class="cheat-item"><b>01 · LEWAT (0, 0)</b><span class="cm" data-math="y = mx"></span></div>
+          <div class="cheat-item"><b>02 · TITIK &amp; m</b><span class="cm xs" data-math="y-y_1=m(x-x_1)"></span></div>
+          <div class="cheat-item sky-l"><b>03 · DUA TITIK</b><span class="cm frac" data-math="\dfrac{y-y_1}{y_2-y_1}=\dfrac{x-x_1}{x_2-x_1}"></span></div>
+          <div class="cheat-item sky-l"><b>04 · POTONG SUMBU</b><span class="cm" data-math="bx + ay = ab"></span></div>
+          <div class="cheat-item mint-l"><b>05 · SEJAJAR (//)</b><span class="cm xs" data-math="cx+dy=cx_1+dy_1"></span></div>
+          <div class="cheat-item mint-l"><b>06 · TEGAK LURUS (⊥)</b><span class="cm xs" data-math="dx-cy=dx_1-cy_1"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

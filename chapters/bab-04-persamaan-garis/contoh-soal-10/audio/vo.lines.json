@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Titik P ada di garis el. Apa persamaan garis lewat P yang tegak lurus garis el? Coba dulu.",
+    "start": 0.0,
+    "end": 8.343
+  },
+  {
+    "text": "Langkah pertama, cari nilai aa dulu. Masukkan titik P aa koma dua ke persamaan garis el.",
+    "start": 9.618,
+    "end": 17.408
+  },
+  {
+    "text": "Tiga aa kurang dua kali dua tambah satu sama dengan nol. Berarti tiga aa kurang tiga sama dengan nol.",
+    "start": 18.66,
+    "end": 26.775
+  },
+  {
+    "text": "Kita dapat aa sama dengan satu. Jadi koordinat titik P adalah satu koma dua.",
+    "start": 28.038,
+    "end": 34.626
+  },
+  {
+    "text": "Nah, sekarang pakai solusi smart. Enggak perlu cari gradien dulu.",
+    "start": 35.88,
+    "end": 41.519
+  },
+  {
+    "text": "Untuk tegak lurus tiga eks kurang dua ye tambah satu sama dengan nol, tukar koefisien dan balik tanda tengah.",
+    "start": 42.786,
+    "end": 50.206
+  },
+  {
+    "text": "Jadinya dua eks tambah tiga ye. Masukkan titik satu koma dua, dua kali satu tambah tiga kali dua, hasilnya delapan.",
+    "start": 51.468,
+    "end": 61.614
+  },
+  {
+    "text": "Pindah delapan ke kiri, dapat dua eks tambah tiga ye kurang delapan sama dengan nol. Jawabannya A.",
+    "start": 62.886,
+    "end": 70.821
+  }
+]

@@ -1,0 +1,8 @@
+Dua garis lewat dua pasang titik ini berpotongan di mana? Coba pakai cara cepat dalam dua belas detik.
+Pakai solusi smart. Jangan bikin dua persamaan sekaligus, mulai dari garis ce de aja.
+Karena motong sumbu eks di enam dan sumbu ye di dua, rumusnya dua eks tambah enam ye sama dengan dua belas.
+Sederhanakan dengan dibagi dua. Kita dapat eks tambah tiga ye sama dengan enam.
+Sekarang uji titik yang tersedia. Mulai dari titik A tiga koma satu.
+Masukkan eks sama dengan tiga dan ye sama dengan satu. Tiga tambah tiga kali satu, hasilnya enam! Pas banget.
+Artinya titik tiga koma satu ada di kedua garis sekaligus. Jawabannya D.
+Trik kilat, kalau ada titik potong sumbu, bikin satu persamaan dulu lalu langsung uji titik pasangannya.

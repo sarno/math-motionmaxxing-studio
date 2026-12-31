@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Assemble the Bab 4 intro and portrait lessons into one landscape MP4."""
+"""Assemble a Bab 4 intro and portrait lessons into one landscape MP4."""
 from concurrent.futures import ThreadPoolExecutor
 from itertools import accumulate
 from pathlib import Path
+import argparse
 import json
 import re
 import shutil
@@ -12,7 +13,6 @@ import wave
 
 HOME = Path(__file__).resolve().parent
 ROOT = HOME.parents[2]
-OUT = ROOT / "out" / HOME.parent.name
 FPS = 30
 AUDIO_RATE = 48000
 SAMPLES_PER_FRAME = AUDIO_RATE // FPS
@@ -23,6 +23,7 @@ FRAMING = (
     "[frame][clip]overlay=656:0:shortest=1,setsar=1[out]"
 )
 INTRO_TITLE = "Intro — Full Materi"
+DEFAULT_TITLE = "Persamaan Garis — Gradien dan Contoh Soal 01–07"
 
 
 def run(*args):
@@ -48,9 +49,9 @@ def encode_clip(source, frame, target, frames, at=None):
     )
 
 
-def render_plate(index, source, work):
+def render_plate(index, source, work, home):
     target = work / f"clip-{index:02d}.mp4"
-    frame = HOME / "stills_frames" / f"still_{index:.2f}s.png"
+    frame = home / "stills_frames" / f"still_{index:.2f}s.png"
     count = int(probe(source)["streams"][0]["nb_frames"])
     encode_clip(source, frame, target, count)
     if int(probe(target)["streams"][0]["nb_frames"]) != count:
@@ -100,8 +101,8 @@ def assemble_audio(inputs, counts, work):
     return final
 
 
-def write_chapters(path, titles, boundaries):
-    lines = [";FFMETADATA1", "title=Persamaan Garis — Gradien dan Contoh Soal 01–07"]
+def write_chapters(path, titles, boundaries, video_title):
+    lines = [";FFMETADATA1", f"title={video_title}"]
     for title, start, end in zip(titles, boundaries[:-1], boundaries[1:], strict=True):
         lines.extend(("[CHAPTER]", "TIMEBASE=1/30", f"START={start}", f"END={end}", f"title={title}"))
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -112,24 +113,25 @@ def timestamp(frame):
     return f"{minutes:02d}:{seconds:02d}"
 
 
-def write_metadata(path, titles, boundaries):
-    template = (HOME / "metadata.txt").read_text(encoding="utf-8")
+def write_metadata(path, titles, boundaries, home):
+    template = (home / "metadata.txt").read_text(encoding="utf-8")
     stamps = "\n".join(f"{timestamp(start)} {title}" for title, start in zip(titles, boundaries[:-1], strict=True))
     path.write_text(template.replace("{timestamps}", stamps), encoding="utf-8")
 
 
-def main():
-    segments = json.loads((HOME / "segments.json").read_text(encoding="utf-8"))
-    sources = [OUT / f"{segment['clip']}.mp4" for segment in segments]
-    intro_audio = HOME / "audio" / "vo.mp3"
+def main(home=HOME, video_title=DEFAULT_TITLE):
+    out = ROOT / "out" / home.parent.name
+    segments = json.loads((home / "segments.json").read_text(encoding="utf-8"))
+    sources = [out / f"{segment['clip']}.mp4" for segment in segments]
+    intro_audio = home / "audio" / "vo.mp3"
     titles = [INTRO_TITLE, *(segment["title"] for segment in segments)]
-    with tempfile.TemporaryDirectory(prefix=".gradien-kompilasi-", dir=OUT) as work_dir:
+    with tempfile.TemporaryDirectory(prefix=".kompilasi-", dir=out) as work_dir:
         work = Path(work_dir)
         intro = work / "intro.mp4"
         with ThreadPoolExecutor(max_workers=4) as pool:
-            intro_task = pool.submit(run, "node", ROOT / "scripts/render.mjs", HOME / "intro.html", intro,
+            intro_task = pool.submit(run, "node", ROOT / "scripts/render.mjs", home / "intro.html", intro,
                                      "--crf", "18", "--preset", "veryfast")
-            clips = list(pool.map(lambda pair: render_plate(*pair, work), enumerate(sources)))
+            clips = list(pool.map(lambda pair: render_plate(*pair, work, home), enumerate(sources)))
             intro_task.result()
         intro_frames = int(probe(intro)["streams"][0]["nb_frames"])
         clips.insert(0, (intro, intro_frames))
@@ -141,9 +143,9 @@ def main():
             encoding="utf-8",
         )
         chapters = work / "chapters.ffmeta"
-        write_chapters(chapters, titles, boundaries)
+        write_chapters(chapters, titles, boundaries, video_title)
         audio = assemble_audio([intro_audio, *sources], counts, work)
-        final = work / f"{HOME.name}.mp4"
+        final = work / f"{home.name}.mp4"
         run(
             *FFMPEG, "-f", "concat", "-safe", "0", "-i", manifest, "-i", audio,
             "-f", "ffmetadata", "-i", chapters, "-map", "0:v:0", "-map", "1:a:0",
@@ -166,18 +168,22 @@ def main():
             raise ValueError(f"Unexpected chapter list: {info['chapters']!r}")
         run(*FFMPEG, "-i", final, "-f", "null", "-")
 
-        metadata = work / f"{HOME.name}.txt"
-        write_metadata(metadata, titles, boundaries)
-        thumb = HOME / "stills_intro" / "thumbnail-youtube.png"
+        metadata = work / f"{home.name}.txt"
+        write_metadata(metadata, titles, boundaries, home)
+        thumb = home / "stills_intro" / "thumbnail-youtube.png"
         if thumb.stat().st_size >= 2_000_000:
             raise ValueError("Thumbnail exceeds the upload size limit")
-        shutil.copy2(thumb, OUT / f"thumbnail-{HOME.name}-youtube.png")
-        final.replace(OUT / final.name)
-        metadata.replace(OUT / metadata.name)
+        shutil.copy2(thumb, out / f"thumbnail-{home.name}-youtube.png")
+        final.replace(out / final.name)
+        metadata.replace(out / metadata.name)
         print(f"Verified: {boundaries[-1]} frames, {len(titles)} chapters, {timestamp(boundaries[-1])}.", flush=True)
         for start, title in zip(boundaries[:-1], titles, strict=True):
             print(timestamp(start), title)
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", type=Path, default=HOME, help="Compilation source directory")
+    parser.add_argument("--title", default=DEFAULT_TITLE, help="Title embedded in the MP4")
+    args = parser.parse_args()
+    main(args.source.resolve(), args.title)

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Diagonal Persegi Tegak Lurus · Contoh Soal 13</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header class="top-bar">
+      <div class="presenter">
+        <img src="../../../assets/presenter.png" alt="">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="title-box">
+        <p class="eyebrow">BAB 4 · CONTOH SOAL 13</p>
+        <h1>Diagonal<br>persegi</h1>
+      </div>
+    </header>
+
+    <section class="visual-deck">
+      <svg viewBox="0 0 822 416" role="img" aria-label="Persegi dengan titik sudut (-4, 5) dan garis diagonal 4x - y + 8 = 0">
+        <!-- Square -->
+        <polygon points="523,303 315,321 297,113 505,95" fill="rgba(110,231,255,0.08)" stroke="#6ee7ff" stroke-width="5" stroke-linejoin="round"/>
+        <!-- Diagonal 1 -->
+        <path class="line-sky" d="M277 366L545 48"/>
+        <text x="548" y="138" class="sky" font-size="33">4x − y + 8 = 0</text>
+        <!-- Vertex (-4, 5) -->
+        <circle cx="297" cy="113" r="12" fill="#7cf0c5" stroke="#121218" stroke-width="4"/>
+        <text x="152" y="114" class="mint" font-size="34">(−4, 5)</text>
+        <!-- Synced chalk diagonal 2 & right angle -->
+        <g id="hl-d2">
+          <path class="chalk-amber" d="M266 87L558 332" pathLength="100"/>
+          <path class="chalk-mint" d="M427 188L447 205L430 225" pathLength="100"/>
+          <text x="462" y="218" class="mint" font-size="30">90°</text>
+        </g>
+      </svg>
+    </section>
+
+    <article class="answer-deck">
+      <div class="headings">
+        <h2>Persamaan diagonal lain?</h2>
+        <h2>Cek titik (−4, 5) dulu</h2>
+        <h2>Posisi titik sudut</h2>
+        <h2>Sifat diagonal persegi</h2>
+        <h2><span class="smart-badge">SOLUSI SMART</span> Tanpa gradien</h2>
+        <h2>Tukar &amp; balik tanda</h2>
+        <h2>Masukkan titik (−4, 5)</h2>
+        <h2>Pindah ruas kiri</h2>
+      </div>
+
+      <div class="details">
+        <ul class="options stack" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="x - 4y - 21 = 0"></span></li>
+          <li><b>B</b><span data-math="x + 4y - 16 = 0"></span></li>
+          <li><b>C</b><span data-math="x + 4y + 6 = 0"></span></li>
+          <li><b>D</b><span data-math="x + 4y - 6 = 0"></span></li>
+          <li><b>E</b><span data-math="x - 4y + 21 = 0"></span></li>
+        </ul>
+        <section class="step">
+          <div class="formula sm" data-math="4(-4) - 5 + 8 = -13 \neq 0"></div>
+          <p>Titik (−4, 5) tidak ada di diagonal pertama.</p>
+        </section>
+        <section class="step">
+          <div class="formula md sky" data-math="(-4, 5) \in d_2"></div>
+          <p>Artinya ia terletak di diagonal yang lain.</p>
+        </section>
+        <section class="step">
+          <div class="formula lg amber" data-math="d_1 \perp d_2"></div>
+          <p>Diagonal persegi selalu tegak lurus (90°).</p>
+        </section>
+        <section class="step">
+          <div class="tip-pill">SOLUSI SMART · TEGAK LURUS</div>
+          <div class="formula md" data-math="4x - y + 8 = 0"></div>
+          <p>Langsung tukar koefisien &amp; balik tanda tengah!</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="4x - y \;\longrightarrow\; x + 4y"></div>
+          <p>Tukar <b>4</b> dan <b>1</b>, ubah <b>−</b> jadi <b>+</b>.</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="x + 4y = (-4) + 4(5)"></div>
+          <div class="formula lg mint" id="rhs-16" data-math="x + 4y = 16"></div>
+        </section>
+        <section class="step answer">
+          <div class="formula sm" data-math="x + 4y - 16 = 0"></div>
+          <p id="answer-letter">Jawaban <b>B</b></p>
+        </section>
+      </div>
+    </article>
+
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+Cuma butuh enam rumus inti buat bikin semua persamaan garis lurus. Yuk kita beresin satu-satu.
+Pertama, garis lewat titik asal nol koma nol. Rumusnya simpel banget, ye sama dengan em eks.
+Kedua, kalau lewat titik eks satu koma ye satu, pakai ye kurang ye satu sama dengan em kali eks kurang eks satu.
+Ketiga, cuma dikasih dua titik tanpa gradien? Langsung bandingin selisih ye sama selisih eks aja.
+Keempat, kalau motong sumbu eks di aa dan sumbu ye di be, rumusnya be eks tambah aa ye sama dengan aa kali be.
+Jangan sampai kebalik ya. Angka di sumbu ye nempel ke eks, angka di sumbu eks nempel ke ye.
+Kelima, trik garis sejajar. Koefisien ce dan de tetap, tinggal ganti ruas kanan dengan titiknya.
+Keenam, trik tegak lurus. Tukar ce dan de, balik tanda tengah, lalu masukin titiknya.
+Coba cepat. Garis lewat dua koma satu, tegak lurus tiga eks tambah dua ye sama dengan lima. Jadi apa nih?
+Tukar jadi dua eks kurang tiga ye. Masukin dua koma satu, hasilnya satu. Jadi dua eks kurang tiga ye sama dengan satu.
+Nah, enam rumus udah di kantong. Simpan tabel ini biar pas ujian tinggal gas!

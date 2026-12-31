@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Garis Sudut 30° Memotong Sumbu X · Contoh Soal 11</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header class="top-bar">
+      <div class="presenter">
+        <img src="../../../assets/presenter.png" alt="">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="title-box">
+        <p class="eyebrow">BAB 4 · CONTOH SOAL 11</p>
+        <h1>Garis sudut<br>30° di x = 3</h1>
+      </div>
+    </header>
+
+    <section class="visual-deck">
+      <svg viewBox="0 0 822 416" role="img" aria-label="Garis memotong sumbu x di titik (3, 0) dengan sudut 30 derajat terhadap sumbu x positif">
+        <path class="axis" d="M52 260H772m-18-9 18 9-18 9M170 400V24m-9 18 9-18 9 18"/>
+        <text x="748" y="308" class="axis-label">x</text>
+        <text x="192" y="52" class="axis-label">y</text>
+        <text x="134" y="304" fill="#d9d3c9" font-size="30">0</text>
+        <!-- Line through (3, 0) = (450, 260) at 30 deg -->
+        <path class="line-amber" d="M210 398L730 98"/>
+        <circle cx="450" cy="260" r="12" fill="#7cf0c5" stroke="#121218" stroke-width="4"/>
+        <text x="450" y="314" text-anchor="middle" class="mint" font-size="34">(3, 0)</text>
+        <!-- Known 30 deg arc -->
+        <path fill="none" stroke="#6ee7ff" stroke-width="7" stroke-linecap="round" d="M555 260A105 105 0 0 0 541 207"/>
+        <text x="572" y="226" class="sky" font-size="36">30°</text>
+        <!-- Synced chalk -->
+        <g id="hl-tan">
+          <path class="chalk-amber" d="M567 260A117 117 0 0 0 551 201" pathLength="100"/>
+          <text x="580" y="138" class="amber" font-size="33">tan 30° = ⅓√3</text>
+        </g>
+        <g id="hl-pt">
+          <circle class="chalk-mint" cx="450" cy="260" r="28" pathLength="100"/>
+        </g>
+      </svg>
+    </section>
+
+    <article class="answer-deck">
+      <div class="headings">
+        <h2>Persamaan garisnya?</h2>
+        <h2>Cari gradien dari sudut</h2>
+        <h2><span class="smart-badge">SOLUSI SMART</span> Eliminasi</h2>
+        <h2>Baca titik potong sumbu x</h2>
+        <h2>Pasang rumus titik &amp; m</h2>
+        <h2>Kalikan ke dalam kurung</h2>
+        <h2>Persamaannya ketemu</h2>
+        <h2>TRIK CEK CEPAT</h2>
+      </div>
+
+      <div class="details">
+        <ul class="options stack" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="y = \tfrac{1}{3}\sqrt{3}x - \sqrt{3}"></span></li>
+          <li><b>B</b><span data-math="y = -\tfrac{1}{3}\sqrt{3}x - \sqrt{3}"></span></li>
+          <li><b>C</b><span data-math="y = -\tfrac{1}{3}\sqrt{3}x + \sqrt{3}"></span></li>
+          <li><b>D</b><span data-math="y = \tfrac{1}{3}\sqrt{3}x + \sqrt{3}"></span></li>
+          <li><b>E</b><span data-math="y = \tfrac{1}{3}\sqrt{3}x + 2\sqrt{3}"></span></li>
+        </ul>
+        <section class="step">
+          <div class="formula md" data-math="m = \tan 30^\circ"></div>
+          <div class="formula lg amber" id="m-tan" data-math="m = \frac{1}{3}\sqrt{3}"></div>
+        </section>
+        <section class="step">
+          <div class="tip-pill">SOLUSI SMART · ELIMINASI</div>
+          <div class="formula md mint" data-math="m \gt 0"></div>
+          <p>Opsi <b>B</b> dan <b>C</b> langsung dicoret!</p>
+        </section>
+        <section class="step">
+          <div class="formula lg sky" data-math="(3, 0)"></div>
+          <p>Memotong sumbu <em>x</em> berarti nilai <em>y</em> = 0.</p>
+        </section>
+        <section class="step">
+          <div class="formula md" data-math="y - y_1 = m(x - x_1)"></div>
+          <div class="formula sm amber" id="sub-eq" data-math="y - 0 = \frac{1}{3}\sqrt{3}(x - 3)"></div>
+        </section>
+        <section class="step">
+          <div class="formula sm" data-math="\frac{1}{3}\sqrt{3} \cdot (-3) = -\sqrt{3}"></div>
+          <p>Angka 3 di atas dan bawah langsung saling coret.</p>
+        </section>
+        <section class="step answer">
+          <div class="formula sm" data-math="y = \frac{1}{3}\sqrt{3}x - \sqrt{3}"></div>
+          <p id="answer-letter">Jawaban <b>A</b></p>
+        </section>
+        <section class="step">
+          <div class="tip-pill">TRIK KILAT · CEK x = 3</div>
+          <div class="formula sm amber" data-math="x = 3 \;\Rightarrow\; y = \sqrt{3} - \sqrt{3} = 0"></div>
+          <p>Uji titik potong sumbu langsung memastikan jawaban!</p>
+        </section>
+      </div>
+    </article>
+
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

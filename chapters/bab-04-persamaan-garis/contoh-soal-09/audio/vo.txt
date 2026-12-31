@@ -1,0 +1,8 @@
+Segitiga sama sisi ini sisinya dua. Apa persamaan garis yang lewat titik B dan C? Coba dulu.
+Titik A di nol koma nol, dan B di sumbu eks positif. Jadi koordinat B itu dua koma nol.
+Karena sama sisi, sudut di dalam B itu enam puluh derajat.
+Tapi untuk gradien, kita ukur dari arah sumbu eks positif. Jadi sudutnya seratus delapan puluh kurang enam puluh, yaitu seratus dua puluh derajat.
+Gradiennya tangen seratus dua puluh derajat, alias minus akar tiga.
+Pakai solusi smart eliminasi. Karena gradien negatif, pilihan A, B, dan E langsung gugur.
+Masukkan titik B dua koma nol ke ye sama dengan minus akar tiga kali eks kurang dua. Hasilnya minus akar tiga eks tambah dua akar tiga. Jawabannya C.
+Cek cepat pakai titik dua koma nol. Kalau eks diisi dua, nilai ye harus nol.

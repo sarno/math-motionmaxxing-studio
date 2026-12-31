@@ -1,0 +1,57 @@
+[
+  {
+    "text": "Cuma butuh enam rumus inti buat bikin semua persamaan garis lurus. Yuk kita beresin satu-satu.",
+    "start": 0.0,
+    "end": 7.514
+  },
+  {
+    "text": "Pertama, garis lewat titik asal nol koma nol. Rumusnya simpel banget, ye sama dengan em eks.",
+    "start": 8.778,
+    "end": 17.278
+  },
+  {
+    "text": "Kedua, kalau lewat titik eks satu koma ye satu, pakai ye kurang ye satu sama dengan em kali eks kurang eks satu.",
+    "start": 18.54,
+    "end": 26.861
+  },
+  {
+    "text": "Ketiga, cuma dikasih dua titik tanpa gradien? Langsung bandingin selisih ye sama selisih eks aja.",
+    "start": 28.134,
+    "end": 36.585
+  },
+  {
+    "text": "Keempat, kalau motong sumbu eks di aa dan sumbu ye di be, rumusnya be eks tambah aa ye sama dengan aa kali be.",
+    "start": 37.848,
+    "end": 46.145
+  },
+  {
+    "text": "Jangan sampai kebalik ya. Angka di sumbu ye nempel ke eks, angka di sumbu eks nempel ke ye.",
+    "start": 47.418,
+    "end": 54.908
+  },
+  {
+    "text": "Kelima, trik garis sejajar. Koefisien ce dan de tetap, tinggal ganti ruas kanan dengan titiknya.",
+    "start": 56.172,
+    "end": 64.323
+  },
+  {
+    "text": "Keenam, trik tegak lurus. Tukar ce dan de, balik tanda tengah, lalu masukin titiknya.",
+    "start": 65.598,
+    "end": 73.713
+  },
+  {
+    "text": "Coba cepat. Garis lewat dua koma satu, tegak lurus tiga eks tambah dua ye sama dengan lima. Jadi apa nih?",
+    "start": 74.976,
+    "end": 84.557
+  },
+  {
+    "text": "Tukar jadi dua eks kurang tiga ye. Masukin dua koma satu, hasilnya satu. Jadi dua eks kurang tiga ye sama dengan satu.",
+    "start": 85.818,
+    "end": 96.83
+  },
+  {
+    "text": "Nah, enam rumus udah di kantong. Simpan tabel ini biar pas ujian tinggal gas!",
+    "start": 98.1,
+    "end": 105.085
+  }
+]

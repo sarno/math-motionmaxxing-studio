@@ -1,0 +1,8 @@
+Garis ka lewat titik potong ge dan ha, lalu sejajar garis el. Berapa nilai be? Coba dulu.
+Cari dulu titik potong A. Karena dua-duanya berbentuk ye sama dengan, langsung jumlahkan aja kedua persamaan!
+Minus dua eks dan tambah dua eks langsung habis. Jadi dua ye sama dengan minus dua, alias ye sama dengan minus satu.
+Masukkan ye minus satu ke garis ge. Kita dapat eks sama dengan dua. Jadi titik A itu dua koma minus satu.
+Nah, pakai solusi smart. Karena sejajar ye sama dengan tiga eks tambah tujuh, gradien garis ka pasti tiga.
+Karena memotong sumbu ye di nol koma be, bentuknya langsung ye sama dengan tiga eks tambah be.
+Masukkan titik A dua koma minus satu. Minus satu sama dengan enam tambah be, jadi be sama dengan minus tujuh. Jawabannya A.
+Trik kilat, kalau udah tahu sejajar dan potong sumbu ye, tinggal ganti koefisien tetap dan masukin titiknya.

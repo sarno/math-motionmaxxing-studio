@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Diketahui satu titik sudut persegi dan satu garis diagonalnya. Apa persamaan diagonal lainnya? Coba dulu.",
+    "start": 0.0,
+    "end": 9.269
+  },
+  {
+    "text": "Cek dulu titik minus empat koma lima ke persamaan garis. Empat kali minus empat kurang lima tambah delapan hasilnya minus tiga belas, bukan nol.",
+    "start": 10.53,
+    "end": 21.614
+  },
+  {
+    "text": "Artinya titik ini bukan di garis itu, melainkan berada tepat di diagonal yang lainnya.",
+    "start": 22.884,
+    "end": 28.753
+  },
+  {
+    "text": "Ingat sifat persegi. Kedua diagonal persegi selalu berpotongan tegak lurus!",
+    "start": 30.006,
+    "end": 36.162
+  },
+  {
+    "text": "Pakai solusi smart tanpa cari gradien. Ambil garis empat eks kurang ye tambah delapan sama dengan nol.",
+    "start": 37.416,
+    "end": 45.651
+  },
+  {
+    "text": "Tukar koefisien empat dan satu, lalu balik tanda minus jadi plus. Jadi eks tambah empat ye.",
+    "start": 46.914,
+    "end": 54.933
+  },
+  {
+    "text": "Masukkan titik minus empat koma lima. Minus empat tambah dua puluh hasilnya enam belas.",
+    "start": 56.196,
+    "end": 63.41
+  },
+  {
+    "text": "Pindah enam belas ke kiri, dapat eks tambah empat ye kurang enam belas sama dengan nol. Jawabannya B.",
+    "start": 64.662,
+    "end": 72.645
+  }
+]
