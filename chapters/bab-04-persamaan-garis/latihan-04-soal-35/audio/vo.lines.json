@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Dua eks kurang tiga ye sama dengan tiga belas dan tiga eks tambah dua ye sama dengan be. Jika eks dan ye bulat dan en kuadrat sama dengan eks tambah ye, pernyataan mana yang benar dalam dua belas detik?",
+    "start": 0.0,
+    "end": 10.312
+  },
+  {
+    "text": "Eliminasi dulu biar dapat bentuk bersih! Kita dapat eks sama dengan dua tambah tiga be per tiga belas, dan ye sama dengan dua be per tiga belas kurang tiga.",
+    "start": 11.586,
+    "end": 19.879
+  },
+  {
+    "text": "Agar eks dan ye bulat, wajib be kelipatan tiga belas. Tulis be sama dengan tiga belas ka. Dari batas satu sampai seratus, ka hanya boleh satu sampai tujuh.",
+    "start": 21.132,
+    "end": 31.277
+  },
+  {
+    "text": "Sekarang jumlahin eks dan ye! En kuadrat sama dengan lima ka kurang satu. Pindahin satunya ke kiri, jadi en kuadrat tambah satu wajib kelipatan lima.",
+    "start": 32.55,
+    "end": 42.045
+  },
+  {
+    "text": "Cek satu-satu pilihan en! Empat jadi tujuh belas, salah. Tiga jadi sepuluh, benar karena ka dua. Satu jadi dua, salah. Dua jadi lima, benar karena ka satu.",
+    "start": 43.32,
+    "end": 56.795
+  },
+  {
+    "text": "Jawabannya C, yaitu dua dan empat benar. Trik kilatnya, ubah syarat bulat jadi uji kelipatan lima pada en kuadrat tambah satu.",
+    "start": 58.05,
+    "end": 65.995
+  }
+]

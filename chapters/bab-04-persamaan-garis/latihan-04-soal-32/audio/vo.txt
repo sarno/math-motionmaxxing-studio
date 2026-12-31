@@ -1,0 +1,6 @@
+Segitiga AA BE CE punya AA enam koma nol, BE nol koma delapan, CE di sumbu eks negatif, dan AA BE sama dengan AA CE. Mana titik potong garis tingginya dalam dua belas detik?
+Liat segitiga AA OO BE: siku-siku dengan enam dan delapan, otomatis miringnya AA BE sepuluh! Jadi AA CE juga sepuluh, maka titik CE di minus empat koma nol.
+Garis tinggi pertama gratis banget! Dari BE tegak lurus ke alas sumbu eks, itu jelas sumbu ye alias eks sama dengan nol.
+Lanjut gradien sisi BE CE: delapan dibagi empat sama dengan dua. Jadi garis tinggi dari AA gradiennya minus setengah.
+Persamaannya ye sama dengan minus setengah kali eks kurang enam. Karena potong sumbu ye, masukin eks nol, dapat ye sama dengan tiga!
+Jawabannya D, yaitu nol koma tiga. Trik kilatnya, pakai garis tinggi yang nempel sumbu biar hitungan langsung beres.

@@ -1,0 +1,6 @@
+Segitiga OO AA BE sama kaki dengan OO AA sama dengan OO BE. Titik OO di nol koma nol, AA di tiga koma empat, BE di sumbu eks positif. Mana titik beratnya dalam dua belas detik?
+Cari panjang OO AA dulu pakai triple tiga empat lima! Absis tiga dan ordinat empat, otomatis miringnya lima.
+Karena OO BE sama dengan OO AA sama dengan lima, posisi BE pasti di lima koma nol! Jangan kejebak ngira BE di tiga koma nol.
+Sekarang tinggal pakai rumus titik berat, yaitu rata-rata ketiga titik sudutnya! Buat eks: nol tambah tiga tambah lima bagi tiga.
+Buat ye: nol tambah empat tambah nol bagi tiga. Jadilah delapan per tiga koma empat per tiga.
+Jawabannya D. Trik kilatnya, titik berat itu rata-rata tiga sudut, dan cek urutan eks dulu baru ye biar nggak ketuker opsi A.

@@ -1,0 +1,6 @@
+Persegi panjang AA BE CE DE sisinya sejajar sumbu, titik AA satu koma minus dua dan CE lima koma satu. Garis diagonal BE DE apa dalam dua belas detik?
+Karena sejajar sumbu, buat cari titik BE dan DE nggak perlu gambar ribet. Tinggal tukar pasangan koordinatnya! Dapat BE lima koma minus dua dan DE satu koma satu.
+Lanjut hitung gradien BE DE. Satu kurang minus dua dibagi satu kurang lima, hasilnya minus tiga per empat.
+Langsung ubah ke bentuk cepat! Gradien minus tiga per empat itu otomatis jadi tiga eks tambah empat ye sama dengan ce.
+Masukin titik DE satu koma satu: tiga kali satu tambah empat kali satu sama dengan tujuh. Pindah ke kiri, jadi tiga eks tambah empat ye kurang tujuh sama dengan nol.
+Jawabannya D. Trik kilatnya, tukar koordinat buat dapat diagonal lain, lalu hati-hati jangan ketuker koefisien kayak opsi A.

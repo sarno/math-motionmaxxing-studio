@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Persamaan Garis · Full Latihan Soal 4 (No. 1–35)</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body class="frames">
+  <main id="main" data-composition-id="main" data-width="1920" data-height="1080" data-duration="35"></main>
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script>
+    window.__ready = fetch('segments.json').then(r => r.json()).then(segments => {
+      const fps = 30;
+      const main = document.querySelector('#main');
+      const M = Motion.film({ fps, duration: segments.length, width: 1920, height: 1080 });
+      const batchRanges = [
+        [1, '1–7'], [2, '8–14'], [3, '15–21'], [4, '22–28'], [5, '29–35'],
+      ];
+
+      // Build 5 themed batch layers (background + sidebars)
+      for (let b = 1; b <= 5; b++) {
+        const items = segments.map((s, idx) => ({ ...s, idx })).filter(s => s.batch === b);
+        const first = items[0];
+        const bStart = first.idx;
+        const bEnd = items.at(-1).idx + 1;
+
+        const layer = document.createElement('div');
+        layer.className = 'batch-layer theme-' + first.theme;
+
+        const barsHtml = [1, 2, 3, 4, 5]
+          .map(k => `<i class="${k < b ? 'done' : k === b ? 'cur' : ''}"></i>`).join('');
+
+        const rowsHtml = items.map(s => `
+          <li>
+            <b>${s.number}</b>
+            <span>${s.label}</span>
+            <div class="row-active" id="row-${s.idx}" aria-hidden="true"></div>
+          </li>`).join('');
+
+        const pillsHtml = batchRanges.map(([k, txt]) =>
+          `<div class="${k === b ? 'on' : ''}">${txt}</div>`).join('');
+
+        layer.innerHTML = `
+          <div class="clip-slot" aria-hidden="true"></div>
+          <aside class="context">
+            <p class="eyebrow">BAB 4 · LATIHAN SOAL 4</p>
+            <div class="batch-meta">
+              <strong>BAGIAN ${b} / 5</strong>
+              <span>NO. ${first.batchRange}</span>
+            </div>
+            <div class="mini-bars">${barsHtml}</div>
+          </aside>
+          <aside class="chapters">
+            <div class="chap-head">
+              <h2>Urutan Bagian ${b}</h2>
+              <span class="range-tag">${first.batchRange}</span>
+            </div>
+            <p class="batch-sub">${first.batchName}</p>
+            <ol>${rowsHtml}</ol>
+            <div class="batch-pills">${pillsHtml}</div>
+          </aside>`;
+
+        main.append(layer);
+        M.show(layer, bStart * fps, bEnd * fps);
+
+        items.forEach(s => {
+          const panel = document.createElement('section');
+          panel.className = 'current';
+          panel.innerHTML = `
+            <p class="section">SOAL ${s.number} / 35</p>
+            <h1>${s.label}</h1>
+            <p class="focus"><span class="focus-kicker">FOKUS PENGERJAAN</span>${s.focus}</p>`;
+          layer.append(panel);
+          M.show(panel, s.idx * fps, (s.idx + 1) * fps);
+          M.show('#row-' + s.idx, s.idx * fps, (s.idx + 1) * fps);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

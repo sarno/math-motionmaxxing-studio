@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Latihan Soal 4 No. 35 · SPLDV &amp; Syarat Bilangan Bulat</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <header class="top-bar">
+      <div class="title-box">
+        <p class="badge-pill">LATIHAN SOAL 4 · NO. 35</p>
+        <h1>SPLDV &amp; Syarat<br>Bilangan Bulat</h1>
+      </div>
+      <div class="presenter">
+        <img src="../../../assets/presenter-azzam.png" alt="">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="visual-deck">
+      <span class="notch tl"></span><span class="notch tr"></span>
+      <span class="notch bl"></span><span class="notch br"></span>
+      <div class="info-card compact">
+        <span class="info-tag">SPLDV</span>
+        <div class="info-math md" data-math="2x - 3y = 13 \quad \text{dan} \quad 3x + 2y = b"></div>
+      </div>
+      <div class="info-card cyan-b compact">
+        <span class="info-tag cyan">SYARAT</span>
+        <div class="info-math md" data-math="n^2 = x + y,\quad x, y, b \in \mathbb{Z}"></div>
+      </div>
+      <div class="cond-row">
+        <span class="cond-pill">1 ≤ b ≤ 100</span>
+        <span class="cond-pill mag">Nilai n yang memenuhi?</span>
+      </div>
+      <div class="stmt-grid">
+        <div class="stmt-pill"><b>(1)</b>4</div>
+        <div class="stmt-pill"><b>(2)</b>3</div>
+        <div class="stmt-pill"><b>(3)</b>1</div>
+        <div class="stmt-pill"><b>(4)</b>2</div>
+      </div>
+    </section>
+
+    <article class="answer-deck">
+      <div class="headings">
+        <h2>Pernyataan yang benar?</h2>
+        <h2>Eliminasi ke bentuk b</h2>
+        <h2>Batas kelipatan 13</h2>
+        <h2><span class="smart-badge">SMART</span> Uji kelipatan 5</h2>
+        <h2>Cek pernyataan (1)–(4)</h2>
+        <h2>Hasil akhir ketemu</h2>
+      </div>
+      <div class="details">
+        <ul class="options stack tall" aria-label="Pilihan jawaban">
+          <li><b>A</b><span>(1), (2), (3) benar</span></li>
+          <li><b>B</b><span>(1), (3) benar</span></li>
+          <li><b>C</b><span>(2), (4) benar</span></li>
+          <li><b>D</b><span>(4) benar</span></li>
+          <li><b>E</b><span>(1), (2), (3), (4) benar</span></li>
+        </ul>
+        <div class="step">
+          <div class="formula sm cyan" data-math="x = 2 + \frac{3b}{13}, \quad y = \frac{2b}{13} - 3"></div>
+          <p>Eliminasi SPLDV langsung pisahkan pecahan <b>b/13</b>!</p>
+        </div>
+        <div class="step">
+          <div class="formula md lemon" data-math="b = 13k \quad (1 \le k \le 7)"></div>
+          <span class="tip-pill">AWAS! Wajib cek batas 1 ≤ b ≤ 100</span>
+        </div>
+        <div class="step">
+          <div class="formula md" data-math="n^2 = x + y = 5k - 1"></div>
+          <div class="formula lg cyan" data-math="n^2 + 1 = 5k \; (\text{kelipatan } 5)"></div>
+        </div>
+        <div class="step">
+          <div class="formula sm" data-math="(1)\; 4^2+1=17\;\times \qquad (2)\; 3^2+1=10\;\checkmark"></div>
+          <div class="formula sm mint" data-math="(3)\; 1^2+1=2\;\times \qquad (4)\; 2^2+1=5\;\checkmark"></div>
+          <p>k = 2 &amp; k = 1 sama-sama di rentang 1 ≤ k ≤ 7!</p>
+        </div>
+        <div class="step answer">
+          <div class="formula md">(2) dan (4) benar</div>
+          <p id="answer-letter">JAWABAN C</p>
+          <div class="trick-box"><b>TRIK KILAT:</b> Ubah n² = 5k − 1 jadi n² + 1 kelipatan 5, lalu cek rentang k ≤ 7!</div>
+        </div>
+      </div>
+    </article>
+
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

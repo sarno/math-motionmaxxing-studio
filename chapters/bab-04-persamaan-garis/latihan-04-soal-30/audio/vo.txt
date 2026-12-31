@@ -1,0 +1,6 @@
+Garis bergradien minus tiga per empat membentuk segitiga luas dua puluh empat di kuadran satu. Apa persamaannya dalam dua belas detik?
+Dari gradien minus tiga per empat, langsung pasang rasio titik potong sumbu: be sama dengan tiga ka, aa sama dengan empat ka.
+Masukin ke rumus luas segitiga. Setengah kali empat ka kali tiga ka sama dengan dua puluh empat. Jadi enam ka kuadrat sama dengan dua puluh empat.
+Bagi enam dapat ka kuadrat empat. Karena di kuadran satu, ambil ka positif dua. Jangan sampai kejebak ambil minus!
+Artinya potong sumbu ye di be sama dengan enam, dan potong sumbu eks di delapan. Langsung dapat ye sama dengan minus tiga per empat eks tambah enam.
+Jawabannya B. Trik kilatnya, pakai rasio aa dan be dari gradien lalu cek kuadran satu biar tanda tambah enamnya aman.

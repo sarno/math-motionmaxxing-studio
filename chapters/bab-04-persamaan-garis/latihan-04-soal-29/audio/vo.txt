@@ -1,0 +1,6 @@
+Garis tiga eks kurang dua ye kurang sepuluh sama dengan nol digeser tiga satuan ke atas dan dua ke kiri. Mana persamaan barunya dalam dua belas detik?
+Catat vektor gesernya dulu! Dua ke kiri artinya minus dua, tiga ke atas artinya positif tiga. Jadi translasinya te minus dua koma tiga.
+Nah, untuk bayangan garis, jangan ketipu arah! Kita substitusi lawan tanda. Eks diganti eks tambah dua, ye diganti ye kurang tiga.
+Langsung masukin ke garis awal: tiga kali eks tambah dua, kurang dua kali ye kurang tiga, kurang sepuluh sama dengan nol.
+Bongkar konstantanya aja biar ngebut: enam tambah enam kurang sepuluh hasilnya positif dua! Jadi tiga eks kurang dua ye tambah dua sama dengan nol.
+Jawabannya B. Trik kilatnya, translasi garis itu selalu substitusi lawan tanda biar nggak nyangkut di opsi A.
