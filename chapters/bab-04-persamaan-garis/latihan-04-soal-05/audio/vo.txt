@@ -1,0 +1,5 @@
+Ada dua garis, dua eks tambah tiga ye sama dengan enam, dan satu tambah aa eks kurang enam ye sama dengan tujuh. Supaya saling tegak lurus, berapa nilai aa dalam dua belas detik?
+Langsung pakai solusi smart dari soal nomor tiga tadi, A satu A dua tambah B satu B dua sama dengan nol. Ambil koefisiennya, dua, tiga, satu tambah aa, dan minus enam.
+Hati-hati ya, koefisien ye garis kedua itu minus enam, jangan lupa minusnya. Jadi dua kali satu tambah aa kurang delapan belas sama dengan nol. Pindah ke kanan, dua kali satu tambah aa sama dengan delapan belas.
+Bagi dua kedua ruas, dapat satu tambah aa sama dengan sembilan. Jangan berhenti di sini, kurangi satu, ketemu aa sama dengan delapan.
+Jawabannya D. Trik kilatnya, rumus A satu A dua tambah B satu B dua sama dengan nol bikin soal tegak lurus kelar super cepat.

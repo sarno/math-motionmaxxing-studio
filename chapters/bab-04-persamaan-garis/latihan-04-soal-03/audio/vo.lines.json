@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Dua garis aa satu eks tambah be satu ye sama dengan ce satu, dan aa dua eks tambah be dua ye sama dengan ce dua, saling tegak lurus. Syarat mana yang benar? Jawab dalam dua belas detik.",
+    "start": 0.0,
+    "end": 11.467
+  },
+  {
+    "text": "Ingat gradien dari bentuk umum. Garis pertama punya gradien minus aa satu per be satu. Garis kedua punya gradien minus aa dua per be dua.",
+    "start": 12.738,
+    "end": 21.669
+  },
+  {
+    "text": "Karena tegak lurus, hasil kali gradiennya minus satu. Minus ketemu minus jadi positif, jadi aa satu aa dua per be satu be dua sama dengan minus satu.",
+    "start": 22.932,
+    "end": 31.706
+  },
+  {
+    "text": "Tinggal kali silang, dapat aa satu aa dua sama dengan minus be satu be dua. Pindah ke kiri, tandanya jadi plus, aa satu aa dua tambah be satu be dua sama dengan nol.",
+    "start": 32.958,
+    "end": 42.621
+  },
+  {
+    "text": "Jawabannya D. Trik kilatnya gampang banget, tegak lurus tinggal kaliin koefisien eks ditambah kaliin koefisien ye sama dengan nol.",
+    "start": 43.896,
+    "end": 50.328
+  }
+]

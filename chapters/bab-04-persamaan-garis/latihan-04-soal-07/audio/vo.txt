@@ -1,0 +1,6 @@
+Sistem persamaan ini punya solusi selain nol koma nol. Bisa cari nilai aa kuadrat tambah enam aa tambah tujuh belas dalam dua belas detik?
+Dua garis lewat nol koma nol punya solusi lain cuma kalau keduanya berimpit. Artinya rasio koefisiennya sama, aa tambah tiga per satu sama dengan satu per aa tambah tiga.
+Kali silang, dapat aa tambah tiga kuadrat sama dengan satu. Bongkar pelan-pelan, jadi aa kuadrat tambah enam aa tambah sembilan sama dengan satu.
+Nah, ini trik anti ribetnya. Jangan capek-capek nyari nilai aa dulu ya! Lihat yang ditanya, ujungnya tujuh belas. Dari sembilan ke tujuh belas, cukup tambah delapan di kedua ruas.
+Jadi aa kuadrat tambah enam aa tambah tujuh belas sama dengan satu tambah delapan, yaitu sembilan. Jauh lebih cepat tanpa cari nilai aa.
+Jawabannya B. Trik kilatnya, kalau yang ditanya berupa paket aljabar utuh, langsung manipulasi ke bentuk itu aja.

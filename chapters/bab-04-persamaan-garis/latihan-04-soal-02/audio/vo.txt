@@ -1,0 +1,6 @@
+Garis ge dan garis ha ini saling tegak lurus. Bisa cari nilai aa dalam dua belas detik?
+Pertama, kelompokkin dulu koefisien eks dan ye. Garis ge jadi aa tambah dua eks tambah aa kurang dua ye. Garis ha jadi minus satu kurang tiga aa eks tambah lima tambah tiga aa ye.
+Pakai cara anti ribet buat tegak lurus, A satu A dua tambah B satu B dua sama dengan nol. Masukin aja semua koefisiennya tanpa pakai pecahan.
+Waktu dibongkar, minus tiga aa kuadrat ketemu plus tiga aa kuadrat. Kerennya, kuadratnya langsung hilang! Sisa minus delapan aa kurang dua belas sama dengan nol.
+Pindahin jadi delapan aa sama dengan minus dua belas. Sederhanain bagi empat, dapat aa sama dengan minus tiga per dua.
+Jawabannya A. Trik kilatnya, pakai rumus A satu A dua tambah B satu B dua sama dengan nol biar hitungannya bebas pecahan.

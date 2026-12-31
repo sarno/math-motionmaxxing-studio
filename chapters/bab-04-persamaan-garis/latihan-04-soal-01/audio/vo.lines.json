@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Empat garis ketemu di satu titik. Coba urutin gradien em satu sampai em empat dari yang terkecil dalam dua belas detik.",
+    "start": 0.0,
+    "end": 6.503
+  },
+  {
+    "text": "Langkah pertama, pisahin dulu yang negatif sama yang positif. Em satu dan em dua miring turun ke kanan, jadi negatif. Em tiga dan em empat naik ke kanan, jadi positif.",
+    "start": 7.77,
+    "end": 18.695
+  },
+  {
+    "text": "Hati-hati jebakan di bagian negatif ya. Em satu lebih curam turun daripada em dua. Karena sama-sama negatif, yang lebih curam justru lebih kecil, jadi em satu kurang dari em dua.",
+    "start": 19.956,
+    "end": 30.869
+  },
+  {
+    "text": "Sekarang cek bagian positif. Em tiga jelas lebih curam naik daripada em empat. Karena positif, makin curam makin besar, jadi em empat kurang dari em tiga.",
+    "start": 32.142,
+    "end": 42.238
+  },
+  {
+    "text": "Tinggal gabungin aja dari kiri ke kanan. Negatif dulu baru positif, berarti em satu kurang dari em dua, kurang dari em empat, kurang dari em tiga.",
+    "start": 43.512,
+    "end": 52.19
+  },
+  {
+    "text": "Jawabannya B. Trik kilatnya gampang banget, putar sudut garis dari turun curam ke naik curam, nilai gradiennya pasti selalu naik.",
+    "start": 53.466,
+    "end": 60.091
+  }
+]

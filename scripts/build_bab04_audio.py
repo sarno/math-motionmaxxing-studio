@@ -51,7 +51,7 @@ def apply_fade(seg: np.ndarray, fade_in_ms: float = 4.0, fade_out_ms: float = 25
     return out
 
 
-def process_lesson(lesson_dir: Path, think_after: int = 0, think_sec: float = 12.0) -> None:
+def process_lesson(lesson_dir: Path, think_after: int = 0, think_sec: float = 12.0, voice: str = VOICE) -> None:
     audio_dir = lesson_dir / "audio"
     mp3_path = audio_dir / "vo.mp3"
     lines_path = audio_dir / "vo.lines.json"
@@ -165,7 +165,7 @@ def process_lesson(lesson_dir: Path, think_after: int = 0, think_sec: float = 12
 
     timing_data = {
         "duration": duration,
-        "voice": VOICE,
+        "voice": voice,
         "timerStart": timer_start,
         "lines": new_lines,
         "words": new_words,
@@ -187,10 +187,11 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--think-after", type=int, default=0, help="Line index after which to insert thinking pause")
     ap.add_argument("--think-sec", type=float, default=12.0, help="Thinking pause duration in seconds")
+    ap.add_argument("--voice", default=VOICE, help="Voice identifier recorded in timing.js")
     ap.add_argument("lesson_dirs", nargs="+", help="Lesson directory paths")
     args = ap.parse_args()
     for arg in args.lesson_dirs:
-        process_lesson(Path(arg).resolve(), think_after=args.think_after, think_sec=args.think_sec)
+        process_lesson(Path(arg).resolve(), think_after=args.think_after, think_sec=args.think_sec, voice=args.voice)
 
 
 if __name__ == "__main__":

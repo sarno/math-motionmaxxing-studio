@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Urutan Gradien Empat Garis · Latihan Soal 4 No. 1</title>
+  <link rel="stylesheet" href="../../../runtime/fonts.css">
+  <link rel="stylesheet" href="../../../katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-composition-id="main" data-width="1080" data-height="1920">
+    <!-- Header: Pill Tag + Title LEFT, Squircle Presenter RIGHT -->
+    <header class="top-bar">
+      <div class="title-box">
+        <p class="badge-pill">LATIHAN SOAL 4 · NO. 01</p>
+        <h1>Urutan Gradien<br>Empat Garis</h1>
+      </div>
+      <div class="presenter">
+        <img src="../../../assets/presenter-azzam.png" alt="">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <!-- Diagonal Matrix Visual Deck -->
+    <section class="visual-deck">
+      <svg viewBox="0 0 822 416" role="img" aria-label="Empat garis m1, m2, m3, dan m4 berpotongan di satu titik pada kuadran I">
+        <defs>
+          <marker id="arr-base" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M1 1.5L10.5 6L1 10.5" fill="none" stroke="#a3c2b8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="arr-coral" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5.5" markerHeight="5.5" orient="auto">
+            <path d="M1 1.5L10.5 6L1 10.5" fill="none" stroke="#fb7185" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="arr-emerald" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5.5" markerHeight="5.5" orient="auto">
+            <path d="M1 1.5L10.5 6L1 10.5" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+        </defs>
+
+        <!-- Axes -->
+        <path class="axis" d="M108 332H718m-15-8 15 8-15 8M296 396V26m-8 15 8-15 8 15"/>
+        <text x="698" y="376" class="axis-label">x</text>
+        <text x="318" y="50" class="axis-label">y</text>
+        <text x="266" y="372" fill="#d1fae5" font-size="28">0</text>
+
+        <!-- 4 Neutral Base Lines passing exactly through P(396, 226) -->
+        <path class="base-line" d="M506 369L276 70" marker-end="url(#arr-base)"/>
+        <path class="base-line" d="M616 347L176 105" marker-end="url(#arr-base)"/>
+        <path class="base-line" d="M296 386L496 66" marker-end="url(#arr-base)"/>
+        <path class="base-line" d="M196 356L596 96" marker-end="url(#arr-base)"/>
+
+        <!-- Synced chalk highlights (hidden during Beat 0 countdown!) -->
+        <g id="hl-neg">
+          <path class="chalk-coral" d="M506 369L276 70" pathLength="100" marker-end="url(#arr-coral)"/>
+          <path class="chalk-coral" d="M616 347L176 105" pathLength="100" marker-end="url(#arr-coral)"/>
+          <rect x="26" y="168" width="136" height="50" rx="14" fill="#2e131b" stroke="#fb7185" stroke-width="2.5"/>
+          <text x="94" y="203" text-anchor="middle" class="coral" font-size="28">m &lt; 0</text>
+        </g>
+
+        <g id="hl-pos">
+          <path class="chalk-emerald" d="M296 386L496 66" pathLength="100" marker-end="url(#arr-emerald)"/>
+          <path class="chalk-emerald" d="M196 356L596 96" pathLength="100" marker-end="url(#arr-emerald)"/>
+          <rect x="652" y="168" width="138" height="50" rx="14" fill="#0c2921" stroke="#34d399" stroke-width="2.5"/>
+          <text x="721" y="203" text-anchor="middle" class="emerald" font-size="28">m &gt; 0</text>
+        </g>
+
+        <g id="hl-m1m2">
+          <path class="chalk-gold" d="M506 369L276 70" pathLength="100"/>
+          <rect x="18" y="236" width="184" height="50" rx="14" fill="#2d210b" stroke="#fbbf24" stroke-width="2.5"/>
+          <text x="110" y="271" text-anchor="middle" class="gold" font-size="24">m₁ curam ↓</text>
+        </g>
+
+        <g id="hl-m4m3">
+          <path class="chalk-sky" d="M296 386L496 66" pathLength="100"/>
+          <rect x="614" y="236" width="188" height="50" rx="14" fill="#0e2636" stroke="#38bdf8" stroke-width="2.5"/>
+          <text x="708" y="271" text-anchor="middle" class="sky" font-size="24">m₃ curam ↑</text>
+        </g>
+
+        <!-- Intersection point & line labels -->
+        <circle cx="396" cy="226" r="8" fill="#fde68a" stroke="#0b1714" stroke-width="3"/>
+        <text x="214" y="70" fill="#ecfdf5" font-size="32">m₁</text>
+        <text x="112" y="112" fill="#ecfdf5" font-size="32">m₂</text>
+        <text x="514" y="68" fill="#ecfdf5" font-size="32">m₃</text>
+        <text x="612" y="106" fill="#ecfdf5" font-size="32">m₄</text>
+      </svg>
+    </section>
+
+    <!-- Answer Deck -->
+    <article class="answer-deck">
+      <div class="headings">
+        <h2>Urutan gradien yang benar?</h2>
+        <h2>Pisahkan negatif dan positif</h2>
+        <h2>Bandingkan gradien negatif</h2>
+        <h2>Bandingkan gradien positif</h2>
+        <h2>Gabungkan dari terkecil</h2>
+        <h2>Hasil akhir ketemu</h2>
+      </div>
+
+      <div class="details">
+        <!-- Beat 0: Options A-E (duplicate printed Option E adjusted so options are unique) -->
+        <ul class="options stack" aria-label="Pilihan jawaban">
+          <li><b>A</b><span data-math="m_1 < m_2 < m_3 < m_4"></span></li>
+          <li><b>B</b><span data-math="m_1 < m_2 < m_4 < m_3"></span></li>
+          <li><b>C</b><span data-math="m_2 < m_1 < m_4 < m_3"></span></li>
+          <li><b>D</b><span data-math="m_2 < m_1 < m_3 < m_4"></span></li>
+          <li><b>E</b><span data-math="m_3 < m_4 < m_2 < m_1"></span></li>
+        </ul>
+
+        <!-- Beat 1 -->
+        <section class="step">
+          <div class="formula md coral" data-math="m_1,\; m_2 < 0 \quad (\text{turun})"></div>
+          <div class="formula md emerald" id="step1-pos" data-math="m_4,\; m_3 > 0 \quad (\text{naik})"></div>
+          <p>Garis turun selalu lebih kecil dari garis naik.</p>
+        </section>
+
+        <!-- Beat 2 -->
+        <section class="step">
+          <div class="tip-pill">ANTI-JEBAKAN · NEGATIF CURAM = LEBIH KECIL</div>
+          <div class="formula sm" data-math="m_1 \approx -1{,}3 \quad\text{vs}\quad m_2 \approx -0{,}6"></div>
+          <div class="formula lg gold" id="step2-ineq" data-math="m_1 < m_2 < 0"></div>
+        </section>
+
+        <!-- Beat 3 -->
+        <section class="step">
+          <div class="formula sm" data-math="m_4 \approx 0{,}7 \quad\text{vs}\quad m_3 \approx 1{,}6"></div>
+          <div class="formula lg emerald" id="step3-ineq" data-math="0 < m_4 < m_3"></div>
+          <p>Kalau positif, makin curam nilainya makin besar.</p>
+        </section>
+
+        <!-- Beat 4 -->
+        <section class="step">
+          <div class="formula sm" data-math="m_1 < m_2 < 0 < m_4 < m_3"></div>
+          <div class="formula md emerald" id="step4-final" data-math="m_1 < m_2 < m_4 < m_3"></div>
+        </section>
+
+        <!-- Beat 5: Answer -->
+        <section class="step answer">
+          <div class="formula" data-math="m_1 < m_2 < m_4 < m_3"></div>
+          <p id="answer-letter">Jawaban <b>B</b></p>
+          <div class="trick-box"><b>TRIK KILAT:</b> Putar dari turun curam ke naik curam → nilai gradien selalu membesar!</div>
+        </section>
+      </div>
+    </article>
+
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds"></strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+    <div id="captions" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  </main>
+
+  <script src="../../../runtime/vendor/gsap.min.js"></script>
+  <script src="../../../runtime/motion.js"></script>
+  <script src="../../../katex/katex.min.js"></script>
+  <script src="audio/timing.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

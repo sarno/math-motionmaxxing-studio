@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Garis ge lewat dua koma satu dan minus satu koma tiga. Garis ha lewat minus satu koma satu dan empat koma ka. Kalau ha tegak lurus ge, berapa nilai ka dalam dua belas detik?",
+    "start": 0.0,
+    "end": 10.686
+  },
+  {
+    "text": "Pertama, cari gradien garis ge pakai selisih ye bagi selisih eks. Tiga kurang satu per minus satu kurang dua, hasilnya minus dua per tiga.",
+    "start": 11.946,
+    "end": 20.384
+  },
+  {
+    "text": "Karena ha tegak lurus ge, pakai trik cepat aja. Balik pecahan dan balik tandanya, langsung dapat gradien ha sama dengan tiga per dua.",
+    "start": 21.66,
+    "end": 29.545
+  },
+  {
+    "text": "Sekarang tulis gradien ha dari dua titiknya. Hati-hati jebakan penyebut ya, empat kurang minus satu itu lima, bukan tiga. Jadi ka kurang satu per lima sama dengan tiga per dua.",
+    "start": 30.822,
+    "end": 41.748
+  },
+  {
+    "text": "Kaliin lima ke kanan, ka kurang satu sama dengan lima belas per dua, alias tujuh setengah. Tambah satu, ketemu ka sama dengan delapan setengah.",
+    "start": 43.008,
+    "end": 51.615
+  },
+  {
+    "text": "Jawabannya E. Trik kilatnya, untuk gradien tegak lurus cukup balik pecahan dan balik tanda, lalu waspada minus ketemu minus.",
+    "start": 52.89,
+    "end": 59.563
+  }
+]

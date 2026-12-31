@@ -1,0 +1,5 @@
+Titik Pe tiga koma minus dua terletak pada garis aa eks kurang ye tambah tujuh sama dengan nol. Bisa hitung nilai aa dalam dua belas detik?
+Kalau sebuah titik terletak pada garis, artinya koordinatnya memenuhi persamaan. Langsung masukin eks sama dengan tiga dan ye sama dengan minus dua.
+Nah, hati-hati jebakan tanda di sini ya. Minus ketemu minus dua berubah jadi plus dua! Jadi tiga aa tambah dua tambah tujuh sama dengan nol, alias tiga aa tambah sembilan sama dengan nol.
+Pindah sembilan ke kanan jadi tiga aa sama dengan minus sembilan. Bagi tiga kedua ruas, ketemu aa sama dengan minus tiga.
+Jawabannya E. Trik kilatnya simpel, wajib kasih kurung tiap masukin angka negatif supaya tanda nggak ketuker.
