@@ -1,0 +1,4 @@
+Persamaan pangkat empat punya empat akar real berbeda. Ubah ke u = x kuadrat! Bisa cari irisan em dalam lima belas detik?
+Misalkan u sama dengan eks kuadrat. Biar dapat empat akar real berbeda, persamaan u wajib punya dua akar positif berbeda. Dari diskriminan positif, ketemu em lebih besar dari minus lima per empat.
+Syarat jumlah u positif dapat em kurang dari minus satu atau lebih besar dari nol. Syarat kali u positif dapat em kurang dari minus satu atau lebih besar dari lima.
+Iriskan ketiganya! Bagian kiri minus satu seperempat sampai minus satu, dan bagian kanan lebih besar dari lima. Jawabannya ce. Trik kilat: cek dulu nilai kecil di antara minus satu seperempat dan minus satu biar makin yakin!

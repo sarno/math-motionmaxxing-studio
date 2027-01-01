@@ -1,0 +1,4 @@
+Selisih dua akarnya satu, tapi yang ditanya kuadrat jumlah akarnya. Awas koefisien depan angka dua! Bisa jawab dalam dua belas detik?
+Gunakan rumus selisih kuadrat sama dengan diskriminan bagi koefisien depan kuadrat. Karena koefisien depannya dua, jangan lupa bagi empat!
+Rapikan jadi aa kuadrat kurang enam aa kurang dua puluh tujuh sama dengan nol. Faktorkan dapat aa sembilan atau minus tiga.
+Masukkan ke jumlah akar kuadrat: untuk sembilan hasilnya lima kuadrat dua puluh lima, untuk minus tiga hasilnya minus satu kuadrat alias satu. Jawabannya aa. Trik kilat: cek juga S² sama dengan selisih kuadrat tambah empat kali hasil kali akar!

@@ -1,0 +1,22 @@
+[
+  {
+    "text": "Akar real dan saling berkebalikan. Inget kuncinya samakan depan dan belakang! Bisa cari syarat ki dalam dua belas detik?",
+    "start": 0.0,
+    "end": 7.441
+  },
+  {
+    "text": "Akar saling berkebalikan berarti hasil kalinya satu, alias koefisien depan sama dengan belakang. Jadi pe sama dengan satu kurang pe, ketemu pe sama dengan setengah.",
+    "start": 8.706,
+    "end": 17.961
+  },
+  {
+    "text": "Masukkan pe setengah ke syarat akar real, diskriminan minimal nol. Empat kali setengah kali setengah itu satu, jadi ki kuadrat kurang satu minimal nol.",
+    "start": 19.236,
+    "end": 27.83
+  },
+  {
+    "text": "Secara ketat, ki kurang dari sama dengan minus satu atau lebih besar sama dengan satu, karena angka satu itu berkebalikan dengan dirinya sendiri. Opsi terdekat di buku adalah ce. Trik kilat: beresin a = c dulu biar variabelnya sisa satu!",
+    "start": 29.094,
+    "end": 42.532
+  }
+]

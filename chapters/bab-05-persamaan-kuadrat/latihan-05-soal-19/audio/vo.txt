@@ -1,0 +1,4 @@
+Tanah berluas seratus delapan puluh dengan rasio sisi lima banding empat. Berapa panjang diagonalnya? Bisa jawab dalam dua belas detik?
+Misalkan panjang lima ka dan lebar empat ka. Luasnya dua puluh ka kuadrat sama dengan seratus delapan puluh. Bagi dua puluh dapat ka kuadrat sembilan, berarti ka sama dengan tiga.
+Nggak usah kuadratin lima belas dan dua belas! Langsung aja tarik faktor ka keluar: tiga kali akar lima kuadrat tambah empat kuadrat, jadi tiga akar empat puluh satu meter.
+Jadi panjang diagonalnya tiga akar empat puluh satu meter, jawabannya be. Trik kilat: hitung Pythagoras di angka rasio kecil dulu baru dikali ka biar bebas angka gede!

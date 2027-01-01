@@ -1,0 +1,4 @@
+Persamaannya kelihatan panjang banget, tapi ternyata huruf aa kuadratnya bakal ilang sendiri! Bisa cari batas aa dalam dua belas detik?
+Akar real berarti diskriminan minimal nol, pakai tanda lebih besar sama dengan ya! Bongkar kedua bagian, dan awas tanda minus di depan kurung kedua membalik semua tanda di dalamnya.
+Empat aa kuadrat kurang empat aa kuadrat langsung lenyap! Sisa delapan aa ditambah tujuh belas lebih besar sama dengan nol. Jadi aa lebih besar sama dengan minus tujuh belas per delapan.
+Ubah ke pecahan campuran jadi minus dua seperdelapan, tandanya lebih besar sama dengan. Jawabannya ce. Trik kilat: kalau dibilang akar real tanpa kata berbeda, wajib pakai tanda sama dengan!

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Thumbnail Latihan 5 Soal 03</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css">
+  <style>
+    @font-face { font-family: Inter; src: url('assets/fonts/InterVariable.woff2'); font-weight: 100 900; font-display: block; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: #070d18; color: #f8fafc; font-family: Inter, system-ui, sans-serif; }
+    #stage {
+      position: relative; width: 1280px; height: 720px; overflow: hidden;
+      background:
+        radial-gradient(ellipse at 14% 16%, #0c2d57 0%, transparent 56%),
+        radial-gradient(ellipse at 90% 84%, #10323f 0%, transparent 58%),
+        #070d18;
+      padding: 46px 56px;
+      display: flex; flex-direction: column;
+    }
+    .tex { position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(56,189,248,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(56,189,248,0.06) 1px, transparent 1px); background-size: 40px 40px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 12px; align-self: flex-start; margin: 0;
+      padding: 9px 22px; border-radius: 8px;
+      background: #2c2408; border: 3px solid #facc15; color: #facc15;
+      font-size: 22px; font-weight: 880; letter-spacing: .06em; z-index: 10;
+    }
+    .sq { width: 14px; height: 14px; background: #38bdf8; transform: rotate(45deg); display: inline-block; }
+    h1 {
+      margin: 20px 0 10px;
+      font-size: 72px; font-weight: 900; line-height: 1.02; letter-spacing: -3px;
+      max-width: 710px; z-index: 10;
+    }
+    .sub {
+      margin: 0; font-size: 32px; font-weight: 790; color: #38bdf8;
+      max-width: 690px; z-index: 10;
+    }
+    .person {
+      position: absolute; z-index: 5; object-fit: contain; object-position: center bottom;
+      right: 16px; top: 44px; width: 520px; height: 676px;
+    }
+    .card-wrap {
+      position: relative; z-index: 10; margin-top: auto; max-width: 720px;
+    }
+    .card {
+      background: #0f1829; border: 3px solid #38bdf8; border-top: 7px solid #38bdf8; border-left: 4px solid #facc15; border-radius: 22px;
+      padding: 26px 32px;
+      box-shadow: 0 24px 56px rgba(0,0,0,0.56); text-align: center;
+    }
+    .math { font-size: 48px; color: #facc15; white-space: nowrap; }
+    .katex { font-size: 1em; }
+    .cta {
+      margin: 14px 0 0;
+      font-size: 28px; font-weight: 810; color: #f8fafc;
+    }
+    .foot {
+      position: absolute; left: 56px; bottom: 22px;
+      font-size: 20px; font-weight: 700; color: #cbd5e1; z-index: 12;
+    }
+  </style>
+</head>
+<body>
+  <main id="stage">
+    <div class="tex"></div>
+    <p class="pill"><span class="sq"></span>BAB 5 · LATIHAN 5 · NO. 03</p>
+    <h1>Akar Real<br>Berlawanan</h1>
+    <p class="sub">Cukup satu baris tanpa rumus ABC!</p>
+    <img class="person" src="assets/presenter-azzam.png" alt="">
+    <div class="card-wrap">
+      <div class="card">
+        <div class="math" id="f"></div>
+        <p class="cta">Bisa jawab dalam 12 detik?</p>
+      </div>
+    </div>
+    <div class="foot">Persamaan Kuadrat · Matematika SMA</div>
+  </main>
+  <script src="assets/katex/katex.min.js"></script>
+  <script>
+    const el = document.getElementById('f');
+    katex.render("x_1 = -x_2 \\iff b = 0", el, { throwOnError: true });
+    const k = el.querySelector('.katex');
+    if (k) {
+      const avail = el.clientWidth - 20;
+      const kw = k.getBoundingClientRect().width;
+      if (avail > 0 && kw > avail) el.style.fontSize = Math.max(30, parseFloat(getComputedStyle(el).fontSize) * avail / kw) + 'px';
+    }
+    window.__ready = document.fonts.ready;
+  </script>
+</body>
+</html>

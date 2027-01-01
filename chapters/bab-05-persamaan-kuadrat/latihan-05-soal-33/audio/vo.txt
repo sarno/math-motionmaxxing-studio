@@ -1,0 +1,4 @@
+Bikin persamaan kuadrat baru yang akarnya dua lebih besar. Jangan tambah dua, tapi kurang dua! Bisa jawab dalam dua belas detik?
+Trik kilat persamaan kuadrat baru selalu kebalik! Akar dua lebih besar berarti substitusi eks dengan eks kurang dua.
+Bongkar kuadratnya lalu kali tiga: tiga eks kuadrat kurang dua belas eks tambah dua belas. Belakangnya kurang dua belas eks tambah dua puluh enam.
+Gabungkan jadi tiga eks kuadrat kurang dua puluh empat eks tambah tiga puluh delapan sama dengan nol. Jawabannya aa. Trik kilat: geser kanan berarti substitusi minus!

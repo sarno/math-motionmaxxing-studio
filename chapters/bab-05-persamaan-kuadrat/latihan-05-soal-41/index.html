@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Bab 5 Latihan 5 Soal 41 · PKB Akar (x₁+x₂) dan (x₁·x₂) (Typo Buku)</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css">
+  <style>@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/InterVariable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0a0c10; color: #f8fafc; font-family: Inter, system-ui, sans-serif; }
+#main {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 14% 12%, #29102e 0%, transparent 50%),
+    radial-gradient(ellipse at 88% 84%, #162a0d 0%, transparent 52%),
+    #0a0c10;
+}
+.bg-tex {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(rgba(244,114,182,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(163,230,53,0.05) 1px, transparent 1px); background-size: 32px 32px;
+}
+
+/* Top Header */
+.top-bar {
+  position: absolute; z-index: 12; top: 64px; left: 52px; width: 920px; height: 198px;
+  display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 22px;
+}
+.title-box { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-end; text-align: right; gap: 12px; }
+.badge-pill {
+  margin: 0; padding: 8px 20px; border-radius: 8px;
+  display: inline-flex; align-items: center; gap: 10px;
+  border: 2px solid #f472b6; background: #341126; color: #f472b6;
+  font-size: 24px; font-weight: 870; letter-spacing: .06em; white-space: nowrap;
+}
+.badge-sq { width: 12px; height: 12px; background: #a3e635; transform: rotate(45deg); display: inline-block; }
+h1 {
+  margin: 0; font-size: 60px; font-weight: 890; line-height: 1.02; letter-spacing: -2.1px;
+  color: #f8fafc;
+}
+.presenter {
+  position: relative; flex: 0 0 184px; width: 184px; height: 192px;
+  border-radius: 16px 68px 16px 68px; border: 4px solid #a3e635;
+  background: radial-gradient(circle at 50% 78%, #29102e, #0c0e14 78%);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.56), 0 0 0 5px rgba(244,114,182,0.24);
+  overflow: hidden;
+}
+.presenter img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+.voice {
+  position: absolute; left: 50%; transform: translateX(-50%); bottom: 9px;
+  display: flex; gap: 5px; align-items: center;
+  padding: 5px 10px; border: 2px solid #f472b6; border-radius: 8px; background: #0c0e14;
+}
+.voice i { width: 5px; height: 14px; border-radius: 2px; background: #a3e635; transform-origin: center bottom; }
+
+/* Problem Deck */
+.problem-deck {
+  position: absolute; z-index: 10; top: 286px; left: 52px; width: 920px; height: 360px;
+  border-radius: 22px; border: 2px solid #303647; border-bottom: 7px solid #a3e635; border-left: 4px solid #f472b6;
+  background: #141720;
+  box-shadow: 0 18px 44px rgba(0,0,0,0.46);
+  padding: 18px 30px 20px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  overflow: hidden;
+}
+.problem-text {
+  margin: 0; font-size: 36px; font-weight: 660; line-height: 1.24; color: #f8fafc;
+  text-align: center;
+}
+.problem-text strong { color: #f472b6; font-weight: 850; }
+.problem-math { font-size: 68px; color: #f8fafc; white-space: nowrap; text-align: center; }
+.problem-math.md { font-size: 54px; }
+.chip-row { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.chip {
+  padding: 9px 20px; border-radius: 10px;
+  border: 2px solid #a3e635; background: #1b2a0f; color: #f8fafc;
+  font-size: 34px; font-weight: 790;
+}
+
+/* Active Answer/Step Deck */
+.answer-deck {
+  position: absolute; z-index: 10; top: 670px; left: 52px; width: 920px; height: 858px;
+  border-radius: 22px; border: 2px solid #303647; border-left: 9px solid #f472b6; border-bottom: 3px solid #a3e635;
+  background: #141720;
+  box-shadow: 0 20px 46px rgba(0,0,0,0.48);
+  overflow: hidden;
+}
+.scene-clip { position: absolute; inset: 0; }
+.step-inner {
+  position: absolute; inset: 0; padding: 26px 34px;
+  display: flex; flex-direction: column;
+}
+.step-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  margin-bottom: 14px;
+}
+.step-badge {
+  padding: 8px 16px; border-radius: 8px;
+  background: #1b2a0f; border: 2px solid #a3e635; color: #a3e635;
+  font-size: 24px; font-weight: 880; letter-spacing: .05em; white-space: nowrap;
+}
+.step-title {
+  flex: 1; margin: 0; font-size: 38px; font-weight: 840; letter-spacing: -1px;
+  color: #f8fafc; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.options-wrap { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.options {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 0; padding: 0; list-style: none;
+}
+.options.stack { grid-template-columns: 1fr; gap: 12px; }
+.options li {
+  display: flex; align-items: center; gap: 18px; padding: 14px 20px;
+  border: 2px solid #303647; border-radius: 14px; background: #0c0e14;
+  font-size: 46px; font-weight: 780; color: #f8fafc;
+}
+.options.stack li { padding: 12px 22px; font-size: 42px; }
+.options b {
+  display: grid; place-items: center; flex: 0 0 56px; height: 56px; border-radius: 12px;
+  font-size: 34px; font-weight: 900;
+  color: #0b1404; background: #f472b6; border: 2px solid #ec4899;
+}
+.options .opt-tex { white-space: nowrap; }
+
+.rows-area {
+  position: relative; flex: 1;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px;
+}
+.rows-area.has-svg { gap: 18px; justify-content: center; }
+.diag-svg { width: 812px; height: auto; display: block; flex-shrink: 0; }
+.formula-row {
+  width: 100%; display: flex; align-items: center; justify-content: center; text-align: center;
+  white-space: nowrap; color: #f8fafc; font-size: 70px;
+}
+.formula-row.xl { font-size: 84px; }
+.formula-row.lg { font-size: 68px; }
+.formula-row.md { font-size: 54px; }
+.formula-row.sm { font-size: 46px; }
+.formula-row.c-accent { color: #a3e635; }
+.formula-row.c-gold { color: #f472b6; }
+.formula-row.c-text { color: #f8fafc; }
+.katex { font-size: 1em; }
+
+.note-box {
+  margin-top: 10px; padding: 13px 20px; border-radius: 10px;
+  border: 2px solid #303647; border-left: 6px solid #a3e635; background: #0c0e14;
+  font-size: 32px; font-weight: 680; line-height: 1.26; color: #cbd5e1; text-align: center;
+}
+.trap-box {
+  margin-top: 10px; padding: 13px 20px; border-radius: 12px;
+  border: 2px solid #f59e0b; background: #32200a;
+  font-size: 30px; font-weight: 760; line-height: 1.26; color: #fde68a; text-align: center;
+}
+.answer-banner {
+  display: inline-flex; align-items: center; justify-content: center; align-self: center; gap: 18px;
+  padding: 14px 32px; border-radius: 16px;
+  background: #1b2a0f; border: 3px solid #a3e635;
+  font-size: 50px; font-weight: 860; color: #f8fafc; margin-top: 6px; max-width: 100%;
+}
+.answer-banner b {
+  display: grid; place-items: center; flex: 0 0 64px; width: 64px; height: 64px; border-radius: 14px;
+  background: #a3e635; color: #0b1404; font-size: 40px; font-weight: 900;
+}
+.trick-box {
+  margin-top: 12px; padding: 15px 20px; border-radius: 14px;
+  border: 2px solid #f472b6; background: #341126;
+  font-size: 31px; font-weight: 740; line-height: 1.26; color: #f472b6; text-align: center;
+}
+.trick-box strong { color: #f8fafc; letter-spacing: .04em; margin-right: 6px; }
+
+/* Hand-drawn SVG annotation layer */
+.scribble { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 6; }
+.scribble path {
+  fill: none; stroke: #f472b6; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 100 120; stroke-dashoffset: 110;
+}
+
+/* Countdown timer */
+#timer {
+  position: absolute; z-index: 20; top: 1544px; left: 52px; width: 920px;
+  padding: 14px 24px 16px; border-radius: 16px;
+  border: 2px solid #f472b6; background: #341126;
+}
+.timer-row { display: flex; align-items: center; justify-content: space-between; font-size: 28px; font-weight: 840; color: #f472b6; letter-spacing: .06em; }
+#seconds { font-size: 44px; font-variant-numeric: tabular-nums; color: #f8fafc; }
+.timer-track { margin-top: 10px; height: 13px; border-radius: 6px; background: rgba(255,255,255,0.14); overflow: hidden; }
+#timer-fill { width: 100%; height: 100%; background: linear-gradient(90deg, #f472b6, #a3e635); transform-origin: left center; }
+#timer p { margin: 8px 0 0; font-size: 26px; font-weight: 680; color: #cbd5e1; text-align: center; }
+
+/* Caption bar */
+#captions {
+  position: absolute; z-index: 30; top: 1572px; left: 52px; width: 920px; height: 132px;
+  display: flex; align-items: center; justify-content: center;
+}
+.cap-clip {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+}
+.cap-clip > div {
+  padding: 14px 26px; border-radius: 16px;
+  background: rgba(10, 12, 18, 0.96); border: 2px solid #a3e635;
+  font-size: 46px; font-weight: 780; line-height: 1.22; color: #f8fafc;
+  text-align: center; box-shadow: 0 12px 28px rgba(0,0,0,0.52);
+}
+.cap-clip span { display: inline-block; }
+
+/* Bottom progress bar */
+.progress {
+  position: absolute; z-index: 35; top: 1734px; left: 52px; width: 920px; height: 9px;
+  border-radius: 4px; background: rgba(255,255,255,0.14); overflow: hidden;
+}
+#progress-fill { width: 100%; height: 100%; background: linear-gradient(90deg, #f472b6, #a3e635); transform-origin: left center; }
+</style>
+</head>
+<body>
+  <main id="main" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-duration="52.366667" data-start="0">
+    <div class="bg-tex" data-layout-ignore></div>
+
+    <header class="top-bar">
+      <div class="title-box">
+        <p class="badge-pill"><span class="badge-sq"></span>BAB 5 · LATIHAN 5 · NO. 41</p>
+        <h1>Awas Typo<br>Tanda Kurang!</h1>
+      </div>
+      <div class="presenter">
+        <img src="assets/presenter-azzam.png" alt="Presenter">
+        <div class="voice" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="problem-deck">
+  <p class="problem-text">Akar <strong>x² + bx + c = 0</strong> adalah <strong>x₁, x₂</strong>. Soal buku tertulis akar baru <strong>(x₁+x₂)</strong> dan <strong>(x₁−x₂)</strong>. Cek mana yang benar!</p>
+  <div class="problem-math" data-tex="x^2 + bx + c = 0"></div>
+  
+</section>
+
+    <article class="answer-deck">
+      <section id="beat-0" class="clip scene-clip" data-start="0" data-duration="19.033333" data-track-index="1" data-track-kind="graphics">
+  <div class="step-inner">
+    <div class="step-head">
+      <span class="step-badge">PILIH JAWABAN</span>
+      <h2 class="step-title">Coba jawab dalam 12 detik!</h2>
+    </div>
+    <div class="options-wrap">
+      <ul class="options stack" aria-label="Pilihan jawaban"><li><b>A</b><span class="opt-tex" data-tex="x^2 + bcx + b - c = 0"></span></li><li><b>B</b><span class="opt-tex" data-tex="x^2 - bcx - b + c = 0"></span></li><li><b>C</b><span class="opt-tex" data-tex="x^2 + (b - c)x + bc = 0"></span></li><li><b>D</b><span class="opt-tex" data-tex="x^2 + (b - c)x - bc = 0"></span></li><li><b>E</b><span class="opt-tex" data-tex="x^2 - (b - c)x + bc = 0"></span></li></ul>
+    </div>
+  </div>
+</section><section id="beat-1" class="clip scene-clip" data-start="19.033333" data-duration="8.650000" data-track-index="1" data-track-kind="graphics">
+  <div class="step-inner">
+    <div class="step-head">
+      <span class="step-badge">LANGKAH 1</span>
+      <h2 class="step-title">Cek bukti di opsi kunci D</h2>
+    </div>
+    <div class="rows-area">
+      <div id="s1-r0" class="formula-row lg c-text" data-tex="x^2 + (b - c)x - bc = 0"></div><div id="s1-r1" class="formula-row xl c-gold" data-tex="(x + b)(x - c) = 0"></div><div id="s1-r2" class="formula-row lg c-accent" data-tex="\text{Akar: } -b \;\text{ dan }\; c"></div>
+      
+      <svg class="scribble" id="scrib-1" viewBox="0 0 852 600" aria-hidden="true"><path id="ink-1" pathLength="100" d="M 100 100 L 200 100"/></svg>
+    </div>
+    
+  </div>
+</section><section id="beat-2" class="clip scene-clip" data-start="27.683333" data-duration="10.657007" data-track-index="1" data-track-kind="graphics">
+  <div class="step-inner">
+    <div class="step-head">
+      <span class="step-badge">LANGKAH 2</span>
+      <h2 class="step-title">Bandingkan dengan Vieta!</h2>
+    </div>
+    <div class="rows-area">
+      <div id="s2-r0" class="formula-row xl c-accent" data-tex="x_1 + x_2 = -b"></div><div id="s2-r1" class="formula-row lg c-gold" data-tex="x_1 \cdot x_2 = c \quad (\text{bukan } x_1 - x_2!)"></div>
+      
+      <svg class="scribble" id="scrib-2" viewBox="0 0 852 600" aria-hidden="true"><path id="ink-2" pathLength="100" d="M 100 100 L 200 100"/></svg>
+    </div>
+    <div id="s2-note" class="trap-box">⚠ Salah cetak buku: tanda kurang &#x27;−&#x27; pada (x₁ − x₂) seharusnya tanda kali &#x27;·&#x27; (x₁ · x₂)!</div>
+  </div>
+</section><section id="beat-3" class="clip scene-clip" data-start="38.340340" data-duration="14.026327" data-track-index="1" data-track-kind="graphics">
+  <div class="step-inner">
+    <div class="step-head">
+      <span class="step-badge">JAWABAN &amp; TRIK</span>
+      <h2 class="step-title">PKB dari (x₁+x₂) &amp; (x₁·x₂)</h2>
+    </div>
+    <div class="rows-area">
+      <div id="s3-r0" class="formula-row md c-text" data-tex="S = -b + c, \quad P = (-b)(c) = -bc"></div><div id="s3-r1" class="formula-row lg c-accent" data-tex="x^2 + (b - c)x - bc = 0"></div>
+      
+      <svg class="scribble" id="scrib-3" viewBox="0 0 852 600" aria-hidden="true"><path id="ink-3" pathLength="100" d="M 100 100 L 200 100"/></svg>
+    </div>
+    <div id="s3-ans" class="answer-banner"><b>D*</b><span class="ans-tex" data-tex="x^2 + (b - c)x - bc = 0"></span></div><div id="s3-trick" class="trick-box"><strong>TRIK KILAT:</strong> Kalau ketemu soal aneh, faktorkan opsi kuncinya buat cek apakah ada salah cetak simbol!</div>
+  </div>
+</section>
+    </article>
+
+    <div id="timer">
+      <div class="timer-row"><span>WAKTU BERPIKIR</span><strong id="seconds">12</strong></div>
+      <div class="timer-track"><div id="timer-fill"></div></div>
+      <p>Butuh waktu lagi? Pause dulu.</p>
+    </div>
+
+    <div id="captions" aria-hidden="true"><div id="cap-0" class="clip cap-clip" data-start="0.099000" data-duration="1.022000" data-track-index="3" data-track-kind="captions"><div><span id="w-0-0">Hati-hati,</span></div></div><div id="cap-1" class="clip cap-clip" data-start="1.121000" data-duration="0.853000" data-track-index="3" data-track-kind="captions"><div><span id="w-1-0">soal</span> <span id="w-1-1">nomor</span> <span id="w-1-2">empat</span> <span id="w-1-3">puluh</span></div></div><div id="cap-2" class="clip cap-clip" data-start="1.974000" data-duration="0.817000" data-track-index="3" data-track-kind="captions"><div><span id="w-2-0">satu</span> <span id="w-2-1">ini</span> <span id="w-2-2">ada</span> <span id="w-2-3">salah</span></div></div><div id="cap-3" class="clip cap-clip" data-start="2.791000" data-duration="1.861000" data-track-index="3" data-track-kind="captions"><div><span id="w-3-0">cetak</span> <span id="w-3-1">simbol</span> <span id="w-3-2">di</span> <span id="w-3-3">buku!</span></div></div><div id="cap-4" class="clip cap-clip" data-start="4.652000" data-duration="0.998000" data-track-index="3" data-track-kind="captions"><div><span id="w-4-0">Bisa</span> <span id="w-4-1">ketemu</span> <span id="w-4-2">mana</span> <span id="w-4-3">yang</span></div></div><div id="cap-5" class="clip cap-clip" data-start="5.650000" data-duration="0.853000" data-track-index="3" data-track-kind="captions"><div><span id="w-5-0">salah</span> <span id="w-5-1">dalam</span> <span id="w-5-2">dua</span> <span id="w-5-3">belas</span></div></div><div id="cap-6" class="clip cap-clip" data-start="6.503000" data-duration="0.530333" data-track-index="3" data-track-kind="captions"><div><span id="w-6-0">detik?</span></div></div><div id="cap-7" class="clip cap-clip" data-start="19.133333" data-duration="0.985000" data-track-index="3" data-track-kind="captions"><div><span id="w-7-0">Ayo</span> <span id="w-7-1">kita</span> <span id="w-7-2">bedah</span> <span id="w-7-3">opsi</span></div></div><div id="cap-8" class="clip cap-clip" data-start="20.118333" data-duration="1.464000" data-track-index="3" data-track-kind="captions"><div><span id="w-8-0">kunci</span> <span id="w-8-1">de!</span></div></div><div id="cap-9" class="clip cap-clip" data-start="21.582333" data-duration="0.998000" data-track-index="3" data-track-kind="captions"><div><span id="w-9-0">Kalau</span> <span id="w-9-1">difaktorkan</span> <span id="w-9-2">jadi</span></div></div><div id="cap-10" class="clip cap-clip" data-start="22.580333" data-duration="0.853000" data-track-index="3" data-track-kind="captions"><div><span id="w-10-0">eks</span> <span id="w-10-1">tambah</span> <span id="w-10-2">be</span> <span id="w-10-3">kali</span></div></div><div id="cap-11" class="clip cap-clip" data-start="23.433333" data-duration="1.659000" data-track-index="3" data-track-kind="captions"><div><span id="w-11-0">eks</span> <span id="w-11-1">kurang</span> <span id="w-11-2">ce.</span></div></div><div id="cap-12" class="clip cap-clip" data-start="25.092333" data-duration="1.310000" data-track-index="3" data-track-kind="captions"><div><span id="w-12-0">Jadi</span> <span id="w-12-1">akar-akarnya</span> <span id="w-12-2">minus</span></div></div><div id="cap-13" class="clip cap-clip" data-start="26.402333" data-duration="1.061000" data-track-index="3" data-track-kind="captions"><div><span id="w-13-0">be</span> <span id="w-13-1">dan</span> <span id="w-13-2">ce.</span></div></div><div id="cap-14" class="clip cap-clip" data-start="27.783333" data-duration="1.907000" data-track-index="3" data-track-kind="captions"><div><span id="w-14-0">Nah</span> <span id="w-14-1">ketahuan</span> <span id="w-14-2">deh!</span></div></div><div id="cap-15" class="clip cap-clip" data-start="29.690333" data-duration="0.878000" data-track-index="3" data-track-kind="captions"><div><span id="w-15-0">Minus</span> <span id="w-15-1">be</span> <span id="w-15-2">itu</span> <span id="w-15-3">jumlah</span></div></div><div id="cap-16" class="clip cap-clip" data-start="30.568333" data-duration="0.709000" data-track-index="3" data-track-kind="captions"><div><span id="w-16-0">akar,</span></div></div><div id="cap-17" class="clip cap-clip" data-start="31.277333" data-duration="1.021000" data-track-index="3" data-track-kind="captions"><div><span id="w-17-0">sedangkan</span> <span id="w-17-1">ce</span> <span id="w-17-2">itu</span> <span id="w-17-3">hasil</span></div></div><div id="cap-18" class="clip cap-clip" data-start="32.298333" data-duration="0.830000" data-track-index="3" data-track-kind="captions"><div><span id="w-18-0">kali</span> <span id="w-18-1">akar,</span></div></div><div id="cap-19" class="clip cap-clip" data-start="33.128333" data-duration="1.828000" data-track-index="3" data-track-kind="captions"><div><span id="w-19-0">bukan</span> <span id="w-19-1">selisih</span> <span id="w-19-2">akar!</span></div></div><div id="cap-20" class="clip cap-clip" data-start="34.956333" data-duration="0.841000" data-track-index="3" data-track-kind="captions"><div><span id="w-20-0">Ternyata</span> <span id="w-20-1">buku</span> <span id="w-20-2">salah</span></div></div><div id="cap-21" class="clip cap-clip" data-start="35.797333" data-duration="0.925000" data-track-index="3" data-track-kind="captions"><div><span id="w-21-0">cetak</span> <span id="w-21-1">tanda</span> <span id="w-21-2">kurang</span> <span id="w-21-3">yang</span></div></div><div id="cap-22" class="clip cap-clip" data-start="36.722333" data-duration="1.398000" data-track-index="3" data-track-kind="captions"><div><span id="w-22-0">harusnya</span> <span id="w-22-1">tanda</span> <span id="w-22-2">kali.</span></div></div><div id="cap-23" class="clip cap-clip" data-start="38.450340" data-duration="0.938000" data-track-index="3" data-track-kind="captions"><div><span id="w-23-0">Dengan</span> <span id="w-23-1">akar</span> <span id="w-23-2">minus</span> <span id="w-23-3">be</span></div></div><div id="cap-24" class="clip cap-clip" data-start="39.388340" data-duration="0.829000" data-track-index="3" data-track-kind="captions"><div><span id="w-24-0">dan</span> <span id="w-24-1">ce,</span></div></div><div id="cap-25" class="clip cap-clip" data-start="40.217340" data-duration="1.082000" data-track-index="3" data-track-kind="captions"><div><span id="w-25-0">persamaannya</span> <span id="w-25-1">eks</span> <span id="w-25-2">kuadrat</span></div></div><div id="cap-26" class="clip cap-clip" data-start="41.299340" data-duration="0.817000" data-track-index="3" data-track-kind="captions"><div><span id="w-26-0">tambah</span> <span id="w-26-1">be</span> <span id="w-26-2">kurang</span> <span id="w-26-3">ce</span></div></div><div id="cap-27" class="clip cap-clip" data-start="42.116340" data-duration="0.733000" data-track-index="3" data-track-kind="captions"><div><span id="w-27-0">eks</span> <span id="w-27-1">kurang</span> <span id="w-27-2">be</span> <span id="w-27-3">ce</span></div></div><div id="cap-28" class="clip cap-clip" data-start="42.849340" data-duration="1.706000" data-track-index="3" data-track-kind="captions"><div><span id="w-28-0">sama</span> <span id="w-28-1">dengan</span> <span id="w-28-2">nol.</span></div></div><div id="cap-29" class="clip cap-clip" data-start="44.555340" data-duration="0.937000" data-track-index="3" data-track-kind="captions"><div><span id="w-29-0">Jawabannya</span> <span id="w-29-1">de</span> <span id="w-29-2">untuk</span></div></div><div id="cap-30" class="clip cap-clip" data-start="45.492340" data-duration="1.670000" data-track-index="3" data-track-kind="captions"><div><span id="w-30-0">versi</span> <span id="w-30-1">yang</span> <span id="w-30-2">benar!</span></div></div><div id="cap-31" class="clip cap-clip" data-start="47.162340" data-duration="1.334000" data-track-index="3" data-track-kind="captions"><div><span id="w-31-0">Trik</span> <span id="w-31-1">kilat:</span> <span id="w-31-2">kalau</span> <span id="w-31-3">soal</span></div></div><div id="cap-32" class="clip cap-clip" data-start="48.496340" data-duration="1.082000" data-track-index="3" data-track-kind="captions"><div><span id="w-32-0">terasa</span> <span id="w-32-1">janggal,</span></div></div><div id="cap-33" class="clip cap-clip" data-start="49.578340" data-duration="0.841000" data-track-index="3" data-track-kind="captions"><div><span id="w-33-0">bongkar</span> <span id="w-33-1">balik</span> <span id="w-33-2">opsi</span></div></div><div id="cap-34" class="clip cap-clip" data-start="50.419340" data-duration="1.026000" data-track-index="3" data-track-kind="captions"><div><span id="w-34-0">jawabannya.</span></div></div></div>
+    <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+
+    <audio id="voiceover" class="clip" src="audio/vo_norm.wav" data-start="0" data-duration="52.366667" data-track-index="4" data-volume="1"></audio>
+  </main>
+  <script src="assets/gsap.min.js"></script>
+  <script src="assets/katex/katex.min.js"></script>
+  <script src="assets/motion.js"></script>
+  <script src="lesson-data.js"></script>
+  <script src="lesson.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+Dua persamaan kuadrat punya akar saling berkebalikan. Cukup tukar depan dan belakang! Bisa cari aa kali be dalam dua belas detik?
+Gunakan jurus tukar ujung pada persamaan kedua: dua be ke depan, tiga ke belakang. Tengahnya tetap minus lima eks!
+Eh lihat konstantanya beda tanda: plus tiga lawan minus tiga! Kalikan semua dengan minus satu biar konstantanya sama-sama minus tiga.
+Langsung cocok! Minus dua be sama dengan dua, berarti be minus satu. Dan aa sama dengan lima. Kalikan hasilnya minus lima, jawabannya be!

@@ -1,0 +1,4 @@
+Akar-akar real berlawanan, berapa nilai em? Aslinya satu baris beres, bisa jawab dalam dua belas detik?
+Akar berlawanan itu ibarat plus lima dan minus lima. Kalau dijumlah pasti nol, berarti koefisien tengah atau be wajib sama dengan nol.
+Ambil koefisien eks, yaitu minus dua em kurang delapan, sama dengan nol. Berarti dua em sama dengan delapan, ketemu em sama dengan empat.
+Kita cek diskriminannya dua puluh empat, positif, berarti beneran real dan berlawanan. Jadi jawabannya de. Trik kilat: inget aja, berlawanan nolkan tengah, berkebalikan samakan ujung!

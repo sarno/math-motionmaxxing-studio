@@ -1,0 +1,4 @@
+Akar tidak real artinya diskriminan kurang dari nol. Eh lihat ada faktor kembar lagi! Bisa jawab dalam dua belas detik?
+Dua tambah dua em itu dua kali em tambah satu, dan tiga em tambah tiga itu tiga kali em tambah satu. Tarik empat kali em tambah satu, sisa em tambah satu kali em kurang dua kurang dari nol.
+Karena tanda kurang dari nol dan koefisien em kuadrat positif, daerahnya diapit di tengah: minus satu kurang dari em kurang dari dua.
+Jadi jawabannya de. Trik kilat: cek dulu apakah ada faktor kembar kayak em tambah satu, dijamin sepuluh detik kelar!

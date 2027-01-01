@@ -1,0 +1,4 @@
+Satu akar di kiri satu, satu lagi di kanan satu. Aslinya satu baris beres pakai grafik! Bisa jawab dalam dua belas detik?
+Bayangin parabola yang senyum ke atas. Kalau angka satu kejepit di antara dua akar, otomatis nilai fungsi di satu wajib di bawah sumbu eks alias negatif!
+Tinggal substitusi eks sama dengan satu: satu tambah dua tambah ce tambah dua kurang dari nol. Ketemu ce kurang dari minus lima!
+Nggak usah repot cek diskriminan lagi, karena pasti positif. Jawabannya be. Trik kilat: mau ngejepit angka ka di antara dua akar, langsung aja aa kali ef ka kurang dari nol!

@@ -1,0 +1,4 @@
+Satu akar sudah ketahuan minus enam. Bisa cari akar satunya tanpa repot nyari nilai ka dalam dua belas detik?
+Langkah pertama, kita kalikan semua suku dengan enam eks. Pecahannya langsung minggat dan bentuknya jadi eks kuadrat dikurang tiga eks dikurang enam ka sama dengan nol.
+Nah ini bagian serunya, nggak perlu nyari ka sama sekali! Langsung pakai jumlah akar sama dengan minus be per aa, hasilnya tiga. Substitusi eks satu minus enam ke sini.
+Tinggal pindah minus enam ke kanan, dapat eks dua sama dengan sembilan. Jadi jawabannya be. Trik kilat: kalau konstanta belakang nyempil huruf misterius, pakai saja jumlah akar biar nggak kerja dua kali.

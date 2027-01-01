@@ -1,0 +1,4 @@
+Ce eks kuadrat tambah be eks kurang ce sama dengan nol dengan ce positif. Gimana jenis kedua akarnya? Bisa tebak dalam dua belas detik?
+Cek diskriminannya: be kuadrat tambah empat ce kuadrat. Karena ce positif, hasilnya selalu lebih besar dari nol! Berarti akarnya pasti real dan berbeda.
+Sekarang cek hasil kali akar: minus ce dibagi ce sama dengan minus satu, negatif! Dua angka yang dikali negatif wajib satu positif dan satu negatif, alias berlainan tanda.
+Jangan ketipu sama kata berlawanan ya, karena be belum tentu nol. Jadi jawabannya de, berlainan tanda. Trik kilat: kalau koefisien depan dan belakang beda tanda, pasti satu plus satu minus!

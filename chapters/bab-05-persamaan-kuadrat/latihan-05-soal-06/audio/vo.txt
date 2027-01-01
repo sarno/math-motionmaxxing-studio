@@ -1,0 +1,4 @@
+Selisih dua akarnya sama dengan satu. Berapa nilai aa? Coba hitung pakai rumus selisih dalam dua belas detik!
+Gunakan senjata rahasia selisih akar: eks satu kurang eks dua dikuadratkan sama dengan diskriminan dibagi koefisien depan kuadrat. Masukkan angkanya pelan-pelan.
+Satu sama dengan aa kuadrat kurang empat aa kurang empat. Pindah satu ke kanan, jadi aa kuadrat kurang empat aa kurang lima sama dengan nol.
+Faktorkan jadi aa kurang lima kali aa tambah satu sama dengan nol. Dapat aa sama dengan lima atau minus satu, jawabannya be. Trik kilat: kalau koefisien depan satu, selisih kuadrat langsung sama dengan diskriminan!

@@ -1,0 +1,548 @@
+[
+  {
+    "word": "Akar",
+    "start": 0.1,
+    "end": 0.4,
+    "est": false
+  },
+  {
+    "word": "baru",
+    "start": 0.4,
+    "end": 0.616,
+    "est": false
+  },
+  {
+    "word": "pe",
+    "start": 0.616,
+    "end": 0.749,
+    "est": false
+  },
+  {
+    "word": "tambah",
+    "start": 0.749,
+    "end": 1.013,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 1.013,
+    "end": 1.289,
+    "est": false
+  },
+  {
+    "word": "dan",
+    "start": 1.289,
+    "end": 1.506,
+    "est": false
+  },
+  {
+    "word": "ki",
+    "start": 1.506,
+    "end": 1.638,
+    "est": false
+  },
+  {
+    "word": "tambah",
+    "start": 1.638,
+    "end": 1.938,
+    "est": false
+  },
+  {
+    "word": "dua.",
+    "start": 1.938,
+    "end": 2.359,
+    "est": false
+  },
+  {
+    "word": "Koefisien",
+    "start": 3.162,
+    "end": 3.727,
+    "est": false
+  },
+  {
+    "word": "depannya",
+    "start": 3.727,
+    "end": 4.087,
+    "est": false
+  },
+  {
+    "word": "tetap",
+    "start": 4.088,
+    "end": 4.328,
+    "est": false
+  },
+  {
+    "word": "tiga!",
+    "start": 4.328,
+    "end": 4.821,
+    "est": false
+  },
+  {
+    "word": "Bisa",
+    "start": 5.626,
+    "end": 5.939,
+    "est": false
+  },
+  {
+    "word": "jawab",
+    "start": 5.939,
+    "end": 6.299,
+    "est": false
+  },
+  {
+    "word": "dalam",
+    "start": 6.3,
+    "end": 6.528,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 6.528,
+    "end": 6.66,
+    "est": false
+  },
+  {
+    "word": "belas",
+    "start": 6.66,
+    "end": 6.864,
+    "est": false
+  },
+  {
+    "word": "detik?",
+    "start": 6.864,
+    "end": 7.381,
+    "est": false
+  },
+  {
+    "word": "Ganti",
+    "start": 8.734,
+    "end": 9.106,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 9.106,
+    "end": 9.371,
+    "est": false
+  },
+  {
+    "word": "dengan",
+    "start": 9.371,
+    "end": 9.587,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 9.587,
+    "end": 9.767,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 9.767,
+    "end": 10.008,
+    "est": false
+  },
+  {
+    "word": "dua!",
+    "start": 10.008,
+    "end": 10.416,
+    "est": false
+  },
+  {
+    "word": "Oh",
+    "start": 11.23,
+    "end": 11.362,
+    "est": false
+  },
+  {
+    "word": "iya,",
+    "start": 11.362,
+    "end": 11.783,
+    "est": false
+  },
+  {
+    "word": "menggeser",
+    "start": 12.047,
+    "end": 12.432,
+    "est": false
+  },
+  {
+    "word": "akar",
+    "start": 12.432,
+    "end": 12.6,
+    "est": false
+  },
+  {
+    "word": "nggak",
+    "start": 12.6,
+    "end": 12.721,
+    "est": false
+  },
+  {
+    "word": "ngubah",
+    "start": 12.721,
+    "end": 12.937,
+    "est": false
+  },
+  {
+    "word": "koefisien",
+    "start": 12.937,
+    "end": 13.382,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 13.382,
+    "end": 13.562,
+    "est": false
+  },
+  {
+    "word": "kuadrat,",
+    "start": 13.562,
+    "end": 14.091,
+    "est": false
+  },
+  {
+    "word": "jadi",
+    "start": 14.319,
+    "end": 14.608,
+    "est": false
+  },
+  {
+    "word": "otomatis",
+    "start": 14.608,
+    "end": 15.016,
+    "est": false
+  },
+  {
+    "word": "opsi",
+    "start": 15.016,
+    "end": 15.329,
+    "est": false
+  },
+  {
+    "word": "ce,",
+    "start": 15.329,
+    "end": 15.713,
+    "est": false
+  },
+  {
+    "word": "de,",
+    "start": 15.954,
+    "end": 16.386,
+    "est": false
+  },
+  {
+    "word": "dan",
+    "start": 16.603,
+    "end": 16.807,
+    "est": false
+  },
+  {
+    "word": "ee",
+    "start": 16.807,
+    "end": 16.939,
+    "est": false
+  },
+  {
+    "word": "udah",
+    "start": 16.939,
+    "end": 17.132,
+    "est": false
+  },
+  {
+    "word": "gugur",
+    "start": 17.132,
+    "end": 17.396,
+    "est": false
+  },
+  {
+    "word": "duluan!",
+    "start": 17.396,
+    "end": 17.925,
+    "est": false
+  },
+  {
+    "word": "Bongkar",
+    "start": 19.298,
+    "end": 19.599,
+    "est": false
+  },
+  {
+    "word": "pelan:",
+    "start": 19.599,
+    "end": 20.031,
+    "est": false
+  },
+  {
+    "word": "tiga",
+    "start": 20.308,
+    "end": 20.548,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 20.548,
+    "end": 20.704,
+    "est": false
+  },
+  {
+    "word": "kuadrat",
+    "start": 20.704,
+    "end": 21.017,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 21.017,
+    "end": 21.245,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 21.245,
+    "end": 21.377,
+    "est": false
+  },
+  {
+    "word": "belas",
+    "start": 21.377,
+    "end": 21.606,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 21.606,
+    "end": 21.81,
+    "est": false
+  },
+  {
+    "word": "tambah",
+    "start": 21.81,
+    "end": 22.063,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 22.063,
+    "end": 22.207,
+    "est": false
+  },
+  {
+    "word": "belas,",
+    "start": 22.207,
+    "end": 22.627,
+    "est": false
+  },
+  {
+    "word": "lalu",
+    "start": 22.868,
+    "end": 23.108,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 23.108,
+    "end": 23.349,
+    "est": false
+  },
+  {
+    "word": "dua",
+    "start": 23.349,
+    "end": 23.505,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 23.505,
+    "end": 23.697,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 23.697,
+    "end": 23.901,
+    "est": false
+  },
+  {
+    "word": "satu.",
+    "start": 23.901,
+    "end": 24.394,
+    "est": false
+  },
+  {
+    "word": "Gabungkan",
+    "start": 25.761,
+    "end": 26.29,
+    "est": false
+  },
+  {
+    "word": "dapat",
+    "start": 26.29,
+    "end": 26.506,
+    "est": false
+  },
+  {
+    "word": "tiga",
+    "start": 26.506,
+    "end": 26.711,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 26.711,
+    "end": 26.879,
+    "est": false
+  },
+  {
+    "word": "kuadrat",
+    "start": 26.879,
+    "end": 27.227,
+    "est": false
+  },
+  {
+    "word": "kurang",
+    "start": 27.227,
+    "end": 27.444,
+    "est": false
+  },
+  {
+    "word": "empat",
+    "start": 27.444,
+    "end": 27.66,
+    "est": false
+  },
+  {
+    "word": "belas",
+    "start": 27.66,
+    "end": 27.888,
+    "est": false
+  },
+  {
+    "word": "eks",
+    "start": 27.888,
+    "end": 28.105,
+    "est": false
+  },
+  {
+    "word": "tambah",
+    "start": 28.105,
+    "end": 28.405,
+    "est": false
+  },
+  {
+    "word": "sebelas",
+    "start": 28.405,
+    "end": 28.682,
+    "est": false
+  },
+  {
+    "word": "sama",
+    "start": 28.682,
+    "end": 28.946,
+    "est": false
+  },
+  {
+    "word": "dengan",
+    "start": 28.946,
+    "end": 29.175,
+    "est": false
+  },
+  {
+    "word": "nol.",
+    "start": 29.175,
+    "end": 29.535,
+    "est": false
+  },
+  {
+    "word": "Jawabannya",
+    "start": 30.339,
+    "end": 31.073,
+    "est": false
+  },
+  {
+    "word": "be.",
+    "start": 31.073,
+    "end": 31.445,
+    "est": false
+  },
+  {
+    "word": "Trik",
+    "start": 32.25,
+    "end": 32.442,
+    "est": false
+  },
+  {
+    "word": "kilat:",
+    "start": 32.442,
+    "end": 32.947,
+    "est": false
+  },
+  {
+    "word": "cek",
+    "start": 33.199,
+    "end": 33.379,
+    "est": false
+  },
+  {
+    "word": "dulu",
+    "start": 33.379,
+    "end": 33.572,
+    "est": false
+  },
+  {
+    "word": "koefisien",
+    "start": 33.572,
+    "end": 33.98,
+    "est": false
+  },
+  {
+    "word": "depan",
+    "start": 33.98,
+    "end": 34.245,
+    "est": false
+  },
+  {
+    "word": "di",
+    "start": 34.245,
+    "end": 34.317,
+    "est": false
+  },
+  {
+    "word": "opsi",
+    "start": 34.317,
+    "end": 34.593,
+    "est": false
+  },
+  {
+    "word": "buat",
+    "start": 34.593,
+    "end": 34.774,
+    "est": false
+  },
+  {
+    "word": "langsung",
+    "start": 34.774,
+    "end": 35.074,
+    "est": false
+  },
+  {
+    "word": "coret",
+    "start": 35.074,
+    "end": 35.278,
+    "est": false
+  },
+  {
+    "word": "pilihan",
+    "start": 35.278,
+    "end": 35.555,
+    "est": false
+  },
+  {
+    "word": "palsu!",
+    "start": 35.555,
+    "end": 36.072,
+    "est": false
+  }
+]

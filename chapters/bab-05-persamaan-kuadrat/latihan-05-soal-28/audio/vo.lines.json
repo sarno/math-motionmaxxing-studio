@@ -1,0 +1,22 @@
+[
+  {
+    "text": "Dua akar berbeda yang dua-duanya positif. Ingat harus lolos tiga syarat! Bisa cari batas aa dalam dua belas detik?",
+    "start": 0.0,
+    "end": 7.549
+  },
+  {
+    "text": "Syarat pertama, dua akar berlainan berarti diskriminan lebih besar dari nol. Enam belas kurang delapan aa lebih besar dari nol, jadi aa kurang dari dua.",
+    "start": 8.802,
+    "end": 17.48
+  },
+  {
+    "text": "Syarat kedua, jumlah akarnya dua, udah pasti positif! Syarat ketiga, hasil kali akar aa per dua harus positif, jadi aa lebih besar dari nol.",
+    "start": 18.756,
+    "end": 28.036
+  },
+  {
+    "text": "Iriskan aa lebih besar dari nol dan kurang dari dua: ketemu nol kurang dari aa kurang dari dua. Jawabannya ce. Trik kilat: jangan pernah tinggalkan syarat jumlah dan kali kalau soal minta akar positif!",
+    "start": 29.31,
+    "end": 41.09
+  }
+]

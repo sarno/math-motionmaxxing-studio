@@ -1,0 +1,4 @@
+Akar kembar lalu ditanya banyak himpunan bagian dari himpunan penyelesaiannya. Jangan berhenti di tengah! Bisa jawab dalam dua belas detik?
+Akar kembar artinya diskriminan sama dengan nol. Minus tiga pe kuadrat kurang empat kali delapan belas kali pe, hasilnya sembilan pe kuadrat kurang tujuh puluh dua pe sama dengan nol.
+Nah ini jebakan klasik: jangan bagi dengan pe! Faktorkan keluar sembilan pe, supaya dua-duanya ketangkap: pe sama dengan nol atau pe sama dengan delapan.
+Himpunan penyelesaiannya berisi dua anggota, nol dan delapan. Banyak himpunan bagian itu dua pangkat jumlah anggota, jadi dua pangkat dua sama dengan empat. Jawabannya ee. Trik kilat: jangan pernah coret variabel yang bisa bernilai nol!

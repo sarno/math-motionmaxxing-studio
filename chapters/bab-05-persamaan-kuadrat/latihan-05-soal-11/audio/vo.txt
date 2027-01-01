@@ -1,0 +1,4 @@
+Jumlah kuadrat akar persamaan kiri sama dengan jumlah pangkat tiga akar kanan. Berapa nilai en? Coba dalam dua belas detik!
+Ruas kiri dari eks kuadrat kurang tiga eks tambah en: jumlah akarnya tiga, kali akarnya en. Maka jumlah kuadratnya sembilan dikurang dua en.
+Ruas kanan punya jumlah minus satu dan kali minus en. Hati-hati tiga tanda minus berjejer! Jadinya minus satu dikurang tiga en.
+Samakan: sembilan kurang dua en sama dengan minus satu kurang tiga en. Pindah ruas langsung ketemu en sama dengan minus sepuluh. Jadi jawabannya ee. Trik kilat: hati-hati tanda minus ganda pas hitung pangkat tiga!

@@ -1,0 +1,4 @@
+Hati-hati, soal nomor empat puluh satu ini ada salah cetak simbol di buku! Bisa ketemu mana yang salah dalam dua belas detik?
+Ayo kita bedah opsi kunci de! Kalau difaktorkan jadi eks tambah be kali eks kurang ce. Jadi akar-akarnya minus be dan ce.
+Nah ketahuan deh! Minus be itu jumlah akar, sedangkan ce itu hasil kali akar, bukan selisih akar! Ternyata buku salah cetak tanda kurang yang harusnya tanda kali.
+Dengan akar minus be dan ce, persamaannya eks kuadrat tambah be kurang ce eks kurang be ce sama dengan nol. Jawabannya de untuk versi yang benar! Trik kilat: kalau soal terasa janggal, bongkar balik opsi jawabannya.

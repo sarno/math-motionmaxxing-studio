@@ -1,0 +1,4 @@
+Jumlah kuadrat akar real sama dengan kuadrat jumlah kebalikan akar. Berapa pe? Awas cek syarat real dalam dua belas detik!
+Ruas kiri dari eks kuadrat kurang eks kurang pe, hasilnya satu tambah dua pe. Ruas kanan, jumlah kebalikan itu es per pe yaitu minus pe, dikuadratkan jadi pe kuadrat.
+Susun jadi pe kuadrat kurang dua pe kurang satu sama dengan nol. Pakai melengkapi kuadrat sempurna: pe kurang satu kuadrat sama dengan dua. Dapat pe sama dengan satu plus minus akar dua.
+Eh tahan dulu! Soal bilang akar real, jadi cek diskriminan satu tambah empat pe harus minimal nol. Ternyata satu kurang akar dua itu sekitar minus nol koma empat satu, gugur! Kunci buku memang ce, tapi jawaban yang lolos syarat real cuma akar dua tambah satu, alias opsi aa.

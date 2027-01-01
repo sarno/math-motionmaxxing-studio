@@ -1,0 +1,4 @@
+Diminta hitung alfa pangkat empat kurang dua puluh delapan alfa. Awas jangan pakai rumus ABC! Bisa jawab dalam dua belas detik?
+Trik dewa kalau nemu pangkat tinggi: jangan cari akar pakai rumus ABC! Masukkan alfa ke persamaan, lalu bikin alfa kuadrat sendirian sama dengan dua alfa tambah lima.
+Kuadratkan kedua ruas! Alfa pangkat empat jadi empat alfa kuadrat ditambah dua puluh alfa ditambah dua puluh lima.
+Ganti lagi alfa kuadrat dengan dua alfa tambah lima. Jadi dua puluh delapan alfa tambah empat puluh lima. Pindah dua puluh delapan alfa ke kiri, hilang pas! Hasilnya empat puluh lima, jawabannya aa. Trik kilat: teknik turun pangkat jauh lebih cepat dari rumus ABC!

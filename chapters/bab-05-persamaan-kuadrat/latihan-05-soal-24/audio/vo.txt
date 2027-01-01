@@ -1,0 +1,4 @@
+Pecahan kuadrat sama dengan ka punya akar nyata. Ini tipe langganan ujian! Bisa cari rentang ka dalam dua belas detik?
+Karena ini persamaan, aman banget kali silang! Pindah semua ke kiri dan kelompokkan koefisien eks jadi minus tiga tambah ka, konstantanya tiga tambah dua ka.
+Akar nyata artinya diskriminan minimal nol. Bongkar kuadratnya, dapet ka kuadrat kurang dua ka kurang tiga lebih besar sama dengan nol. Faktorkan jadi ka tambah satu kali ka kurang tiga.
+Karena tanda lebih besar sama dengan nol, ambil daerah luar alias kata atau: ka kurang dari sama dengan minus satu atau ka lebih besar sama dengan tiga. Jawabannya be. Trik kilat: cek x = 2 nggak jadi akar persamaan baru, jadi aman tanpa bolong!

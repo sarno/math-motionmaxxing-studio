@@ -1,0 +1,4 @@
+Akar persamaan pertama adalah kebalikan akar persamaan kedua. Bisa cari nilai pe per ki dalam dua belas detik?
+Trik ajaib akar berkebalikan: cukup tukar koefisien depan dan belakang dari persamaan kedua. Lalu bagi semuanya dengan dua kurang pe biar depan jadi satu.
+Cocokkan ujung belakang: dua kurang pe sama dengan tiga ki. Nah masukkan ini ke koefisien tengah, huruf ki langsung kecoret dan pe ketemu dua per tiga!
+Tiga ki sama dengan empat per tiga, jadi ki empat per sembilan. Bagi pe dengan ki, hasilnya tiga per dua. Jadi jawabannya ce. Trik kilat: mau bikin akar berkebalikan, tinggal tukar depan sama belakang!
