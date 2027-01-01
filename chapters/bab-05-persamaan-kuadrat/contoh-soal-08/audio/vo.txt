@@ -1,0 +1,5 @@
+Jumlah kuadrat akar sama dengan empat puluh delapan, dengan pe lebih dari nol. Bisa cari pe dalam dua belas detik?
+Dari eks kuadrat dikurangi pe eks ditambah pe sama dengan nol, kita langsung dapat jumlah akar es sama dengan pe, dan hasil kali akar pe besar juga sama dengan pe.
+Masukin ke rumus jumlah kuadrat akar, es kuadrat dikurangi dua pe besar sama dengan empat puluh delapan. Jangan lupa angka duanya ya. Pindahin ke kiri jadi pe kuadrat dikurangi dua pe dikurangi empat puluh delapan sama dengan nol.
+Cari dua angka yang dikali negatif empat puluh delapan dan dijumlah negatif dua, ketemu negatif delapan dan enam. Karena soal minta pe positif, negatif enam kita coret.
+Jadi nilai pe adalah delapan, jawabannya D. Trik kilatnya, ingat selalu jumlah kuadrat akar itu es kuadrat dikurangi dua pe, dan selalu cek syarat lebih dari nol.

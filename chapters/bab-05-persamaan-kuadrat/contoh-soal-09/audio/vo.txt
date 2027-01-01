@@ -1,0 +1,5 @@
+Disuruh cari alfa pangkat lima ditambah beta pangkat lima. Ini bukan ujian kesabaran kok! Bisa dapat dalam dua belas detik?
+Jangan dikali manual sampai keriting. Kita cari modal awal dulu, es satu sama dengan satu dan pe sama dengan negatif satu. Jadi es dua itu satu kuadrat dikurangi dua kali negatif satu, hasilnya tiga.
+Nah ini trik gokilnya. Dari persamaan awal, eks kuadrat sama dengan eks tambah satu. Artinya setiap pangkat baru itu cuma jumlah dua pangkat sebelumnya, persis kayak deret Fibonacci!
+Tinggal jumlahin berantai aja! Es tiga sama dengan tiga tambah satu jadi empat. Es empat sama dengan empat tambah tiga jadi tujuh. Nah, es lima sama dengan tujuh tambah empat jadi sebelas.
+Jawabannya D, sebelas. Trik kilatnya, kalau ketemu persamaan eks kuadrat minus eks minus satu sama dengan nol, langsung jumlahin dua suku sebelumnya kayak Fibonacci!

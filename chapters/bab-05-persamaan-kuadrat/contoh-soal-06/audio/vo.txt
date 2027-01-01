@@ -1,0 +1,4 @@
+Akar-akarnya pe tambah satu dan pe kurang satu. Bisa cari nilai aa dalam dua belas detik?
+Paling enak kita jumlahin dulu, karena plus satu dan minus satu langsung hilang. Hati-hati tanda minus di rumus jumlah akar ya, negatif dari negatif empat itu positif empat. Jadi dua pe sama dengan empat, pe ketemu dua.
+Karena pe dua, langsung kelihatan kedua akarnya. Yang pertama dua tambah satu jadi tiga, yang kedua dua kurang satu jadi satu.
+Nilai aa itu hasil kali akar. Tiga dikali satu sama dengan tiga. Jawabannya D. Trik kilatnya, kalau lihat akar kembar beda tanda seperti ini, jumlahkan dulu biar angkanya langsung bersih.

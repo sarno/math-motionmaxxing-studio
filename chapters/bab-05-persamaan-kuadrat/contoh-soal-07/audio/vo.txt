@@ -1,0 +1,5 @@
+Ada syarat eks satu tambah dua eks dua sama dengan satu. Bisa cari nilai aa dalam dua belas detik?
+Kita pasangkan syarat soal sama rumus jumlah akar, eks satu tambah eks dua sama dengan negatif aa. Langsung kurangin aja, eks satu hilang, jadi eks dua sama dengan satu tambah aa.
+Masukin balik eks dua ke jumlah akar. Pindahkan satu tambah aa ke kanan, hasilnya eks satu sama dengan negatif satu dikurangi dua aa.
+Sekarang pakai hasil kali akar sama dengan negatif dua aa kuadrat. Pas dibuka, hati-hati tanda minusnya kena semua suku. Eh, negatif dua aa kuadrat di kiri dan kanan bisa langsung kita coret!
+Sisa negatif tiga aa sama dengan satu, berarti aa negatif satu per tiga. Jawabannya A. Trik kilatnya, eliminasi syarat soal pakai jumlah akar, terus manfaatkan hasil kali akar.

@@ -1,0 +1,4 @@
+Tampangnya rame banget kayak grup chat kelas. Bisa hitung perkalian ini dalam dua belas detik tanpa bongkar kurung?
+Stop, jangan bongkar kurungnya! Lihat persamaan awal, pindahin negatif tiga ke kanan. Jadi eks kuadrat minus eks sama dengan tiga. Karena alfa dan beta itu akar, berarti alfa kuadrat minus alfa pasti tiga, beta kuadrat minus beta juga tiga.
+Tinggal ganti dua paket tadi dengan angka tiga. Kurung depan jadi tiga dikurangi enam, kurung belakang jadi tiga ditambah enam. Simpel banget, negatif tiga dikali sembilan.
+Hasilnya negatif dua puluh tujuh. Jawabannya C. Trik kilatnya, kalau lihat suku kuadrat di dalam kurung mirip sama soal, ganti aja satu paket langsung biar hemat waktu.

@@ -1,0 +1,5 @@
+Pecahan bersusun kayak tangga tak berujung ini kelihatannya serem. Bisa cari nilainya dalam dua belas detik?
+Aslinya simpel banget, jangan ketipu tampangnya. Misalin aja seluruh penyebut di bawah angka dua itu sebagai eks. Karena berulang terus tanpa habis, persamaannya jadi eks sama dengan lima ditambah enam per eks, dengan eks positif.
+Kali kedua ruas dengan eks, dapat eks kuadrat sama dengan lima eks ditambah enam. Pindahin ke kiri, jadi eks kuadrat dikurangi lima eks dikurangi enam sama dengan nol.
+Kita faktorkan jadi eks dikurangi enam kali eks ditambah satu. Karena semua angkanya positif, nilai eks nggak mungkin negatif satu. Jadi kita ambil eks sama dengan enam.
+Terakhir, jangan lupa masih ada angka dua di paling atas. Dua dibagi enam sama dengan satu per tiga. Jawabannya E. Trik kilatnya, ganti ekor berulang jadi eks, terus cek pembilang di atas.

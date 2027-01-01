@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Thumbnail Soal 08</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css">
+  <style>
+    @font-face { font-family: Inter; src: url('assets/fonts/InterVariable.woff2'); font-weight: 100 900; font-display: block; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: #090b16; color: #f2f6ff; font-family: Inter, system-ui, sans-serif; }
+    #stage {
+      position: relative; width: 1280px; height: 720px; overflow: hidden;
+      background:
+        radial-gradient(ellipse at 85% 20%, #163358 0%, transparent 56%),
+        radial-gradient(ellipse at 10% 85%, #2c2212 0%, transparent 56%),
+        #090b16;
+      padding: 48px 56px;
+      display: flex; flex-direction: column;
+    }
+    .pill {
+      display: inline-block; align-self: flex-start; margin: 0;
+      padding: 9px 22px; border-radius: 99px;
+      background: #112842; border: 3px solid #38bdf8; color: #fbbf24;
+      font-size: 24px; font-weight: 850; letter-spacing: .06em;
+    }
+    h1 {
+      margin: 20px 0 10px;
+      font-size: 74px; font-weight: 900; line-height: 1.02; letter-spacing: -3px;
+      max-width: 700px; z-index: 10;
+    }
+    .sub {
+      margin: 0; font-size: 34px; font-weight: 760; color: #38bdf8;
+      max-width: 680px; z-index: 10;
+    }
+    .person {
+      position: absolute; z-index: 5; object-fit: contain; object-position: center bottom;
+      right: 18px; top: 44px; width: 520px; height: 676px;
+    }
+    .card-wrap {
+      position: relative; z-index: 10; margin-top: auto; max-width: 720px;
+    }
+    .card {
+      background: #131724; border: 3px solid #38bdf8; border-radius: 28px;
+      padding: 28px 34px;
+      box-shadow: 0 22px 54px rgba(0,0,0,0.5); text-align: center;
+    }
+    .math { font-size: 54px; color: #fbbf24; white-space: nowrap; }
+    .katex { font-size: 1em; }
+    .cta {
+      margin: 16px 0 0;
+      font-size: 28px; font-weight: 780; color: #f2f6ff;
+    }
+    .foot {
+      position: absolute; left: 56px; bottom: 24px;
+      font-size: 20px; font-weight: 700; color: #b4c2dc; z-index: 12;
+    }
+  </style>
+</head>
+<body>
+  <main id="stage">
+    <p class="pill">BAB 5 · SOAL 08 / 11</p>
+    <h1>Jumlah Kuadrat<br>Akar = 48</h1>
+    <p class="sub">Jangan Lupa Syarat p &amp;gt; 0!</p>
+    <img class="person" src="assets/presenter.png" alt="">
+    <div class="card-wrap">
+      <div class="card">
+        <div class="math" id="f"></div>
+        <p class="cta">Bisa jawab dalam 12 detik?</p>
+      </div>
+    </div>
+    <div class="foot">Persamaan Kuadrat · Matematika SMA</div>
+  </main>
+  <script src="assets/katex/katex.min.js"></script>
+  <script>
+    const el = document.getElementById('f');
+    katex.render("x_1^2+x_2^2=48", el, { throwOnError: true });
+    const k = el.querySelector('.katex');
+    if (k) {
+      const avail = el.clientWidth - 20;
+      const kw = k.getBoundingClientRect().width;
+      if (avail > 0 && kw > avail) el.style.fontSize = Math.max(36, parseFloat(getComputedStyle(el).fontSize) * avail / kw) + 'px';
+    }
+    window.__ready = document.fonts.ready;
+  </script>
+</body>
+</html>

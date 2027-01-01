@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Dua adalah satu-satunya akar persamaan ini. Bisa cari nilai aa ditambah be dalam dua belas detik?",
+    "start": 0.0,
+    "end": 7.49
+  },
+  {
+    "text": "Biar pecahannya nggak ganggu, kita kali semua suku dengan empat. Hasilnya eks kuadrat ditambah empat be eks ditambah empat aa sama dengan nol.",
+    "start": 8.754,
+    "end": 19.405
+  },
+  {
+    "text": "Karena dua adalah satu-satunya akar, berarti akarnya kembar. Bentuknya pasti eks dikurangi dua kuadrat sama dengan nol. Kalau kita bongkar, jadi eks kuadrat dikurangi empat eks ditambah empat sama dengan nol.",
+    "start": 20.676,
+    "end": 36.808
+  },
+  {
+    "text": "Tinggal cocokin posisi. Empat be sama dengan negatif empat, jadi be negatif satu. Jangan ketukar posisi ya, di sini aa itu konstanta. Berarti empat aa sama dengan empat, jadi aa satu.",
+    "start": 38.07,
+    "end": 54.971
+  },
+  {
+    "text": "Jumlahin aja, satu ditambah negatif satu sama dengan nol. Jawabannya C. Trik kilatnya, kalau ada akar tunggal er, langsung bikin eks dikurangi er kuadrat sama dengan nol.",
+    "start": 56.232,
+    "end": 69.335
+  }
+]

@@ -1,0 +1,4 @@
+Satu akar sudah dikasih tahu, dua. Bisa cari nilai aa dan akar lainnya dalam dua belas detik?
+Karena dua itu akar, langsung masukin aja ke persamaan. Empat aa ditambah sepuluh dikurangi dua belas sama dengan nol. Berarti empat aa sama dengan dua, hasilnya aa setengah.
+Biar nggak capek memfaktorkan, pakai rumus hasil kali akar aja. Hasil kalinya ce per aa. Hati-hati, ce itu negatif dua belas, jangan sampai minusnya ketinggalan. Dua kali eks dua sama dengan negatif dua puluh empat.
+Bagi dua, ketemu eks dua sama dengan negatif dua belas. Jadi jawabannya E. Trik kilatnya, habis dapat koefisien, langsung sikat pakai ce per aa daripada bongkar faktor lagi.

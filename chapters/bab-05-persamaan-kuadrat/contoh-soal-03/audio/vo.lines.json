@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Pecahan bersusun kayak tangga tak berujung ini kelihatannya serem. Bisa cari nilainya dalam dua belas detik?",
+    "start": 0.0,
+    "end": 7.61
+  },
+  {
+    "text": "Aslinya simpel banget, jangan ketipu tampangnya. Misalin aja seluruh penyebut di bawah angka dua itu sebagai eks. Karena berulang terus tanpa habis, persamaannya jadi eks sama dengan lima ditambah enam per eks, dengan eks positif.",
+    "start": 8.874,
+    "end": 26.929
+  },
+  {
+    "text": "Kali kedua ruas dengan eks, dapat eks kuadrat sama dengan lima eks ditambah enam. Pindahin ke kiri, jadi eks kuadrat dikurangi lima eks dikurangi enam sama dengan nol.",
+    "start": 28.188,
+    "end": 40.906
+  },
+  {
+    "text": "Kita faktorkan jadi eks dikurangi enam kali eks ditambah satu. Karena semua angkanya positif, nilai eks nggak mungkin negatif satu. Jadi kita ambil eks sama dengan enam.",
+    "start": 42.174,
+    "end": 55.866
+  },
+  {
+    "text": "Terakhir, jangan lupa masih ada angka dua di paling atas. Dua dibagi enam sama dengan satu per tiga. Jawabannya E. Trik kilatnya, ganti ekor berulang jadi eks, terus cek pembilang di atas.",
+    "start": 57.12,
+    "end": 72.999
+  }
+]

@@ -1,0 +1,4 @@
+Kedua akar persamaan ini saling berkebalikan. Bisa temukan nilai aa dalam dua belas detik?
+Akar saling berkebalikan artinya satu akar itu satu per akar lainnya. Kalau dikalikan, hasil kalinya pasti sama dengan satu.
+Nah, suku tengah yang ada dua aa tambah tiga itu cuma numpang lewat alias pengecoh. Langsung pakai rumus hasil kali akar, konstanta dibagi koefisien depan sama dengan satu. Berarti tiga aa sama dengan satu.
+Bagi tiga, ketemu aa sama dengan satu per tiga. Jawabannya B. Trik kilatnya, kalau ada kalimat akar saling berkebalikan, langsung samain aja konstanta belakang dengan koefisien paling depan.
