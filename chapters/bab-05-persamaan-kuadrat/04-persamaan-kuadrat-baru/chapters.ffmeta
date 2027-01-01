@@ -1,0 +1,31 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=767
+title=Intro — Full Materi
+[CHAPTER]
+TIMEBASE=1/30
+START=767
+END=2952
+title=C · Persamaan kuadrat baru
+[CHAPTER]
+TIMEBASE=1/30
+START=2952
+END=9215
+title=C · Transformasi akar
+[CHAPTER]
+TIMEBASE=1/30
+START=9215
+END=12019
+title=C · Kuadrat dan perbandingan akar
+[CHAPTER]
+TIMEBASE=1/30
+START=12019
+END=13593
+title=C · Transformasi gabungan
+[CHAPTER]
+TIMEBASE=1/30
+START=13593
+END=14511
+title=Rangkuman dan trik kilat

@@ -1,0 +1,207 @@
+[
+  {
+    "title": "Persamaan kuadrat baru",
+    "label": "BAB 05 · BAGIAN C",
+    "f1": "x^2-S_{\\rm baru}x+P_{\\rm baru}=0",
+    "f2": "",
+    "note": "Susun dari akar · Transformasi invers · Kuadrat & gabungan",
+    "vo": "Sekarang kita fokus ke bagian ce, persamaan kuadrat baru. Mulai dari menyusun persamaan kalau akarnya diketahui, trik substitusi invers buat akar yang digeser, dikali, dibagi, atau dibalik, sampai kuadrat, perbandingan, dan transformasi gabungan. Ikuti polanya, biar nggak perlu hafal tabel panjang.",
+    "section": "Intro — Full Materi",
+    "part": "Intro"
+  },
+  {
+    "title": "C · Bangun persamaan dari akar",
+    "label": "MULAI DARI BENTUK FAKTOR",
+    "f1": "(x-r_1)(x-r_2)=0",
+    "f2": "x^2-(r_1+r_2)x+r_1r_2=0",
+    "note": "Tentukan jumlah dan hasil kali akar baru.",
+    "vo": "Lanjut bagian ce, persamaan kuadrat baru. Kalau dua akar yang diinginkan adalah er satu dan er dua, mulai dari eks dikurangi er satu, kali eks dikurangi er dua. Setelah dikembangkan, koefisien eks adalah negatif jumlah akar baru, dan konstantanya hasil kali akar baru.",
+    "section": "C · Persamaan kuadrat baru",
+    "cue": "Setelah dikembangkan",
+    "part": "C"
+  },
+  {
+    "title": "Contoh: akar 5 dan −2",
+    "label": "CONTOH BUKU · NOMOR 17",
+    "f1": "r_1+r_2=5+(-2)=3,\\quad r_1r_2=-10",
+    "f2": "x^2-3x-10=0",
+    "note": "Bentuk monik cukup; kelipatan tak nol punya akar yang sama.",
+    "vo": "Misalnya akar barunya lima dan negatif dua, seperti contoh buku nomor tujuh belas. Jumlahnya tiga dan hasil kalinya negatif sepuluh. Masukkan ke pola, eks kuadrat dikurangi tiga eks dikurangi sepuluh sama dengan nol. Mengalikan seluruh persamaan dengan konstanta tak nol tidak mengubah akarnya.",
+    "cue": "Masukkan ke pola",
+    "part": "C"
+  },
+  {
+    "title": "Dua cara menyusun persamaan baru",
+    "label": "PILIH YANG PALING RINGAN",
+    "f1": "x^2-S_{\\rm baru}x+P_{\\rm baru}=0",
+    "f2": "f(t)=0,\\qquad t=\\text{akar lama}",
+    "note": "Cara 1: jumlah–hasil kali. Cara 2: substitusi invers.",
+    "vo": "Ada dua cara praktis. Pertama, hitung jumlah dan hasil kali akar baru, lalu masukkan ke pola. Kedua, gunakan substitusi invers pada persamaan lama. Kita beri nama te untuk akar lama, supaya tidak tertukar dengan eks yang menjadi akar baru. Satu nama, satu tugas.",
+    "cue": "Kedua gunakan",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru ditambah n",
+    "label": "GESER AKAR KE KANAN",
+    "f1": "x=t+n\\quad\\Rightarrow\\quad t=x-n",
+    "f2": "a(x-n)^2+b(x-n)+c=0",
+    "note": "Akar +n → ganti variabel lama dengan x−n.",
+    "vo": "Kalau akar baru adalah akar lama ditambah en, tulis eks sama dengan te ditambah en. Balik hubungannya menjadi te sama dengan eks dikurangi en. Jadi pada persamaan lama, ganti te dengan eks dikurangi en. Tandanya terlihat terbalik karena yang dipakai adalah hubungan invers.",
+    "section": "C · Transformasi akar",
+    "cue": "Jadi pada persamaan",
+    "part": "C"
+  },
+  {
+    "title": "Contoh geser: kedua akar ditambah 2",
+    "label": "PAKAI AKAR LAMA 2 DAN 3",
+    "f1": "f(t)=t^2-5t+6,\\qquad f(x-2)=0",
+    "f2": "(x-2)^2-5(x-2)+6=0",
+    "note": "Akar baru: 4 dan 5.",
+    "vo": "Ambil persamaan lama te kuadrat dikurangi lima te ditambah enam. Akar lamanya dua dan tiga. Kita ingin keduanya ditambah dua, menjadi empat dan lima. Ganti te dengan eks dikurangi dua. Lalu kembangkan kuadrat dan distribusikan negatif lima dengan hati hati.",
+    "cue": "Ganti te",
+    "part": "C"
+  },
+  {
+    "title": "Rapikan hasil substitusinya",
+    "label": "CEK DENGAN JUMLAH DAN HASIL KALI",
+    "f1": "x^2-4x+4-5x+10+6=0",
+    "f2": "x^2-9x+20=0",
+    "note": "4 + 5 = 9 dan 4 × 5 = 20. Cocok.",
+    "vo": "Hasil pengembangannya eks kuadrat dikurangi empat eks ditambah empat, dikurangi lima eks ditambah sepuluh, lalu ditambah enam. Gabungkan suku sejenis, menjadi eks kuadrat dikurangi sembilan eks ditambah dua puluh. Cek dengan akar empat dan lima, jumlah sembilan dan hasil kali dua puluh. Cocok.",
+    "cue": "menjadi eks kuadrat",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru dikurangi n",
+    "label": "GESER AKAR KE KIRI",
+    "f1": "x=t-n\\quad\\Rightarrow\\quad t=x+n",
+    "f2": "a(x+n)^2+b(x+n)+c=0",
+    "note": "Contoh akar 2 dan 3 dikurangi 1 → akar baru 1 dan 2.",
+    "vo": "Kalau akar baru adalah akar lama dikurangi en, inversnya menjadi te sama dengan eks ditambah en. Jadi gunakan eks ditambah en di persamaan lama. Contohnya akar dua dan tiga dikurangi satu menjadi satu dan dua, sehingga persamaan barunya eks kuadrat dikurangi tiga eks ditambah dua.",
+    "cue": "Jadi gunakan",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru dikali n",
+    "label": "FAKTOR SKALA TIDAK BOLEH NOL",
+    "f1": "x=nt\\quad\\Rightarrow\\quad t=\\frac xn,\\quad n\\ne0",
+    "f2": "a\\left(\\frac xn\\right)^2+b\\left(\\frac xn\\right)+c=0",
+    "note": "Bentuk tanpa pecahan: ax² + bnx + cn² = 0.",
+    "vo": "Kalau akar baru en kali akar lama, dengan en tidak nol, inversnya adalah te sama dengan eks per en. Masukkan eks per en ke persamaan lama. Setelah dikalikan en kuadrat, bentuknya aa eks kuadrat ditambah be en eks ditambah ce en kuadrat sama dengan nol.",
+    "cue": "Masukkan eks per",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru dibagi n",
+    "label": "INVERSNYA DIKALI n",
+    "f1": "x=\\frac tn\\quad\\Rightarrow\\quad t=nx,\\quad n\\ne0",
+    "f2": "an^2x^2+bnx+c=0",
+    "note": "Akar 2 dan 3 dibagi 2 → x² − (5/2)x + 3/2 = 0.",
+    "vo": "Sebaliknya, kalau akar baru adalah akar lama dibagi en, inversnya te sama dengan en eks. Ganti te dengan en eks, sehingga muncul aa en kuadrat eks kuadrat ditambah be en eks ditambah ce. Tetap cek en tidak nol, karena pembagian dengan nol tidak terdefinisi.",
+    "cue": "Ganti te dengan",
+    "part": "C"
+  },
+  {
+    "title": "Contoh: akar dikali 2",
+    "label": "DARI AKAR 2 DAN 3 MENJADI 4 DAN 6",
+    "f1": "f\\left(\\frac x2\\right)=\\frac{x^2}{4}-\\frac{5x}{2}+6=0",
+    "f2": "x^2-10x+24=0",
+    "note": "Kalikan seluruh persamaan dengan 4.",
+    "vo": "Contohnya akar lama dua dan tiga dikali dua, menjadi empat dan enam. Masukkan eks per dua ke persamaan lama. Muncul eks kuadrat per empat dikurangi lima eks per dua ditambah enam. Kalikan semuanya dengan empat, menjadi eks kuadrat dikurangi sepuluh eks ditambah dua puluh empat.",
+    "cue": "Kalikan semuanya",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru kebalikan akar lama",
+    "label": "SYARAT: AKAR LAMA TIDAK NOL",
+    "f1": "x=\\frac1t\\quad\\Rightarrow\\quad t=\\frac1x",
+    "f2": "cx^2+bx+a=0,\\qquad c\\ne0",
+    "note": "Koefisien a dan c bertukar; b tetap.",
+    "vo": "Untuk akar baru satu per akar lama, kedua akar lama wajib tidak nol. Pada persamaan kuadrat, ini setara dengan ce tidak nol. Ganti te dengan satu per eks, lalu kalikan eks kuadrat. Hasilnya ce eks kuadrat ditambah be eks ditambah aa. Koefisien depan dan belakang bertukar.",
+    "cue": "Hasilnya ce eks",
+    "part": "C"
+  },
+  {
+    "title": "Contoh kebalikan: 1/2 dan 1/3",
+    "label": "JUMLAH 5/6, HASIL KALI 1/6",
+    "f1": "t^2-5t+6=0",
+    "f2": "6x^2-5x+1=0",
+    "note": "Syarat c ≠ 0 memastikan persamaan baru tetap kuadrat.",
+    "vo": "Dari persamaan lama te kuadrat dikurangi lima te ditambah enam, akar kebalikannya setengah dan sepertiga. Tukar koefisien satu dan enam. Persamaan barunya enam eks kuadrat dikurangi lima eks ditambah satu. Kalau ce nol, ada akar lama nol, jadi cara kebalikan ini tidak boleh langsung dipakai.",
+    "cue": "Persamaan barunya",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru berupa kuadrat akar lama",
+    "label": "GUNAKAN IDENTITAS BAGIAN A",
+    "f1": "S_{\\rm baru}=S^2-2P,\\qquad P_{\\rm baru}=P^2",
+    "f2": "x^2-(S^2-2P)x+P^2=0",
+    "note": "Hindari t = √x; gunakan jumlah dan hasil kali.",
+    "vo": "Kalau akar baru adalah kuadrat masing masing akar lama, gunakan jumlah dan hasil kali. Jumlah barunya es kuadrat dikurangi dua pe. Hasil kali barunya pe kuadrat. Jadi persamaannya mengikuti pola ini. Cara ini aman, karena tidak perlu memilih cabang akar kuadrat saat melakukan invers.",
+    "section": "C · Kuadrat dan perbandingan akar",
+    "cue": "Jadi persamaannya",
+    "part": "C"
+  },
+  {
+    "title": "Bentuk koefisien untuk kuadrat akar",
+    "label": "KALIKAN DENGAN a²",
+    "f1": "a^2x^2-(b^2-2ac)x+c^2=0",
+    "f2": "S=5,\\ P=6\\quad\\Rightarrow\\quad x^2-13x+36=0",
+    "note": "Contoh akar baru: 4 dan 9.",
+    "vo": "Jika es dan pe diganti dengan koefisien, bentuknya aa kuadrat eks kuadrat dikurangi be kuadrat dikurangi dua aa ce, kali eks, ditambah ce kuadrat. Untuk akar lama dua dan tiga, akar barunya empat dan sembilan. Jumlahnya tiga belas dan hasil kalinya tiga puluh enam.",
+    "cue": "Untuk akar lama",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru berupa perbandingan",
+    "label": "KEDUA AKAR LAMA HARUS TIDAK NOL",
+    "f1": "r_1=\\frac{x_1}{x_2},\\qquad r_2=\\frac{x_2}{x_1}",
+    "f2": "S_{\\rm baru}=\\frac{S^2-2P}{P},\\quad P_{\\rm baru}=1",
+    "note": "Syarat P ≠ 0, setara dengan c ≠ 0.",
+    "vo": "Kalau akar barunya eks satu per eks dua dan kebalikannya, syaratnya kedua akar lama tidak nol. Jumlah baru adalah es kuadrat dikurangi dua pe, semuanya dibagi pe. Hasil kali barunya satu. Ini contoh hubungan akar dari bagian aa yang langsung dipakai untuk membangun persamaan.",
+    "cue": "Jumlah baru",
+    "part": "C"
+  },
+  {
+    "title": "Rumus dan contoh perbandingan akar",
+    "label": "DARI AKAR 2 DAN 3",
+    "f1": "acx^2-(b^2-2ac)x+ac=0",
+    "f2": "6x^2-13x+6=0",
+    "note": "Akar baru 2/3 dan 3/2; jumlahnya 13/6.",
+    "vo": "Setelah penyebut dihilangkan, persamaannya aa ce eks kuadrat dikurangi be kuadrat dikurangi dua aa ce, kali eks, ditambah aa ce. Untuk akar lama dua dan tiga, hasilnya enam eks kuadrat dikurangi tiga belas eks ditambah enam. Akar barunya dua per tiga dan tiga per dua.",
+    "cue": "Untuk akar lama",
+    "part": "C"
+  },
+  {
+    "title": "Transformasi gabungan: 2t − 1",
+    "label": "SATU INVERS UNTUK DUA OPERASI",
+    "f1": "x=2t-1\\quad\\Rightarrow\\quad t=\\frac{x+1}{2}",
+    "f2": "f\\left(\\frac{x+1}{2}\\right)=0",
+    "note": "Bisa juga: S baru = 2S − 2; P baru = 4P − 2S + 1.",
+    "vo": "Kalau transformasinya gabungan, jangan panik. Misalnya akar baru dua kali akar lama dikurangi satu. Balik hubungannya menjadi te sama dengan eks ditambah satu, dibagi dua. Masukkan bentuk itu ke persamaan lama. Bisa juga lewat jumlah baru dua es dikurangi dua, dan hasil kali baru empat pe dikurangi dua es ditambah satu.",
+    "section": "C · Transformasi gabungan",
+    "cue": "Masukkan bentuk itu",
+    "part": "C"
+  },
+  {
+    "title": "Contoh gabungan: akar baru 3 dan 5",
+    "label": "DARI S = 5 DAN P = 6",
+    "f1": "S_{\\rm baru}=2(5)-2=8,\\quad P_{\\rm baru}=4(6)-2(5)+1=15",
+    "f2": "x^2-8x+15=0",
+    "note": "Cek: 2(2)−1 = 3 dan 2(3)−1 = 5.",
+    "vo": "Pada contoh yang sama, es lima dan pe enam. Jumlah barunya delapan. Hasil kali barunya dua puluh empat dikurangi sepuluh ditambah satu, yaitu lima belas. Jadi persamaan barunya eks kuadrat dikurangi delapan eks ditambah lima belas. Cek akar baru tiga dan lima, semuanya cocok.",
+    "cue": "Jadi persamaan barunya",
+    "part": "C"
+  },
+  {
+    "title": "Rangkuman dan trik kilat bagian C",
+    "label": "TRIK KILAT · BAGIAN C",
+    "f1": "x^2-S_{\\rm baru}x+P_{\\rm baru}=0",
+    "f2": "x=g(t)\\ \\Rightarrow\\ t=g^{-1}(x),\\qquad f\\!\\left(g^{-1}(x)\\right)=0",
+    "note": "Trik kilat: linear/kebalikan → pakai invers; kuadrat/perbandingan → pakai S dan P.",
+    "vo": "Trik kilat bagian ce ada dua jalur. Kalau akarnya digeser, dikali, dibagi, dibalik, atau gabungan linear, langsung pakai substitusi invers ke persamaan lama. Kalau transformasinya kuadrat atau perbandingan akar, pakai jumlah dan hasil kali akar baru biar aman tanpa ribet akar kuadrat. Selalu cek syarat penyebut tidak nol, dan kamu siap bereskan soalnya!",
+    "section": "Rangkuman dan trik kilat",
+    "cue": "Kalau transformasinya",
+    "part": "C"
+  }
+]

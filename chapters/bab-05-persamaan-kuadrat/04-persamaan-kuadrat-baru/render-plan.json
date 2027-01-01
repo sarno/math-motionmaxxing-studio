@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/00",
+    "frames": 767,
+    "startFrame": 0,
+    "endFrame": 767,
+    "duration": 25.566666666666666
+  },
+  {
+    "index": 1,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/01",
+    "frames": 699,
+    "startFrame": 767,
+    "endFrame": 1466,
+    "duration": 23.3
+  },
+  {
+    "index": 2,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/02",
+    "frames": 722,
+    "startFrame": 1466,
+    "endFrame": 2188,
+    "duration": 24.066666666666666
+  },
+  {
+    "index": 3,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/03",
+    "frames": 764,
+    "startFrame": 2188,
+    "endFrame": 2952,
+    "duration": 25.466666666666665
+  },
+  {
+    "index": 4,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/04",
+    "frames": 699,
+    "startFrame": 2952,
+    "endFrame": 3651,
+    "duration": 23.3
+  },
+  {
+    "index": 5,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/05",
+    "frames": 694,
+    "startFrame": 3651,
+    "endFrame": 4345,
+    "duration": 23.133333333333333
+  },
+  {
+    "index": 6,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/06",
+    "frames": 722,
+    "startFrame": 4345,
+    "endFrame": 5067,
+    "duration": 24.066666666666666
+  },
+  {
+    "index": 7,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/07",
+    "frames": 679,
+    "startFrame": 5067,
+    "endFrame": 5746,
+    "duration": 22.633333333333333
+  },
+  {
+    "index": 8,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/08",
+    "frames": 633,
+    "startFrame": 5746,
+    "endFrame": 6379,
+    "duration": 21.1
+  },
+  {
+    "index": 9,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/09",
+    "frames": 669,
+    "startFrame": 6379,
+    "endFrame": 7048,
+    "duration": 22.3
+  },
+  {
+    "index": 10,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/10",
+    "frames": 692,
+    "startFrame": 7048,
+    "endFrame": 7740,
+    "duration": 23.066666666666666
+  },
+  {
+    "index": 11,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/11",
+    "frames": 736,
+    "startFrame": 7740,
+    "endFrame": 8476,
+    "duration": 24.533333333333335
+  },
+  {
+    "index": 12,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/12",
+    "frames": 739,
+    "startFrame": 8476,
+    "endFrame": 9215,
+    "duration": 24.633333333333333
+  },
+  {
+    "index": 13,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/13",
+    "frames": 746,
+    "startFrame": 9215,
+    "endFrame": 9961,
+    "duration": 24.866666666666667
+  },
+  {
+    "index": 14,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/14",
+    "frames": 667,
+    "startFrame": 9961,
+    "endFrame": 10628,
+    "duration": 22.233333333333334
+  },
+  {
+    "index": 15,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/15",
+    "frames": 702,
+    "startFrame": 10628,
+    "endFrame": 11330,
+    "duration": 23.4
+  },
+  {
+    "index": 16,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/16",
+    "frames": 689,
+    "startFrame": 11330,
+    "endFrame": 12019,
+    "duration": 22.966666666666665
+  },
+  {
+    "index": 17,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/17",
+    "frames": 823,
+    "startFrame": 12019,
+    "endFrame": 12842,
+    "duration": 27.433333333333334
+  },
+  {
+    "index": 18,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/18",
+    "frames": 751,
+    "startFrame": 12842,
+    "endFrame": 13593,
+    "duration": 25.033333333333335
+  },
+  {
+    "index": 19,
+    "project": "chapters/bab-05-persamaan-kuadrat/04-persamaan-kuadrat-baru/.hyperframes/render-scenes/19",
+    "frames": 918,
+    "startFrame": 13593,
+    "endFrame": 14511,
+    "duration": 30.6
+  }
+]

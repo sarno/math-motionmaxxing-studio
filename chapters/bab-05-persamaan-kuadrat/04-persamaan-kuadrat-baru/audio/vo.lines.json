@@ -1,0 +1,102 @@
+[
+  {
+    "text": "Sekarang kita fokus ke bagian ce, persamaan kuadrat baru. Mulai dari menyusun persamaan kalau akarnya diketahui, trik substitusi invers buat akar yang digeser, dikali, dibagi, atau dibalik, sampai kuadrat, perbandingan, dan transformasi gabungan. Ikuti polanya, biar nggak perlu hafal tabel panjang.",
+    "start": 0.0,
+    "end": 24.076
+  },
+  {
+    "text": "Lanjut bagian ce, persamaan kuadrat baru. Kalau dua akar yang diinginkan adalah er satu dan er dua, mulai dari eks dikurangi er satu, kali eks dikurangi er dua. Setelah dikembangkan, koefisien eks adalah negatif jumlah akar baru, dan konstantanya hasil kali akar baru.",
+    "start": 25.585333,
+    "end": 47.402333
+  },
+  {
+    "text": "Misalnya akar barunya lima dan negatif dua, seperti contoh buku nomor tujuh belas. Jumlahnya tiga dan hasil kalinya negatif sepuluh. Masukkan ke pola, eks kuadrat dikurangi tiga eks dikurangi sepuluh sama dengan nol. Mengalikan seluruh persamaan dengan konstanta tak nol tidak mengubah akarnya.",
+    "start": 48.867333,
+    "end": 71.477333
+  },
+  {
+    "text": "Ada dua cara praktis. Pertama, hitung jumlah dan hasil kali akar baru, lalu masukkan ke pola. Kedua, gunakan substitusi invers pada persamaan lama. Kita beri nama te untuk akar lama, supaya tidak tertukar dengan eks yang menjadi akar baru. Satu nama, satu tugas.",
+    "start": 72.941333,
+    "end": 96.933333
+  },
+  {
+    "text": "Kalau akar baru adalah akar lama ditambah en, tulis eks sama dengan te ditambah en. Balik hubungannya menjadi te sama dengan eks dikurangi en. Jadi pada persamaan lama, ganti te dengan eks dikurangi en. Tandanya terlihat terbalik karena yang dipakai adalah hubungan invers.",
+    "start": 98.407333,
+    "end": 120.248333
+  },
+  {
+    "text": "Ambil persamaan lama te kuadrat dikurangi lima te ditambah enam. Akar lamanya dua dan tiga. Kita ingin keduanya ditambah dua, menjadi empat dan lima. Ganti te dengan eks dikurangi dua. Lalu kembangkan kuadrat dan distribusikan negatif lima dengan hati hati.",
+    "start": 121.713333,
+    "end": 143.398333
+  },
+  {
+    "text": "Hasil pengembangannya eks kuadrat dikurangi empat eks ditambah empat, dikurangi lima eks ditambah sepuluh, lalu ditambah enam. Gabungkan suku sejenis, menjadi eks kuadrat dikurangi sembilan eks ditambah dua puluh. Cek dengan akar empat dan lima, jumlah sembilan dan hasil kali dua puluh. Cocok.",
+    "start": 144.851333,
+    "end": 167.473333
+  },
+  {
+    "text": "Kalau akar baru adalah akar lama dikurangi en, inversnya menjadi te sama dengan eks ditambah en. Jadi gunakan eks ditambah en di persamaan lama. Contohnya akar dua dan tiga dikurangi satu menjadi satu dan dua, sehingga persamaan barunya eks kuadrat dikurangi tiga eks ditambah dua.",
+    "start": 168.925333,
+    "end": 190.081333
+  },
+  {
+    "text": "Kalau akar baru en kali akar lama, dengan en tidak nol, inversnya adalah te sama dengan eks per en. Masukkan eks per en ke persamaan lama. Setelah dikalikan en kuadrat, bentuknya aa eks kuadrat ditambah be en eks ditambah ce en kuadrat sama dengan nol.",
+    "start": 191.535333,
+    "end": 211.165333
+  },
+  {
+    "text": "Sebaliknya, kalau akar baru adalah akar lama dibagi en, inversnya te sama dengan en eks. Ganti te dengan en eks, sehingga muncul aa en kuadrat eks kuadrat ditambah be en eks ditambah ce. Tetap cek en tidak nol, karena pembagian dengan nol tidak terdefinisi.",
+    "start": 212.633333,
+    "end": 233.489333
+  },
+  {
+    "text": "Contohnya akar lama dua dan tiga dikali dua, menjadi empat dan enam. Masukkan eks per dua ke persamaan lama. Muncul eks kuadrat per empat dikurangi lima eks per dua ditambah enam. Kalikan semuanya dengan empat, menjadi eks kuadrat dikurangi sepuluh eks ditambah dua puluh empat.",
+    "start": 234.955333,
+    "end": 256.556333
+  },
+  {
+    "text": "Untuk akar baru satu per akar lama, kedua akar lama wajib tidak nol. Pada persamaan kuadrat, ini setara dengan ce tidak nol. Ganti te dengan satu per eks, lalu kalikan eks kuadrat. Hasilnya ce eks kuadrat ditambah be eks ditambah aa. Koefisien depan dan belakang bertukar.",
+    "start": 258.021333,
+    "end": 281.088333
+  },
+  {
+    "text": "Dari persamaan lama te kuadrat dikurangi lima te ditambah enam, akar kebalikannya setengah dan sepertiga. Tukar koefisien satu dan enam. Persamaan barunya enam eks kuadrat dikurangi lima eks ditambah satu. Kalau ce nol, ada akar lama nol, jadi cara kebalikan ini tidak boleh langsung dipakai.",
+    "start": 282.551333,
+    "end": 305.702333
+  },
+  {
+    "text": "Kalau akar baru adalah kuadrat masing masing akar lama, gunakan jumlah dan hasil kali. Jumlah barunya es kuadrat dikurangi dua pe. Hasil kali barunya pe kuadrat. Jadi persamaannya mengikuti pola ini. Cara ini aman, karena tidak perlu memilih cabang akar kuadrat saat melakukan invers.",
+    "start": 307.177333,
+    "end": 330.569333
+  },
+  {
+    "text": "Jika es dan pe diganti dengan koefisien, bentuknya aa kuadrat eks kuadrat dikurangi be kuadrat dikurangi dua aa ce, kali eks, ditambah ce kuadrat. Untuk akar lama dua dan tiga, akar barunya empat dan sembilan. Jumlahnya tiga belas dan hasil kalinya tiga puluh enam.",
+    "start": 332.043333,
+    "end": 352.802333
+  },
+  {
+    "text": "Kalau akar barunya eks satu per eks dua dan kebalikannya, syaratnya kedua akar lama tidak nol. Jumlah baru adalah es kuadrat dikurangi dua pe, semuanya dibagi pe. Hasil kali barunya satu. Ini contoh hubungan akar dari bagian aa yang langsung dipakai untuk membangun persamaan.",
+    "start": 354.269333,
+    "end": 376.218333
+  },
+  {
+    "text": "Setelah penyebut dihilangkan, persamaannya aa ce eks kuadrat dikurangi be kuadrat dikurangi dua aa ce, kali eks, ditambah aa ce. Untuk akar lama dua dan tiga, hasilnya enam eks kuadrat dikurangi tiga belas eks ditambah enam. Akar barunya dua per tiga dan tiga per dua.",
+    "start": 377.671333,
+    "end": 399.176333
+  },
+  {
+    "text": "Kalau transformasinya gabungan, jangan panik. Misalnya akar baru dua kali akar lama dikurangi satu. Balik hubungannya menjadi te sama dengan eks ditambah satu, dibagi dua. Masukkan bentuk itu ke persamaan lama. Bisa juga lewat jumlah baru dua es dikurangi dua, dan hasil kali baru empat pe dikurangi dua es ditambah satu.",
+    "start": 400.641333,
+    "end": 426.617333
+  },
+  {
+    "text": "Pada contoh yang sama, es lima dan pe enam. Jumlah barunya delapan. Hasil kali barunya dua puluh empat dikurangi sepuluh ditambah satu, yaitu lima belas. Jadi persamaan barunya eks kuadrat dikurangi delapan eks ditambah lima belas. Cek akar baru tiga dan lima, semuanya cocok.",
+    "start": 428.075333,
+    "end": 451.659333
+  },
+  {
+    "text": "Trik kilat bagian ce ada dua jalur. Kalau akarnya digeser, dikali, dibagi, dibalik, atau gabungan linear, langsung pakai substitusi invers ke persamaan lama. Kalau transformasinya kuadrat atau perbandingan akar, pakai jumlah dan hasil kali akar baru biar aman tanpa ribet akar kuadrat. Selalu cek syarat penyebut tidak nol, dan kamu siap bereskan soalnya!",
+    "start": 453.1,
+    "end": 481.323
+  }
+]
