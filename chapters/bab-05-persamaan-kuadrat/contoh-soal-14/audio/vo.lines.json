@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Dua akar positif sekaligus! Bisa cari syarat nilai pe dalam dua belas detik?",
+    "start": 0.0,
+    "end": 6.036
+  },
+  {
+    "text": "Untuk dua akar positif, ada tiga pos pemeriksaan. Pos pertama, diskriminan lebih dari atau sama dengan nol. Empat pe kuadratnya saling coret, sisa enam belas pe lebih dari sama dengan nol, jadi pe lebih dari sama dengan nol.",
+    "start": 7.29,
+    "end": 25.128
+  },
+  {
+    "text": "Pos kedua, jumlah akar sama dengan dua pe harus positif, jadi pe lebih dari nol. Hati-hati, di buku baris ini salah ketik ya. Pos ketiga, hasil kali akar pe kuadrat dikurangi empat pe harus lebih dari nol.",
+    "start": 26.388,
+    "end": 43.914
+  },
+  {
+    "text": "Faktorkan jadi pe kali pe dikurangi empat lebih dari nol, artinya pe kurang dari nol atau pe lebih dari empat. Lihat garis irisan tiga syarat ini. Daerah yang dilewati ketiganya sekaligus cuma pe lebih dari empat.",
+    "start": 45.174,
+    "end": 60.981
+  },
+  {
+    "text": "Jadi jawabannya B, pe lebih dari empat. Trik kilatnya, untuk dua akar positif wajib pakai paket komplit tiga syarat, D tidak negatif, jumlah positif, dan kali positif!",
+    "start": 62.232,
+    "end": 76.26
+  }
+]

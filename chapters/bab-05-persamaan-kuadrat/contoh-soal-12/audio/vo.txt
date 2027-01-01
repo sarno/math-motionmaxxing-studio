@@ -1,0 +1,4 @@
+Persamaan kuadrat ini punya akar kembar. Bisa cari dua nilai pe dalam dua belas detik?
+Akar kembar itu artinya diskriminan sama dengan nol. Masukin be kuadrat dikurangi empat aa ce sama dengan nol. Nah, nggak usah dibongkar, pindahin aja enam belas ke kanan jadi pe dikurangi dua kuadrat sama dengan enam belas.
+Narik akar enam belas itu ada dua versi, jangan cuma ambil positif empat, nanti satu jawaban minggat. Jadi pe dikurangi dua sama dengan plus minus empat. Ketemu pe sama dengan enam atau negatif dua.
+Jadi jawabannya B, pe sama dengan negatif dua atau enam. Oya, di buku tertulis minus delapan belas, yang benar minus dua belas ya. Trik kilatnya, ketemu bentuk kuadrat sama dengan angka, langsung tarik akar plus minus aja!

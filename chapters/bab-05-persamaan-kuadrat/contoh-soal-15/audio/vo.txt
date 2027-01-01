@@ -1,0 +1,5 @@
+Bentuknya kayak kembaran kiri dan kanan. Bisa cari nilai alfa kali beta dalam dua belas detik?
+Aslinya simpel, lihat ada bentuk kembar eks kuadrat ditambah eks. Langsung misalin jadi pe aja biar nggak rame kayak grup chat kelas. Kali silang, dapat pe kuadrat ditambah pe dikurangi dua sama dengan nol.
+Faktorkan jadi pe ditambah dua kali pe dikurangi satu sama dengan nol. Dapat pe sama dengan satu atau negatif dua. Eits, jangan buru-buru pilih opsi A ya, kita wajib cek mana yang beneran punya akar real!
+Cek satu-satu. Untuk pe sama dengan satu, diskriminannya lima, positif, jadi punya akar real. Untuk pe sama dengan negatif dua, diskriminannya negatif tujuh, alias imajiner, jadi wajib kita coret dari daftar!
+Dari yang lolos yaitu eks kuadrat ditambah eks dikurangi satu sama dengan nol, hasil kali akarnya ce per aa sama dengan negatif satu. Jawabannya E. Trik kilatnya, tiap ada kata akar real setelah substitusi, wajib saring pakai diskriminan!

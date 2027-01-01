@@ -1,0 +1,138 @@
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/InterVariable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: #f7f3ff; font-family: Inter, system-ui, sans-serif; }
+#main {
+  width: 1920px; height: 1080px; position: relative; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 86% 24%, #3b165e 0%, transparent 50%),
+    radial-gradient(ellipse at 10% 92%, #401e1c 0%, transparent 54%),
+    #0d0816;
+}
+/* Dot-matrix background matching Contoh Soal 2 vertical clips */
+.bg-dots {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(216,180,254,0.14) 2px, transparent 2px);
+  background-size: 40px 40px;
+}
+
+/* Intro scene */
+.copy { position: absolute; inset: 118px auto auto 108px; width: 1144px; z-index: 2; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 14px;
+  padding: 13px 26px; border: 2px solid #fb923c; border-radius: 14px;
+  background: #382012; color: #fdba74; font-size: 32px; font-weight: 820; letter-spacing: .04em;
+}
+.eyebrow-dot { width: 14px; height: 14px; border-radius: 50%; background: #fb923c; display: inline-block; }
+h1 { margin: 34px 0 12px; font-size: 110px; font-weight: 900; line-height: 1.02; letter-spacing: -4px; color: #f7f3ff; }
+.summary { margin: 0; color: #c084fc; font-size: 50px; font-weight: 760; }
+.topics { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 18px; margin: 46px 0 0; padding: 0; list-style: none; }
+.topic {
+  padding: 24px 26px; background: #1a1228;
+  border: 2px solid #443062; border-top: 6px solid #fb923c; border-radius: 26px;
+  box-shadow: 0 14px 34px rgba(0,0,0,0.38);
+}
+.topic strong { display: block; font-size: 37px; line-height: 1.12; color: #f7f3ff; }
+.topic span { display: block; margin-top: 14px; color: #fdba74; font-size: 30px; font-weight: 760; }
+.hint {
+  margin-top: 40px; border-left: 6px solid #c084fc; padding: 4px 0 4px 22px;
+  color: #e6dcf7; font-size: 34px; font-weight: 660;
+}
+.presenter {
+  position: absolute; right: 44px; bottom: 0; width: 650px; height: 910px;
+  object-fit: contain; object-position: center bottom; z-index: 1;
+}
+#captions { position: absolute; z-index: 4; left: 108px; bottom: 92px; width: 1120px; height: 96px; }
+.cap-clip { position: absolute; inset: 0 auto auto 0; display: flex; align-items: center; }
+.cap-clip > div {
+  display: inline-block; padding: 14px 26px;
+  border: 2px solid #c084fc; border-radius: 20px;
+  background: rgba(18, 12, 29, 0.95); font-size: 42px; font-weight: 760;
+  color: #f7f3ff; box-shadow: 0 12px 28px rgba(0,0,0,0.45);
+}
+.cap-clip span { display: inline-block; }
+#voice {
+  position: absolute; right: 96px; bottom: 62px; z-index: 5;
+  padding: 14px 22px; border-radius: 99px;
+  background: #1a1228; border: 2px solid #fdba74;
+  display: flex; align-items: center; gap: 9px;
+}
+#voice i { width: 7px; height: 32px; border-radius: 5px; background: #c084fc; transform-origin: center bottom; }
+.progress {
+  position: absolute; z-index: 6; left: 108px; bottom: 48px; width: 1120px; height: 8px;
+  border-radius: 99px; background: rgba(255,255,255,0.14); overflow: hidden;
+}
+#progress-fill { width: 100%; height: 100%; background: linear-gradient(90deg, #c084fc, #fb923c); transform-origin: left center; }
+
+/* Framing side panels (for 608x1080 portrait clip centered at x=656) */
+.frames #main::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, #10091c 0 656px, transparent 656px 1264px, #10091c 1264px 100%);
+  opacity: .50;
+}
+.clip-slot {
+  position: absolute; inset: 0 auto 0 656px; width: 608px;
+  background: #0d0816; box-shadow: 0 0 0 3px #c084fc; z-index: 1;
+}
+aside { position: absolute; width: 550px; z-index: 2; }
+.context { top: 96px; left: 50px; }
+.context .eyebrow {
+  margin: 0; padding: 0 0 22px; border: 0; border-bottom: 3px solid #fb923c;
+  border-radius: 0; background: none; color: #fdba74; font-size: 29px; letter-spacing: .05em;
+}
+.current { position: absolute; width: 100%; top: 112px; }
+.section {
+  display: inline-block; margin: 0 0 26px; padding: 12px 24px;
+  background: #fdba74; color: #130a1e; font-size: 40px; font-weight: 880; border-radius: 14px;
+}
+.current h1 {
+  margin: 0 0 36px; font-size: 62px; font-weight: 860; line-height: 1.08; letter-spacing: -.035em;
+  color: #f7f3ff;
+}
+.focus {
+  margin: 0; padding: 28px 30px;
+  border: 2px solid #443062; border-left: 8px solid #c084fc;
+  border-radius: 24px; background: #1a1228; color: #eee7fa;
+  font-size: 39px; font-weight: 660; line-height: 1.36;
+  box-shadow: 0 16px 38px rgba(0,0,0,0.40);
+}
+.chapters { top: 96px; right: 52px; }
+.chapters h2 {
+  margin: 0 0 28px; font-size: 46px; font-weight: 860; letter-spacing: -.035em;
+  color: #f7f3ff; border-bottom: 3px solid #443062; padding-bottom: 18px;
+}
+.chapters ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.chapters li {
+  position: relative; display: grid; grid-template-columns: 78px 1fr; gap: 16px; align-items: center;
+  height: 122px; padding: 0 24px;
+  border: 2px solid #443062; border-radius: 22px; background: #161022;
+}
+.chapters b, .chapters span { position: relative; z-index: 1; }
+.chapters b {
+  display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%;
+  background: #2a1742; border: 2px solid #c084fc; color: #fdba74; font-size: 34px; font-weight: 880;
+}
+.chapters span { font-size: 36px; font-weight: 760; line-height: 1.15; color: #f7f3ff; }
+.chapters .active {
+  position: absolute; inset: -3px; border: 4px solid #fdba74; border-radius: 22px;
+  background: linear-gradient(135deg, #2d1849, #241236);
+  box-shadow: 0 12px 30px rgba(192,132,252,0.22);
+}
+
+/* YouTube 16:9 thumbnail */
+.thumb #main { width: 1280px; height: 720px; }
+.thumb .copy { inset: 66px auto auto 64px; width: 740px; }
+.thumb .eyebrow { font-size: 26px; padding: 10px 20px; }
+.thumb h1 { font-size: 98px; margin: 26px 0 12px; letter-spacing: -3.5px; }
+.thumb .summary { font-size: 44px; color: #fdba74; }
+.thumb .badges { display: flex; gap: 16px; margin-top: 34px; }
+.thumb .badges b {
+  padding: 14px 24px; border-radius: 16px;
+  background: #1a1228; border: 2px solid #c084fc; color: #f7f3ff; font-size: 34px; font-weight: 800;
+}
+.thumb .presenter { right: 18px; width: 470px; height: 690px; }

@@ -1,0 +1,5 @@
+Persamaan ini punya akar-akar nyata. Bisa cari rentang nilai em dalam dua belas detik?
+Kata kuncinya akar nyata, bukan berlainan. Jadi syaratnya diskriminan lebih dari atau sama dengan nol, jangan sampai tanda sama dengannya ketinggalan. Masukin koefisiennya, jadi em dikurangi dua kuadrat dikurangi tiga puluh enam lebih dari atau sama dengan nol.
+Bongkar terus rapihkan, dapat em kuadrat dikurangi empat em dikurangi tiga puluh dua lebih dari atau sama dengan nol. Faktorkan menjadi em dikurangi delapan dikali em ditambah empat. Pembuat nolnya negatif empat dan delapan.
+Pasang negatif empat dan delapan pakai bulatan penuh di garis bilangan. Uji em nol di tengah, hasilnya negatif tiga puluh dua, jadi tengah negatif dan pinggirnya positif. Karena tandanya lebih dari atau sama dengan nol, kita ambil area pinggir.
+Jadi hasilnya em kurang dari sama dengan negatif empat, atau em lebih dari sama dengan delapan. Jawabannya E. Trik kilatnya, kalau kuadrat positif dan tandanya lebih dari sama dengan nol, otomatis ambil area pinggir!
