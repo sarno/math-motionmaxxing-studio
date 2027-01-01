@@ -1,0 +1,4 @@
+Ada parameter aa dan variabel te sekaligus. Bisa susun persamaan barunya dalam dua belas detik?
+Jangan panik lihat banyak huruf. Dari persamaan awal, jumlah akarnya dua dan hasil kalinya aa. Maka te pertama yaitu jumlah kuadrat akar sama dengan dua kuadrat dikurangi dua aa, jadi empat dikurangi dua aa. Te kedua langsung sama dengan dua.
+Sekarang jumlahkan dan kalikan. Te satu tambah te dua sama dengan enam dikurangi dua aa. Hasil kalinya dua kali empat dikurangi dua aa, jadi delapan dikurangi empat aa. Catatan kecil, di buku baris rumusnya tertulis eks, seharusnya pakai variabel te ya.
+Masukin ke pola te kuadrat dikurangi enam minus dua aa kali te ditambah delapan minus empat aa. Sebar tanda minusnya jadi tambah dua aa minus enam kali te. Jawabannya C. Trik kilatnya, awas ketuker dengan opsi E yang lupa sebar minus!

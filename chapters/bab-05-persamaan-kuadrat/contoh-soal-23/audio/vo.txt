@@ -1,0 +1,4 @@
+Akar barunya kelihatan gendut banget! Bisa dietin dan jawab dalam dua belas detik?
+Ini masih gendut, kita dietin dulu! Dari persamaan awal, pe tambah ki sama dengan negatif enam bagi tiga, yaitu negatif dua. Pecah dua pe tambah ki tambah satu menjadi pe tambah ki, ditambah pe tambah satu. Masukin negatif dua, langsung kurus jadi pe dikurangi satu! Yang satunya otomatis ki dikurangi satu.
+Nah, karena akar barunya cuma pe dikurangi satu dan ki dikurangi satu, langsung pakai jurus invers! Ganti semua eks dengan eks ditambah satu. Bongkar semuanya, hati-hati tiga kali kuadrat jangan ada yang ketinggalan ya.
+Gabungin enam eks tambah enam eks jadi dua belas eks, dan tiga tambah enam tambah empat jadi tiga belas. Jawabannya C. Trik kilatnya, tiap ketemu dua pe tambah ki, langsung pecah jadi pe tambah ki ditambah pe supaya auto simpel!

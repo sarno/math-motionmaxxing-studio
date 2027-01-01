@@ -1,0 +1,4 @@
+Diketahui dua akarnya lima dan negatif dua. Bisa susun persamaan kuadratnya dalam dua belas detik?
+Gampang parah! Cari dua modal dulu. Jumlah akarnya lima ditambah negatif dua sama dengan tiga. Hasil kalinya lima dikali negatif dua sama dengan negatif sepuluh.
+Sekarang masukin ke pola sakti, eks kuadrat dikurangi jumlah akar kali eks, ditambah hasil kali akar sama dengan nol. Hati-hati, bagian jumlahnya wajib pakai tanda minus di depan, jadi eks kuadrat dikurangi tiga eks dikurangi sepuluh sama dengan nol.
+Jadi jawabannya E, eks kuadrat dikurangi tiga eks dikurangi sepuluh sama dengan nol. Trik kilatnya, ingat urutan tanda minus dulu baru plus, dan cek cepat pakai pemfaktoran eks dikurangi lima kali eks ditambah dua!

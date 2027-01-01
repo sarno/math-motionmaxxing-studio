@@ -1,0 +1,4 @@
+Akar barunya masing-masing tiga kali lipat dari persamaan ini. Bisa jawab dalam dua belas detik?
+Akar dikali tiga berarti inversnya dibagi tiga. Langsung ganti semua eks jadi eks per tiga. Kuadratkan yang depan jadi eks kuadrat per sembilan, yang tengah jadi pe eks per tiga, dan ki tetap.
+Biar pecahannya kabur semua, kalikan sembilan. Eks kuadrat jadi satu kali, pe eks jadi tiga pe eks, dan ki jadi sembilan ki. Lihat pola kerennya, koefisiennya cukup dikali satu, tiga, dan sembilan dari kiri ke kanan!
+Semua tandanya tetap plus ya, nggak berubah! Jadi jawabannya E. Trik kilatnya, kalau akar dikali ka kali lipat, cukup kalikan koefisien dari kiri dengan satu, ka, dan ka kuadrat!

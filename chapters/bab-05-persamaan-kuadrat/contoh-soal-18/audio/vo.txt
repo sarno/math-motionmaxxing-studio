@@ -1,0 +1,4 @@
+Akar barunya dibolak-balik jadi alfa per beta dan beta per alfa. Bisa selesaikan dalam dua belas detik?
+Ini bukan ujian kesabaran, jangan cari alfa dan beta satu-satu pakai rumus abc! Langsung ambil modalnya dari persamaan awal. Jumlah akar alfa tambah beta sama dengan dua, dan hasil kalinya setengah.
+Samakan penyebut jumlah akar barunya jadi alfa kuadrat tambah beta kuadrat per alfa beta. Ubah atasnya jadi jumlah kuadrat dikurangi dua kali kali. Masukin angkanya, empat dikurangi satu dibagi setengah hasilnya enam. Sedangkan hasil kalinya langsung saling coret jadi satu!
+Tinggal pasang ke pola, dapat eks kuadrat dikurangi enam eks ditambah satu sama dengan nol. Jawabannya A. Trik kilatnya, untuk akar alfa per beta dan beta per alfa, koefisien ujungnya selalu sama yaitu aa kali ce!

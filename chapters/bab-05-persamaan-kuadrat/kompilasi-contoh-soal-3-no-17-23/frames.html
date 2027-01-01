@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Persamaan Kuadrat Baru · Soal 17–23</title>
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body class="frames">
+  <main id="main" data-width="1920" data-height="1080" data-duration="7">
+    <div class="bg-hatch"></div>
+    <div class="clip-slot" aria-hidden="true"></div>
+    <aside class="context" aria-label="Topik yang sedang dibahas">
+      <p class="eyebrow">BAB 5 · PERSAMAAN KUADRAT BARU</p>
+    </aside>
+    <aside class="chapters">
+      <h2>Urutan pembahasan</h2>
+      <ol></ol>
+    </aside>
+    <template id="panel-template">
+      <section class="current"><p class="section"></p><h1></h1><p class="focus"></p></section>
+    </template>
+    <template id="row-template"><li><b></b><span></span><div class="active" aria-hidden="true"></div></li></template>
+  </main>
+  <script src="assets/gsap.min.js"></script>
+  <script src="assets/motion.js"></script>
+  <script src="lesson-data.js"></script>
+  <script>
+    const segments = window.SEGMENTS;
+    const fps = 30;
+    const M = Motion.film({ fps, duration: segments.length, width: 1920, height: 1080 });
+    const context = document.querySelector('.context');
+    const nav = document.querySelector('ol');
+    const panelTemplate = document.querySelector('#panel-template');
+    const rowTemplate = document.querySelector('#row-template');
+    segments.forEach((segment, i) => {
+      const panel = panelTemplate.content.firstElementChild.cloneNode(true);
+      panel.querySelector('.section').textContent = 'SOAL ' + segment.number;
+      panel.querySelector('h1').textContent = segment.label;
+      panel.querySelector('.focus').textContent = segment.focus;
+      context.append(panel);
+      const row = rowTemplate.content.firstElementChild.cloneNode(true);
+      row.querySelector('b').textContent = segment.number;
+      row.querySelector('span').textContent = segment.label;
+      nav.append(row);
+      M.show(panel, i * fps, (i + 1) * fps);
+      M.show(row.querySelector('.active'), i * fps, (i + 1) * fps);
+    });
+    window.__ready = document.fonts.ready;
+  </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+Kedua akarnya sama-sama ditambah dua. Bisa bikin persamaan kuadrat barunya dalam dua belas detik?
+Aslinya simpel banget, nggak usah hitung pecahan per tiga! Pakai jurus invers aja. Karena akar barunya ditambah dua, tinggal kita balikkan jadi eks dikurangi dua, lalu langsung masukin ke persamaan awal.
+Ganti setiap eks dengan eks dikurangi dua. Bongkar kuadratnya, jangan lupa kali tiga ke semua suku di dalam kurung. Terus gabungin yang sejenis, minus dua belas eks ketemu minus dua belas eks jadi minus dua puluh empat eks, dan konstantanya dua belas tambah dua puluh empat tambah dua jadi tiga puluh delapan.
+Jadi jawabannya A, tiga eks kuadrat dikurangi dua puluh empat eks ditambah tiga puluh delapan sama dengan nol. Trik kilatnya, tiap akar digeser tambah ka, cukup ganti semua eks dengan eks dikurangi ka!

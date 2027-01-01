@@ -1,0 +1,4 @@
+Akar barunya dikali dua lalu dikurangi dua. Bisa bikin persamaan barunya dalam dua belas detik?
+Sama kayak jurus tadi, kalau bentuk akar barunya seragam, langsung pakai invers! Tulis ye sama dengan dua eks dikurangi dua. Pindahkan negatif dua ke kiri jadi tambah dua, lalu bagi dua. Dapat eks sama dengan ye tambah dua per dua.
+Masukin ke persamaan awal, lalu biar pecahannya lenyap langsung kali empat semua suku. Hati-hati, suku tengah punya penyebut dua, jadi saat dikali empat sisanya minus dua kali ye tambah dua. Bongkar semua, positif empat dan negatif empat saling coret!
+Tinggal sisa ye kuadrat tambah dua ye tambah delapan sama dengan nol. Ganti lagi hurufnya ke eks. Jawabannya C. Trik kilatnya, invers dari dua eks minus dua langsung substitusi lalu kali empat biar pecahannya hilang!
