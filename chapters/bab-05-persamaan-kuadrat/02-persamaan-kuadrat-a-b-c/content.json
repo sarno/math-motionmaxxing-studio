@@ -1,0 +1,702 @@
+[
+  {
+    "section": "Intro — Full Materi",
+    "title": "Persamaan kuadrat",
+    "kind": "intro",
+    "label": "FULL MATERI · BAB 5",
+    "f1": "ax^2+bx+c=0",
+    "note": "Dari mencari akar sampai mengolah hubungan antarakarnya.",
+    "vo": "Kita bahas persamaan kuadrat dari awal sampai bisa menyusun persamaan baru. Bagian aa, bentuk umum dan hubungan akar. Bagian be, jenis dan sifat akar. Bagian ce, persamaan kuadrat baru. Ikuti contoh bertahapnya, supaya rumusnya punya cerita, bukan sekadar hafalan.",
+    "part": "Intro"
+  },
+  {
+    "section": "Bentuk umum dan arti akar",
+    "title": "Kenali bentuk umumnya",
+    "label": "MULAI DARI SINI",
+    "f1": "ax^2+bx+c=0",
+    "f2": "a,b,c\\in\\mathbb{R},\\qquad a\\ne0",
+    "note": "Pangkat tertinggi x adalah 2.",
+    "vo": "Bentuk umumnya adalah aa eks kuadrat, ditambah be eks, ditambah ce, sama dengan nol. Koefisien aa tidak boleh nol. Kalau aa nol, suku kuadratnya hilang, jadi ceritanya sudah beda.",
+    "part": "A"
+  },
+  {
+    "title": "Rapikan dulu, baru baca koefisien",
+    "label": "CONTOH BENTUK UMUM",
+    "f1": "2x^2+3=5x",
+    "f2": "2x^2-5x+3=0",
+    "note": "a = 2 · b = −5 · c = 3",
+    "vo": "Sebelum membaca koefisien, pindahkan semua suku ke satu ruas. Dua eks kuadrat ditambah tiga sama dengan lima eks, menjadi dua eks kuadrat dikurangi lima eks ditambah tiga sama dengan nol. Be bernilai negatif lima, termasuk tandanya.",
+    "part": "A"
+  },
+  {
+    "title": "Akar itu nilai yang membuat nol",
+    "label": "ARTI AKAR",
+    "f1": "x^2-5x+6=0",
+    "f2": "2^2-5(2)+6=0",
+    "note": "x = 2 memenuhi persamaan, jadi 2 adalah salah satu akar.",
+    "vo": "Akar persamaan adalah nilai eks yang membuat ruas kiri menjadi nol. Contohnya, masukkan dua ke persamaan ini. Empat dikurangi sepuluh ditambah enam sama dengan nol. Jadi, dua memang salah satu akarnya.",
+    "part": "A"
+  },
+  {
+    "section": "Akar dengan pemfaktoran",
+    "title": "Cara 1 · Pemfaktoran",
+    "label": "CARI PASANGAN BILANGAN",
+    "f1": "x^2-5x+6=(x-2)(x-3)",
+    "f2": "(-2)+(-3)=-5,\\quad(-2)(-3)=6",
+    "note": "Jumlah cocok dengan b, hasil kali cocok dengan c, untuk a = 1.",
+    "vo": "Cara pertama, pemfaktoran. Untuk koefisien eks kuadrat satu, cari dua bilangan yang jumlahnya negatif lima dan hasil kalinya enam. Ketemu negatif dua dan negatif tiga. Jadi, faktornya eks dikurangi dua dan eks dikurangi tiga.",
+    "part": "A"
+  },
+  {
+    "title": "Hasil kali nol: salah satu faktor nol",
+    "label": "SIFAT HASIL KALI NOL",
+    "f1": "(x-2)(x-3)=0",
+    "f2": "x-2=0\\quad\\text{atau}\\quad x-3=0",
+    "note": "Akar: x₁ = 2 dan x₂ = 3",
+    "vo": "Kalau hasil kali dua faktor nol, paling sedikit salah satunya harus nol. Maka eks dikurangi dua sama dengan nol, atau eks dikurangi tiga sama dengan nol. Akarnya dua dan tiga. Kita tulis sebagai eks satu dan eks dua.",
+    "part": "A"
+  },
+  {
+    "title": "Kalau a bukan satu?",
+    "label": "PEMFAKTORAN LANJUTAN",
+    "f1": "2x^2+x-3=(2x+3)(x-1)",
+    "f2": "x=-\\frac32\\quad\\text{atau}\\quad x=1",
+    "note": "Cek suku tengah: −2x + 3x = x.",
+    "vo": "Kalau aa bukan satu, koefisiennya juga harus masuk ke faktor. Dua eks kuadrat ditambah eks dikurangi tiga, sama dengan dua eks ditambah tiga, kali eks dikurangi satu. Cek suku tengahnya. Akarnya negatif tiga per dua dan satu.",
+    "part": "A"
+  },
+  {
+    "section": "Melengkapkan kuadrat sempurna",
+    "title": "Cara 2 · Lengkapkan kuadrat",
+    "label": "BANGUN BENTUK KUADRAT",
+    "f1": "x^2+4x-1=0",
+    "f2": "x^2+4x=1",
+    "note": "Koefisien x² harus 1 sebelum melengkapkan kuadrat.",
+    "vo": "Cara kedua, melengkapkan kuadrat sempurna. Kita pakai eks kuadrat ditambah empat eks dikurangi satu sama dengan nol. Pindahkan negatif satu ke kanan. Kalau koefisien eks kuadrat belum satu, bagi dulu seluruh persamaan dengan koefisien itu.",
+    "part": "A"
+  },
+  {
+    "title": "Setengah koefisien x, lalu kuadratkan",
+    "label": "TAMBAH DI KEDUA RUAS",
+    "f1": "x^2+4x+4=1+4",
+    "f2": "(x+2)^2=5",
+    "note": "Setengah dari 4 adalah 2; kuadratnya 4.",
+    "vo": "Setengah dari empat adalah dua. Kuadratkan, hasilnya empat. Tambahkan empat ke kedua ruas supaya persamaannya tetap seimbang. Ruas kiri sekarang menjadi eks ditambah dua, semuanya kuadrat. Ruas kanan menjadi lima.",
+    "part": "A"
+  },
+  {
+    "title": "Jangan kehilangan tanda ±",
+    "label": "AMBIL AKAR KEDUA RUAS",
+    "f1": "x+2=\\pm\\sqrt5",
+    "f2": "x=-2\\pm\\sqrt5",
+    "note": "Dua kemungkinan: −2 + √5 dan −2 − √5.",
+    "vo": "Ambil akar kedua ruas. Eks ditambah dua sama dengan plus atau minus akar lima. Jadi, eks sama dengan negatif dua, plus atau minus akar lima. Tanda plus minus jangan ketinggalan. Satu akar jangan sampai bolos.",
+    "part": "A"
+  },
+  {
+    "title": "Bentuk lengkapnya berlaku umum",
+    "label": "POLA MELENGKAPKAN KUADRAT",
+    "f1": "x^2+\\frac ba x=-\\frac ca",
+    "f2": "\\left(x+\\frac{b}{2a}\\right)^2=\\frac{b^2-4ac}{4a^2}",
+    "note": "Tambahkan (b/2a)² pada kedua ruas.",
+    "vo": "Untuk bentuk umum, bagi semua suku dengan aa. Lalu tambahkan kuadrat dari be per dua aa ke kedua ruas. Setelah dirapikan, muncul bentuk kuadrat sempurna ini. Dari langkah inilah rumus berikutnya berasal, jadi bukan rumus yang jatuh dari langit.",
+    "part": "A"
+  },
+  {
+    "section": "Rumus abc dan diskriminan",
+    "title": "Cara 3 · Rumus abc",
+    "label": "RUMUS AL-KHWARIZMI",
+    "f1": "x_{1,2}=\\frac{-b\\pm\\sqrt{D}}{2a}",
+    "f2": "D=b^2-4ac",
+    "note": "D disebut diskriminan. Seluruh pembilang dibagi 2a.",
+    "vo": "Cara ketiga adalah rumus aa be ce, juga dikenal sebagai rumus Al Khwarizmi. Negatif be, plus atau minus akar diskriminan, semuanya dibagi dua aa. Diskriminannya adalah be kuadrat dikurangi empat aa ce. Perhatikan, pembaginya dua aa untuk seluruh pembilang.",
+    "part": "A"
+  },
+  {
+    "title": "Contoh · Hitung diskriminannya",
+    "label": "RUMUS ABC · LANGKAH 1",
+    "f1": "2x^2+x-3=0",
+    "f2": "D=1^2-4(2)(-3)=25",
+    "note": "a = 2 · b = 1 · c = −3",
+    "vo": "Kita uji pada dua eks kuadrat ditambah eks dikurangi tiga sama dengan nol. Aa dua, be satu, dan ce negatif tiga. Diskriminannya satu dikurangi empat kali dua kali negatif tiga. Hasilnya dua puluh lima.",
+    "part": "A"
+  },
+  {
+    "title": "Masukkan ke rumus, pecah jadi dua",
+    "label": "RUMUS ABC · LANGKAH 2",
+    "f1": "x=\\frac{-1\\pm5}{4}",
+    "f2": "x_1=1,\\qquad x_2=-\\frac32",
+    "note": "Hasilnya cocok dengan pemfaktoran tadi.",
+    "vo": "Akar dari dua puluh lima adalah lima. Maka eks sama dengan negatif satu plus atau minus lima, dibagi empat. Jalur plus menghasilkan satu. Jalur minus menghasilkan negatif tiga per dua. Hasilnya sama dengan pemfaktoran tadi.",
+    "part": "A"
+  },
+  {
+    "title": "Diskriminan memberi tahu jenis akar",
+    "label": "UNTUK KOEFISIEN REAL",
+    "f1": "D>0:\\;2\\text{ akar real berbeda}",
+    "f2": "D=0:\\;\\text{akar real kembar}",
+    "note": "D < 0: tidak ada akar real; akarnya kompleks.",
+    "vo": "Diskriminan juga memberi informasi jenis akar. Jika positif, ada dua akar real berbeda. Jika nol, kedua akar realnya sama, atau kembar. Jika negatif, tidak ada akar real. Dalam bilangan kompleks, akarnya tetap bisa dibahas.",
+    "part": "A"
+  },
+  {
+    "section": "Jumlah, hasil kali, dan selisih akar",
+    "title": "Dua hubungan utama antarakarnya",
+    "label": "TAK PERLU CARI AKAR SATU-SATU",
+    "f1": "S=x_1+x_2=-\\frac ba",
+    "f2": "P=x_1x_2=\\frac ca",
+    "note": "S = jumlah akar · P = hasil kali akar",
+    "vo": "Sekarang bagian yang sering bikin hitungan lebih singkat. Jumlah akar sama dengan negatif be per aa. Hasil kali akar sama dengan ce per aa. Kita beri nama es untuk jumlah, dan pe untuk hasil kali. Dua informasi ini akan sering dipakai.",
+    "part": "A"
+  },
+  {
+    "title": "Mengapa jumlahnya −b/a?",
+    "label": "BUKTIKAN DARI FAKTOR",
+    "f1": "a(x-x_1)(x-x_2)=0",
+    "f2": "ax^2-a(x_1+x_2)x+ax_1x_2=0",
+    "note": "Bandingkan koefisien dengan ax² + bx + c = 0.",
+    "vo": "Hubungan itu bisa kita lihat dari bentuk faktor. Kembangkan aa kali eks dikurangi eks satu, kali eks dikurangi eks dua. Koefisien eks menjadi negatif aa kali jumlah akar. Konstanta menjadi aa kali hasil kali akar. Bandingkan dengan be dan ce.",
+    "part": "A"
+  },
+  {
+    "title": "Tanda minusnya ikut dihitung",
+    "label": "CONTOH · JUMLAH DAN HASIL KALI",
+    "f1": "2x^2+x-3=0",
+    "f2": "S=-\\frac12,\\qquad P=-\\frac32",
+    "note": "Cek: 1 + (−3/2) = −1/2; 1 × (−3/2) = −3/2.",
+    "vo": "Pada contoh tadi, jumlah akarnya negatif satu per dua, sedangkan hasil kalinya negatif tiga per dua. Cocok dengan akar satu dan negatif tiga per dua. Jebakan paling umum adalah lupa tanda minus di rumus jumlah akar.",
+    "part": "A"
+  },
+  {
+    "title": "Selisih akar perlu aturan tanda",
+    "label": "CATATAN PADA RUMUS BUKU",
+    "f1": "(x_1-x_2)^2=S^2-4P=\\frac{D}{a^2}",
+    "f2": "|x_1-x_2|=\\frac{\\sqrt D}{|a|}\\quad(D\\ge0)",
+    "note": "Selisih bertanda bergantung pada urutan x₁ dan x₂.",
+    "vo": "Untuk selisih akar real, bentuk yang aman adalah nilai mutlak selisih sama dengan akar diskriminan dibagi nilai mutlak aa. Rumus selisih tanpa nilai mutlak di buku memerlukan aturan pelabelan akar. Kalau urutan akarnya ditukar, tanda selisih ikut berubah.",
+    "part": "A"
+  },
+  {
+    "section": "Pengembangan hubungan akar",
+    "title": "Bagian b · Olah S dan P",
+    "label": "SATU CONTOH UNTUK SEMUA POLA",
+    "f1": "x^2-5x+6=0",
+    "f2": "S=5,\\quad P=6,\\quad x_1=2,\\;x_2=3",
+    "note": "Untuk contoh selisih, tetapkan Δ = x₁ − x₂ = −1.",
+    "vo": "Masuk ke pengembangan hubungan akar. Kita pakai satu contoh tetap, eks kuadrat dikurangi lima eks ditambah enam sama dengan nol. Es lima dan pe enam. Untuk contoh bertanda, kita tetapkan eks satu dua dan eks dua tiga, sehingga selisihnya negatif satu.",
+    "part": "A"
+  },
+  {
+    "title": "Jumlah kuadrat akar",
+    "label": "IDENTITAS 1 · BONGKAR KUADRAT JUMLAH",
+    "f1": "S^2=x_1^2+2x_1x_2+x_2^2",
+    "f2": "x_1^2+x_2^2=S^2-2P",
+    "note": "Kurangi suku silang 2x₁x₂, bukan kuadratkan akar satu-satu.",
+    "vo": "Kuadrat jumlah akar berisi kuadrat akar pertama, ditambah dua kali hasil kali akar, ditambah kuadrat akar kedua. Jadi, untuk jumlah kuadrat akar, kurangi kuadrat es dengan dua pe. Suku silangnya yang kita keluarkan.",
+    "part": "A"
+  },
+  {
+    "title": "Contoh · Jumlah kuadrat",
+    "label": "PAKAI S = 5 DAN P = 6",
+    "f1": "x_1^2+x_2^2=5^2-2(6)",
+    "f2": "x_1^2+x_2^2=13",
+    "note": "Cek langsung: 2² + 3² = 4 + 9 = 13.",
+    "vo": "Pada contoh kita, lima kuadrat dikurangi dua kali enam adalah tiga belas. Kalau dicek dengan dua kuadrat ditambah tiga kuadrat, hasilnya juga tiga belas. Tetapi untuk soal dengan akar yang rumit, cara es dan pe biasanya jauh lebih ringan.",
+    "part": "A"
+  },
+  {
+    "title": "Jumlah kebalikan akar",
+    "label": "IDENTITAS 2 · SAMAKAN PENYEBUT",
+    "f1": "\\frac1{x_1}+\\frac1{x_2}=\\frac{x_1+x_2}{x_1x_2}",
+    "f2": "\\frac1{x_1}+\\frac1{x_2}=\\frac SP=-\\frac bc",
+    "note": "Syarat: P ≠ 0, setara dengan c ≠ 0. Contoh: 5/6.",
+    "vo": "Untuk jumlah kebalikan akar, samakan penyebut. Pembilangnya jumlah akar, penyebutnya hasil kali akar. Jadi es per pe, atau negatif be per ce. Syaratnya, kedua akar tidak nol, sehingga pe dan ce harus tidak nol. Contoh kita menghasilkan lima per enam.",
+    "part": "A"
+  },
+  {
+    "title": "Jumlah perbandingan akar",
+    "label": "IDENTITAS 3 · UBAH KE JUMLAH KUADRAT",
+    "f1": "\\frac{x_2}{x_1}+\\frac{x_1}{x_2}=\\frac{x_1^2+x_2^2}{P}",
+    "f2": "\\frac{x_2}{x_1}+\\frac{x_1}{x_2}=\\frac{S^2-2P}{P}",
+    "note": "Syarat P ≠ 0. Contoh: 13/6.",
+    "vo": "Kalau yang dijumlahkan adalah perbandingan dua akar, samakan penyebut lagi. Pembilangnya menjadi jumlah kuadrat akar. Kita sudah punya polanya, es kuadrat dikurangi dua pe. Bagi dengan pe. Untuk contoh ini, hasilnya tiga belas per enam.",
+    "part": "A"
+  },
+  {
+    "title": "Selisih kuadrat akar",
+    "label": "IDENTITAS 4 · JUMLAH KALI SELISIH",
+    "f1": "x_1^2-x_2^2=(x_1+x_2)(x_1-x_2)",
+    "f2": "x_1^2-x_2^2=S\\Delta",
+    "note": "Δ = x₁ − x₂. Contoh: 5 × (−1) = −5.",
+    "vo": "Selisih dua kuadrat bisa difaktorkan menjadi jumlah kali selisih. Kita tulis delta untuk eks satu dikurangi eks dua. Maka selisih kuadratnya es kali delta. Pada contoh ini, lima kali negatif satu adalah negatif lima.",
+    "part": "A"
+  },
+  {
+    "title": "Selisih perbandingan: cek urutannya",
+    "label": "IDENTITAS 5 · TANDA MUDAH TERTUKAR",
+    "f1": "\\frac{x_2}{x_1}-\\frac{x_1}{x_2}=\\frac{x_2^2-x_1^2}{P}",
+    "f2": "\\frac{x_2}{x_1}-\\frac{x_1}{x_2}=-\\frac{S\\Delta}{P}",
+    "note": "Syarat P ≠ 0. Contoh: −5(−1)/6 = 5/6.",
+    "vo": "Untuk selisih perbandingan dengan urutan seperti ini, pembilangnya eks dua kuadrat dikurangi eks satu kuadrat. Urutannya kebalikan dari es kali delta. Jadi, ada tanda minus di depan. Contoh kita menghasilkan positif lima per enam. Jangan tertukar urutan.",
+    "part": "A"
+  },
+  {
+    "title": "Jumlah pangkat tiga akar",
+    "label": "IDENTITAS 6 · KELUARKAN SUKU CAMPURAN",
+    "f1": "S^3=x_1^3+x_2^3+3PS",
+    "f2": "x_1^3+x_2^3=S^3-3PS",
+    "note": "Berasal dari pengembangan (x₁ + x₂)³.",
+    "vo": "Untuk jumlah pangkat tiga, kembangkan pangkat tiga dari jumlah akar. Selain dua pangkat tiga, ada suku campuran sebesar tiga pe es. Pindahkan suku campuran itu, sehingga jumlah pangkat tiga sama dengan es pangkat tiga dikurangi tiga pe es.",
+    "part": "A"
+  },
+  {
+    "title": "Contoh · Jumlah pangkat tiga",
+    "label": "TETAP DENGAN S DAN P",
+    "f1": "x_1^3+x_2^3=5^3-3(6)(5)",
+    "f2": "x_1^3+x_2^3=35",
+    "note": "Cek langsung: 2³ + 3³ = 8 + 27 = 35.",
+    "vo": "Masukkan es lima dan pe enam. Seratus dua puluh lima dikurangi sembilan puluh sama dengan tiga puluh lima. Kita mendapatkan jumlah pangkat tiga tanpa perlu mencari nilai akar lagi. Rumusnya tetap berasal dari identitas aljabar yang sama.",
+    "part": "A"
+  },
+  {
+    "title": "Selisih pangkat tiga akar",
+    "label": "IDENTITAS 7 · GUNAKAN DELTA",
+    "f1": "x_1^3-x_2^3=\\Delta^3+3P\\Delta",
+    "f2": "x_1^3-x_2^3=\\Delta(S^2-P)",
+    "note": "Contoh: (−1)³ + 3(6)(−1) = −19.",
+    "vo": "Untuk selisih pangkat tiga, polanya delta pangkat tiga ditambah tiga pe delta. Bentuk setaranya delta kali es kuadrat dikurangi pe. Pada contoh kita, negatif satu dikurangi delapan belas adalah negatif sembilan belas. Tanda selisih tetap mengikuti urutan akar.",
+    "part": "A"
+  },
+  {
+    "title": "Jumlah pangkat empat akar",
+    "label": "IDENTITAS 8 · ULANGI POLA KUADRAT",
+    "f1": "x_1^4+x_2^4=(x_1^2+x_2^2)^2-2P^2",
+    "f2": "x_1^4+x_2^4=(S^2-2P)^2-2P^2",
+    "note": "Anggap x₁² dan x₂² sebagai dua bilangan baru.",
+    "vo": "Pangkat empat bisa ditangani dengan pola jumlah kuadrat lagi. Anggap kuadrat masing-masing akar sebagai dua bilangan baru. Kuadratkan jumlahnya, lalu kurangi dua kali hasil kalinya. Hasil kali dua kuadrat itu adalah pe kuadrat.",
+    "part": "A"
+  },
+  {
+    "title": "Contoh · Jumlah pangkat empat",
+    "label": "HITUNG DARI JUMLAH KUADRAT",
+    "f1": "x_1^4+x_2^4=13^2-2(6^2)",
+    "f2": "x_1^4+x_2^4=97",
+    "note": "Cek langsung: 2⁴ + 3⁴ = 16 + 81 = 97.",
+    "vo": "Jumlah kuadrat tadi tiga belas. Maka jumlah pangkat empat adalah tiga belas kuadrat, dikurangi dua kali enam kuadrat. Seratus enam puluh sembilan dikurangi tujuh puluh dua sama dengan sembilan puluh tujuh.",
+    "part": "A"
+  },
+  {
+    "title": "Selisih pangkat empat akar",
+    "label": "IDENTITAS 9 · FAKTOR SELISIH KUADRAT",
+    "f1": "x_1^4-x_2^4=(x_1^2+x_2^2)(x_1^2-x_2^2)",
+    "f2": "x_1^4-x_2^4=(S^2-2P)S\\Delta",
+    "note": "Contoh: 13 × 5 × (−1) = −65.",
+    "vo": "Selisih pangkat empat juga berupa selisih dua kuadrat. Faktorkan menjadi jumlah kuadrat akar, kali selisih kuadrat akar. Polanya es kuadrat dikurangi dua pe, kali es, kali delta. Contoh kita menghasilkan negatif enam puluh lima.",
+    "part": "A"
+  },
+  {
+    "section": "Latihan terpadu",
+    "title": "Coba tanpa mencari akar",
+    "label": "LATIHAN TERPADU · PAUSE JIKA PERLU",
+    "f1": "3x^2-6x-2=0",
+    "f2": "\\text{Tentukan }x_1^2+x_2^2\\;\\text{ dan }\\;\\frac1{x_1}+\\frac1{x_2}",
+    "note": "Mulai dari S dan P. Ambil jeda sebelum lanjut.",
+    "vo": "Sekarang coba persamaan tiga eks kuadrat dikurangi enam eks dikurangi dua sama dengan nol. Tentukan jumlah kuadrat akar dan jumlah kebalikan akar. Mulai dari es dan pe. Kalau mau mencoba sendiri, pause dulu di sini.",
+    "part": "A"
+  },
+  {
+    "title": "Ambil S dan P dari koefisien",
+    "label": "LATIHAN · LANGKAH 1",
+    "f1": "S=-\\frac{-6}{3}=2",
+    "f2": "P=\\frac{-2}{3}=-\\frac23",
+    "note": "c ≠ 0, jadi kebalikan akar terdefinisi.",
+    "vo": "Jumlah akar adalah negatif be per aa. Negatif dari negatif enam, dibagi tiga, hasilnya dua. Hasil kali akar adalah negatif dua per tiga. Karena ce tidak nol, kedua akar juga tidak nol. Jadi jumlah kebalikannya boleh dihitung.",
+    "part": "A"
+  },
+  {
+    "title": "Dua pertanyaan, satu pasangan S dan P",
+    "label": "LATIHAN · LANGKAH 2",
+    "f1": "x_1^2+x_2^2=2^2-2\\left(-\\frac23\\right)=\\frac{16}{3}",
+    "f2": "\\frac1{x_1}+\\frac1{x_2}=\\frac{2}{-2/3}=-3",
+    "note": "Akar satu per satu tidak diperlukan.",
+    "vo": "Jumlah kuadrat akar adalah empat dikurangi dua kali negatif dua per tiga. Hasilnya enam belas per tiga. Jumlah kebalikan akar adalah dua dibagi negatif dua per tiga, hasilnya negatif tiga. Selesai, tanpa perlu membongkar rumus akar yang lebih panjang.",
+    "part": "A"
+  },
+  {
+    "section": "Rangkuman dan trik kilat",
+    "title": "Pilih cara sesuai kebutuhan",
+    "label": "RANGKUMAN · AKAR PERSAMAAN",
+    "f1": "\\text{Faktor}\\quad\\longrightarrow\\quad\\text{jika mudah dikenali}",
+    "f2": "\\text{Kuadrat sempurna}\\quad\\text{atau}\\quad\\text{rumus abc}",
+    "note": "Periksa bentuk umum, tanda koefisien, dan diskriminan.",
+    "vo": "Untuk mencari akar, coba pemfaktoran kalau pasangannya mudah dikenali. Kalau tidak, gunakan melengkapkan kuadrat sempurna atau rumus aa be ce. Selalu rapikan bentuk umum dan bawa tanda koefisien dengan benar.",
+    "part": "A"
+  },
+  {
+    "title": "Dua hubungan, banyak pengembangan",
+    "label": "TRIK KILAT",
+    "f1": "S=-\\frac ba,\\qquad P=\\frac ca",
+    "f2": "x_1^2+x_2^2=S^2-2P",
+    "note": "Ekspresi simetris: pakai S dan P. Selisih: cek urutan akar.",
+    "vo": "Kalau soal menanyakan hubungan akar yang simetris, ambil es dan pe dulu, lalu gunakan identitas aljabar. Untuk pecahan, cek penyebut tidak nol. Untuk selisih, cek urutan akar. Pahami polanya, supaya rumusnya tidak perlu antre panjang di kepala.",
+    "part": "A"
+  },
+  {
+    "title": "B · Jenis akar persamaan kuadrat",
+    "label": "BACA DISKRIMINAN",
+    "f1": "D=b^2-4ac",
+    "f2": "x_{1,2}=\\frac{-b\\pm\\sqrt D}{2a}",
+    "note": "Koefisien real, a ≠ 0. Tanda D menentukan jenis akar.",
+    "vo": "Sekarang bagian be, jenis akar persamaan kuadrat. Kita kembali ke diskriminan, be kuadrat dikurangi empat aa ce. Mengapa ini penting? Di rumus akar, bagian yang diakarkan adalah diskriminan. Jadi tandanya menentukan jenis akar, bahkan sebelum kita menghitung akarnya.",
+    "section": "B · Jenis akar",
+    "cue": "Di rumus akar",
+    "part": "B"
+  },
+  {
+    "title": "D positif: dua akar real berbeda",
+    "label": "KASUS 1",
+    "f1": "x^2-5x+6=0",
+    "f2": "D=25-24=1>0",
+    "note": "Dua nilai berbeda: 2 dan 3.",
+    "vo": "Kalau diskriminan positif, akar diskriminannya real dan tidak nol. Jalur plus dan jalur minus menghasilkan dua nilai berbeda. Contohnya eks kuadrat dikurangi lima eks ditambah enam. Diskriminannya satu, sehingga ada dua akar real berbeda, yaitu dua dan tiga.",
+    "cue": "Diskriminannya satu",
+    "part": "B"
+  },
+  {
+    "title": "D nol: akar real kembar",
+    "label": "KASUS 2",
+    "f1": "x^2-4x+4=(x-2)^2=0",
+    "f2": "D=16-16=0,\\qquad x_1=x_2=2",
+    "note": "Kembar tetap termasuk akar real.",
+    "vo": "Kalau diskriminan nol, bagian plus minus akar menghilang. Kedua akar sama. Contohnya eks kuadrat dikurangi empat eks ditambah empat. Diskriminannya nol, dan akarnya dua, dihitung dua kali. Kembar itu tetap real, jadi syarat punya akar real adalah de lebih besar atau sama dengan nol.",
+    "cue": "Diskriminannya nol",
+    "part": "B"
+  },
+  {
+    "title": "D negatif: tidak ada akar real",
+    "label": "KASUS 3",
+    "f1": "x^2+2x+5=0,\\qquad D=-16",
+    "f2": "x=-1\\pm2i,\\qquad i^2=-1",
+    "note": "Akar kompleks tidak real; tidak selalu imajiner murni.",
+    "vo": "Kalau diskriminan negatif, tidak ada akar real. Contohnya eks kuadrat ditambah dua eks ditambah lima, diskriminannya negatif enam belas. Dalam bilangan kompleks, akarnya negatif satu plus atau minus dua i. Sebutan yang lebih tepat adalah kompleks tidak real, karena bagian realnya belum tentu nol.",
+    "cue": "Dalam bilangan kompleks",
+    "part": "B"
+  },
+  {
+    "title": "Real belum tentu rasional",
+    "label": "TAMBAHAN PENTING",
+    "f1": "x^2-2=0\\quad\\Rightarrow\\quad D=8",
+    "f2": "x=\\pm\\sqrt2",
+    "note": "Untuk koefisien bulat: D kuadrat sempurna → akar rasional.",
+    "vo": "Akar real tidak harus rasional. Eks kuadrat dikurangi dua punya diskriminan delapan dan akar plus minus akar dua. Untuk koefisien bulat, diskriminan tak negatif yang merupakan kuadrat sempurna menghasilkan akar rasional. Kalau bukan kuadrat sempurna, akarnya irasional.",
+    "cue": "akar plus minus",
+    "part": "B"
+  },
+  {
+    "title": "Sifat akar: gabungkan D, S, dan P",
+    "label": "ALAT UTAMANYA SAMA",
+    "f1": "S=x_1+x_2=-\\frac ba",
+    "f2": "P=x_1x_2=\\frac ca",
+    "note": "Cek realitas dengan D, lalu tanda akar dengan S dan P.",
+    "vo": "Untuk sifat akar, kita pakai lagi es dan pe dari bagian aa. Es adalah jumlah akar, pe adalah hasil kali akar. Cek dulu apakah akarnya real lewat diskriminan. Sesudah itu, tanda es dan pe memberi tahu tanda kedua akar. Tiga informasi ini bekerja bareng.",
+    "section": "B · Sifat akar real",
+    "cue": "pe adalah hasil kali",
+    "part": "B"
+  },
+  {
+    "title": "Dua akar positif",
+    "label": "TIGA SYARAT SEKALIGUS",
+    "f1": "D\\ge0,\\qquad S>0,\\qquad P>0",
+    "f2": "x^2-5x+6=0:\\quad D=1,\\ S=5,\\ P=6",
+    "note": "P positif: sejenis. S positif: keduanya positif.",
+    "vo": "Dua akar real positif butuh tiga syarat. Diskriminan minimal nol, jumlah akar positif, dan hasil kali positif. Pe positif berarti tandanya sama. Es positif memilih keduanya positif. Contohnya persamaan dengan akar dua dan tiga ini memenuhi semuanya.",
+    "cue": "Contohnya persamaan",
+    "part": "B"
+  },
+  {
+    "title": "Dua akar negatif",
+    "label": "GANTI TANDA JUMLAHNYA",
+    "f1": "D\\ge0,\\qquad S<0,\\qquad P>0",
+    "f2": "x^2+5x+6=0:\\quad x_1=-2,\\ x_2=-3",
+    "note": "P tetap positif; jumlah akar berubah menjadi negatif.",
+    "vo": "Untuk dua akar real negatif, diskriminan tetap minimal nol dan pe tetap positif. Bedanya, es harus negatif. Contohnya eks kuadrat ditambah lima eks ditambah enam. Jumlah akarnya negatif lima, hasil kalinya enam. Akarnya negatif dua dan negatif tiga.",
+    "cue": "Contohnya eks",
+    "part": "B"
+  },
+  {
+    "title": "D saja belum cukup",
+    "label": "JANGAN LUPA SYARAT REAL",
+    "f1": "x^2-2x+2=0:\\quad S=2,\\ P=2",
+    "f2": "D=4-8=-4<0",
+    "note": "S dan P positif belum menjamin kedua akar real positif.",
+    "vo": "Jangan cuma mengecek es dan pe. Pada eks kuadrat dikurangi dua eks ditambah dua, es dan pe sama sama positif. Tetapi diskriminannya negatif empat. Akarnya tidak real, sehingga tidak boleh disimpulkan keduanya positif. Diskriminan jangan ditinggal seperti tugas kelompok.",
+    "cue": "Tetapi diskriminannya",
+    "part": "B"
+  },
+  {
+    "title": "Akar berlainan tanda",
+    "label": "HASIL KALI NEGATIF",
+    "f1": "P<0\\quad\\Rightarrow\\quad D=a^2(S^2-4P)>0",
+    "f2": "x^2-x-6=0:\\quad x_1=3,\\ x_2=-2",
+    "note": "P < 0 sudah menjamin dua akar real berlainan tanda.",
+    "vo": "Kalau hasil kali akar negatif, tandanya berlawanan, satu positif dan satu negatif. Untuk koefisien real, pe negatif juga otomatis membuat diskriminan positif. Contohnya eks kuadrat dikurangi eks dikurangi enam, dengan akar tiga dan negatif dua. Istilahnya berlainan tanda.",
+    "cue": "Contohnya eks",
+    "part": "B"
+  },
+  {
+    "title": "Akar berlawanan: sama besar, beda tanda",
+    "label": "LEBIH KHUSUS DARI BERLAINAN TANDA",
+    "f1": "S=0,\\quad P<0\\quad\\Rightarrow\\quad x_2=-x_1",
+    "f2": "x^2-9=0:\\quad x_1=3,\\ x_2=-3",
+    "note": "Berlawanan berarti r dan −r, dengan r ≠ 0.",
+    "vo": "Akar berlawanan lebih khusus. Bukan cuma beda tanda, tetapi juga sama besar. Jadi jumlahnya nol dan hasil kalinya negatif. Contohnya tiga dan negatif tiga dari eks kuadrat dikurangi sembilan. Tiga dan negatif dua tadi berlainan tanda, tetapi bukan pasangan berlawanan.",
+    "cue": "Contohnya tiga",
+    "part": "B"
+  },
+  {
+    "title": "Akar saling berkebalikan",
+    "label": "HASIL KALI SAMA DENGAN SATU",
+    "f1": "P=1,\\qquad D\\ge0",
+    "f2": "x^2-\\frac52x+1=0:\\quad x_1=2,\\ x_2=\\frac12",
+    "note": "Jika harus berbeda, tambahkan D > 0.",
+    "vo": "Dua akar real saling berkebalikan kalau hasil kalinya satu dan diskriminannya minimal nol. Contohnya dua dan setengah. Kalau disyaratkan berbeda, baru gunakan diskriminan positif. Akar satu dan satu juga saling berkebalikan, walaupun kembar. Jadi syarat di buku perlu dilengkapi untuk kasus kembar.",
+    "cue": "Contohnya dua",
+    "part": "B"
+  },
+  {
+    "title": "Contoh parameter: minta akar kembar",
+    "label": "CONTOH BUKU · NOMOR 12",
+    "f1": "x^2+(p-2)x+4=0",
+    "f2": "D=(p-2)^2-16=0",
+    "note": "Kembar → D = 0. Ambil koefisien beserta tandanya.",
+    "vo": "Kita coba contoh buku nomor dua belas. Eks kuadrat ditambah pe dikurangi dua, kali eks, ditambah empat sama dengan nol. Supaya akarnya kembar, diskriminan harus nol. Jadi pe dikurangi dua, semuanya kuadrat, dikurangi enam belas sama dengan nol.",
+    "section": "B · Contoh parameter",
+    "cue": "Jadi pe dikurangi",
+    "part": "B"
+  },
+  {
+    "title": "Pecah tanda ± untuk parameternya",
+    "label": "DUA KEMUNGKINAN",
+    "f1": "(p-2)^2=16\\quad\\Rightarrow\\quad p-2=\\pm4",
+    "f2": "p=6\\quad\\text{atau}\\quad p=-2",
+    "note": "Cek: p = 6 → akar −2; p = −2 → akar 2.",
+    "vo": "Pindahkan enam belas ke kanan. Pe dikurangi dua sama dengan plus atau minus empat. Jadi pe enam atau negatif dua. Untuk pe enam, persamaannya menjadi eks ditambah dua kuadrat. Untuk pe negatif dua, menjadi eks dikurangi dua kuadrat. Keduanya benar benar punya akar kembar.",
+    "cue": "Jadi pe enam",
+    "part": "B"
+  },
+  {
+    "title": "Contoh parameter: akar real",
+    "label": "SYARATNYA TERMASUK KEMBAR",
+    "f1": "x^2+(m-2)x+9=0",
+    "f2": "D=(m-2)^2-36\\ge0",
+    "note": "Real → D ≥ 0. Berbeda → D > 0.",
+    "vo": "Sekarang contoh akar real. Eks kuadrat ditambah em dikurangi dua, kali eks, ditambah sembilan. Syarat real adalah diskriminan minimal nol. Maka em dikurangi dua kuadrat harus minimal tiga puluh enam. Perhatikan kata real, karena kasus kembar masih termasuk.",
+    "cue": "Maka em dikurangi",
+    "part": "B"
+  },
+  {
+    "title": "Jangan memilih daerah di tengah",
+    "label": "PERTIDAKSAMAAN KUADRAT",
+    "f1": "|m-2|\\ge6",
+    "f2": "m\\le-4\\quad\\text{atau}\\quad m\\ge8",
+    "note": "Untuk real berbeda, gunakan < dan > pada batasnya.",
+    "vo": "Bentuk tadi setara dengan nilai mutlak em dikurangi dua minimal enam. Jadi em maksimal negatif empat atau minimal delapan. Pilih daerah luar, bukan tengah. Pada kedua batasnya akar kembar. Kalau diminta real berbeda, tanda sama dengannya dihapus.",
+    "cue": "Jadi em maksimal",
+    "part": "B"
+  },
+  {
+    "title": "C · Bangun persamaan dari akar",
+    "label": "MULAI DARI BENTUK FAKTOR",
+    "f1": "(x-r_1)(x-r_2)=0",
+    "f2": "x^2-(r_1+r_2)x+r_1r_2=0",
+    "note": "Tentukan jumlah dan hasil kali akar baru.",
+    "vo": "Lanjut bagian ce, persamaan kuadrat baru. Kalau dua akar yang diinginkan adalah er satu dan er dua, mulai dari eks dikurangi er satu, kali eks dikurangi er dua. Setelah dikembangkan, koefisien eks adalah negatif jumlah akar baru, dan konstantanya hasil kali akar baru.",
+    "section": "C · Persamaan kuadrat baru",
+    "cue": "Setelah dikembangkan",
+    "part": "C"
+  },
+  {
+    "title": "Contoh: akar 5 dan −2",
+    "label": "CONTOH BUKU · NOMOR 17",
+    "f1": "r_1+r_2=5+(-2)=3,\\quad r_1r_2=-10",
+    "f2": "x^2-3x-10=0",
+    "note": "Bentuk monik cukup; kelipatan tak nol punya akar yang sama.",
+    "vo": "Misalnya akar barunya lima dan negatif dua, seperti contoh buku nomor tujuh belas. Jumlahnya tiga dan hasil kalinya negatif sepuluh. Masukkan ke pola, eks kuadrat dikurangi tiga eks dikurangi sepuluh sama dengan nol. Mengalikan seluruh persamaan dengan konstanta tak nol tidak mengubah akarnya.",
+    "cue": "Masukkan ke pola",
+    "part": "C"
+  },
+  {
+    "title": "Dua cara menyusun persamaan baru",
+    "label": "PILIH YANG PALING RINGAN",
+    "f1": "x^2-S_{\\rm baru}x+P_{\\rm baru}=0",
+    "f2": "f(t)=0,\\qquad t=\\text{akar lama}",
+    "note": "Cara 1: jumlah–hasil kali. Cara 2: substitusi invers.",
+    "vo": "Ada dua cara praktis. Pertama, hitung jumlah dan hasil kali akar baru, lalu masukkan ke pola. Kedua, gunakan substitusi invers pada persamaan lama. Kita beri nama te untuk akar lama, supaya tidak tertukar dengan eks yang menjadi akar baru. Satu nama, satu tugas.",
+    "cue": "Kedua gunakan",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru ditambah n",
+    "label": "GESER AKAR KE KANAN",
+    "f1": "x=t+n\\quad\\Rightarrow\\quad t=x-n",
+    "f2": "a(x-n)^2+b(x-n)+c=0",
+    "note": "Akar +n → ganti variabel lama dengan x−n.",
+    "vo": "Kalau akar baru adalah akar lama ditambah en, tulis eks sama dengan te ditambah en. Balik hubungannya menjadi te sama dengan eks dikurangi en. Jadi pada persamaan lama, ganti te dengan eks dikurangi en. Tandanya terlihat terbalik karena yang dipakai adalah hubungan invers.",
+    "section": "C · Transformasi akar",
+    "cue": "Jadi pada persamaan",
+    "part": "C"
+  },
+  {
+    "title": "Contoh geser: kedua akar ditambah 2",
+    "label": "PAKAI AKAR LAMA 2 DAN 3",
+    "f1": "f(t)=t^2-5t+6,\\qquad f(x-2)=0",
+    "f2": "(x-2)^2-5(x-2)+6=0",
+    "note": "Akar baru: 4 dan 5.",
+    "vo": "Ambil persamaan lama te kuadrat dikurangi lima te ditambah enam. Akar lamanya dua dan tiga. Kita ingin keduanya ditambah dua, menjadi empat dan lima. Ganti te dengan eks dikurangi dua. Lalu kembangkan kuadrat dan distribusikan negatif lima dengan hati hati.",
+    "cue": "Ganti te",
+    "part": "C"
+  },
+  {
+    "title": "Rapikan hasil substitusinya",
+    "label": "CEK DENGAN JUMLAH DAN HASIL KALI",
+    "f1": "x^2-4x+4-5x+10+6=0",
+    "f2": "x^2-9x+20=0",
+    "note": "4 + 5 = 9 dan 4 × 5 = 20. Cocok.",
+    "vo": "Hasil pengembangannya eks kuadrat dikurangi empat eks ditambah empat, dikurangi lima eks ditambah sepuluh, lalu ditambah enam. Gabungkan suku sejenis, menjadi eks kuadrat dikurangi sembilan eks ditambah dua puluh. Cek dengan akar empat dan lima, jumlah sembilan dan hasil kali dua puluh. Cocok.",
+    "cue": "menjadi eks kuadrat",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru dikurangi n",
+    "label": "GESER AKAR KE KIRI",
+    "f1": "x=t-n\\quad\\Rightarrow\\quad t=x+n",
+    "f2": "a(x+n)^2+b(x+n)+c=0",
+    "note": "Contoh akar 2 dan 3 dikurangi 1 → akar baru 1 dan 2.",
+    "vo": "Kalau akar baru adalah akar lama dikurangi en, inversnya menjadi te sama dengan eks ditambah en. Jadi gunakan eks ditambah en di persamaan lama. Contohnya akar dua dan tiga dikurangi satu menjadi satu dan dua, sehingga persamaan barunya eks kuadrat dikurangi tiga eks ditambah dua.",
+    "cue": "Jadi gunakan",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru dikali n",
+    "label": "FAKTOR SKALA TIDAK BOLEH NOL",
+    "f1": "x=nt\\quad\\Rightarrow\\quad t=\\frac xn,\\quad n\\ne0",
+    "f2": "a\\left(\\frac xn\\right)^2+b\\left(\\frac xn\\right)+c=0",
+    "note": "Bentuk tanpa pecahan: ax² + bnx + cn² = 0.",
+    "vo": "Kalau akar baru en kali akar lama, dengan en tidak nol, inversnya adalah te sama dengan eks per en. Masukkan eks per en ke persamaan lama. Setelah dikalikan en kuadrat, bentuknya aa eks kuadrat ditambah be en eks ditambah ce en kuadrat sama dengan nol.",
+    "cue": "Masukkan eks per",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru dibagi n",
+    "label": "INVERSNYA DIKALI n",
+    "f1": "x=\\frac tn\\quad\\Rightarrow\\quad t=nx,\\quad n\\ne0",
+    "f2": "an^2x^2+bnx+c=0",
+    "note": "Akar 2 dan 3 dibagi 2 → x² − (5/2)x + 3/2 = 0.",
+    "vo": "Sebaliknya, kalau akar baru adalah akar lama dibagi en, inversnya te sama dengan en eks. Ganti te dengan en eks, sehingga muncul aa en kuadrat eks kuadrat ditambah be en eks ditambah ce. Tetap cek en tidak nol, karena pembagian dengan nol tidak terdefinisi.",
+    "cue": "Ganti te dengan",
+    "part": "C"
+  },
+  {
+    "title": "Contoh: akar dikali 2",
+    "label": "DARI AKAR 2 DAN 3 MENJADI 4 DAN 6",
+    "f1": "f\\left(\\frac x2\\right)=\\frac{x^2}{4}-\\frac{5x}{2}+6=0",
+    "f2": "x^2-10x+24=0",
+    "note": "Kalikan seluruh persamaan dengan 4.",
+    "vo": "Contohnya akar lama dua dan tiga dikali dua, menjadi empat dan enam. Masukkan eks per dua ke persamaan lama. Muncul eks kuadrat per empat dikurangi lima eks per dua ditambah enam. Kalikan semuanya dengan empat, menjadi eks kuadrat dikurangi sepuluh eks ditambah dua puluh empat.",
+    "cue": "Kalikan semuanya",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru kebalikan akar lama",
+    "label": "SYARAT: AKAR LAMA TIDAK NOL",
+    "f1": "x=\\frac1t\\quad\\Rightarrow\\quad t=\\frac1x",
+    "f2": "cx^2+bx+a=0,\\qquad c\\ne0",
+    "note": "Koefisien a dan c bertukar; b tetap.",
+    "vo": "Untuk akar baru satu per akar lama, kedua akar lama wajib tidak nol. Pada persamaan kuadrat, ini setara dengan ce tidak nol. Ganti te dengan satu per eks, lalu kalikan eks kuadrat. Hasilnya ce eks kuadrat ditambah be eks ditambah aa. Koefisien depan dan belakang bertukar.",
+    "cue": "Hasilnya ce eks",
+    "part": "C"
+  },
+  {
+    "title": "Contoh kebalikan: 1/2 dan 1/3",
+    "label": "JUMLAH 5/6, HASIL KALI 1/6",
+    "f1": "t^2-5t+6=0",
+    "f2": "6x^2-5x+1=0",
+    "note": "Syarat c ≠ 0 memastikan persamaan baru tetap kuadrat.",
+    "vo": "Dari persamaan lama te kuadrat dikurangi lima te ditambah enam, akar kebalikannya setengah dan sepertiga. Tukar koefisien satu dan enam. Persamaan barunya enam eks kuadrat dikurangi lima eks ditambah satu. Kalau ce nol, ada akar lama nol, jadi cara kebalikan ini tidak boleh langsung dipakai.",
+    "cue": "Persamaan barunya",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru berupa kuadrat akar lama",
+    "label": "GUNAKAN IDENTITAS BAGIAN A",
+    "f1": "S_{\\rm baru}=S^2-2P,\\qquad P_{\\rm baru}=P^2",
+    "f2": "x^2-(S^2-2P)x+P^2=0",
+    "note": "Hindari t = √x; gunakan jumlah dan hasil kali.",
+    "vo": "Kalau akar baru adalah kuadrat masing masing akar lama, gunakan jumlah dan hasil kali. Jumlah barunya es kuadrat dikurangi dua pe. Hasil kali barunya pe kuadrat. Jadi persamaannya mengikuti pola ini. Cara ini aman, karena tidak perlu memilih cabang akar kuadrat saat melakukan invers.",
+    "section": "C · Kuadrat dan perbandingan akar",
+    "cue": "Jadi persamaannya",
+    "part": "C"
+  },
+  {
+    "title": "Bentuk koefisien untuk kuadrat akar",
+    "label": "KALIKAN DENGAN a²",
+    "f1": "a^2x^2-(b^2-2ac)x+c^2=0",
+    "f2": "S=5,\\ P=6\\quad\\Rightarrow\\quad x^2-13x+36=0",
+    "note": "Contoh akar baru: 4 dan 9.",
+    "vo": "Jika es dan pe diganti dengan koefisien, bentuknya aa kuadrat eks kuadrat dikurangi be kuadrat dikurangi dua aa ce, kali eks, ditambah ce kuadrat. Untuk akar lama dua dan tiga, akar barunya empat dan sembilan. Jumlahnya tiga belas dan hasil kalinya tiga puluh enam.",
+    "cue": "Untuk akar lama",
+    "part": "C"
+  },
+  {
+    "title": "Akar baru berupa perbandingan",
+    "label": "KEDUA AKAR LAMA HARUS TIDAK NOL",
+    "f1": "r_1=\\frac{x_1}{x_2},\\qquad r_2=\\frac{x_2}{x_1}",
+    "f2": "S_{\\rm baru}=\\frac{S^2-2P}{P},\\quad P_{\\rm baru}=1",
+    "note": "Syarat P ≠ 0, setara dengan c ≠ 0.",
+    "vo": "Kalau akar barunya eks satu per eks dua dan kebalikannya, syaratnya kedua akar lama tidak nol. Jumlah baru adalah es kuadrat dikurangi dua pe, semuanya dibagi pe. Hasil kali barunya satu. Ini contoh hubungan akar dari bagian aa yang langsung dipakai untuk membangun persamaan.",
+    "cue": "Jumlah baru",
+    "part": "C"
+  },
+  {
+    "title": "Rumus dan contoh perbandingan akar",
+    "label": "DARI AKAR 2 DAN 3",
+    "f1": "acx^2-(b^2-2ac)x+ac=0",
+    "f2": "6x^2-13x+6=0",
+    "note": "Akar baru 2/3 dan 3/2; jumlahnya 13/6.",
+    "vo": "Setelah penyebut dihilangkan, persamaannya aa ce eks kuadrat dikurangi be kuadrat dikurangi dua aa ce, kali eks, ditambah aa ce. Untuk akar lama dua dan tiga, hasilnya enam eks kuadrat dikurangi tiga belas eks ditambah enam. Akar barunya dua per tiga dan tiga per dua.",
+    "cue": "Untuk akar lama",
+    "part": "C"
+  },
+  {
+    "title": "Transformasi gabungan: 2t − 1",
+    "label": "SATU INVERS UNTUK DUA OPERASI",
+    "f1": "x=2t-1\\quad\\Rightarrow\\quad t=\\frac{x+1}{2}",
+    "f2": "f\\left(\\frac{x+1}{2}\\right)=0",
+    "note": "Bisa juga: S baru = 2S − 2; P baru = 4P − 2S + 1.",
+    "vo": "Kalau transformasinya gabungan, jangan panik. Misalnya akar baru dua kali akar lama dikurangi satu. Balik hubungannya menjadi te sama dengan eks ditambah satu, dibagi dua. Masukkan bentuk itu ke persamaan lama. Bisa juga lewat jumlah baru dua es dikurangi dua, dan hasil kali baru empat pe dikurangi dua es ditambah satu.",
+    "section": "C · Transformasi gabungan",
+    "cue": "Masukkan bentuk itu",
+    "part": "C"
+  },
+  {
+    "title": "Contoh gabungan: akar baru 3 dan 5",
+    "label": "DARI S = 5 DAN P = 6",
+    "f1": "S_{\\rm baru}=2(5)-2=8,\\quad P_{\\rm baru}=4(6)-2(5)+1=15",
+    "f2": "x^2-8x+15=0",
+    "note": "Cek: 2(2)−1 = 3 dan 2(3)−1 = 5.",
+    "vo": "Pada contoh yang sama, es lima dan pe enam. Jumlah barunya delapan. Hasil kali barunya dua puluh empat dikurangi sepuluh ditambah satu, yaitu lima belas. Jadi persamaan barunya eks kuadrat dikurangi delapan eks ditambah lima belas. Cek akar baru tiga dan lima, semuanya cocok.",
+    "cue": "Jadi persamaan barunya",
+    "part": "C"
+  },
+  {
+    "title": "Tiga bagian, satu alur",
+    "label": "RANGKUMAN A · B · C",
+    "f1": "D=b^2-4ac,\\qquad S=-\\frac ba,\\qquad P=\\frac ca",
+    "f2": "x^2-S_{\\rm baru}x+P_{\\rm baru}=0",
+    "note": "Cari akar → baca sifatnya → bangun persamaan baru.",
+    "vo": "Sekarang alurnya lengkap. Bagian aa untuk mencari akar dan mengolah hubungannya. Bagian be memakai diskriminan, jumlah, dan hasil kali untuk membaca sifat akar. Bagian ce menyusun persamaan dari jumlah dan hasil kali akar baru, atau substitusi invers. Selalu cek syarat pembagian dan tanda. Pahami hubungannya, rumusnya jadi lebih masuk akal.",
+    "section": "Rangkuman A, B, dan C",
+    "cue": "Bagian ce",
+    "part": "C"
+  }
+]

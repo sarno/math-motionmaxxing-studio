@@ -44,7 +44,7 @@ Pilih metode dengan beban hitung paling ringan bagi siswa SMA:
 - Sorot jebakan itu dengan **tip/warning pill** atau **callout singkat** di glass card langkah terkait.
 - Tulis 1 kalimat ringkas yang gampang dihafal sebagai intisari di beat penutup (`TRIK KILAT` / rangkuman akhir).
 
-## 5. Visual & Keterbacaan KaTeX (Motionmaxxing)
+## 5. Visual & Keterbacaan KaTeX (HyperFrames + M.*)
 - Tampilkan satu perubahan rumus per beat. Saat siswa perlu membandingkan, tampilkan bentuk sebelum dan sesudah secara berdekatan. Pecah persamaan panjang di batas operasi yang masuk akal dan lanjutkan ke beat berikutnya jika perlu.
 - Selaraskan sorotan dengan narasi dan beri waktu untuk membaca setelah perubahan penting. Pastikan simbol yang menjadi inti penjelasan, seperti pangkat, basis, atau tanda minus, mudah dibedakan pada preview selebar 360 px tanpa zoom.
 - Jaga teks badge/pill penekanan tetap pendek dan kontras, dengan font size yang nyaman dibaca di layar HP (`9:16`).

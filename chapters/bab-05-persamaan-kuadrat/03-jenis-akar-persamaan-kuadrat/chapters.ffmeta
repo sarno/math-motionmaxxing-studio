@@ -1,0 +1,26 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=659
+title=Intro — Full Materi
+[CHAPTER]
+TIMEBASE=1/30
+START=659
+END=4208
+title=B · Jenis akar
+[CHAPTER]
+TIMEBASE=1/30
+START=4208
+END=9283
+title=B · Sifat akar real
+[CHAPTER]
+TIMEBASE=1/30
+START=9283
+END=12075
+title=B · Contoh parameter
+[CHAPTER]
+TIMEBASE=1/30
+START=12075
+END=12882
+title=Rangkuman dan trik kilat

@@ -7,6 +7,10 @@ out/
 **/stills_*/
 **/*_norm.wav
 **/audio/chunks.json
+**/audio/vo_paced.wav
 *.mp4
 *.tmp
 *.log
+node_modules/
+tmp/
+**/.hyperframes/

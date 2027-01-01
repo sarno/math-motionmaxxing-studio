@@ -1,0 +1,187 @@
+[
+  {
+    "text": "Persamaan kuadrat kelihatannya punya banyak rumus. Padahal, kita bisa mulai dari tiga cara mencari akar, lalu memakai dua hubungan utama untuk mengembangkan semuanya. Kita bahas pelan-pelan, lengkap dengan contoh.",
+    "start": 0.0,
+    "end": 16.733
+  },
+  {
+    "text": "Bentuk umumnya adalah aa eks kuadrat, ditambah be eks, ditambah ce, sama dengan nol. Koefisien aa tidak boleh nol. Kalau aa nol, suku kuadratnya hilang, jadi ceritanya sudah beda.",
+    "start": 18.194,
+    "end": 34.097
+  },
+  {
+    "text": "Sebelum membaca koefisien, pindahkan semua suku ke satu ruas. Dua eks kuadrat ditambah tiga sama dengan lima eks, menjadi dua eks kuadrat dikurangi lima eks ditambah tiga sama dengan nol. Be bernilai negatif lima, termasuk tandanya.",
+    "start": 35.572,
+    "end": 54.011
+  },
+  {
+    "text": "Akar persamaan adalah nilai eks yang membuat ruas kiri menjadi nol. Contohnya, masukkan dua ke persamaan ini. Empat dikurangi sepuluh ditambah enam sama dengan nol. Jadi, dua memang salah satu akarnya.",
+    "start": 55.47,
+    "end": 72.455
+  },
+  {
+    "text": "Cara pertama, pemfaktoran. Untuk koefisien eks kuadrat satu, cari dua bilangan yang jumlahnya negatif lima dan hasil kalinya enam. Ketemu negatif dua dan negatif tiga. Jadi, faktornya eks dikurangi dua dan eks dikurangi tiga.",
+    "start": 73.928,
+    "end": 93.185
+  },
+  {
+    "text": "Kalau hasil kali dua faktor nol, paling sedikit salah satunya harus nol. Maka eks dikurangi dua sama dengan nol, atau eks dikurangi tiga sama dengan nol. Akarnya dua dan tiga. Kita tulis sebagai eks satu dan eks dua.",
+    "start": 94.642,
+    "end": 112.685
+  },
+  {
+    "text": "Kalau aa bukan satu, koefisiennya juga harus masuk ke faktor. Dua eks kuadrat ditambah eks dikurangi tiga, sama dengan dua eks ditambah tiga, kali eks dikurangi satu. Cek suku tengahnya. Akarnya negatif tiga per dua dan satu.",
+    "start": 114.156,
+    "end": 133.437
+  },
+  {
+    "text": "Cara kedua, melengkapkan kuadrat sempurna. Kita pakai eks kuadrat ditambah empat eks dikurangi satu sama dengan nol. Pindahkan negatif satu ke kanan. Kalau koefisien eks kuadrat belum satu, bagi dulu seluruh persamaan dengan koefisien itu.",
+    "start": 134.894,
+    "end": 154.031
+  },
+  {
+    "text": "Setengah dari empat adalah dua. Kuadratkan, hasilnya empat. Tambahkan empat ke kedua ruas supaya persamaannya tetap seimbang. Ruas kiri sekarang menjadi eks ditambah dua, semuanya kuadrat. Ruas kanan menjadi lima.",
+    "start": 155.488,
+    "end": 174.048
+  },
+  {
+    "text": "Ambil akar kedua ruas. Eks ditambah dua sama dengan plus atau minus akar lima. Jadi, eks sama dengan negatif dua, plus atau minus akar lima. Tanda plus minus jangan ketinggalan. Satu akar jangan sampai bolos.",
+    "start": 175.506,
+    "end": 195.448
+  },
+  {
+    "text": "Untuk bentuk umum, bagi semua suku dengan aa. Lalu tambahkan kuadrat dari be per dua aa ke kedua ruas. Setelah dirapikan, muncul bentuk kuadrat sempurna ini. Dari langkah inilah rumus berikutnya berasal, jadi bukan rumus yang jatuh dari langit.",
+    "start": 196.916,
+    "end": 216.99
+  },
+  {
+    "text": "Cara ketiga adalah rumus aa be ce, juga dikenal sebagai rumus Al Khwarizmi. Negatif be, plus atau minus akar diskriminan, semuanya dibagi dua aa. Diskriminannya adalah be kuadrat dikurangi empat aa ce. Perhatikan, pembaginya dua aa untuk seluruh pembilang.",
+    "start": 218.446,
+    "end": 241.091
+  },
+  {
+    "text": "Kita uji pada dua eks kuadrat ditambah eks dikurangi tiga sama dengan nol. Aa dua, be satu, dan ce negatif tiga. Diskriminannya satu dikurangi empat kali dua kali negatif tiga. Hasilnya dua puluh lima.",
+    "start": 242.544,
+    "end": 260.611
+  },
+  {
+    "text": "Akar dari dua puluh lima adalah lima. Maka eks sama dengan negatif satu plus atau minus lima, dibagi empat. Jalur plus menghasilkan satu. Jalur minus menghasilkan negatif tiga per dua. Hasilnya sama dengan pemfaktoran tadi.",
+    "start": 262.082,
+    "end": 281.339
+  },
+  {
+    "text": "Diskriminan juga memberi informasi jenis akar. Jika positif, ada dua akar real berbeda. Jika nol, kedua akar realnya sama, atau kembar. Jika negatif, tidak ada akar real. Dalam bilangan kompleks, akarnya tetap bisa dibahas.",
+    "start": 282.796,
+    "end": 304.3
+  },
+  {
+    "text": "Sekarang bagian yang sering bikin hitungan lebih singkat. Jumlah akar sama dengan negatif be per aa. Hasil kali akar sama dengan ce per aa. Kita beri nama es untuk jumlah, dan pe untuk hasil kali. Dua informasi ini akan sering dipakai.",
+    "start": 305.766,
+    "end": 325.744
+  },
+  {
+    "text": "Hubungan itu bisa kita lihat dari bentuk faktor. Kembangkan aa kali eks dikurangi eks satu, kali eks dikurangi eks dua. Koefisien eks menjadi negatif aa kali jumlah akar. Konstanta menjadi aa kali hasil kali akar. Bandingkan dengan be dan ce.",
+    "start": 327.2,
+    "end": 348.272
+  },
+  {
+    "text": "Pada contoh tadi, jumlah akarnya negatif satu per dua, sedangkan hasil kalinya negatif tiga per dua. Cocok dengan akar satu dan negatif tiga per dua. Jebakan paling umum adalah lupa tanda minus di rumus jumlah akar.",
+    "start": 349.738,
+    "end": 367.048
+  },
+  {
+    "text": "Untuk selisih akar real, bentuk yang aman adalah nilai mutlak selisih sama dengan akar diskriminan dibagi nilai mutlak aa. Rumus selisih tanpa nilai mutlak di buku memerlukan aturan pelabelan akar. Kalau urutan akarnya ditukar, tanda selisih ikut berubah.",
+    "start": 368.508,
+    "end": 387.873
+  },
+  {
+    "text": "Masuk ke pengembangan hubungan akar. Kita pakai satu contoh tetap, eks kuadrat dikurangi lima eks ditambah enam sama dengan nol. Es lima dan pe enam. Untuk contoh bertanda, kita tetapkan eks satu dua dan eks dua tiga, sehingga selisihnya negatif satu.",
+    "start": 389.342,
+    "end": 409.873
+  },
+  {
+    "text": "Kuadrat jumlah akar berisi kuadrat akar pertama, ditambah dua kali hasil kali akar, ditambah kuadrat akar kedua. Jadi, untuk jumlah kuadrat akar, kurangi kuadrat es dengan dua pe. Suku silangnya yang kita keluarkan.",
+    "start": 411.328,
+    "end": 428.878
+  },
+  {
+    "text": "Pada contoh kita, lima kuadrat dikurangi dua kali enam adalah tiga belas. Kalau dicek dengan dua kuadrat ditambah tiga kuadrat, hasilnya juga tiga belas. Tetapi untuk soal dengan akar yang rumit, cara es dan pe biasanya jauh lebih ringan.",
+    "start": 430.338,
+    "end": 449.102
+  },
+  {
+    "text": "Untuk jumlah kebalikan akar, samakan penyebut. Pembilangnya jumlah akar, penyebutnya hasil kali akar. Jadi es per pe, atau negatif be per ce. Syaratnya, kedua akar tidak nol, sehingga pe dan ce harus tidak nol. Contoh kita menghasilkan lima per enam.",
+    "start": 450.572,
+    "end": 473.158
+  },
+  {
+    "text": "Kalau yang dijumlahkan adalah perbandingan dua akar, samakan penyebut lagi. Pembilangnya menjadi jumlah kuadrat akar. Kita sudah punya polanya, es kuadrat dikurangi dua pe. Bagi dengan pe. Untuk contoh ini, hasilnya tiga belas per enam.",
+    "start": 474.622,
+    "end": 494.913
+  },
+  {
+    "text": "Selisih dua kuadrat bisa difaktorkan menjadi jumlah kali selisih. Kita tulis delta untuk eks satu dikurangi eks dua. Maka selisih kuadratnya es kali delta. Pada contoh ini, lima kali negatif satu adalah negatif lima.",
+    "start": 496.368,
+    "end": 514.782
+  },
+  {
+    "text": "Untuk selisih perbandingan dengan urutan seperti ini, pembilangnya eks dua kuadrat dikurangi eks satu kuadrat. Urutannya kebalikan dari es kali delta. Jadi, ada tanda minus di depan. Contoh kita menghasilkan positif lima per enam. Jangan tertukar urutan.",
+    "start": 516.242,
+    "end": 537.29
+  },
+  {
+    "text": "Untuk jumlah pangkat tiga, kembangkan pangkat tiga dari jumlah akar. Selain dua pangkat tiga, ada suku campuran sebesar tiga pe es. Pindahkan suku campuran itu, sehingga jumlah pangkat tiga sama dengan es pangkat tiga dikurangi tiga pe es.",
+    "start": 538.756,
+    "end": 557.773
+  },
+  {
+    "text": "Masukkan es lima dan pe enam. Seratus dua puluh lima dikurangi sembilan puluh sama dengan tiga puluh lima. Kita mendapatkan jumlah pangkat tiga tanpa perlu mencari nilai akar lagi. Rumusnya tetap berasal dari identitas aljabar yang sama.",
+    "start": 559.23,
+    "end": 577.393
+  },
+  {
+    "text": "Untuk selisih pangkat tiga, polanya delta pangkat tiga ditambah tiga pe delta. Bentuk setaranya delta kali es kuadrat dikurangi pe. Pada contoh kita, negatif satu dikurangi delapan belas adalah negatif sembilan belas. Tanda selisih tetap mengikuti urutan akar.",
+    "start": 578.864,
+    "end": 599.84
+  },
+  {
+    "text": "Pangkat empat bisa ditangani dengan pola jumlah kuadrat lagi. Anggap kuadrat masing-masing akar sebagai dua bilangan baru. Kuadratkan jumlahnya, lalu kurangi dua kali hasil kalinya. Hasil kali dua kuadrat itu adalah pe kuadrat.",
+    "start": 601.306,
+    "end": 619.157
+  },
+  {
+    "text": "Jumlah kuadrat tadi tiga belas. Maka jumlah pangkat empat adalah tiga belas kuadrat, dikurangi dua kali enam kuadrat. Seratus enam puluh sembilan dikurangi tujuh puluh dua sama dengan sembilan puluh tujuh.",
+    "start": 620.628,
+    "end": 635.726
+  },
+  {
+    "text": "Selisih pangkat empat juga berupa selisih dua kuadrat. Faktorkan menjadi jumlah kuadrat akar, kali selisih kuadrat akar. Polanya es kuadrat dikurangi dua pe, kali es, kali delta. Contoh kita menghasilkan negatif enam puluh lima.",
+    "start": 637.19,
+    "end": 656.195
+  },
+  {
+    "text": "Sekarang coba persamaan tiga eks kuadrat dikurangi enam eks dikurangi dua sama dengan nol. Tentukan jumlah kuadrat akar dan jumlah kebalikan akar. Mulai dari es dan pe. Kalau mau mencoba sendiri, pause dulu di sini.",
+    "start": 657.664,
+    "end": 675.25
+  },
+  {
+    "text": "Jumlah akar adalah negatif be per aa. Negatif dari negatif enam, dibagi tiga, hasilnya dua. Hasil kali akar adalah negatif dua per tiga. Karena ce tidak nol, kedua akar juga tidak nol. Jadi jumlah kebalikannya boleh dihitung.",
+    "start": 688.722,
+    "end": 710.022
+  },
+  {
+    "text": "Jumlah kuadrat akar adalah empat dikurangi dua kali negatif dua per tiga. Hasilnya enam belas per tiga. Jumlah kebalikan akar adalah dua dibagi negatif dua per tiga, hasilnya negatif tiga. Selesai, tanpa perlu membongkar rumus akar yang lebih panjang.",
+    "start": 711.476,
+    "end": 732.356
+  },
+  {
+    "text": "Untuk mencari akar, coba pemfaktoran kalau pasangannya mudah dikenali. Kalau tidak, gunakan melengkapkan kuadrat sempurna atau rumus aa be ce. Selalu rapikan bentuk umum dan bawa tanda koefisien dengan benar.",
+    "start": 733.822,
+    "end": 749.918
+  },
+  {
+    "text": "Kalau soal menanyakan hubungan akar yang simetris, ambil es dan pe dulu, lalu gunakan identitas aljabar. Untuk pecahan, cek penyebut tidak nol. Untuk selisih, cek urutan akar. Pahami polanya, supaya rumusnya tidak perlu antre panjang di kepala.",
+    "start": 751.368,
+    "end": 771.911
+  }
+]

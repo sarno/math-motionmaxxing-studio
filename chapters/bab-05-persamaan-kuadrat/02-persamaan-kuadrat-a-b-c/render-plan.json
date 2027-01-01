@@ -1,0 +1,578 @@
+[
+  {
+    "index": 0,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/00",
+    "frames": 765,
+    "startFrame": 0,
+    "endFrame": 765,
+    "duration": 25.5
+  },
+  {
+    "index": 1,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/01",
+    "frames": 522,
+    "startFrame": 765,
+    "endFrame": 1287,
+    "duration": 17.4
+  },
+  {
+    "index": 2,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/02",
+    "frames": 597,
+    "startFrame": 1287,
+    "endFrame": 1884,
+    "duration": 19.9
+  },
+  {
+    "index": 3,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/03",
+    "frames": 553,
+    "startFrame": 1884,
+    "endFrame": 2437,
+    "duration": 18.433333333333334
+  },
+  {
+    "index": 4,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/04",
+    "frames": 622,
+    "startFrame": 2437,
+    "endFrame": 3059,
+    "duration": 20.733333333333334
+  },
+  {
+    "index": 5,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/05",
+    "frames": 585,
+    "startFrame": 3059,
+    "endFrame": 3644,
+    "duration": 19.5
+  },
+  {
+    "index": 6,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/06",
+    "frames": 622,
+    "startFrame": 3644,
+    "endFrame": 4266,
+    "duration": 20.733333333333334
+  },
+  {
+    "index": 7,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/07",
+    "frames": 618,
+    "startFrame": 4266,
+    "endFrame": 4884,
+    "duration": 20.6
+  },
+  {
+    "index": 8,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/08",
+    "frames": 601,
+    "startFrame": 4884,
+    "endFrame": 5485,
+    "duration": 20.033333333333335
+  },
+  {
+    "index": 9,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/09",
+    "frames": 642,
+    "startFrame": 5485,
+    "endFrame": 6127,
+    "duration": 21.4
+  },
+  {
+    "index": 10,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/10",
+    "frames": 646,
+    "startFrame": 6127,
+    "endFrame": 6773,
+    "duration": 21.533333333333335
+  },
+  {
+    "index": 11,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/11",
+    "frames": 723,
+    "startFrame": 6773,
+    "endFrame": 7496,
+    "duration": 24.1
+  },
+  {
+    "index": 12,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/12",
+    "frames": 586,
+    "startFrame": 7496,
+    "endFrame": 8082,
+    "duration": 19.533333333333335
+  },
+  {
+    "index": 13,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/13",
+    "frames": 621,
+    "startFrame": 8082,
+    "endFrame": 8703,
+    "duration": 20.7
+  },
+  {
+    "index": 14,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/14",
+    "frames": 689,
+    "startFrame": 8703,
+    "endFrame": 9392,
+    "duration": 22.966666666666665
+  },
+  {
+    "index": 15,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/15",
+    "frames": 644,
+    "startFrame": 9392,
+    "endFrame": 10036,
+    "duration": 21.466666666666665
+  },
+  {
+    "index": 16,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/16",
+    "frames": 676,
+    "startFrame": 10036,
+    "endFrame": 10712,
+    "duration": 22.533333333333335
+  },
+  {
+    "index": 17,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/17",
+    "frames": 563,
+    "startFrame": 10712,
+    "endFrame": 11275,
+    "duration": 18.766666666666666
+  },
+  {
+    "index": 18,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/18",
+    "frames": 625,
+    "startFrame": 11275,
+    "endFrame": 11900,
+    "duration": 20.833333333333332
+  },
+  {
+    "index": 19,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/19",
+    "frames": 659,
+    "startFrame": 11900,
+    "endFrame": 12559,
+    "duration": 21.966666666666665
+  },
+  {
+    "index": 20,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/20",
+    "frames": 571,
+    "startFrame": 12559,
+    "endFrame": 13130,
+    "duration": 19.033333333333335
+  },
+  {
+    "index": 21,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/21",
+    "frames": 607,
+    "startFrame": 13130,
+    "endFrame": 13737,
+    "duration": 20.233333333333334
+  },
+  {
+    "index": 22,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/22",
+    "frames": 721,
+    "startFrame": 13737,
+    "endFrame": 14458,
+    "duration": 24.033333333333335
+  },
+  {
+    "index": 23,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/23",
+    "frames": 653,
+    "startFrame": 14458,
+    "endFrame": 15111,
+    "duration": 21.766666666666666
+  },
+  {
+    "index": 24,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/24",
+    "frames": 596,
+    "startFrame": 15111,
+    "endFrame": 15707,
+    "duration": 19.866666666666667
+  },
+  {
+    "index": 25,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/25",
+    "frames": 675,
+    "startFrame": 15707,
+    "endFrame": 16382,
+    "duration": 22.5
+  },
+  {
+    "index": 26,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/26",
+    "frames": 614,
+    "startFrame": 16382,
+    "endFrame": 16996,
+    "duration": 20.466666666666665
+  },
+  {
+    "index": 27,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/27",
+    "frames": 589,
+    "startFrame": 16996,
+    "endFrame": 17585,
+    "duration": 19.633333333333333
+  },
+  {
+    "index": 28,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/28",
+    "frames": 674,
+    "startFrame": 17585,
+    "endFrame": 18259,
+    "duration": 22.466666666666665
+  },
+  {
+    "index": 29,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/29",
+    "frames": 579,
+    "startFrame": 18259,
+    "endFrame": 18838,
+    "duration": 19.3
+  },
+  {
+    "index": 30,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/30",
+    "frames": 497,
+    "startFrame": 18838,
+    "endFrame": 19335,
+    "duration": 16.566666666666666
+  },
+  {
+    "index": 31,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/31",
+    "frames": 614,
+    "startFrame": 19335,
+    "endFrame": 19949,
+    "duration": 20.466666666666665
+  },
+  {
+    "index": 32,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/32",
+    "frames": 932,
+    "startFrame": 19949,
+    "endFrame": 20881,
+    "duration": 31.066666666666666
+  },
+  {
+    "index": 33,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/33",
+    "frames": 683,
+    "startFrame": 20881,
+    "endFrame": 21564,
+    "duration": 22.766666666666666
+  },
+  {
+    "index": 34,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/34",
+    "frames": 670,
+    "startFrame": 21564,
+    "endFrame": 22234,
+    "duration": 22.333333333333332
+  },
+  {
+    "index": 35,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/35",
+    "frames": 527,
+    "startFrame": 22234,
+    "endFrame": 22761,
+    "duration": 17.566666666666666
+  },
+  {
+    "index": 36,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/36",
+    "frames": 686,
+    "startFrame": 22761,
+    "endFrame": 23447,
+    "duration": 22.866666666666667
+  },
+  {
+    "index": 37,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/37",
+    "frames": 730,
+    "startFrame": 23447,
+    "endFrame": 24177,
+    "duration": 24.333333333333332
+  },
+  {
+    "index": 38,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/38",
+    "frames": 684,
+    "startFrame": 24177,
+    "endFrame": 24861,
+    "duration": 22.8
+  },
+  {
+    "index": 39,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/39",
+    "frames": 753,
+    "startFrame": 24861,
+    "endFrame": 25614,
+    "duration": 25.1
+  },
+  {
+    "index": 40,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/40",
+    "frames": 709,
+    "startFrame": 25614,
+    "endFrame": 26323,
+    "duration": 23.633333333333333
+  },
+  {
+    "index": 41,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/41",
+    "frames": 673,
+    "startFrame": 26323,
+    "endFrame": 26996,
+    "duration": 22.433333333333334
+  },
+  {
+    "index": 42,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/42",
+    "frames": 726,
+    "startFrame": 26996,
+    "endFrame": 27722,
+    "duration": 24.2
+  },
+  {
+    "index": 43,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/43",
+    "frames": 710,
+    "startFrame": 27722,
+    "endFrame": 28432,
+    "duration": 23.666666666666668
+  },
+  {
+    "index": 44,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/44",
+    "frames": 717,
+    "startFrame": 28432,
+    "endFrame": 29149,
+    "duration": 23.9
+  },
+  {
+    "index": 45,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/45",
+    "frames": 713,
+    "startFrame": 29149,
+    "endFrame": 29862,
+    "duration": 23.766666666666666
+  },
+  {
+    "index": 46,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/46",
+    "frames": 725,
+    "startFrame": 29862,
+    "endFrame": 30587,
+    "duration": 24.166666666666668
+  },
+  {
+    "index": 47,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/47",
+    "frames": 725,
+    "startFrame": 30587,
+    "endFrame": 31312,
+    "duration": 24.166666666666668
+  },
+  {
+    "index": 48,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/48",
+    "frames": 759,
+    "startFrame": 31312,
+    "endFrame": 32071,
+    "duration": 25.3
+  },
+  {
+    "index": 49,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/49",
+    "frames": 674,
+    "startFrame": 32071,
+    "endFrame": 32745,
+    "duration": 22.466666666666665
+  },
+  {
+    "index": 50,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/50",
+    "frames": 754,
+    "startFrame": 32745,
+    "endFrame": 33499,
+    "duration": 25.133333333333333
+  },
+  {
+    "index": 51,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/51",
+    "frames": 694,
+    "startFrame": 33499,
+    "endFrame": 34193,
+    "duration": 23.133333333333333
+  },
+  {
+    "index": 52,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/52",
+    "frames": 670,
+    "startFrame": 34193,
+    "endFrame": 34863,
+    "duration": 22.333333333333332
+  },
+  {
+    "index": 53,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/53",
+    "frames": 699,
+    "startFrame": 34863,
+    "endFrame": 35562,
+    "duration": 23.3
+  },
+  {
+    "index": 54,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/54",
+    "frames": 722,
+    "startFrame": 35562,
+    "endFrame": 36284,
+    "duration": 24.066666666666666
+  },
+  {
+    "index": 55,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/55",
+    "frames": 764,
+    "startFrame": 36284,
+    "endFrame": 37048,
+    "duration": 25.466666666666665
+  },
+  {
+    "index": 56,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/56",
+    "frames": 699,
+    "startFrame": 37048,
+    "endFrame": 37747,
+    "duration": 23.3
+  },
+  {
+    "index": 57,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/57",
+    "frames": 694,
+    "startFrame": 37747,
+    "endFrame": 38441,
+    "duration": 23.133333333333333
+  },
+  {
+    "index": 58,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/58",
+    "frames": 722,
+    "startFrame": 38441,
+    "endFrame": 39163,
+    "duration": 24.066666666666666
+  },
+  {
+    "index": 59,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/59",
+    "frames": 679,
+    "startFrame": 39163,
+    "endFrame": 39842,
+    "duration": 22.633333333333333
+  },
+  {
+    "index": 60,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/60",
+    "frames": 633,
+    "startFrame": 39842,
+    "endFrame": 40475,
+    "duration": 21.1
+  },
+  {
+    "index": 61,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/61",
+    "frames": 669,
+    "startFrame": 40475,
+    "endFrame": 41144,
+    "duration": 22.3
+  },
+  {
+    "index": 62,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/62",
+    "frames": 692,
+    "startFrame": 41144,
+    "endFrame": 41836,
+    "duration": 23.066666666666666
+  },
+  {
+    "index": 63,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/63",
+    "frames": 736,
+    "startFrame": 41836,
+    "endFrame": 42572,
+    "duration": 24.533333333333335
+  },
+  {
+    "index": 64,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/64",
+    "frames": 739,
+    "startFrame": 42572,
+    "endFrame": 43311,
+    "duration": 24.633333333333333
+  },
+  {
+    "index": 65,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/65",
+    "frames": 746,
+    "startFrame": 43311,
+    "endFrame": 44057,
+    "duration": 24.866666666666667
+  },
+  {
+    "index": 66,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/66",
+    "frames": 667,
+    "startFrame": 44057,
+    "endFrame": 44724,
+    "duration": 22.233333333333334
+  },
+  {
+    "index": 67,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/67",
+    "frames": 702,
+    "startFrame": 44724,
+    "endFrame": 45426,
+    "duration": 23.4
+  },
+  {
+    "index": 68,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/68",
+    "frames": 689,
+    "startFrame": 45426,
+    "endFrame": 46115,
+    "duration": 22.966666666666665
+  },
+  {
+    "index": 69,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/69",
+    "frames": 823,
+    "startFrame": 46115,
+    "endFrame": 46938,
+    "duration": 27.433333333333334
+  },
+  {
+    "index": 70,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/70",
+    "frames": 751,
+    "startFrame": 46938,
+    "endFrame": 47689,
+    "duration": 25.033333333333335
+  },
+  {
+    "index": 71,
+    "project": "chapters/bab-05-persamaan-kuadrat/02-persamaan-kuadrat-a-b-c/.hyperframes/render-scenes/71",
+    "frames": 986,
+    "startFrame": 47689,
+    "endFrame": 48675,
+    "duration": 32.86666666666667
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "exactRationalChecks": [
+    {
+      "roots": [
+        "2",
+        "3"
+      ],
+      "transformations": "passed"
+    },
+    {
+      "roots": [
+        "-2",
+        "-3"
+      ],
+      "transformations": "passed"
+    },
+    {
+      "roots": [
+        "-1/2",
+        "3/4"
+      ],
+      "transformations": "passed"
+    },
+    {
+      "roots": [
+        "2",
+        "2"
+      ],
+      "transformations": "passed"
+    },
+    {
+      "roots": [
+        "-2",
+        "3"
+      ],
+      "transformations": "passed"
+    }
+  ],
+  "parameterExamples": "passed",
+  "bookCorrections": [
+    "Real roots include D=0",
+    "Real reciprocal roots allow D=0; distinct reciprocal roots need D>0"
+  ]
+}

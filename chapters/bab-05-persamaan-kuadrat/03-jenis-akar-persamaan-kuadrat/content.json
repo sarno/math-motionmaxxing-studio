@@ -1,0 +1,186 @@
+[
+  {
+    "title": "Jenis akar persamaan kuadrat",
+    "label": "BAB 05 · BAGIAN B",
+    "f1": "D=b^2-4ac",
+    "f2": "",
+    "note": "Diskriminan · Sifat akar real · Contoh parameter",
+    "vo": "Sekarang kita fokus membedah bagian be, jenis akar persamaan kuadrat. Mulai dari membaca diskriminan, mengecek sifat akar real lewat jumlah dan hasil kali, sampai menentukan nilai parameter dari syarat soal. Ikuti pelan pelan, biar nanti ketemu soal jebakan kamu langsung ngeh.",
+    "section": "Intro — Full Materi",
+    "part": "Intro"
+  },
+  {
+    "title": "B · Jenis akar persamaan kuadrat",
+    "label": "BACA DISKRIMINAN",
+    "f1": "D=b^2-4ac",
+    "f2": "x_{1,2}=\\frac{-b\\pm\\sqrt D}{2a}",
+    "note": "Koefisien real, a ≠ 0. Tanda D menentukan jenis akar.",
+    "vo": "Sekarang bagian be, jenis akar persamaan kuadrat. Kita kembali ke diskriminan, be kuadrat dikurangi empat aa ce. Mengapa ini penting? Di rumus akar, bagian yang diakarkan adalah diskriminan. Jadi tandanya menentukan jenis akar, bahkan sebelum kita menghitung akarnya.",
+    "section": "B · Jenis akar",
+    "cue": "Di rumus akar",
+    "part": "B"
+  },
+  {
+    "title": "D positif: dua akar real berbeda",
+    "label": "KASUS 1",
+    "f1": "x^2-5x+6=0",
+    "f2": "D=25-24=1>0",
+    "note": "Dua nilai berbeda: 2 dan 3.",
+    "vo": "Kalau diskriminan positif, akar diskriminannya real dan tidak nol. Jalur plus dan jalur minus menghasilkan dua nilai berbeda. Contohnya eks kuadrat dikurangi lima eks ditambah enam. Diskriminannya satu, sehingga ada dua akar real berbeda, yaitu dua dan tiga.",
+    "cue": "Diskriminannya satu",
+    "part": "B"
+  },
+  {
+    "title": "D nol: akar real kembar",
+    "label": "KASUS 2",
+    "f1": "x^2-4x+4=(x-2)^2=0",
+    "f2": "D=16-16=0,\\qquad x_1=x_2=2",
+    "note": "Kembar tetap termasuk akar real.",
+    "vo": "Kalau diskriminan nol, bagian plus minus akar menghilang. Kedua akar sama. Contohnya eks kuadrat dikurangi empat eks ditambah empat. Diskriminannya nol, dan akarnya dua, dihitung dua kali. Kembar itu tetap real, jadi syarat punya akar real adalah de lebih besar atau sama dengan nol.",
+    "cue": "Diskriminannya nol",
+    "part": "B"
+  },
+  {
+    "title": "D negatif: tidak ada akar real",
+    "label": "KASUS 3",
+    "f1": "x^2+2x+5=0,\\qquad D=-16",
+    "f2": "x=-1\\pm2i,\\qquad i^2=-1",
+    "note": "Akar kompleks tidak real; tidak selalu imajiner murni.",
+    "vo": "Kalau diskriminan negatif, tidak ada akar real. Contohnya eks kuadrat ditambah dua eks ditambah lima, diskriminannya negatif enam belas. Dalam bilangan kompleks, akarnya negatif satu plus atau minus dua i. Sebutan yang lebih tepat adalah kompleks tidak real, karena bagian realnya belum tentu nol.",
+    "cue": "Dalam bilangan kompleks",
+    "part": "B"
+  },
+  {
+    "title": "Real belum tentu rasional",
+    "label": "TAMBAHAN PENTING",
+    "f1": "x^2-2=0\\quad\\Rightarrow\\quad D=8",
+    "f2": "x=\\pm\\sqrt2",
+    "note": "Untuk koefisien bulat: D kuadrat sempurna → akar rasional.",
+    "vo": "Akar real tidak harus rasional. Eks kuadrat dikurangi dua punya diskriminan delapan dan akar plus minus akar dua. Untuk koefisien bulat, diskriminan tak negatif yang merupakan kuadrat sempurna menghasilkan akar rasional. Kalau bukan kuadrat sempurna, akarnya irasional.",
+    "cue": "akar plus minus",
+    "part": "B"
+  },
+  {
+    "title": "Sifat akar: gabungkan D, S, dan P",
+    "label": "ALAT UTAMANYA SAMA",
+    "f1": "S=x_1+x_2=-\\frac ba",
+    "f2": "P=x_1x_2=\\frac ca",
+    "note": "Cek realitas dengan D, lalu tanda akar dengan S dan P.",
+    "vo": "Untuk sifat akar, kita pakai lagi es dan pe dari bagian aa. Es adalah jumlah akar, pe adalah hasil kali akar. Cek dulu apakah akarnya real lewat diskriminan. Sesudah itu, tanda es dan pe memberi tahu tanda kedua akar. Tiga informasi ini bekerja bareng.",
+    "section": "B · Sifat akar real",
+    "cue": "pe adalah hasil kali",
+    "part": "B"
+  },
+  {
+    "title": "Dua akar positif",
+    "label": "TIGA SYARAT SEKALIGUS",
+    "f1": "D\\ge0,\\qquad S>0,\\qquad P>0",
+    "f2": "x^2-5x+6=0:\\quad D=1,\\ S=5,\\ P=6",
+    "note": "P positif: sejenis. S positif: keduanya positif.",
+    "vo": "Dua akar real positif butuh tiga syarat. Diskriminan minimal nol, jumlah akar positif, dan hasil kali positif. Pe positif berarti tandanya sama. Es positif memilih keduanya positif. Contohnya persamaan dengan akar dua dan tiga ini memenuhi semuanya.",
+    "cue": "Contohnya persamaan",
+    "part": "B"
+  },
+  {
+    "title": "Dua akar negatif",
+    "label": "GANTI TANDA JUMLAHNYA",
+    "f1": "D\\ge0,\\qquad S<0,\\qquad P>0",
+    "f2": "x^2+5x+6=0:\\quad x_1=-2,\\ x_2=-3",
+    "note": "P tetap positif; jumlah akar berubah menjadi negatif.",
+    "vo": "Untuk dua akar real negatif, diskriminan tetap minimal nol dan pe tetap positif. Bedanya, es harus negatif. Contohnya eks kuadrat ditambah lima eks ditambah enam. Jumlah akarnya negatif lima, hasil kalinya enam. Akarnya negatif dua dan negatif tiga.",
+    "cue": "Contohnya eks",
+    "part": "B"
+  },
+  {
+    "title": "D saja belum cukup",
+    "label": "JANGAN LUPA SYARAT REAL",
+    "f1": "x^2-2x+2=0:\\quad S=2,\\ P=2",
+    "f2": "D=4-8=-4<0",
+    "note": "S dan P positif belum menjamin kedua akar real positif.",
+    "vo": "Jangan cuma mengecek es dan pe. Pada eks kuadrat dikurangi dua eks ditambah dua, es dan pe sama sama positif. Tetapi diskriminannya negatif empat. Akarnya tidak real, sehingga tidak boleh disimpulkan keduanya positif. Diskriminan jangan ditinggal seperti tugas kelompok.",
+    "cue": "Tetapi diskriminannya",
+    "part": "B"
+  },
+  {
+    "title": "Akar berlainan tanda",
+    "label": "HASIL KALI NEGATIF",
+    "f1": "P<0\\quad\\Rightarrow\\quad D=a^2(S^2-4P)>0",
+    "f2": "x^2-x-6=0:\\quad x_1=3,\\ x_2=-2",
+    "note": "P < 0 sudah menjamin dua akar real berlainan tanda.",
+    "vo": "Kalau hasil kali akar negatif, tandanya berlawanan, satu positif dan satu negatif. Untuk koefisien real, pe negatif juga otomatis membuat diskriminan positif. Contohnya eks kuadrat dikurangi eks dikurangi enam, dengan akar tiga dan negatif dua. Istilahnya berlainan tanda.",
+    "cue": "Contohnya eks",
+    "part": "B"
+  },
+  {
+    "title": "Akar berlawanan: sama besar, beda tanda",
+    "label": "LEBIH KHUSUS DARI BERLAINAN TANDA",
+    "f1": "S=0,\\quad P<0\\quad\\Rightarrow\\quad x_2=-x_1",
+    "f2": "x^2-9=0:\\quad x_1=3,\\ x_2=-3",
+    "note": "Berlawanan berarti r dan −r, dengan r ≠ 0.",
+    "vo": "Akar berlawanan lebih khusus. Bukan cuma beda tanda, tetapi juga sama besar. Jadi jumlahnya nol dan hasil kalinya negatif. Contohnya tiga dan negatif tiga dari eks kuadrat dikurangi sembilan. Tiga dan negatif dua tadi berlainan tanda, tetapi bukan pasangan berlawanan.",
+    "cue": "Contohnya tiga",
+    "part": "B"
+  },
+  {
+    "title": "Akar saling berkebalikan",
+    "label": "HASIL KALI SAMA DENGAN SATU",
+    "f1": "P=1,\\qquad D\\ge0",
+    "f2": "x^2-\\frac52x+1=0:\\quad x_1=2,\\ x_2=\\frac12",
+    "note": "Jika harus berbeda, tambahkan D > 0.",
+    "vo": "Dua akar real saling berkebalikan kalau hasil kalinya satu dan diskriminannya minimal nol. Contohnya dua dan setengah. Kalau disyaratkan berbeda, baru gunakan diskriminan positif. Akar satu dan satu juga saling berkebalikan, walaupun kembar. Jadi syarat di buku perlu dilengkapi untuk kasus kembar.",
+    "cue": "Contohnya dua",
+    "part": "B"
+  },
+  {
+    "title": "Contoh parameter: minta akar kembar",
+    "label": "CONTOH BUKU · NOMOR 12",
+    "f1": "x^2+(p-2)x+4=0",
+    "f2": "D=(p-2)^2-16=0",
+    "note": "Kembar → D = 0. Ambil koefisien beserta tandanya.",
+    "vo": "Kita coba contoh buku nomor dua belas. Eks kuadrat ditambah pe dikurangi dua, kali eks, ditambah empat sama dengan nol. Supaya akarnya kembar, diskriminan harus nol. Jadi pe dikurangi dua, semuanya kuadrat, dikurangi enam belas sama dengan nol.",
+    "section": "B · Contoh parameter",
+    "cue": "Jadi pe dikurangi",
+    "part": "B"
+  },
+  {
+    "title": "Pecah tanda ± untuk parameternya",
+    "label": "DUA KEMUNGKINAN",
+    "f1": "(p-2)^2=16\\quad\\Rightarrow\\quad p-2=\\pm4",
+    "f2": "p=6\\quad\\text{atau}\\quad p=-2",
+    "note": "Cek: p = 6 → akar −2; p = −2 → akar 2.",
+    "vo": "Pindahkan enam belas ke kanan. Pe dikurangi dua sama dengan plus atau minus empat. Jadi pe enam atau negatif dua. Untuk pe enam, persamaannya menjadi eks ditambah dua kuadrat. Untuk pe negatif dua, menjadi eks dikurangi dua kuadrat. Keduanya benar benar punya akar kembar.",
+    "cue": "Jadi pe enam",
+    "part": "B"
+  },
+  {
+    "title": "Contoh parameter: akar real",
+    "label": "SYARATNYA TERMASUK KEMBAR",
+    "f1": "x^2+(m-2)x+9=0",
+    "f2": "D=(m-2)^2-36\\ge0",
+    "note": "Real → D ≥ 0. Berbeda → D > 0.",
+    "vo": "Sekarang contoh akar real. Eks kuadrat ditambah em dikurangi dua, kali eks, ditambah sembilan. Syarat real adalah diskriminan minimal nol. Maka em dikurangi dua kuadrat harus minimal tiga puluh enam. Perhatikan kata real, karena kasus kembar masih termasuk.",
+    "cue": "Maka em dikurangi",
+    "part": "B"
+  },
+  {
+    "title": "Jangan memilih daerah di tengah",
+    "label": "PERTIDAKSAMAAN KUADRAT",
+    "f1": "|m-2|\\ge6",
+    "f2": "m\\le-4\\quad\\text{atau}\\quad m\\ge8",
+    "note": "Untuk real berbeda, gunakan < dan > pada batasnya.",
+    "vo": "Bentuk tadi setara dengan nilai mutlak em dikurangi dua minimal enam. Jadi em maksimal negatif empat atau minimal delapan. Pilih daerah luar, bukan tengah. Pada kedua batasnya akar kembar. Kalau diminta real berbeda, tanda sama dengannya dihapus.",
+    "cue": "Jadi em maksimal",
+    "part": "B"
+  },
+  {
+    "title": "Rangkuman dan trik kilat bagian B",
+    "label": "TRIK KILAT · BAGIAN B",
+    "f1": "D\\ge0\\ \\text{(real)},\\qquad D=0\\ \\text{(kembar)},\\qquad D<0\\ \\text{(tak real)}",
+    "f2": "S=-\\frac ba,\\qquad P=\\frac ca\\quad\\text{(cek }D\\text{ dulu!)}",
+    "note": "Trik kilat: selalu cek D ≥ 0 sebelum membaca tanda akar dari S dan P.",
+    "vo": "Trik kilatnya simpel banget. Pertama, selalu cek diskriminan dulu, karena syarat punya akar real adalah de minimal nol. Kedua, baru pakai jumlah dan hasil kali akar buat menentukan tandanya. Ingat, es dan pe positif belum tentu akarnya real kalau diskriminannya negatif. Cek de dulu, baru aman!",
+    "section": "Rangkuman dan trik kilat",
+    "cue": "baru pakai jumlah",
+    "part": "B"
+  }
+]

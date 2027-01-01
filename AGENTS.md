@@ -3,8 +3,12 @@
 Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di repo `math-motionmaxxing-studio`. Repo ini dirancang **self-contained & portable** lintas laptop (macOS / Linux / Windows).
 
 ## 1. Arsitektur & Stack (Portable / Repo-Relative)
-- **Video Engine:** **Motionmaxxing** (`HTML/CSS/GSAP` + `runtime/motion.js` + Chrome headless `scripts/render.mjs` + `scripts/_cdp.mjs` + FFmpeg).
-- **Math Rendering:** **Offline KaTeX** lokal (nol CDN) dari folder `katex/` bersama (`../../katex/` atau `../../../katex/` relatif terhadap subfolder materi `chapters/<bab>/<nn-topik>/index.html`).
+- **Video Engine default:** **HyperFrames** (`HTML/CSS/GSAP` + Chrome headless + FFmpeg), versi terkunci di `tools/hyperframes/package-lock.json`. Gunakan HyperFrames untuk semua video baru tanpa perlu diminta lagi. Remotion hanya digunakan jika pengguna secara eksplisit memintanya.
+- **CLI repo:** `node scripts/hyperframes.mjs <command>`. Setup: `npm ci --prefix tools/hyperframes`; cek kesiapan: `node scripts/hyperframes.mjs doctor --json`. Butuh Node.js `>=22.19`.
+- **Komposisi HyperFrames:** `index.html` sebagai root tunggal dengan `data-composition-id`, `data-width`, `data-height`, `data-fps="30"`, dan `data-duration`. Elemen bertiming memakai `.clip`, `data-start`, dan `data-duration`; audio memiliki `id`. Daftarkan paused timeline pada `window.__timelines` dan hubungkan `hf-seek` ke `M.seek(...)` untuk renderer track `M.*`.
+- **Aset offline:** untuk project HyperFrames, salin aset bersama ke `assets/` lokal project melalui build script (KaTeX beserta fonts, GSAP, `motion.js`, Inter, dan presenter). Aset tetap lokal dan repo-relative; hindari CDN dan path absolut mesin.
+- **Renderer lama:** `scripts/render.mjs` / `scripts/_cdp.mjs` tetap tersedia untuk materi lama dan thumbnail statis; bukan renderer default video baru. Materi lama tidak wajib dimigrasikan untuk pekerjaan yang tidak menyentuhnya.
+- **Math Rendering:** **Offline KaTeX** lokal (nol CDN). Sumber bersama ada di `katex/`; build project HyperFrames menyalinnya beserta fonts ke `assets/katex/`. Path relatif lama ke folder bersama tetap didukung untuk materi lama.
 - **Narasi & Audio:** Gunakan **Edge TTS** dengan `--rate=+4%` dan `--pitch=+0Hz`. Pilih suara sesuai aset yang benar-benar tampil, termasuk di intro. Sintesis membutuhkan internet.
   - `assets/presenter.png` (default) → suara perempuan **Gadis** (`id-ID-GadisNeural`), `--presenter presenter.png`.
   - `assets/presenter-azzam.png` → suara laki-laki **Ardi** (`id-ID-ArdiNeural`), `--presenter presenter-azzam.png`.
@@ -28,7 +32,7 @@ Aturan wajib untuk setiap pembuatan atau pembaruan video edukasi matematika di r
 - **Subtitle bar:** word-synced bottom subtitle bar (`CaptionBar` style) yang sinkron dari `vo.words.json`, dengan highlight kata kunci matematika.
 - **Avatar presenter:** gunakan `assets/presenter.png` sebagai default. Jika memakai `assets/presenter-azzam.png`, pilih suara Ardi. Letakkan foto transparan (`z-index: 5`) di tepi atas kartu dan sinkronkan indikator bicara dengan narasi.
 - **Coret-coret papan tulis:** sertakan animasi SVG *hand-drawn* (lingkaran, garis bawah, coret silang, panah, sparkle via `strokeDashoffset` + `M.kf`) yang sinkron dengan voiceover untuk mengarahkan fokus siswa ke bagian rumus yang sedang dibahas.
-- **Larangan visual:** **Jangan** menampilkan AI chat prompt box / slash-command dock, atau label stack internal (`KaTeX`, `Edge TTS`, `Motionmaxxing`) di dalam video edukasi.
+- **Larangan visual:** **Jangan** menampilkan AI chat prompt box / slash-command dock, atau label stack internal (`KaTeX`, `Edge TTS`, `HyperFrames`, `Motionmaxxing`, `Remotion`) di dalam video edukasi.
 
 ### Keterbacaan di HP (wajib untuk video baru dan revisi visual)
 
@@ -62,6 +66,7 @@ Untuk seri **Latihan Soal 3 Logaritma**, buat satu video per soal. Gunakan prese
 
 ## 6. Quality Gate Visual & Teknis (Wajib)
 Sebelum menyatakan video selesai:
+0. Jalankan `node scripts/hyperframes.mjs check chapters/<bab>/<nn-topik> --json`, selesaikan semua error, dan evaluasi warning. Gunakan `snapshot` untuk still tiap beat dan `preview` untuk memeriksa timeline. Untuk materi panjang, render per beat/segmen dengan HyperFrames bila diperlukan, lalu gabungkan berdasarkan jumlah frame aktual dan pasang audio normalisasi sekali pada hasil akhir.
 1. Render PNG stills untuk tiap beat & kedua thumbnail terlebih dahulu dan periksa semua gambar secara visual (cek overflow/clipping KaTeX, posisi coret-coret SVG, overlap presenter/subtitle, keterbacaan font, kebenaran rumus, ukuran thumbnail `< 2 MB`).
    - Untuk video vertikal, periksa juga still setiap beat pada lebar **360 px**, tanpa zoom, sebelum render MP4. Soal, opsi, caption, dan simbol kecil pada rumus harus langsung terbaca saat tampil. Jika ada yang sulit dibaca, perbaiki ukuran atau tata letak dan ulangi pemeriksaan.
    - Untuk landscape, cek pada preview layar HP dalam orientasi landscape. Periksa judul dan kartu intro, keterbacaan rumus dan caption, serta panel samping jika memakai klip portrait. Cocokkan timestamp dengan awal segmen pada hasil akhir.

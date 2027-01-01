@@ -1,0 +1,46 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=545
+title=Intro — Full Materi
+[CHAPTER]
+TIMEBASE=1/30
+START=545
+END=2217
+title=Bentuk umum dan arti akar
+[CHAPTER]
+TIMEBASE=1/30
+START=2217
+END=4046
+title=Akar dengan pemfaktoran
+[CHAPTER]
+TIMEBASE=1/30
+START=4046
+END=6553
+title=Melengkapkan kuadrat sempurna
+[CHAPTER]
+TIMEBASE=1/30
+START=6553
+END=9172
+title=Rumus abc dan diskriminan
+[CHAPTER]
+TIMEBASE=1/30
+START=9172
+END=11680
+title=Jumlah, hasil kali, dan selisih akar
+[CHAPTER]
+TIMEBASE=1/30
+START=11680
+END=19729
+title=Pengembangan hubungan akar
+[CHAPTER]
+TIMEBASE=1/30
+START=19729
+END=22014
+title=Latihan terpadu
+[CHAPTER]
+TIMEBASE=1/30
+START=22014
+END=23227
+title=Rangkuman dan trik kilat

@@ -1,0 +1,86 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=765
+title=Intro — Full Materi
+[CHAPTER]
+TIMEBASE=1/30
+START=765
+END=2437
+title=Bentuk umum dan arti akar
+[CHAPTER]
+TIMEBASE=1/30
+START=2437
+END=4266
+title=Akar dengan pemfaktoran
+[CHAPTER]
+TIMEBASE=1/30
+START=4266
+END=6773
+title=Melengkapkan kuadrat sempurna
+[CHAPTER]
+TIMEBASE=1/30
+START=6773
+END=9392
+title=Rumus abc dan diskriminan
+[CHAPTER]
+TIMEBASE=1/30
+START=9392
+END=11900
+title=Jumlah, hasil kali, dan selisih akar
+[CHAPTER]
+TIMEBASE=1/30
+START=11900
+END=19949
+title=Pengembangan hubungan akar
+[CHAPTER]
+TIMEBASE=1/30
+START=19949
+END=22234
+title=Latihan terpadu
+[CHAPTER]
+TIMEBASE=1/30
+START=22234
+END=23447
+title=Rangkuman dan trik kilat
+[CHAPTER]
+TIMEBASE=1/30
+START=23447
+END=26996
+title=B · Jenis akar
+[CHAPTER]
+TIMEBASE=1/30
+START=26996
+END=32071
+title=B · Sifat akar real
+[CHAPTER]
+TIMEBASE=1/30
+START=32071
+END=34863
+title=B · Contoh parameter
+[CHAPTER]
+TIMEBASE=1/30
+START=34863
+END=37048
+title=C · Persamaan kuadrat baru
+[CHAPTER]
+TIMEBASE=1/30
+START=37048
+END=43311
+title=C · Transformasi akar
+[CHAPTER]
+TIMEBASE=1/30
+START=43311
+END=46115
+title=C · Kuadrat dan perbandingan akar
+[CHAPTER]
+TIMEBASE=1/30
+START=46115
+END=47689
+title=C · Transformasi gabungan
+[CHAPTER]
+TIMEBASE=1/30
+START=47689
+END=48675
+title=Rangkuman A, B, dan C

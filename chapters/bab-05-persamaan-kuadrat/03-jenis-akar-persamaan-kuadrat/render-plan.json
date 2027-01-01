@@ -1,0 +1,146 @@
+[
+  {
+    "index": 0,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/00",
+    "frames": 659,
+    "startFrame": 0,
+    "endFrame": 659,
+    "duration": 21.966666666666665
+  },
+  {
+    "index": 1,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/01",
+    "frames": 730,
+    "startFrame": 659,
+    "endFrame": 1389,
+    "duration": 24.333333333333332
+  },
+  {
+    "index": 2,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/02",
+    "frames": 684,
+    "startFrame": 1389,
+    "endFrame": 2073,
+    "duration": 22.8
+  },
+  {
+    "index": 3,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/03",
+    "frames": 753,
+    "startFrame": 2073,
+    "endFrame": 2826,
+    "duration": 25.1
+  },
+  {
+    "index": 4,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/04",
+    "frames": 709,
+    "startFrame": 2826,
+    "endFrame": 3535,
+    "duration": 23.633333333333333
+  },
+  {
+    "index": 5,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/05",
+    "frames": 673,
+    "startFrame": 3535,
+    "endFrame": 4208,
+    "duration": 22.433333333333334
+  },
+  {
+    "index": 6,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/06",
+    "frames": 726,
+    "startFrame": 4208,
+    "endFrame": 4934,
+    "duration": 24.2
+  },
+  {
+    "index": 7,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/07",
+    "frames": 710,
+    "startFrame": 4934,
+    "endFrame": 5644,
+    "duration": 23.666666666666668
+  },
+  {
+    "index": 8,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/08",
+    "frames": 717,
+    "startFrame": 5644,
+    "endFrame": 6361,
+    "duration": 23.9
+  },
+  {
+    "index": 9,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/09",
+    "frames": 713,
+    "startFrame": 6361,
+    "endFrame": 7074,
+    "duration": 23.766666666666666
+  },
+  {
+    "index": 10,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/10",
+    "frames": 725,
+    "startFrame": 7074,
+    "endFrame": 7799,
+    "duration": 24.166666666666668
+  },
+  {
+    "index": 11,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/11",
+    "frames": 725,
+    "startFrame": 7799,
+    "endFrame": 8524,
+    "duration": 24.166666666666668
+  },
+  {
+    "index": 12,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/12",
+    "frames": 759,
+    "startFrame": 8524,
+    "endFrame": 9283,
+    "duration": 25.3
+  },
+  {
+    "index": 13,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/13",
+    "frames": 674,
+    "startFrame": 9283,
+    "endFrame": 9957,
+    "duration": 22.466666666666665
+  },
+  {
+    "index": 14,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/14",
+    "frames": 754,
+    "startFrame": 9957,
+    "endFrame": 10711,
+    "duration": 25.133333333333333
+  },
+  {
+    "index": 15,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/15",
+    "frames": 694,
+    "startFrame": 10711,
+    "endFrame": 11405,
+    "duration": 23.133333333333333
+  },
+  {
+    "index": 16,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/16",
+    "frames": 670,
+    "startFrame": 11405,
+    "endFrame": 12075,
+    "duration": 22.333333333333332
+  },
+  {
+    "index": 17,
+    "project": "chapters/bab-05-persamaan-kuadrat/03-jenis-akar-persamaan-kuadrat/.hyperframes/render-scenes/17",
+    "frames": 807,
+    "startFrame": 12075,
+    "endFrame": 12882,
+    "duration": 26.9
+  }
+]

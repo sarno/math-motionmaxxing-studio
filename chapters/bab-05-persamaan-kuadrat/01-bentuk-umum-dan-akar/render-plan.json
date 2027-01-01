@@ -1,0 +1,298 @@
+[
+  {
+    "index": 0,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/00",
+    "frames": 545,
+    "startFrame": 0,
+    "endFrame": 545,
+    "duration": 18.166666666666668
+  },
+  {
+    "index": 1,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/01",
+    "frames": 522,
+    "startFrame": 545,
+    "endFrame": 1067,
+    "duration": 17.4
+  },
+  {
+    "index": 2,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/02",
+    "frames": 597,
+    "startFrame": 1067,
+    "endFrame": 1664,
+    "duration": 19.9
+  },
+  {
+    "index": 3,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/03",
+    "frames": 553,
+    "startFrame": 1664,
+    "endFrame": 2217,
+    "duration": 18.433333333333334
+  },
+  {
+    "index": 4,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/04",
+    "frames": 622,
+    "startFrame": 2217,
+    "endFrame": 2839,
+    "duration": 20.733333333333334
+  },
+  {
+    "index": 5,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/05",
+    "frames": 585,
+    "startFrame": 2839,
+    "endFrame": 3424,
+    "duration": 19.5
+  },
+  {
+    "index": 6,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/06",
+    "frames": 622,
+    "startFrame": 3424,
+    "endFrame": 4046,
+    "duration": 20.733333333333334
+  },
+  {
+    "index": 7,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/07",
+    "frames": 618,
+    "startFrame": 4046,
+    "endFrame": 4664,
+    "duration": 20.6
+  },
+  {
+    "index": 8,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/08",
+    "frames": 601,
+    "startFrame": 4664,
+    "endFrame": 5265,
+    "duration": 20.033333333333335
+  },
+  {
+    "index": 9,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/09",
+    "frames": 642,
+    "startFrame": 5265,
+    "endFrame": 5907,
+    "duration": 21.4
+  },
+  {
+    "index": 10,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/10",
+    "frames": 646,
+    "startFrame": 5907,
+    "endFrame": 6553,
+    "duration": 21.533333333333335
+  },
+  {
+    "index": 11,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/11",
+    "frames": 723,
+    "startFrame": 6553,
+    "endFrame": 7276,
+    "duration": 24.1
+  },
+  {
+    "index": 12,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/12",
+    "frames": 586,
+    "startFrame": 7276,
+    "endFrame": 7862,
+    "duration": 19.533333333333335
+  },
+  {
+    "index": 13,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/13",
+    "frames": 621,
+    "startFrame": 7862,
+    "endFrame": 8483,
+    "duration": 20.7
+  },
+  {
+    "index": 14,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/14",
+    "frames": 689,
+    "startFrame": 8483,
+    "endFrame": 9172,
+    "duration": 22.966666666666665
+  },
+  {
+    "index": 15,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/15",
+    "frames": 644,
+    "startFrame": 9172,
+    "endFrame": 9816,
+    "duration": 21.466666666666665
+  },
+  {
+    "index": 16,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/16",
+    "frames": 676,
+    "startFrame": 9816,
+    "endFrame": 10492,
+    "duration": 22.533333333333335
+  },
+  {
+    "index": 17,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/17",
+    "frames": 563,
+    "startFrame": 10492,
+    "endFrame": 11055,
+    "duration": 18.766666666666666
+  },
+  {
+    "index": 18,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/18",
+    "frames": 625,
+    "startFrame": 11055,
+    "endFrame": 11680,
+    "duration": 20.833333333333332
+  },
+  {
+    "index": 19,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/19",
+    "frames": 659,
+    "startFrame": 11680,
+    "endFrame": 12339,
+    "duration": 21.966666666666665
+  },
+  {
+    "index": 20,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/20",
+    "frames": 571,
+    "startFrame": 12339,
+    "endFrame": 12910,
+    "duration": 19.033333333333335
+  },
+  {
+    "index": 21,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/21",
+    "frames": 607,
+    "startFrame": 12910,
+    "endFrame": 13517,
+    "duration": 20.233333333333334
+  },
+  {
+    "index": 22,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/22",
+    "frames": 721,
+    "startFrame": 13517,
+    "endFrame": 14238,
+    "duration": 24.033333333333335
+  },
+  {
+    "index": 23,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/23",
+    "frames": 653,
+    "startFrame": 14238,
+    "endFrame": 14891,
+    "duration": 21.766666666666666
+  },
+  {
+    "index": 24,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/24",
+    "frames": 596,
+    "startFrame": 14891,
+    "endFrame": 15487,
+    "duration": 19.866666666666667
+  },
+  {
+    "index": 25,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/25",
+    "frames": 675,
+    "startFrame": 15487,
+    "endFrame": 16162,
+    "duration": 22.5
+  },
+  {
+    "index": 26,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/26",
+    "frames": 614,
+    "startFrame": 16162,
+    "endFrame": 16776,
+    "duration": 20.466666666666665
+  },
+  {
+    "index": 27,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/27",
+    "frames": 589,
+    "startFrame": 16776,
+    "endFrame": 17365,
+    "duration": 19.633333333333333
+  },
+  {
+    "index": 28,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/28",
+    "frames": 674,
+    "startFrame": 17365,
+    "endFrame": 18039,
+    "duration": 22.466666666666665
+  },
+  {
+    "index": 29,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/29",
+    "frames": 579,
+    "startFrame": 18039,
+    "endFrame": 18618,
+    "duration": 19.3
+  },
+  {
+    "index": 30,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/30",
+    "frames": 497,
+    "startFrame": 18618,
+    "endFrame": 19115,
+    "duration": 16.566666666666666
+  },
+  {
+    "index": 31,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/31",
+    "frames": 614,
+    "startFrame": 19115,
+    "endFrame": 19729,
+    "duration": 20.466666666666665
+  },
+  {
+    "index": 32,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/32",
+    "frames": 932,
+    "startFrame": 19729,
+    "endFrame": 20661,
+    "duration": 31.066666666666666
+  },
+  {
+    "index": 33,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/33",
+    "frames": 683,
+    "startFrame": 20661,
+    "endFrame": 21344,
+    "duration": 22.766666666666666
+  },
+  {
+    "index": 34,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/34",
+    "frames": 670,
+    "startFrame": 21344,
+    "endFrame": 22014,
+    "duration": 22.333333333333332
+  },
+  {
+    "index": 35,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/35",
+    "frames": 527,
+    "startFrame": 22014,
+    "endFrame": 22541,
+    "duration": 17.566666666666666
+  },
+  {
+    "index": 36,
+    "project": "chapters/bab-05-persamaan-kuadrat/01-bentuk-umum-dan-akar/.hyperframes/render-scenes/36",
+    "frames": 686,
+    "startFrame": 22541,
+    "endFrame": 23227,
+    "duration": 22.866666666666667
+  }
+]

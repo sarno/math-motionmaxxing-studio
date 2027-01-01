@@ -1,0 +1,92 @@
+[
+  {
+    "text": "Sekarang kita fokus membedah bagian be, jenis akar persamaan kuadrat. Mulai dari membaca diskriminan, mengecek sifat akar real lewat jumlah dan hasil kali, sampai menentukan nilai parameter dari syarat soal. Ikuti pelan pelan, biar nanti ketemu soal jebakan kamu langsung ngeh.",
+    "start": 0.0,
+    "end": 20.483
+  },
+  {
+    "text": "Sekarang bagian be, jenis akar persamaan kuadrat. Kita kembali ke diskriminan, be kuadrat dikurangi empat aa ce. Mengapa ini penting? Di rumus akar, bagian yang diakarkan adalah diskriminan. Jadi tandanya menentukan jenis akar, bahkan sebelum kita menghitung akarnya.",
+    "start": 21.966666,
+    "end": 44.877666
+  },
+  {
+    "text": "Kalau diskriminan positif, akar diskriminannya real dan tidak nol. Jalur plus dan jalur minus menghasilkan dua nilai berbeda. Contohnya eks kuadrat dikurangi lima eks ditambah enam. Diskriminannya satu, sehingga ada dua akar real berbeda, yaitu dua dan tiga.",
+    "start": 46.328666,
+    "end": 67.664666
+  },
+  {
+    "text": "Kalau diskriminan nol, bagian plus minus akar menghilang. Kedua akar sama. Contohnya eks kuadrat dikurangi empat eks ditambah empat. Diskriminannya nol, dan akarnya dua, dihitung dua kali. Kembar itu tetap real, jadi syarat punya akar real adalah de lebih besar atau sama dengan nol.",
+    "start": 69.130666,
+    "end": 92.762666
+  },
+  {
+    "text": "Kalau diskriminan negatif, tidak ada akar real. Contohnya eks kuadrat ditambah dua eks ditambah lima, diskriminannya negatif enam belas. Dalam bilangan kompleks, akarnya negatif satu plus atau minus dua i. Sebutan yang lebih tepat adalah kompleks tidak real, karena bagian realnya belum tentu nol.",
+    "start": 94.212666,
+    "end": 116.389666
+  },
+  {
+    "text": "Akar real tidak harus rasional. Eks kuadrat dikurangi dua punya diskriminan delapan dan akar plus minus akar dua. Untuk koefisien bulat, diskriminan tak negatif yang merupakan kuadrat sempurna menghasilkan akar rasional. Kalau bukan kuadrat sempurna, akarnya irasional.",
+    "start": 117.854666,
+    "end": 138.818666
+  },
+  {
+    "text": "Untuk sifat akar, kita pakai lagi es dan pe dari bagian aa. Es adalah jumlah akar, pe adalah hasil kali akar. Cek dulu apakah akarnya real lewat diskriminan. Sesudah itu, tanda es dan pe memberi tahu tanda kedua akar. Tiga informasi ini bekerja bareng.",
+    "start": 140.272666,
+    "end": 163.026666
+  },
+  {
+    "text": "Dua akar real positif butuh tiga syarat. Diskriminan minimal nol, jumlah akar positif, dan hasil kali positif. Pe positif berarti tandanya sama. Es positif memilih keduanya positif. Contohnya persamaan dengan akar dua dan tiga ini memenuhi semuanya.",
+    "start": 164.490666,
+    "end": 186.691666
+  },
+  {
+    "text": "Untuk dua akar real negatif, diskriminan tetap minimal nol dan pe tetap positif. Bedanya, es harus negatif. Contohnya eks kuadrat ditambah lima eks ditambah enam. Jumlah akarnya negatif lima, hasil kalinya enam. Akarnya negatif dua dan negatif tiga.",
+    "start": 188.156666,
+    "end": 210.574666
+  },
+  {
+    "text": "Jangan cuma mengecek es dan pe. Pada eks kuadrat dikurangi dua eks ditambah dua, es dan pe sama sama positif. Tetapi diskriminannya negatif empat. Akarnya tidak real, sehingga tidak boleh disimpulkan keduanya positif. Diskriminan jangan ditinggal seperti tugas kelompok.",
+    "start": 212.038666,
+    "end": 234.348666
+  },
+  {
+    "text": "Kalau hasil kali akar negatif, tandanya berlawanan, satu positif dan satu negatif. Untuk koefisien real, pe negatif juga otomatis membuat diskriminan positif. Contohnya eks kuadrat dikurangi eks dikurangi enam, dengan akar tiga dan negatif dua. Istilahnya berlainan tanda.",
+    "start": 235.800666,
+    "end": 258.506666
+  },
+  {
+    "text": "Akar berlawanan lebih khusus. Bukan cuma beda tanda, tetapi juga sama besar. Jadi jumlahnya nol dan hasil kalinya negatif. Contohnya tiga dan negatif tiga dari eks kuadrat dikurangi sembilan. Tiga dan negatif dua tadi berlainan tanda, tetapi bukan pasangan berlawanan.",
+    "start": 259.970666,
+    "end": 282.676666
+  },
+  {
+    "text": "Dua akar real saling berkebalikan kalau hasil kalinya satu dan diskriminannya minimal nol. Contohnya dua dan setengah. Kalau disyaratkan berbeda, baru gunakan diskriminan positif. Akar satu dan satu juga saling berkebalikan, walaupun kembar. Jadi syarat di buku perlu dilengkapi untuk kasus kembar.",
+    "start": 284.140666,
+    "end": 307.988666
+  },
+  {
+    "text": "Kita coba contoh buku nomor dua belas. Eks kuadrat ditambah pe dikurangi dua, kali eks, ditambah empat sama dengan nol. Supaya akarnya kembar, diskriminan harus nol. Jadi pe dikurangi dua, semuanya kuadrat, dikurangi enam belas sama dengan nol.",
+    "start": 309.462666,
+    "end": 330.474666
+  },
+  {
+    "text": "Pindahkan enam belas ke kanan. Pe dikurangi dua sama dengan plus atau minus empat. Jadi pe enam atau negatif dua. Untuk pe enam, persamaannya menjadi eks ditambah dua kuadrat. Untuk pe negatif dua, menjadi eks dikurangi dua kuadrat. Keduanya benar benar punya akar kembar.",
+    "start": 331.928666,
+    "end": 355.608666
+  },
+  {
+    "text": "Sekarang contoh akar real. Eks kuadrat ditambah em dikurangi dua, kali eks, ditambah sembilan. Syarat real adalah diskriminan minimal nol. Maka em dikurangi dua kuadrat harus minimal tiga puluh enam. Perhatikan kata real, karena kasus kembar masih termasuk.",
+    "start": 357.058666,
+    "end": 378.741666
+  },
+  {
+    "text": "Bentuk tadi setara dengan nilai mutlak em dikurangi dua minimal enam. Jadi em maksimal negatif empat atau minimal delapan. Pilih daerah luar, bukan tengah. Pada kedua batasnya akar kembar. Kalau diminta real berbeda, tanda sama dengannya dihapus.",
+    "start": 380.196666,
+    "end": 401.063666
+  },
+  {
+    "text": "Trik kilatnya simpel banget. Pertama, selalu cek diskriminan dulu, karena syarat punya akar real adalah de minimal nol. Kedua, baru pakai jumlah dan hasil kali akar buat menentukan tandanya. Ingat, es dan pe positif belum tentu akarnya real kalau diskriminannya negatif. Cek de dulu, baru aman!",
+    "start": 402.5,
+    "end": 427.081
+  }
+]
